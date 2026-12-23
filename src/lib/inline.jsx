@@ -23,6 +23,7 @@ export function inlineHtml(s) {
       if (p.length > 2 && p[0] === "`" && p.at(-1) === "`") return `<kbd>${esc(p.slice(1, -1))}</kbd>`;
       return esc(p)
         .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+        .replace(/(^|[^A-Za-zА-Яа-я_])([A-Za-zσβρ]{1,3})_([A-Za-z0-9ε]{1,5})(?![A-Za-z_])/g, "$1$2<sub>$3</sub>")
         .replace(/\*(?=\S)([^*]+?)\*/g, "<em>$1</em>");
     })
     .join("");
