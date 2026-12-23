@@ -14,6 +14,7 @@ if ("serviceWorker" in navigator && import.meta.env.PROD) {
   window.addEventListener("load", async () => {
     try {
       await navigator.serviceWorker.register(import.meta.env.BASE_URL + "sw.js");
+      await import("./figs/index.jsx"); // чтобы графики работали без интернета
       const reg = await navigator.serviceWorker.ready;
       const urls = performance
         .getEntriesByType("resource")

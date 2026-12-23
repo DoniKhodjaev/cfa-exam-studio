@@ -96,6 +96,7 @@ $$r_L=r+\frac{V_b}{V_c}(r-r_b)$$
 **Fund of funds**: двойной слой комиссий, например 1/10 поверх 2/20.
 **Условия выхода**: **lockup** (нельзя забрать), **notice period**, **redemption fee**, **gate** (предел выплат). Инвесторы первого выпуска получают **founders' shares** дешевле, или меньше комиссии за долгий lockup.
 !! Читай условие дважды: «fees calculated **independently**» и «**net of management fee**» дают разные ответы, и оба будут среди вариантов.
+@fig fees
 ## Проблемы данных
 **Appraisal valuation** сглаживает колебания → занижает волатильность и корреляцию, завышает Sharpe. **Survivorship bias** (закрывшиеся исчезли) и **backfill bias** (в базу вошли с уже хорошей историей) → завышают доходность. **Fair value levels**: Level 1 — котировки, Level 2 — косвенные, Level 3 — модель.
 == formulas

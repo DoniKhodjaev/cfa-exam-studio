@@ -5,7 +5,7 @@ const AI_KEY = "cfa1:aikey";
 
 const initial = {
   v: 1,
-  settings: { exam: "2027-08-15", start: "2027-01-04", theme: "auto", newCards: 15, model: "claude-sonnet-5-6" },
+  settings: { exam: "2027-08-15", start: "2027-01-04", theme: "auto", newCards: 15, view: "steps", model: "claude-sonnet-5-6" },
   lessons: {}, // QM1: { read, best, passed, tries }
   hist: [], // [время, модуль, 1|0]
   seen: {}, // id вопроса: сколько раз отвечал

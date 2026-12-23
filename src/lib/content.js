@@ -1,10 +1,16 @@
 import { parseContent } from "./parse.js";
+import simpleText from "../../content/simple/simple.txt?raw";
 import { GENERATORS, GEN_BY_MODULE, generate, rng } from "./generators.js";
 
 const files = import.meta.glob("../../content/*.txt", { query: "?raw", import: "default", eager: true });
 
 export const MODULES = {};
 for (const text of Object.values(files)) for (const m of parseContent(text)) MODULES[m.id] = m;
+
+for (const l of simpleText.trim().split("\n")) {
+  const k = l.indexOf(" | ");
+  if (MODULES[l.slice(0, k)]) MODULES[l.slice(0, k)].simple = l.slice(k + 3);
+}
 
 // Порядок тем — порядок изучения. w — вес на экзамене в %, s — сессия.
 export const TOPICS = [

@@ -110,6 +110,7 @@ export function parseContent(text) {
       } else push({ t: "ex", p: [line.slice(3)], line: n });
       return;
     }
+    if (line.startsWith("@fig ")) return push({ t: "fig", s: line.slice(5).trim() });
     if (line.startsWith("!! ")) return push({ t: "trap", s: line.slice(3) });
     if (line.startsWith("KK ")) return push({ t: "keys", s: line.slice(3) });
     if (line.startsWith("$$") && line.endsWith("$$") && line.length > 4) return push({ t: "math", s: line.slice(2, -2) });

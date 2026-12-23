@@ -3,10 +3,12 @@ import { MODULES, TOPIC } from "./lib/content.js";
 import { useStore, dueErrors, saveFailed } from "./lib/store.js";
 import { dueCards } from "./lib/cards.js";
 import Home from "./pages/Home.jsx";
-import { Learn, Topic, Lesson } from "./pages/Learn.jsx";
+import { Learn, Topic } from "./pages/Learn.jsx";
+import { Lesson } from "./pages/Lesson.jsx";
 import { Practice, Run, ExamNew } from "./pages/Practice.jsx";
 import { Exam, Result } from "./pages/Exam.jsx";
 import { Review, Cards } from "./pages/Review.jsx";
+import Figures from "./pages/Figures.jsx";
 import { Formulas, Calc, Plan, Courses, Settings, More } from "./pages/Reference.jsx";
 
 const NAV = [
@@ -17,6 +19,7 @@ const NAV = [
 ];
 const REF = [
   ["#/formulas", "Формулы"],
+  ["#/figures", "Графики"],
   ["#/calc", "Калькулятор"],
   ["#/plan", "План"],
   ["#/courses", "Курсы"],
@@ -36,10 +39,10 @@ function useRoute() {
   return h.replace(/^#\/?/, "").split("/");
 }
 
-function page([a, b]) {
+function page([a, b, c]) {
   if (!a) return <Home />;
   if (a === "learn") return TOPIC[b] ? <Topic key={b} code={b} /> : <Learn />;
-  if (a === "m" && MODULES[b]) return <Lesson key={b} id={b} />;
+  if (a === "m" && MODULES[b]) return <Lesson key={b} id={b} at={c} />;
   if (a === "practice") return <Practice />;
   if (a === "run") return <Run />;
   if (a === "exam") return <Exam />;
@@ -48,6 +51,7 @@ function page([a, b]) {
   if (a === "review") return <Review />;
   if (a === "cards") return <Cards />;
   if (a === "formulas") return <Formulas />;
+  if (a === "figures") return <Figures />;
   if (a === "calc") return <Calc />;
   if (a === "plan") return <Plan />;
   if (a === "courses") return <Courses />;
@@ -70,6 +74,7 @@ export default function App() {
   const r = useRoute();
   const at = "#/" + (PARENT[r[0]] || r[0]);
   const due = dueErrors(s).length + dueCards(s).length;
+  const stepping = r[0] === "m" && r[2] !== "all" && !(r[2] === undefined && s.settings.view === "all");
   const inExam = r[0] === "exam" && s.exam?.phase === "run";
 
   useEffect(() => {
@@ -89,7 +94,7 @@ export default function App() {
   const badge = (href) => href === "#/review" && due > 0 && <span className="badge">{due}</span>;
 
   return (
-    <div className={`app ${inExam ? "focus" : ""}`}>
+    <div className={`app ${inExam ? "focus" : ""} ${stepping ? "stepping" : ""}`}>
       {!inExam && (
         <nav className="side" aria-label="Разделы">
           <a className="brand" href="#/">

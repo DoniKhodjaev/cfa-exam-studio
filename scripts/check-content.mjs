@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import katex from "katex";
 import { parseContent } from "../src/lib/parse.js";
+import { FIG_NAMES } from "../src/lib/fig-names.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dir = path.join(root, "content");
@@ -11,7 +12,7 @@ const expected = { QM: 11, EC: 8, CF: 7, FS: 12, EQ: 12, FI: 19, DE: 10, AL: 7, 
 const errors = [];
 const warns = [];
 const seen = new Map();
-let nq = 0, nm = 0, nc = 0;
+let figs = 0, nq = 0, nm = 0, nc = 0;
 const longest = { yes: 0, all: 0 };
 
 const { sqrt, log, exp, abs, max, min, pow } = Math;
@@ -48,7 +49,10 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".txt")).sort()) {
     if (!m.terms.length) errors.push(`${w}: нет терминов`);
     for (const b of m.bad || []) errors.push(`${w}: строка не распознана ${b}`);
     for (const b of m.blocks) {
-      if (b.t === "math") tex(b.s, w);
+      if (b.t === "fig") {
+        figs++;
+        if (!FIG_NAMES.includes(b.s)) errors.push(`${w}: нет графика «${b.s}»`);
+      } else if (b.t === "math") tex(b.s, w);
       else if (b.t === "table") {
         const n = b.rows[0].length;
         b.rows.forEach((r) => {
@@ -94,9 +98,14 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".txt")).sort()) {
   }
 }
 for (const [k, n] of Object.entries(expected)) for (let i = 1; i <= n; i++) if (!seen.has(k + i)) errors.push(`нет модуля ${k}${i}`);
+const simple = fs.readFileSync(path.join(dir, "simple", "simple.txt"), "utf8").trim().split("\n").map((l) => l.split(" | "));
+for (const [id, t] of simple) {
+  if (!seen.has(id) || !t || t.length < 80) errors.push(`simple.txt: ${id}`);
+}
+if (new Set(simple.map((x) => x[0])).size !== 102) errors.push(`simple.txt: ${simple.length} текстов вместо 102`);
 if (seen.size !== 102) errors.push(`модулей ${seen.size}, ожидается 102`);
 
-console.log(`Модулей ${seen.size}, вопросов ${nq} (для пробных ${nm}), проверенных расчётов ${nc}`);
+console.log(`Модулей ${seen.size}, графиков в уроках ${figs}, вопросов ${nq} (для пробных ${nm}), проверенных расчётов ${nc}`);
 console.log(`Правильный ответ — самый длинный: ${((100 * longest.yes) / longest.all).toFixed(0)}% (случайно было бы около 33%)`);
 warns.forEach((x) => console.log("  предупреждение:", x));
 if (errors.length) {

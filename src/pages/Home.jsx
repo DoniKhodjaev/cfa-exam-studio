@@ -1,10 +1,13 @@
 import { useMemo } from "react";
-import { MODULES, TOPICS, ORDER, COUNTS, weight } from "../lib/content.js";
-import { useStore, dayKey, daysBetween, dueErrors, accuracy, moduleState, PASS } from "../lib/store.js";
+import { MODULES, TOPICS, ORDER, COUNTS, weight, topicOf } from "../lib/content.js";
+import { useStore, dayKey, addDays, daysBetween, dueErrors, accuracy, moduleState, PASS } from "../lib/store.js";
 import { buildPlan, currentWeek } from "../lib/plan.js";
-import { startErrorReview } from "../lib/session.js";
+import { startErrorReview, startTraining } from "../lib/session.js";
+import { stepsOf } from "../lib/steps.js";
 import { dueCards } from "../lib/cards.js";
 import { Seg, Keypad, PadLegend, Bar, pct, plural, ruDate } from "../ui/bits.jsx";
+
+const GOAL = 10; // вопросов в день в тренировке
 
 export default function Home() {
   const s = useStore();
@@ -14,18 +17,40 @@ export default function Home() {
   const week = plan[Math.max(0, cw)];
   const left = daysBetween(today, s.settings.exam);
   const passed = ORDER.filter((id) => s.lessons[id]?.passed).length;
-  const late = plan.slice(0, Math.max(0, cw)).flatMap((w) => w.ids).filter((id) => !s.lessons[id]?.passed);
-  const list = [...late, ...week.ids.filter((id) => !s.lessons[id]?.passed)];
-  const shown = list.length ? list.slice(0, 5) : ORDER.filter((id) => !s.lessons[id]?.passed).slice(0, 3);
+
+  // урок: сначала начатый, потом первый несданный по порядку
+  const started = ORDER.filter((id) => s.lessons[id]?.step && !s.lessons[id].passed).at(-1);
+  const next = started || ORDER.find((id) => !s.lessons[id]?.passed);
+  const lesson = next && s.lessons[next];
+  const lessonToday = ORDER.filter((id) => s.lessons[id]?.passed && dayKey(new Date(s.lessons[id].passed)) === today).at(-1);
+
   const errs = dueErrors(s).length;
   const cards = dueCards(s).length;
+  const cardsToday = Object.keys(s.cardLog).includes(today);
+  const byDay = useMemo(() => {
+    const m = {};
+    for (const [ts] of s.hist) {
+      const k = dayKey(new Date(ts));
+      m[k] = (m[k] || 0) + 1;
+    }
+    return m;
+  }, [s.hist]);
+  const doneN = byDay[today] || 0;
+  const read = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
 
-  // прогноз: точность по темам с весами экзамена
+  const days = Array.from({ length: 14 }, (_, i) => addDays(today, i - 13));
+  const max = Math.max(GOAL, ...days.map((d) => byDay[d] || 0));
+  let streak = 0;
+  for (let d = byDay[today] ? today : addDays(today, -1); byDay[d]; d = addDays(d, -1)) streak++;
+
   const acc = TOPICS.map((t) => ({ t, ...accuracy(s, t.code) }));
   const known = acc.filter((a) => a.n >= 10);
   const W = known.reduce((a, x) => a + weight(x.t), 0);
   const ready = W ? known.reduce((a, x) => a + weight(x.t) * x.p, 0) / W : null;
-  const todayN = s.hist.filter((h) => dayKey(new Date(h[0])) === today).length;
+
+  const reviewDone = errs + cards === 0 && (cardsToday || Object.keys(s.err).length > 0 || Object.keys(s.cards).length > 0);
+  const noReview = errs + cards === 0 && !reviewDone;
+  const late = plan.slice(0, Math.max(0, cw)).flatMap((w) => w.ids).filter((id) => !s.lessons[id]?.passed).length;
 
   return (
     <div className="page">
@@ -46,79 +71,99 @@ export default function Home() {
             </dd>
           </div>
           <div>
-            <dt>Средняя точность</dt>
-            <dd>{ready === null ? "нужно 10 ответов" : pct(ready)}</dd>
+            <dt>Точность</dt>
+            <dd>{ready === null ? "нет данных" : pct(ready)}</dd>
           </div>
           <div>
-            <dt>Сегодня решено</dt>
-            <dd>{todayN}</dd>
+            <dt>Дней подряд</dt>
+            <dd>{streak}</dd>
           </div>
         </dl>
       </section>
 
-      <div className="cols">
+      <div className="cols wide-left">
         <section>
-          <h2>{cw < 0 ? "С чего начать" : `Неделя ${week.n}: ${week.title}`}</h2>
-          {cw < 0 && <p className="muted">По плану старт {ruDate(plan[0].from + "T12:00")}. Можно начать раньше: порядок уроков тот же.</p>}
-          {week.items && (
+          <h2>Сегодня</h2>
+          <ol className="day">
+            <li className={reviewDone ? "done" : ""}>
+              <div>
+                <h3>Повторить</h3>
+                <p>
+                  {errs + cards > 0
+                    ? [errs && `${errs} ${plural(errs, "ошибка", "ошибки", "ошибок")}`, cards && `${cards} ${plural(cards, "карточка", "карточки", "карточек")}`].filter(Boolean).join(", ")
+                    : noReview
+                      ? "Появится после первого урока"
+                      : "На сегодня всё повторено"}
+                </p>
+              </div>
+              {errs > 0 ? (
+                <button className="btn" onClick={startErrorReview}>
+                  Разобрать ошибки
+                </button>
+              ) : (
+                cards > 0 && (
+                  <a className="btn" href="#/cards">
+                    Открыть карточки
+                  </a>
+                )
+              )}
+            </li>
+            <li className={lessonToday ? "done" : ""}>
+              <div>
+                <h3>{lessonToday && !started ? "Урок сдан" : lesson?.step ? "Продолжить урок" : "Новый урок"}</h3>
+                {next ? (
+                  <p>
+                    <b>{MODULES[next].ru}</b>
+                    <br />
+                    <span className="muted">
+                      {topicOf(next).ru}, {lesson?.step ? `шаг ${lesson.step + 1} из ${stepsOf(next).length}` : `около ${MODULES[next].min} минут`}
+                    </span>
+                  </p>
+                ) : (
+                  <p>Все 102 урока сданы</p>
+                )}
+              </div>
+              {next && (
+                <a className="btn main" href={`#/m/${next}`}>
+                  {lesson?.step ? "Продолжить" : lessonToday ? "Ещё один урок" : "Начать урок"}
+                </a>
+              )}
+            </li>
+            <li className={doneN >= GOAL ? "done" : ""}>
+              <div>
+                <h3>Решить {GOAL} вопросов</h3>
+                <p>{read.length ? (doneN ? `Сегодня уже ${doneN}` : "Из тем, которые уже прочитал") : "Откроется после первого урока"}</p>
+              </div>
+              {read.length > 0 && (
+                <button className="btn" onClick={() => startTraining({ codes: read, n: GOAL, timed: false, filter: "all" })}>
+                  Решать
+                </button>
+              )}
+            </li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Две недели</h2>
+          <div className="act" role="img" aria-label={`Ответов по дням за две недели: ${days.map((d) => byDay[d] || 0).join(", ")}`}>
+            {days.map((d) => (
+              <span key={d} className={`${d === today ? "now" : ""} ${byDay[d] ? "" : "zero"}`} title={`${ruDate(d + "T12:00")}: ${byDay[d] || 0}`}>
+                <i style={{ height: `${(100 * (byDay[d] || 0)) / max}%` }} />
+                <small>{d.slice(8).replace(/^0/, "")}</small>
+              </span>
+            ))}
+          </div>
+          <p className="muted">
+            Ответов на вопросы в день. {cw < 0 ? `По плану старт ${ruDate(plan[0].from + "T12:00")}, но начать можно сегодня.` : `Неделя ${week.n} из ${plan.length}: ${week.title.toLowerCase()}.`}
+            {late > 0 && ` Отстаёшь от плана на ${late} ${plural(late, "урок", "урока", "уроков")}.`} <a href="#/plan">Весь план</a>
+          </p>
+          {week.items && cw >= 0 && (
             <ul className="todo">
               {week.items.map((x) => (
                 <li key={x}>{x}</li>
               ))}
-              {week.mock && (
-                <li>
-                  <a href="#/practice">Открыть пробные экзамены</a>
-                </li>
-              )}
             </ul>
           )}
-          <ul className="mods">
-            {shown.map((id) => (
-              <li key={id}>
-                <a href={`#/m/${id}`}>
-                  <span className={`key k-${moduleState(s, id)}`}>{id}</span>
-                  <span className="mods-t">
-                    <b>{MODULES[id].ru}</b>
-                    <small>{MODULES[id].en}</small>
-                  </span>
-                  <span className="mods-m">{late.includes(id) ? "отстаёт от плана" : `${MODULES[id].min} мин`}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          {list.length > 5 && (
-            <p>
-              <a href="#/plan">Ещё {list.length - 5} в плане</a>
-            </p>
-          )}
-        </section>
-
-        <section>
-          <h2>Повторить сегодня</h2>
-          <div className="rev">
-            <div>
-              <b>{errs}</b>
-              <span>{plural(errs, "ошибка", "ошибки", "ошибок")}</span>
-              {errs > 0 ? (
-                <button className="btn main" onClick={startErrorReview}>
-                  Разобрать ошибки
-                </button>
-              ) : (
-                <small>Неверные ответы вернутся сюда на следующий день.</small>
-              )}
-            </div>
-            <div>
-              <b>{cards}</b>
-              <span>{plural(cards, "карточка", "карточки", "карточек")}</span>
-              {cards > 0 ? (
-                <a className="btn" href="#/cards">
-                  Повторить карточки
-                </a>
-              ) : (
-                <small>Формулы и термины появятся после первого прочитанного урока.</small>
-              )}
-            </div>
-          </div>
         </section>
       </div>
 
@@ -128,39 +173,41 @@ export default function Home() {
         <Keypad />
       </section>
 
-      <section>
-        <h2>Готовность по темам</h2>
-        <p className="muted">Точность по последним 60 ответам в теме. Черта на шкале — 70%: такой запас стоит набрать до экзамена. Проходной балл CFA Institute не публикует.</p>
-        <table className="tbl ready">
-          <thead>
-            <tr>
-              <th>Тема</th>
-              <th>Вес</th>
-              <th>Точность</th>
-              <th className="num">Ответов</th>
-            </tr>
-          </thead>
-          <tbody>
-            {acc.map(({ t, n, p }) => (
-              <tr key={t.code}>
-                <td>
-                  <a href={`#/learn/${t.code}`}>{t.ru}</a>
-                </td>
-                <td className="nowrap">
-                  {t.w[0]}–{t.w[1]}%
-                </td>
-                <td>
-                  <span className="bar-cell">
-                    <Bar value={p || 0} mark={PASS} label={p === null ? "нет ответов" : pct(p)} />
-                    <span>{p === null ? "–" : pct(p)}</span>
-                  </span>
-                </td>
-                <td className="num">{n}</td>
+      {known.length > 0 && (
+        <section>
+          <h2>Готовность по темам</h2>
+          <p className="muted">Точность по последним 60 ответам в теме. Черта на шкале — 70%: такой запас стоит набрать до экзамена. Проходной балл CFA Institute не публикует.</p>
+          <table className="tbl ready">
+            <thead>
+              <tr>
+                <th>Тема</th>
+                <th>Вес</th>
+                <th>Точность</th>
+                <th className="num">Ответов</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
+            </thead>
+            <tbody>
+              {acc.filter((a) => a.n > 0).map(({ t, n, p }) => (
+                <tr key={t.code}>
+                  <td>
+                    <a href={`#/learn/${t.code}`}>{t.ru}</a>
+                  </td>
+                  <td className="nowrap">
+                    {t.w[0]}–{t.w[1]}%
+                  </td>
+                  <td>
+                    <span className="bar-cell">
+                      <Bar value={p || 0} mark={PASS} label={p === null ? "нет ответов" : pct(p)} />
+                      <span>{p === null ? "–" : pct(p)}</span>
+                    </span>
+                  </td>
+                  <td className="num">{n}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
     </div>
   );
 }

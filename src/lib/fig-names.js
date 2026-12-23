@@ -1,0 +1,2 @@
+// Имена графиков, которые можно вставить в урок строкой «@fig имя»
+export const FIG_NAMES = ["voldrag", "tvm", "skew", "normal", "ttest", "corr", "fitline", "mrmc", "cycle", "multiplier", "tariff", "ccc", "npv", "tradeoff", "fifo", "deprec", "dupont", "margin", "gordon", "sml", "priceyield", "curves", "horizon", "convexity", "callable", "credit", "tranches", "payoff", "carry", "parity", "tree", "fees", "frontier", "var", "mnpi"];
