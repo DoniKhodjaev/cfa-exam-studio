@@ -1,0 +1,538 @@
+@@ AL1 | Alternative Investment Features, Methods, and Structures | Виды альтернатив и как в них вкладывают | 30
+%% Чем альтернативы отличаются, три способа войти и как платят управляющим.
+## Что это
+Private capital (private equity, private debt), **real assets** (недвижимость, инфраструктура, природные ресурсы), **hedge funds**, digital assets.
+**Общее**: узкая специализация управляющих, низкая **ликвидность**, высокие комиссии, мало данных и прозрачности, крупный минимальный взнос, особые налоги и структуры, **низкая корреляция** с акциями и облигациями (частично из-за оценки, а не реальности).
+## Три способа вложить
+| | Fund investing | Co-investing | Direct investing |
+| Кто выбирает активы | управляющий | вместе с фондом | сам инвестор |
+| Комиссии | полные | сниженные | нет |
+| Нужна экспертиза | низкая | средняя | высокая |
+| Контроль | нет | частичный | полный |
+| Диверсификация | лучше | меньше | хуже |
+| Минус | дорого | **adverse selection**: предложат не лучшее | нужны команда и капитал |
+## Структура фонда
+**Limited partnership**: **general partner (GP)** управляет и отвечает полностью, **limited partners (LP)** дают деньги, риск ограничен вложенным. Документы: **limited partnership agreement**, **side letter** (особые условия отдельному LP), **master limited partnership (MLP)** — торгуется на бирже.
+## Комиссии
+- **Management fee** 1–2%: хедж-фонды — от **AUM**; private equity — от **committed capital** (обещанного, а не вложенного).
+- **Performance fee (carried interest)** — обычно 20% прибыли.
+- **Hurdle rate** (preferred return), например 8%. **Hard hurdle**: 20% только с превышения. **Soft hurdle**: 20% со всей прибыли, если порог пройден.
+- **Catch-up**: после порога GP получает 100%, пока не догонит свои 20%.
+- **High-water mark**: комиссия только за новый максимум. **Clawback**: LP возвращают переплату, если поздние сделки убыточны.
+**Waterfall**: **deal-by-deal (American)** — GP получает с каждой сделки (выгодно GP); **whole-of-fund (European)** — после возврата всего капитала LP (выгодно LP).
+!! Management fee в private equity берут с **committed** капитала: платишь и за деньги, которые ещё не вложили.
+== terms
+General partner :: управляющий фондом с полной ответственностью
+Limited partner :: инвестор с ограниченной ответственностью
+Carried interest :: доля управляющего в прибыли
+Hurdle rate :: минимальная доходность до комиссии с прибыли
+High-water mark :: прежний максимум стоимости, с которого считают комиссию
+Clawback :: возврат ранее выплаченной комиссии
+== quiz
+? In a private equity fund, the management fee during the investment period is *typically* based on:
+* committed capital.
+- invested capital.
+- realized gains.
+> Хедж-фонды — от AUM.
+? Which investment method gives an investor the *greatest* control over the choice of assets?
+* Direct investing
+- Co-investing
+- Fund investing
+> Но нужна своя команда.
+? Under a hard hurdle, the performance fee is calculated on:
+* only the return above the hurdle rate.
+- the entire return once the hurdle is met.
+- committed capital.
+> Soft hurdle — со всей прибыли.
+? Which waterfall structure is *more* favorable to limited partners?
+* Whole-of-fund
+- Deal-by-deal
+- Neither, because total fees are identical in all cases
+> Сначала возвращают весь капитал и порог.
+? A provision that requires the general partner to return previously received performance fees is a:
+* clawback.
+- catch-up clause.
+- high-water mark.
+> Важен при deal-by-deal.
+?! An investor worries that a fund sponsor will offer co-investments in its least attractive deals. This concern is an example of:
+* adverse selection.
+- moral hazard by limited partners.
+- survivorship bias.
+> Лучшее оставят себе.
+?! Alternative investments are *most likely* characterized by:
+* less liquidity and less transparency than traditional investments.
+- higher liquidity and lower fees than traditional investments.
+- more regulation than public securities.
+> За это и ждут премию.
+?! A side letter *most likely* provides:
+* terms specific to one limited partner.
+- the investment strategy of the fund.
+- voting rights to all limited partners.
+> Основные условия — в partnership agreement.
+
+@@ AL2 | Alternative Investment Performance and Returns | Доходность альтернатив и комиссии | 45
+%% Почему IRR обманывает, как считать комиссии хедж-фонда. Расчёт fees — самый частый вопрос темы.
+## Этапы вложения
+**Capital commitment** → деньги вызывают (**drawdown**), доход отрицателен; **deployment** → вложения; **distribution** → выходы. Получается **J-curve**.
+| Мера | Плюс | Минус |
+| **IRR** | учитывает время | предполагает реинвестирование под IRR, зависит от момента вызова денег |
+| **MOIC** = (Realized + Unrealized) / Paid-in | просто | **игнорирует время** |
+>> Вложили 10, вернули 18 через 4 года: MOIC 1,8×, IRR 15,8%. Через 8 лет — тот же MOIC, IRR 7,6%.
+#= 1.8**(1/4)-1 ~ 0.158
+#= 1.8**(1/8)-1 ~ 0.076
+**Leverage**:
+$$r_L=r+\frac{V_b}{V_c}(r-r_b)$$
+>> Актив 6%, долг 4%, плечо 2 к 1 → 6 + 2×2 = 10%. Если актив −2% → −2 + 2×(−6) = −14%.
+#= 6+2*(6-4) ~ 10
+#= -2+2*(-2-4) ~ -14
+## Комиссии: порядок действий
+1. Management fee — от чего (начальный или **конечный** AUM). 2. Порог и high-water mark. 3. Performance fee — **независимо** (без вычета management fee) или **после** него. 4. Чистая доходность = (конечная стоимость − все комиссии) / начальная − 1.
+>> AUM 100, рост до 130. 2/20, management от конечного. Management 2,6. Независимо: 20%×30 = 6; всего 8,6, net 21,4%. После management: 20%×27,4 = 5,48; net 21,92%.
+#= 30-2.6-6 ~ 21.4
+#= 30-2.6-0.2*27.4 ~ 21.92
+С **hard hurdle** 5% (после management): 20%×(27,4 − 5) = 4,48; net 22,92%.
+#= 30-2.6-0.2*22.4 ~ 22.92
+**High-water mark**: прошлый максимум после комиссий 121, сейчас 118 → performance fee нет.
+**Fund of funds**: двойной слой комиссий, например 1/10 поверх 2/20.
+**Условия выхода**: **lockup** (нельзя забрать), **notice period**, **redemption fee**, **gate** (предел выплат). Инвесторы первого выпуска получают **founders' shares** дешевле, или меньше комиссии за долгий lockup.
+!! Читай условие дважды: «fees calculated **independently**» и «**net of management fee**» дают разные ответы, и оба будут среди вариантов.
+## Проблемы данных
+**Appraisal valuation** сглаживает колебания → занижает волатильность и корреляцию, завышает Sharpe. **Survivorship bias** (закрывшиеся исчезли) и **backfill bias** (в базу вошли с уже хорошей историей) → завышают доходность. **Fair value levels**: Level 1 — котировки, Level 2 — косвенные, Level 3 — модель.
+== formulas
+MOIC :: \frac{\text{Realized}+\text{Unrealized}}{\text{Paid-in capital}} :: без учёта времени
+Доходность с плечом :: r_L=r+\frac{V_b}{V_c}(r-r_b) :: V_b — заём, V_c — свои
+Performance fee (net) :: p\,\max(0,P_1-P_0-MF-h P_0) :: hard hurdle h
+== terms
+J-curve :: сначала убыток из-за вложений и комиссий, потом прибыль
+MOIC :: во сколько раз вернулись вложенные деньги
+Survivorship bias :: в базе остались только выжившие фонды
+Backfill bias :: добавлена история задним числом, обычно хорошая
+Lockup period :: период без права забрать деньги
+== quiz
+? A hedge fund with 200 million at the start of the year earns a gross return of 15%. Fees are 2% of ending assets and 20% of gains, calculated independently. The investor's net return is *closest* to:
+* 9.7%.
+- 10.2%.
+- 12.7%.
+> Конец 230; management 4,6; performance 6. (30 − 10,6)/200 = 9,7%.
+#= (30-4.6-6)/200 ~ 0.097
+? A fund's value falls below its previous high after fees. Under a high-water mark, the manager:
+* earns no performance fee until the previous high is exceeded.
+- must return prior management fees.
+- earns a performance fee on any gain from the lower value.
+> Инвестор не платит дважды за один рост.
+? A limitation of the multiple of invested capital is that it:
+* ignores the timing of cash flows.
+- requires a reinvestment rate assumption.
+- cannot include unrealized value.
+> Это свойство IRR — предположение о реинвестировании.
+? Returns based on appraisal values are *most likely* to:
+* understate volatility.
+- overstate volatility.
+- overstate correlation with equities.
+> Оценка меняется плавно, рынок — нет.
+? An asset returns 9%; the investor borrows 50 for every 100 of own capital at 5%. The leveraged return is:
+* 11.0%.
+- 13.0%.
+- 9.0%.
+> 9 + 0,5 × (9 − 5) = 11%.
+#= 9+0.5*4 ~ 11
+?! A 1-and-15 fund starts at 80 million and ends at 100 million before fees. Management fee is based on beginning assets; the performance fee is net of the management fee. The total fee is *closest* to:
+* 3.68 million.
+- 3.80 million.
+- 4.00 million.
+> 0,8 + 15% × (20 − 0,8) = 0,8 + 2,88.
+#= 0.8+0.15*19.2 ~ 3.68
+?! The exclusion of failed funds from a hedge fund index results in:
+* overstated returns and understated risk.
+- understated returns and overstated risk.
+- overstated returns and overstated risk.
+> Survivorship bias.
+?! In the early years of a private equity fund, returns are *most likely* negative because:
+* fees and expenses are paid before investments mature.
+- limited partners are paid their preferred return first.
+- capital has already been returned to investors.
+> Левая часть J-curve.
+
+@@ AL3 | Investments in Private Capital: Equity and Debt | Private equity и private debt | 30
+%% Стадии венчура, LBO, способы выхода и виды частного долга.
+## Private equity
+| Стратегия | В чём |
+| **Leveraged buyout (LBO)** | покупка зрелой компании в основном за заёмные; **MBO** — команда выкупает, **MBI** — приходит новая |
+| **Venture capital** | молодые компании, меньшинство, высокий риск |
+| **Growth (minority) equity** | расширение устойчивой компании |
+Стадии VC: **pre-seed (angel)** → **seed** → **early stage (Series A)** → **later stage (expansion)** → **mezzanine** (перед IPO).
+Для LBO удобна компания со **стабильным потоком**, низким долгом, материальными активами и слабой нынешней эффективностью. Стоимость создают: операции, плечо, рост мультипликатора.
+## Выходы
+| | Плюс | Минус |
+| **Trade sale** (стратегу) | синергия, быстро, премия | мало покупателей, утечка к конкуренту |
+| **IPO** | высокая цена, престиж | дорого, долго, волатильность, lockup |
+| **SPAC** | быстрее, цена заранее | размывание, регулирование |
+| **Recapitalization** | дивиденд за счёт долга; **не полный** выход | растёт долг |
+| **Secondary sale** | другому фонду | цена |
+| **Write-off** | — | признание убытка |
+## Private debt
+| Вид | Особенность |
+| **Direct lending** | кредит средней компании, senior, обеспечен; **unitranche** — смесь senior и младшего |
+| **Leveraged loans** | фонд занимает, чтобы кредитовать, — плечо |
+| **Mezzanine** | младший, часто с **warrants** |
+| **Venture debt** | молодой компании без прибыли, вместе с капиталом |
+| **Distressed debt** | долг у края дефолта, нужна экспертиза реструктуризации |
+Риск и доходность по возрастанию: infrastructure debt → senior direct lending → unitranche → mezzanine → distressed → private equity.
+**Vintage year** — год начала вложений фонда. Кризисные годы часто дают лучшие результаты: купили дёшево. Полезно распределять по разным годам.
+Private equity в портфеле — ради **доходности**, private debt — ради премии за неликвидность и защиты.
+!! Recapitalization — это не выход, а способ забрать деньги, оставшись владельцем.
+== terms
+Leveraged buyout :: покупка компании в основном за заёмные средства
+Mezzanine debt :: младший долг, часто с правом на акции
+Unitranche :: один кредит вместо старшего и младшего
+Vintage year :: год первых вложений фонда
+Trade sale :: продажа стратегическому покупателю
+== quiz
+? The *most* attractive target for a leveraged buyout is a company with:
+* stable cash flows and low existing debt.
+- rapid growth and negative cash flows.
+- highly volatile revenue.
+> Долг нужно обслуживать.
+? The sale of a portfolio company to a competitor in the same industry is:
+* a trade sale.
+- a secondary sale.
+- a recapitalization.
+> Покупатель — стратег.
+? Which stage of venture capital provides funds to prepare a company for its IPO?
+* Mezzanine-stage
+- Seed-stage
+- Early-stage
+> Не путай с mezzanine debt.
+? Which form of private debt *most likely* requires expertise in reorganization and restructuring?
+* Distressed debt
+- Direct lending
+- Infrastructure debt
+> Заработок — на исходе реструктуризации.
+? In a recapitalization, a private equity firm:
+* increases the company's leverage to pay itself a dividend.
+- sells its entire stake to another investor.
+- writes the investment down to zero.
+> Остаётся владельцем.
+?! Compared with an IPO, a trade sale *most likely* offers:
+* faster execution and lower costs.
+- access to a broader pool of buyers.
+- continued control by existing management.
+> Один покупатель, меньше формальностей.
+?! Mezzanine debt lenders are often compensated for subordination with:
+* warrants on the company's equity.
+- a first lien on assets.
+- government guarantees.
+> Доля в росте вместо очереди.
+?! Investors diversify across vintage years because fund returns are affected by:
+* the phase of the business cycle in which capital is invested.
+- the number of limited partners.
+- the legal form of the fund.
+> Цены входа зависят от цикла.
+
+@@ AL4 | Real Estate and Infrastructure | Недвижимость и инфраструктура | 35
+%% Четыре квадранта, стратегии по риску, brownfield против greenfield.
+## Недвижимость
+Каждый объект уникален, неделим, дорог в сделке, управлении и неликвиден.
+| | Debt | Equity |
+| **Private** | ипотека, construction loan | прямое владение, партнёрства, фонды |
+| **Public** | MBS, mortgage REIT | equity REIT |
+**REIT**: налога на уровне компании нет, если распределяет почти весь доход (в США ≥ 90%); ликвидность, но корреляция с акциями **выше**, чем у прямого владения.
+| Стратегия | Риск и доход |
+| **Core** | качественные, сданные объекты, стабильная аренда |
+| **Core-plus** | немного улучшений |
+| **Value-add** | ремонт, пересдача, больше долга |
+| **Opportunistic** | девелопмент, проблемные объекты |
+Доход: аренда + рост цены. Хеджирует инфляцию, если аренду можно пересматривать. Оценка: **income**, **cost**, **sales comparison**.
+$$\text{Value}=\frac{NOI_1}{\text{Cap rate}}$$
+>> NOI 1,2 млн, cap rate 8% → 15 млн. Cap rate вырос до 10% → 12 млн.
+#= 1.2/0.08 ~ 15
+#= 1.2/0.1 ~ 12
+**Риски**: ставки, вакантность, плечо, управление, экология, ликвидность.
+## Инфраструктура
+Долгоживущие, капиталоёмкие активы, важные для общества; монополия или **концессия**. **Economic** (транспорт, энергетика, связь) и **social** (школы, больницы).
+| | Brownfield | Greenfield |
+| Что | построенное, работает | стройка с нуля |
+| Поток | стабильный сразу | позже, неопределённый |
+| Риск и доход | ниже | выше |
+| Инвестор | пенсионный фонд, страховщик | девелопер; дальше продаёт |
+**Как получают доход**: **availability payment** (платят за готовность), **usage-based** (плата за проезд: риск спроса), **take-or-pay**.
+Модели: **BOT, DBFOT, PPP**. Самый низкий риск — **core brownfield с availability payment**, самый высокий — greenfield без гарантий спроса.
+Плюсы: длинный поток, часто с индексацией, низкая корреляция. Риски: регулирование, строительство, политика, плечо, выручка.
+!! Доходность прямой недвижимости из оценок выглядит спокойной. Частично это **сглаживание**, а не реальный низкий риск.
+== formulas
+Direct capitalization :: V=\frac{NOI_1}{\text{Cap rate}} :: cap rate растёт — цена падает
+== terms
+REIT :: публичный фонд недвижимости без корпоративного налога
+Core real estate :: качественные сданные объекты с низким риском
+Brownfield :: вложение в действующий объект
+Greenfield :: вложение в строительство с нуля
+Availability payment :: плата за готовность объекта, а не за использование
+Concession agreement :: право построить и эксплуатировать объект
+== quiz
+? A property has expected NOI of 900,000 and the market cap rate is 7.5%. Its value is:
+* 12.0 million.
+- 6.75 million.
+- 8.4 million.
+> 0,9/0,075.
+#= 0.9/0.075 ~ 12
+? Which infrastructure investment *most likely* has the lowest risk?
+* A brownfield asset with availability payments
+- A greenfield toll road with usage-based revenue
+- A greenfield power plant with merchant pricing
+> Построено, и плата не зависит от спроса.
+? Buying an old office building, renovating it, and re-leasing it at higher rents is *best* described as:
+* a value-add strategy.
+- a core strategy.
+- a mortgage REIT strategy.
+> Core — ничего не менять.
+? Compared with direct real estate, shares of an equity REIT *most likely* have:
+* higher liquidity and higher correlation with equities.
+- lower liquidity and lower correlation with equities.
+- higher liquidity and no exposure to property values.
+> Биржевая цена реагирует на рынок акций.
+? A mortgage-backed security is an example of which form of real estate investment?
+* Public debt
+- Private debt
+- Public equity
+> Торгуется и даёт процент.
+?! All else equal, an increase in capitalization rates will *most likely*:
+* reduce property values.
+- increase property values.
+- increase net operating income.
+> Cap rate в знаменателе.
+?! A government pays a private operator a fixed amount as long as a hospital is ready for use. This is:
+* an availability payment.
+- a usage-based payment.
+- a performance fee.
+> Риск спроса остаётся у государства.
+?! An investor seeking long-dated, inflation-linked cash flows to match pension liabilities would *most likely* choose:
+* core brownfield infrastructure.
+- greenfield development.
+- opportunistic real estate.
+> Поток предсказуем и сразу.
+
+@@ AL5 | Natural Resources | Природные ресурсы | 25
+%% Земля, лес, сельхозугодья, сырьё. Доход товарных фьючерсов состоит из трёх частей.
+## Земля
+| | Доход | Особенность |
+| **Raw land** | только рост цены | без денежного потока |
+| **Farmland** | урожай или аренда | урожай собирают **сразу**: нет выбора времени |
+| **Timberland** | рост дерева, цена древесины, цена земли | **biological growth** и **гибкость**: дёшево — пусть растёт |
+Farmland и timberland поглощают углерод — интерес ESG-инвесторов. Риски: погода, цена, ликвидность, болезни.
+## Commodities
+Сам товар дохода не приносит, хранить дорого. Поэтому обычно вкладывают через **futures**, ETP, акции производителей (не чистая экспозиция), CTA.
+$$\text{Доходность фьючерса}=\text{Spot return}+\text{Roll yield}+\text{Collateral return}$$
+- **Spot return** — изменение цены товара.
+- **Roll yield** — при переходе в следующий контракт. **Backwardation** (F < S) → плюс, **contango** (F > S) → минус.
+- **Collateral return** — процент на маржу.
+$$F_0=S_0(1+r)^T+\text{Storage}-\text{Convenience yield}$$
+>> Spot +4%, кривая в contango: каждый ролл −3%, залог +2% → итого 3%. Нефть подорожала, а фонд почти нет.
+#= 4-3+2 ~ 3
+!! Инвестор в товарный ETF может терять при растущем споте, если рынок долго в contango.
+Почему товары в портфеле: низкая корреляция с акциями и облигациями, защита от **неожиданной** инфляции. Но волатильность высока, и реального дохода у них нет.
+**Спрос и предложение**: предложение меняется медленно (новый рудник — годы), спрос — с циклом; поэтому цены прыгают. Хранение и запасы сглаживают.
+== formulas
+Доходность товарного фьючерса :: Spot+Roll+Collateral :: roll > 0 при backwardation
+Цена товарного форварда :: S_0(1+r)^T+\text{Storage}-\text{Conv. yield} :: издержки повышают
+== terms
+Roll yield :: выигрыш или потеря при переходе в следующий контракт
+Collateral return :: процент на денежное обеспечение
+Timberland :: лесные угодья, доход от роста деревьев
+Contango :: фьючерс дороже спота, roll yield отрицателен
+== quiz
+? The flexibility to delay harvest when prices are low is a feature of:
+* timberland.
+- farmland.
+- raw land.
+> Урожай зерна не подождёт.
+? When a commodity futures market is in backwardation, the roll yield for a long investor is *most likely*:
+* positive.
+- negative.
+- zero.
+> Продаёт дорогой ближний, покупает дешёвый дальний.
+? The total return on a fully collateralized commodity futures position does *not* include:
+* a dividend yield.
+- a collateral return.
+- a roll yield.
+> Товар дивидендов не платит.
+? An investor who wants inflation protection and low correlation with stocks and bonds would *most likely* add:
+* commodities.
+- investment-grade corporate bonds.
+- small-cap equities.
+> Сырьё само входит в инфляцию.
+? A sharp increase in convenience yield will *most likely* move the futures curve toward:
+* backwardation.
+- contango.
+- a flat shape with unchanged spot prices.
+> Дефицит сейчас ценнее товара потом.
+?! Investment in the shares of an oil producer provides imperfect exposure to oil prices because the shares are also affected by:
+* company management and equity market movements.
+- the storage cost of crude oil held by investors.
+- collateral returns on futures.
+> Риск бизнеса и рынка акций.
+?! Spot return is 5%, roll yield is −4%, and collateral return is 3%. The total return is:
+* 4%.
+- 12%.
+- 1%.
+> 5 − 4 + 3.
+?! The sources of return on timberland include:
+* biological growth, changes in timber prices, and changes in land value.
+- annual crop yields and government dividends.
+- only price changes of the land.
+> Дерево растёт независимо от рынка.
+
+@@ AL6 | Hedge Funds | Хедж-фонды | 30
+%% Четыре группы стратегий и формы участия. Нужно узнавать стратегию по описанию.
+## Чем отличаются
+Меньше регулирования, short и плечо, деривативы, комиссии за результат, ограниченный выход, квалифицированные инвесторы. Цель — **абсолютная** доходность или с поправкой на риск.
+Против private equity: вложения **ликвиднее**, горизонт короче, комиссия от AUM.
+## Стратегии
+| Группа | Стратегия | Как узнать |
+| **Equity hedge** | Fundamental L/S | long недооценённые, short переоценённые |
+| | Fundamental growth / value | фокус на одном стиле |
+| | **Market neutral** | β ≈ 0, доход только от отбора |
+| | **Short bias** | в основном short |
+| **Event-driven** | **Merger arbitrage** | long цель, short покупатель; риск — сделка сорвётся |
+| | **Distressed / restructuring** | долг у банкротства |
+| | **Special situations, activist** | выкупы, разделения, давление на совет |
+| **Relative value** | **Convertible arbitrage** | long convertible, short акция |
+| | Fixed income (general, ABS, high yield), **multi-strategy** | разница спредов |
+| **Opportunistic** | **Global macro** | сверху вниз: валюты, ставки, индексы |
+| | **Managed futures (CTA)** | тренды во фьючерсах; хорошо в сильных движениях |
+>> Компания A покупает B по 40 за акцию, B торгуется по 37. Фонд покупает B: +3, если сделка закроют; если сорвётся, B вернётся к 28: −9. Вероятность закрытия должна быть выше 75%.
+#= 9/12 ~ 0.75
+## Формы вложения
+- **Commingled fund**: общий пул. **Separately managed account**: под клиента, дороже, но прозрачнее и меньше комиссии; минус — у GP меньше собственных денег в деле.
+- **Fund of hedge funds**: диверсификация и доступ, но **двойные** комиссии.
+- **Master–feeder**: онщорный и офшорный фонды вкладывают в один master — экономия и налоги.
+## Риск и доходность
+Источники: **market beta**, **strategy beta** (систематика стиля), **alpha**. Большинство индексов завышены: survivorship, backfill. Низкая корреляция растёт в **кризис**: все одновременно закрывают плечо.
+Плечо усиливает и прибыль, и убыток; **margin call** и **redemptions** заставляют продавать на дне.
+!! Market neutral ≠ без риска. Рыночный риск убран, но остались плечо, модель и ликвидность.
+== terms
+Market neutral :: стратегия с почти нулевой бетой
+Merger arbitrage :: ставка на завершение объявленного слияния
+Convertible arbitrage :: long конвертируемая облигация, short акция
+Global macro :: ставки на макроэкономические движения
+Master–feeder structure :: несколько фондов вкладывают в один общий
+Strategy beta :: систематический риск стиля фонда
+== quiz
+? A fund buys shares of an acquisition target and shorts the acquirer after a deal is announced. This strategy is:
+* merger arbitrage.
+- convertible arbitrage.
+- global macro.
+> Event-driven, риск — срыв сделки.
+? The strategy that aims to have a net market exposure close to zero is:
+* equity market neutral.
+- short bias.
+- fundamental growth.
+> Доход только от отбора акций.
+? An investor in a fund of hedge funds *most likely* faces:
+* two layers of fees.
+- higher concentration risk.
+- no liquidity restrictions.
+> Диверсификация выше, но дорого.
+? A fund that takes top-down positions in currencies, interest rates, and commodities *most likely* follows:
+* a global macro strategy.
+- a distressed debt strategy.
+- a relative value strategy.
+> Сверху вниз по макроэкономике.
+? In periods of market stress, the correlation of hedge fund returns with equities *most likely*:
+* increases.
+- decreases.
+- becomes negative.
+> Все сокращают плечо одновременно.
+?! A fund is long a convertible bond and short the issuer's common stock. The strategy belongs to which category?
+* Relative value
+- Event-driven
+- Opportunistic
+> Convertible arbitrage.
+?! Compared with private equity funds, hedge funds *most likely* hold investments that are:
+* more liquid.
+- less liquid.
+- controlled through majority ownership.
+> Торгуемые бумаги и деривативы.
+?! A target's shares trade at 24 after a cash offer at 25. If the deal fails, the shares will fall to 18. The probability of success at which expected profit is zero is *closest* to:
+* 86%.
+- 75%.
+- 96%.
+> p × 1 = (1 − p) × 6 → p = 6/7.
+#= 6/7 ~ 0.857
+
+@@ AL7 | Introduction to Digital Assets | Цифровые активы | 25
+%% Блокчейн, консенсус, токены. Для тебя — лёгкий модуль: терминология в основном знакомая.
+## Distributed ledger technology (DLT)
+Общая база данных, копии у участников, изменения согласуют по **consensus protocol**. Плюсы: точность, прозрачность, скорость расчётов, меньше посредников. Минусы: масштабирование, энергия, приватность, регулирование.
+**Blockchain**: блоки связаны криптографическим **hash** — изменить прошлое почти нельзя.
+| Протокол | Как | Риск |
+| **Proof of work (PoW)** | майнеры решают задачу | энергия; атака 51% мощности |
+| **Proof of stake (PoS)** | валидаторы вносят залог | концентрация у крупных держателей |
+**Permissionless** (Bitcoin, открыт всем) и **permissioned** (участники с разными правами, быстрее).
+**Smart contracts** — код, исполняющийся при выполнении условий.
+## Виды активов
+| Вид | Что это |
+| **Cryptocurrencies** | Bitcoin (предложение ограничено 21 млн), altcoins |
+| **Stablecoins** | привязаны к валюте или активу; риск — качество резерва |
+| **Meme coins** | без назначения, спекуляция |
+| **CBDC** | цифровая валюта центрального банка |
+| **Tokens** | **NFT** (уникальный), **security token** (доля в активе), **utility** (услуга), **governance** (голос) |
+**Tokenization** — право на реальный актив в реестре: дешевле учёт, дробное владение.
+## Чем отличаются от обычных
+| | Digital | Traditional |
+| Стоимость | нет фундаментальных потоков, спрос и ожидания | прибыль, купоны |
+| Учёт | децентрализован | центральный реестр |
+| Как средство платежа | ограниченно | принято |
+| Регулирование | неясное, разное по странам | устоявшееся |
+## Как вложить
+**Direct**: централизованная биржа (риск биржи) или децентрализованная (**DEX**), свой кошелёк (потерял ключ — потерял деньги). **Indirect**: trusts, futures, ETP, акции криптокомпаний, хедж-фонды.
+**DeFi** — финансовые услуги на смарт-контрактах.
+**Риски**: огромная волатильность, мошенничество, взлом, ликвидность («киты»), регулирование. Корреляция с акциями исторически **низкая**, но росла в периоды стресса.
+!! Stablecoin не безрисковый: без прозрачных ликвидных резервов привязка рушится.
+== terms
+Distributed ledger technology :: распределённый реестр с согласованием записей
+Proof of stake :: проверка блоков участниками с залогом
+Smart contract :: программа, автоматически исполняющая условия
+Tokenization :: представление прав на актив в цифровом реестре
+Stablecoin :: криптоактив с привязкой к валюте или активу
+Permissioned network :: сеть с ограниченным доступом и ролями
+== quiz
+? In a proof-of-stake protocol, blocks are validated by participants who:
+* pledge capital as collateral.
+- solve computational puzzles.
+- are appointed by the central bank.
+> Решение задач — proof of work.
+? Tokenization *most likely* benefits investors by:
+* allowing fractional ownership and streamlining record keeping.
+- eliminating price volatility.
+- guaranteeing the value of the underlying asset.
+> Процесс проще, риск актива остаётся.
+? A key difference between cryptocurrencies and equities is that cryptocurrencies generally:
+* do not have underlying earnings or cash flows.
+- are issued by central banks.
+- have lower price volatility.
+> Оценить через DCF нечего.
+? A blockchain network in which only approved members can validate transactions is:
+* permissioned.
+- permissionless.
+- a proof-of-work network by definition.
+> Удобно для банков.
+? The value of a stablecoin is *most* dependent on:
+* the quality of its reserves and confidence in the peg.
+- the number of miners.
+- the earnings of its issuer.
+> Без ликвидных резервов привязка не держится.
+?! An investor who wants exposure to digital assets without holding private keys would *most likely* use:
+* an exchange-traded product or futures.
+- a self-custody wallet.
+- mining equipment.
+> Косвенное вложение.
+?! A digital token that represents ownership of a unique digital item is:
+* a non-fungible token.
+- a stablecoin.
+- a utility token.
+> Невзаимозаменяемый.
+?! Self-executing computer code that carries out contract terms when conditions are met is:
+* a smart contract.
+- a consensus protocol.
+- a hash.
+> Основа DeFi.

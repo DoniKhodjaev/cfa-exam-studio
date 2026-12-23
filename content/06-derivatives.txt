@@ -1,0 +1,778 @@
+@@ DE1 | Derivative Instrument and Derivative Market Features | Что такое дериватив и где им торгуют | 25
+%% Определения и сравнение биржи с OTC. Лёгкие баллы, если не путать клиринг и расчёты.
+## Определение
+**Derivative** — контракт, стоимость которого зависит от **underlying** (базового актива). Сам актив при этом не нужен. В контракте: базовый актив, **size (notional)**, цена, **maturity**, вид расчёта: **physical delivery** или **cash settlement**.
+Базовые активы: акции и индексы, облигации и **ставки**, валюты, товары, **кредит**, прочее (погода, крипто).
+| Класс | Обязательство | Примеры |
+| **Forward commitment** | обе стороны обязаны | forward, futures, swap |
+| **Contingent claim** | одна сторона вправе, другая обязана | option, credit derivative |
+**Hedging** — уменьшаем имеющийся риск, **speculation** — берём новый.
+## OTC и биржа
+| | Exchange-traded (ETD) | OTC |
+| Условия | **стандартные** | любые, под клиента |
+| Контрагент | clearinghouse | дилер (банк) |
+| Прозрачность, ликвидность | высокие | ниже |
+| Маржа | обязательна каждый день | по договору (**CSA**) или через клиринг |
+| Кредитный риск | минимален | есть |
+**Market makers** зарабатывают на спреде. **End users** — компании, фонды.
+## Central clearing
+После 2008 года многие стандартные OTC-свопы обязаны проходить через **central counterparty (CCP)**: сделку заключают на платформе (**SEF**), затем CCP становится стороной для каждого — **novation**.
+Плюс: риск контрагента снижен, неттинг. Минус: риск **сконцентрирован** в CCP, системная значимость.
+!! Клиринг не превращает OTC в биржевой: условия по-прежнему согласовали стороны, но гарантирует CCP.
+>> Ипотека банка с плавающей ставкой + своп = фиксированный доход без продажи кредитов. Дериватив отделяет **риск** от **актива**.
+== terms
+Underlying :: базовый актив, от которого зависит цена дериватива
+Notional principal :: номинал, от которого считают платежи
+Contingent claim :: выплата зависит от события, одна сторона имеет право
+Central counterparty :: посредник, гарантирующий обе стороны сделки
+Novation :: замена контрагента на CCP
+== quiz
+? Which derivative is a contingent claim?
+* A put option
+- A futures contract
+- An interest rate swap
+> Право у покупателя. Остальные обязывают обе стороны.
+? Compared with exchange-traded derivatives, over-the-counter derivatives are *most likely*:
+* more customized.
+- more transparent.
+- less exposed to counterparty credit risk.
+> Условия под клиента — главный плюс OTC.
+? The process by which a central counterparty becomes the buyer to every seller and seller to every buyer is:
+* novation.
+- netting.
+- settlement in kind.
+> Старый контракт заменяют двумя новыми.
+? A farmer who sells wheat futures before the harvest is *most likely*:
+* hedging.
+- speculating.
+- arbitraging.
+> Уменьшает уже имеющийся риск цены.
+? A concern raised by mandatory central clearing is that it:
+* concentrates systemic risk in the central counterparty.
+- increases bilateral counterparty risk.
+- eliminates margin requirements.
+> Риск собран в одном месте.
+?! Cash settlement of a derivative means that at maturity:
+* the parties exchange the net value of the contract.
+- the underlying asset is delivered for cash.
+- the buyer pays the notional amount.
+> Актив не переходит из рук в руки.
+?! Forward commitments differ from contingent claims in that forward commitments:
+* obligate both parties to perform.
+- require payment of a premium at initiation.
+- have a payoff only if a condition is met.
+> Премию платят за право, то есть за опцион.
+?! Which feature is *most likely* associated with exchange-traded derivatives?
+* Daily margining and standardized terms
+- Confidential contract terms
+- Bilateral negotiation of maturity
+> Два других — OTC.
+
+@@ DE2 | Forward Commitment and Contingent Claim Features and Instruments | Форварды, фьючерсы, свопы, опционы | 50
+%% Выплаты и прибыль по каждому инструменту. Опционы нужно считать не задумываясь.
+## Forward commitments
+**Forward**: договорились о цене $F_0(T)$ сегодня, рассчитались в T. Выплата long: $S_T-F_0(T)$, short — наоборот. В начале стоимость **ноль**.
+**Futures**: то же, но биржа, стандартные условия и **mark-to-market** каждый день. **Initial margin** → если счёт ниже **maintenance margin**, доводим до **initial** (не до maintenance). **Price limits** ограничивают дневное движение.
+>> Initial 5, maintenance 4. Счёт упал до 3,5 → довнести 1,5, до 5.
+**Swap**: обмен серией платежей. Самый частый — фиксированная ставка против плавающей (**MRR**), только **разница**, номиналом не обмениваются.
+>> Своп на 10 млн, полугодовой: платим 4%, получаем MRR 5% → получаем нетто 10×(5% − 4%)/2 = 0,05 млн.
+#= 10*(0.05-0.04)/2 ~ 0.05
+## Опционы
+**Call** — право купить по **X**, **put** — право продать. **European** — только в T, **American** — в любой момент. Покупатель платит **premium**.
+| Позиция | Выплата в T | Прибыль | Максимум прибыли | Максимум убытка |
+| **Long call** | max(0, S−X) | минус c | не ограничен | c |
+| **Short call** | −max(0, S−X) | плюс c | c | не ограничен |
+| **Long put** | max(0, X−S) | минус p | X − p | p |
+| **Short put** | −max(0, X−S) | плюс p | p | X − p |
+**Breakeven**: call X + c, put X − p.
+>> Call X = 50, премия 4. S_T = 58: выплата 8, прибыль 4. S_T = 52: выплата 2, прибыль −2 — но исполнить всё равно выгодно.
+!! Исполняют, когда **payoff** > 0, даже если прибыль отрицательна. Премия уже потрачена.
+Рост цены актива выигрывают long call и **short put**, падение — long put и **short call**.
+## Кредитные деривативы
+**Credit default swap (CDS)**: **buyer** платит спред, **seller** возмещает LGD × notional при дефолте. Покупатель защиты «в шорте» по кредиту: выигрывает, если спред растёт.
+$$\Delta V\approx\Delta\text{Spread}\times\text{Notional}\times ModDur_{CDS}$$
+>> Notional 20 млн, дюрация 4,5, спред +50 б. п. → покупатель выиграл ≈ 0,45 млн.
+#= 20*0.005*4.5 ~ 0.45
+== formulas
+Long forward payoff :: S_T-F_0(T) :: short — со знаком минус
+Long call profit :: \max(0,S_T-X)-c_0 :: breakeven X + c
+Long put profit :: \max(0,X-S_T)-p_0 :: breakeven X − p
+CDS :: \Delta s\times Notional\times ModDur :: выигрывает покупатель при росте спреда
+== terms
+Mark to market :: ежедневный перерасчёт прибыли и убытка
+Maintenance margin :: порог, ниже которого надо довнести
+Premium :: цена опциона
+Exercise price :: цена, по которой опцион исполняют
+Credit default swap :: страховка от дефолта эмитента
+== quiz
+? An investor buys a call with an exercise price of 60 for a premium of 5. At expiration the stock is at 63. The investor's profit is:
+* −2.
+- 3.
+- −5.
+> Выплата 3 минус премия 5. Исполнить всё равно лучше.
+? A futures margin account has an initial margin of 6,000 and a maintenance margin of 4,500. If the balance falls to 4,000, the required deposit is:
+* 2,000.
+- 500.
+- 1,500.
+> До начального уровня, а не до поддерживающего.
+? The maximum loss to the seller of a put option with an exercise price of 40 and premium of 3 is:
+* 37.
+- 3.
+- unlimited.
+> Цена актива не ниже нуля: 40 − 3.
+? A company with floating-rate debt that wants fixed interest payments should enter a swap to:
+* pay fixed and receive floating.
+- receive fixed and pay floating.
+- pay floating and receive the return on an equity index.
+> Полученная плавающая гасит платёж по кредиту.
+? If the credit spread of a reference issuer widens, the value of a CDS will *most likely* increase for:
+* the protection buyer.
+- the protection seller.
+- neither party until default occurs.
+> Страховка подорожала, а куплена по старой цене.
+?! At expiration the underlying is at 72. The short position in a forward contract with a forward price of 75 has a payoff of:
+* 3.
+- −3.
+- 0.
+> 75 − 72: продал дороже рынка.
+?! Which position benefits from a rise in the price of the underlying?
+* Short put
+- Short call
+- Long put
+> Put не исполнят, премия остаётся.
+?! The breakeven price at expiration for a put with an exercise price of 80 and a premium of 6 is:
+* 74.
+- 80.
+- 86.
+> X − p, одинаково для обеих сторон.
+
+@@ DE3 | Derivative Benefits, Risks, and Issuer and Investor Uses | Зачем нужны и чем опасны деривативы | 25
+%% Качественный модуль: выгоды, риски, учёт хеджирования, кто и как применяет.
+## Выгоды
+- **Risk allocation, transfer, management** — отделяют риск от владения активом.
+- **Information discovery** — implied volatility говорит об ожидаемом риске, форварды — о ставках.
+- **Operational advantages** — ниже издержки, легче взять short, меньше капитала (маржа), выше ликвидность.
+- **Market efficiency** — арбитраж быстро возвращает цены к справедливым.
+## Риски
+| Риск | В чём |
+| **Implicit leverage** | маржа 5% → движение актива на 5% удваивает или обнуляет взнос |
+| **Lack of transparency** | сложные структуры скрывают позицию |
+| **Basis risk** | хедж движется не так, как актив (другой сорт, срок) |
+| **Liquidity risk** | хедж прав, но маржу надо платить **сейчас** |
+| **Counterparty credit risk** | OTC |
+| **Systemic risk** | взаимосвязанные позиции крупных игроков |
+>> Хедж нефти на 2 года фьючерсами: цена упала, по фьючерсам ежедневные выплаты, а нефть ещё не продана. Экономически всё в порядке, денег на маржу нет.
+## Как применяют
+**Issuers** (компании) — хеджируют бизнес: валютную выручку, ставку по долгу, цену сырья. Чаще **OTC**: нужна точная дата и сумма, а **hedge accounting** требует соответствия.
+| Hedge accounting | Что защищает | Пример |
+| **Cash flow hedge** | будущие потоки | плавающую ставку превратили в фиксированную |
+| **Fair value hedge** | стоимость актива или долга | фиксированный долг превратили в плавающий; товарный запас |
+| **Net investment hedge** | вложение в иностранную дочку | форвард на валюту |
+Без него прибыль и убыток дериватива сразу идут в P&L и создают лишнюю волатильность.
+**Investors** — воспроизводят позицию без денег, хеджируют, меняют экспозицию. Чаще **биржа**: нужна ликвидность и скорость.
+!! Деривативы не уменьшают риск системы сами по себе. Они **передают** его тому, кто готов взять.
+== terms
+Basis risk :: риск, что хедж и актив движутся по-разному
+Implied volatility :: ожидаемая волатильность, зашитая в цену опциона
+Hedge accounting :: учёт, при котором эффект хеджа и актива попадает в отчёт одновременно
+Cash flow hedge :: защита будущих денежных потоков
+Fair value hedge :: защита справедливой стоимости
+== quiz
+? A company uses a swap to convert its floating-rate loan to a fixed rate. For accounting purposes this is *most likely* a:
+* cash flow hedge.
+- fair value hedge.
+- net investment hedge.
+> Стабилизировали будущие платежи.
+? The risk that the price of a hedging instrument does not move in line with the hedged item is:
+* basis risk.
+- systemic risk.
+- counterparty risk.
+> Например, хедж керосина нефтяными фьючерсами.
+? A benefit of derivatives in information discovery is that option prices reveal:
+* expected future volatility.
+- the exact future price of the underlying.
+- the credit rating of the exchange.
+> Implied volatility.
+? Compared with investors, corporate issuers are *more likely* to use:
+* over-the-counter contracts matched to specific exposures.
+- exchange-traded contracts for speed of trading.
+- short-dated index futures.
+> Нужны конкретная дата и сумма.
+? A long-dated position is hedged with futures, which incur large daily losses before the underlying is sold. The hedger faces:
+* liquidity risk.
+- basis risk only.
+- no risk, because the hedge is effective.
+> Деньги нужны сегодня, а выигрыш по активу — позже.
+?! An exporter's subsidiary abroad is hedged against exchange rate changes using a currency forward. This is a:
+* net investment hedge.
+- cash flow hedge.
+- fair value hedge.
+> Защищают вложенный капитал.
+?! Which is *least likely* an operational advantage of derivative markets over spot markets?
+* Elimination of counterparty risk
+- Lower transaction costs
+- Ease of taking short positions
+> Риск контрагента уменьшают, но не устраняют.
+?! High implicit leverage in derivatives means that:
+* small changes in the underlying cause large percentage gains or losses on margin.
+- the notional amount must be paid at initiation.
+- losses cannot exceed the initial margin.
+> Убыток может быть больше маржи.
+
+@@ DE4 | Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives | Арбитраж, репликация, cost of carry | 40
+%% Фундамент всей темы: цена форварда — это не прогноз, а стоимость удержания актива.
+## Арбитраж
+Два условия без арбитража: одинаковые будущие потоки → одинаковая цена; актив с известной будущей ценой растёт под **безрисковую** ставку.
+$$F_0(T)=S_0(1+r)^T$$
+>> S = 100, r = 5%, T = 1 → F = 105. Если рынок даёт 107: занять 100, купить актив, продать форвард. Через год получить 107, вернуть 105, заработать 2 без риска.
+#= 107-105 ~ 2
+| F рынка | Стратегия |
+| > S(1+r)^T | **cash-and-carry**: занять, купить актив, **short** форвард |
+| < S(1+r)^T | **reverse**: продать актив в short, вложить деньги, **long** форвард |
+!! Форвард дороже спота **не** означает, что рынок ждёт роста. Это процент, который заплатил бы за удержание.
+## Репликация
+Long форвард = занять S₀ под r + купить актив. Short форвард = short актива + вложить деньги. **Long актив + short форвард = безрисковая облигация.** Отсюда ставка в формуле — безрисковая, а отношение к риску не важно: **risk-neutral pricing**.
+## Cost of carry
+Владение актива может что-то давать и что-то стоить:
+$$F_0(T)=\left[S_0-PV(I)+PV(C)\right](1+r)^T$$
+| | Примеры | F |
+| **Income I** | дивиденды, купоны, **convenience yield** | ниже |
+| **Costs C** | хранение, страховка | выше |
+| Процент | r | выше |
+Непрерывно: $F_0(T)=S_0e^{(r+c-i)T}$.
+>> S = 50, дивиденд 2 через полгода, r = 6%, T = 1. PV(I) = 1,942. F = 48,058×1,06 = 50,94.
+#= 2/1.06**0.5 ~ 1.942
+#= (50-2/1.06**0.5)*1.06 ~ 50.94
+**Convenience yield** — невыраженная выгода иметь товар под рукой при дефиците.
+**Contango**: F > S (издержки выше выгоды). **Backwardation**: F < S (доход или convenience yield выше).
+**Валюта**: иностранная ставка — «доход» актива:
+$$F_{f/d}=S_{f/d}\,e^{(r_f-r_d)T}$$
+$S_{f/d}$ — единиц валюты f за одну единицу d. Валюта с **большей** ставкой торгуется форвардом **дешевле**.
+== formulas
+Форвард без дохода :: F_0=S_0(1+r)^T :: r — безрисковая
+С доходом и издержками :: F_0=[S_0-PV(I)+PV(C)](1+r)^T :: доход снижает, издержки повышают
+Непрерывно :: F_0=S_0e^{(r+c-i)T} :: индексы, товары
+Валютный форвард :: F_{f/d}=S_{f/d}e^{(r_f-r_d)T} :: f — валюта цены
+== terms
+Arbitrage :: прибыль без риска и вложений
+Replication :: воссоздание выплаты другими инструментами
+Cost of carry :: чистая стоимость удержания актива
+Convenience yield :: выгода от физического владения товаром
+Contango :: форвард выше спота
+Backwardation :: форвард ниже спота
+== quiz
+? A non-dividend-paying stock trades at 80 and the annual risk-free rate is 4%. The no-arbitrage 1-year forward price is:
+* 83.20.
+- 80.00.
+- 76.92.
+> 80 × 1,04.
+#= 80*1.04 ~ 83.2
+? If the observed forward price is above the no-arbitrage price, an arbitrageur should:
+* borrow, buy the asset, and sell the forward.
+- sell the asset short, lend, and buy the forward.
+- buy both the asset and the forward.
+> Продаём дорогое — форвард.
+? An increase in the storage costs of a commodity will *most likely* cause its forward price to:
+* increase relative to the spot price.
+- decrease relative to the spot price.
+- remain unchanged.
+> Владелец должен окупить издержки.
+? A long position in an asset combined with a short forward on that asset replicates:
+* a risk-free bond.
+- a long call option.
+- a short position in the asset.
+> Цена продажи зафиксирована.
+? A commodity market is in backwardation. This is *most likely* explained by:
+* a high convenience yield.
+- high storage costs.
+- high interest rates.
+> Дефицит: лучше иметь товар сейчас.
+?! A stock at 120 will pay a dividend with a present value of 3. The risk-free rate is 5%. The 1-year forward price is *closest* to:
+* 122.85.
+- 126.00.
+- 129.15.
+> (120 − 3) × 1,05.
+#= 117*1.05 ~ 122.85
+?! Derivative pricing uses the risk-free rate rather than a risk-adjusted rate because:
+* a hedged position in the derivative and underlying is riskless.
+- investors in derivatives are risk seeking.
+- derivatives have no price risk.
+> Риск убирается репликацией.
+?! The spot rate is 1.20 USD per EUR. The continuously compounded rates are 4% in USD and 2% in EUR. The 1-year forward rate in USD per EUR is *closest* to:
+* 1.2242.
+- 1.1762.
+- 1.2000.
+> 1,20 × e^{0,02}. Доллар со ставкой выше в форварде дешевеет.
+#= 1.2*exp(0.02) ~ 1.2242
+
+@@ DE5 | Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities | Цена и стоимость форварда, FRA | 45
+%% Главное различие темы: PRICE зафиксирована, VALUE меняется каждый день.
+## Price и value
+**Forward price** $F_0(T)$ — записана в контракте и не меняется. **Value** — сколько контракт стоит сейчас.
+| Момент | Стоимость long |
+| Старт | 0 |
+| Во время жизни, t | $V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}}$ |
+| Срок T | $S_T-F_0(T)$ |
+С доходом и издержками: $V_t=[S_t-PV_t(I)+PV_t(C)]-\frac{F_0(T)}{(1+r)^{T-t}}$. Для short — со знаком минус.
+>> F₀ = 105 на год. Через полгода S = 108, r = 5%. V = 108 − 105/1,05^{0,5} = 108 − 102,47 = 5,53.
+#= 108-105/1.05**0.5 ~ 5.53
+**MTM для long** растёт, когда растёт спот; рост ставки r тоже помогает long (цена F дешевле в сегодняшних деньгах).
+Для валютного форварда: $V_t=S_{f/d,t}-F_0\,e^{-(r_f-r_d)(T-t)}$ (в единицах f, приведённых на t).
+## Форвардные ставки
+Из темы FI9: ставка «A на B−A» из спотов:
+$$(1+z_A)^A(1+IFR_{A,B-A})^{B-A}=(1+z_B)^B$$
+## FRA
+**Forward rate agreement**: фиксируем ставку на будущий период. Long (**pay-fixed, fixed-rate payer**) выигрывает при росте ставок. Расчёт деньгами **в начале** периода, поэтому дисконтируем:
+$$\text{Payment}=\frac{(MRR-FRA)\times Notional\times Days/360}{1+MRR\times Days/360}$$
+>> FRA 3×6 (через 3 месяца на 3 месяца), 10 млн, ставка 4%. MRR на дату 5%, 90 дней: разница 25 000, дисконт 1,0125 → 24 691.
+#= 10000000*0.01*0.25/1.0125 ~ 24691
+Банк, у которого обязательства переоцениваются раньше активов, боится роста ставок — покупает FRA (платит фикс).
+!! Заёмщик по плавающей ставке → **long** FRA. Кредитор и вкладчик → **short**.
+== formulas
+Стоимость long форварда :: V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}} :: в начале 0
+С доходом/издержками :: V_t=S_t-PV(I)+PV(C)-PV(F_0) :: на дату t
+FRA payment :: \frac{(MRR-FRA)\,N\,\frac{d}{360}}{1+MRR\frac{d}{360}} :: расчёт в начале периода
+== terms
+Forward price :: фиксированная цена контракта
+Forward value :: рыночная стоимость контракта сейчас
+Forward rate agreement :: контракт на будущую ставку
+Fixed-rate payer :: платит фиксированную, выигрывает при росте ставок
+== quiz
+? At initiation, the value of a forward contract to the long party is *typically*:
+* zero.
+- equal to the forward price.
+- equal to the spot price.
+> Цена подобрана так, чтобы никто не был в выигрыше.
+? A 1-year forward was entered at 52.50. With 3 months remaining the spot price is 50 and the annual risk-free rate is 5%. The value to the long is *closest* to:
+* −1.86.
+- −2.50.
+- 1.86.
+> 50 − 52,5/1,05^{0,25} = 50 − 51,86.
+#= 50-52.5/1.05**0.25 ~ -1.86
+? A firm planning to borrow at a floating rate in six months can hedge by:
+* buying an FRA (paying fixed).
+- selling an FRA (receiving fixed).
+- buying a floor on interest rates.
+> Рост ставки компенсирует выигрыш по FRA.
+? During the life of a forward on a non-income asset, an increase in the risk-free rate, with the spot price unchanged, will cause the value of a long position to:
+* increase.
+- decrease.
+- stay the same.
+> PV фиксированной цены стала меньше.
+? The settlement of an FRA is discounted because payment is made:
+* at the beginning of the rate period.
+- at the end of the rate period.
+- at contract initiation.
+> А проценты по кредиту — в конце.
+?! In a forward contract, which amount is fixed at initiation and does not change?
+* The forward price
+- The forward value
+- The spot price
+> Price ≠ value.
+?! An investor is long a forward at 98. At expiration the spot price is 95. The value of the investor's position is:
+* −3.
+- 3.
+- 0.
+> S_T − F₀.
+?! The settlement MRR is 3.0% on an FRA with a fixed rate of 3.5% and a notional of 20 million for 180 days. The fixed-rate payer will:
+* pay *approximately* 49,261.
+- receive *approximately* 49,261.
+- pay 100,000.
+> 20 млн × 0,5% × 0,5 = 50 000; / 1,015 = 49 261. Ставка ниже — платит long.
+#= 20000000*0.005*0.5/1.015 ~ 49261
+
+@@ DE6 | Pricing and Valuation of Futures Contracts | Фьючерсы | 25
+%% Цена та же, что у форварда, а стоимость обнуляется каждый день. И почему у процентных фьючерсов есть convexity bias.
+## Цена
+При постоянной ставке цена фьючерса **равна** цене форварда: $f_0(T)=S_0(1+r)^T$ с теми же поправками.
+## Стоимость
+| | Forward | Futures |
+| Цена | фиксирована до срока | меняется каждый день |
+| Стоимость | накапливается | после расчёта каждый день снова **ноль** |
+| Выплата | в конце | каждый день |
+Сумма дневных выплат ≈ $S_T-f_0$ — как у форварда.
+>> Купили по 100. Дни: 102, 99, 104. Выплаты +2, −3, +5 = +4 = 104 − 100.
+## Почему цены могут разойтись
+Прибыль по фьючерсу можно вложить сразу, убыток — профинансировать.
+| Корреляция цены фьючерса и ставок | Что выгоднее long | Цена |
+| **Положительная** | прибыль приходит, когда ставки высоки | futures > forward |
+| **Отрицательная** | наоборот | futures < forward |
+| Ноль или ставка постоянна | всё равно | равны |
+На практике для коротких сроков разница мала.
+## Процентные фьючерсы
+Котируют как $100-MRR$. Цена 96,50 → ставка 3,50%. Ставка **растёт** → цена **падает**, поэтому заёмщик хеджирует **short**.
+$$\text{BPV}=Notional\times0.01\%\times\text{Period}$$
+>> 1 млн на 3 месяца: BPV = 1 000 000×0,0001×0,25 = 25.
+#= 1000000*0.0001*0.25 ~ 25
+У фьючерса выплата **линейна**: 25 за каждый б. п. У FRA она дисконтируется и потому **выпукла**: выигрыш при падении ставок у получателя больше, чем проигрыш при росте. Разница — **convexity bias**, заметна на длинных сроках.
+!! Long процентного фьючерса выигрывает от **падения** ставок, а long FRA (pay-fixed) — от **роста**. Знаки противоположны.
+**Central clearing** приближает форварды к фьючерсам: у OTC теперь тоже есть маржа.
+== formulas
+Фьючерс на ставку :: f=100-(100\times MRR) :: цена и ставка движутся навстречу
+BPV :: Notional\times0.0001\times\tfrac{d}{360} :: деньги за 1 б. п.
+== terms
+Daily settlement :: ежедневный расчёт прибыли и убытка
+Convexity bias :: разница фьючерса и FRA из-за линейности выплат
+Basis point value :: изменение стоимости при сдвиге на 1 б. п.
+== quiz
+? After daily settlement, the value of a futures contract is:
+* zero.
+- equal to the cumulative gain since initiation.
+- equal to the futures price.
+> Всё уже выплачено на счёт.
+? An interest rate futures contract is priced at 95.75. The implied interest rate is:
+* 4.25%.
+- 95.75%.
+- 5.75%.
+> 100 − 95,75.
+? If futures prices are positively correlated with interest rates, futures prices will *most likely* be:
+* higher than forward prices.
+- lower than forward prices.
+- equal to forward prices.
+> Прибыль реинвестируют по высоким ставкам.
+? A borrower wanting protection against rising rates using interest rate futures should:
+* sell futures.
+- buy futures.
+- buy an FRA and buy futures.
+> Ставка выше → цена ниже → short выигрывает.
+? The basis point value of a 3-month interest rate futures contract with a notional of 5,000,000 is:
+* 125.
+- 500.
+- 1,250.
+> 5 млн × 0,0001 × 0,25.
+#= 5000000*0.0001*0.25 ~ 125
+?! With constant interest rates, the price of a futures contract compared with an otherwise identical forward contract is:
+* the same.
+- higher.
+- lower.
+> Момент выплаты перестаёт иметь значение.
+?! An investor buys a futures contract at 250. Settlement prices on the next three days are 247, 251, and 256. The cumulative gain is:
+* 6.
+- 9.
+- 5.
+> −3 + 4 + 5 = 6 = 256 − 250.
+?! Convexity bias refers to the difference in pricing between interest rate futures and:
+* forward rate agreements.
+- zero-coupon bonds.
+- currency forwards.
+> Линейная выплата против дисконтированной.
+
+@@ DE7 | Pricing and Valuation of Interest Rate and Other Swaps | Свопы | 35
+%% Своп — это связка форвардов. Ставка свопа считается той же формулой, что par rate.
+## Своп через форварды
+Своп = серия FRA с **одинаковой** фиксированной ставкой. Отдельные FRA в начале имеют ненулевую стоимость (их «справедливые» ставки разные), но сумма равна **нулю**. Такие называют **off-market forwards**.
+Или через облигации: **receive-fixed** = купить фиксированную облигацию + продать FRN.
+| | Receive fixed, pay floating | Pay fixed, receive floating |
+| Похоже на | long bond | short bond |
+| Дюрация | положительная | отрицательная |
+| Выигрывает | ставки **падают** | ставки **растут** |
+## Swap rate
+Ставка, при которой стоимость на старте равна нулю:
+$$s_N=\frac{1-DF_N}{\sum_{i=1}^{N}DF_i}$$
+>> Спот-ставки 2%, 3%, 4% → DF 0,9804; 0,9426; 0,8890. s₃ = 0,1110/2,8120 = 3,95% — та же par rate.
+#= (1-1.04**-3)/(1/1.02+1/1.03**2+1/1.04**3) ~ 0.0395
+## Стоимость позже
+Для pay-fixed:
+$$V=PV(\text{ожидаемые плавающие})-PV(\text{фиксированные})$$
+Форвардные ставки выросли → pay-fixed в плюсе.
+**Простой пересчёт**: через некоторое время новая ставка для оставшихся лет 5%, а мы платим 4% на 10 млн, осталось 2 года, DF 0,952 и 0,907. V = 1%×10×(0,952 + 0,907) = 0,186 млн.
+#= 0.01*10*(0.952+0.907) ~ 0.186
+## Зачем
+- Компания: плавающий кредит → фиксированный. - Фонд: быстро поменять дюрацию без продажи облигаций. - Банк: согласовать активы и обязательства.
+**Swap и форвард**: у форварда один расчёт, у свопа несколько. У обоих в начале стоимость ноль, обе стороны обязаны.
+!! При растущей кривой pay-fixed сначала **платит** нетто, а позже **получает**. Значит, кредитный риск у него растёт со временем: выигрыш в конце.
+**Другие свопы**: equity (доходность индекса против ставки), currency (обмениваются и номиналами), commodity.
+== formulas
+Swap rate :: s_N=\frac{1-DF_N}{\sum DF_i} :: равна par rate
+Стоимость pay-fixed :: PV_{float}-PV_{fixed} :: растёт со ставками
+== terms
+Par swap rate :: фиксированная ставка, при которой своп стоит ноль
+Off-market forward :: форвард с ненулевой начальной стоимостью
+Receive-fixed swap :: аналог длинной облигации
+== quiz
+? Discount factors for 1, 2, and 3 years are 0.96, 0.92, and 0.88. The 3-year par swap rate is *closest* to:
+* 4.35%.
+- 4.00%.
+- 12.00%.
+> 0,12/2,76 = 4,35%.
+#= 0.12/2.76 ~ 0.0435
+? A pay-fixed, receive-floating swap gains value when:
+* forward interest rates rise.
+- forward interest rates fall.
+- the swap's credit spread narrows.
+> Получаем больше, платим столько же.
+? A portfolio manager who wants to increase portfolio duration without buying bonds can:
+* enter a receive-fixed swap.
+- enter a pay-fixed swap.
+- sell interest rate futures.
+> Receive-fixed ведёт себя как длинная облигация.
+? An interest rate swap is equivalent to a series of:
+* off-market FRAs with a common fixed rate.
+- interest rate calls.
+- zero-coupon bonds.
+> Отдельные стоимости не нулевые, сумма — ноль.
+? At initiation, the value of an at-market interest rate swap is:
+* zero to both parties.
+- positive to the fixed-rate receiver.
+- positive to the fixed-rate payer.
+> Ставку для этого и подбирают.
+?! With an upward-sloping yield curve, the fixed-rate payer in a new swap will *most likely* initially:
+* make net payments.
+- receive net payments.
+- make no net payments.
+> Короткая плавающая ставка ниже фиксированной.
+?! A company pays 3% fixed on a swap of 50 million with 2 years left. New 2-year swaps are at 3.6%. Discount factors are 0.965 and 0.932. The value to the company is *closest* to:
+* 0.569 million.
+- −0.569 million.
+- 0.300 million.
+> 0,6% × 50 × (0,965 + 0,932).
+#= 0.006*50*(0.965+0.932) ~ 0.569
+?! In a currency swap, unlike a plain interest rate swap, the parties *typically* exchange:
+* notional amounts.
+- only net interest payments.
+- option premiums.
+> Номиналы в разных валютах — их нельзя сократить.
+
+@@ DE8 | Pricing and Valuation of Options | Стоимость опционов | 40
+%% Moneyness, время, шесть факторов. Таблица факторов — почти гарантированный вопрос.
+## Exercise value, moneyness, time value
+$$\text{Премия}=\text{Exercise value}+\text{Time value}$$
+Exercise (intrinsic) value: call $\max(0,S-X)$, put $\max(0,X-S)$; для европейского до срока — с $PV(X)$.
+| | Call | Put |
+| **In the money** | S > X | S < X |
+| **At the money** | S = X | S = X |
+| **Out of the money** | S < X | S > X |
+**Time value** наибольшая у ATM и тает к сроку (**time decay**).
+>> S = 53, X = 50, call стоит 5: intrinsic 3, time value 2.
+## Границы
+| | Минимум | Максимум |
+| European call | $\max(0,S-PV(X))$ | S |
+| European put | $\max(0,PV(X)-S)$ | PV(X) |
+>> S = 60, X = 55, r = 4%, полгода: PV(X) = 53,93, минимум call = 6,07.
+#= 60-55/1.04**0.5 ~ 6.07
+**American** ≥ European. Досрочно исполнять call на акцию **без дивидендов** невыгодно: лучше продать. Put глубоко в деньгах — бывает выгодно.
+## Шесть факторов
+| Растёт | Call | Put |
+| Цена актива **S** | ↑ | ↓ |
+| Цена исполнения **X** | ↓ | ↑ |
+| Срок | ↑ | ↑ (редко ↓ для европейского put) |
+| Безрисковая ставка | ↑ | ↓ |
+| **Volatility** | ↑ | ↑ |
+| Доход актива (дивиденды) | ↓ | ↑ |
+| Издержки хранения | ↑ | ↓ |
+Волатильность помогает **обоим**: убыток ограничен премией, а выигрыш — нет.
+!! Ставка: call — это «отложенная покупка», платим X позже. Ставка выше → PV(X) меньше → call дороже. Put — отложенная продажа, поэтому наоборот.
+Репликация: call ≈ часть акции + заём, доля меняется с ценой. Чем глубже в деньгах, тем ближе к единице.
+== formulas
+Нижняя граница call :: c_0\ge\max\left(0,S_0-X(1+r)^{-T}\right) :: европейский
+Нижняя граница put :: p_0\ge\max\left(0,X(1+r)^{-T}-S_0\right) :: европейский
+Премия :: \text{Exercise value}+\text{Time value} :: time value → 0 к сроку
+== terms
+Moneyness :: соотношение цены актива и цены исполнения
+Exercise (intrinsic) value :: выплата при немедленном исполнении
+Time value :: часть премии сверх exercise value
+Time decay :: потеря стоимости с течением времени
+== quiz
+? A put option has an exercise price of 45 and a premium of 4 when the stock trades at 43. Ignoring discounting, the option's time value is:
+* 2.
+- 4.
+- 6.
+> Intrinsic 2, остальное — время.
+? An increase in the volatility of the underlying will increase the value of:
+* both calls and puts.
+- calls only.
+- puts only.
+> Потери ограничены, выигрыш — нет.
+? An increase in the risk-free rate will *most likely*:
+* increase call values and decrease put values.
+- decrease call values and increase put values.
+- increase both call and put values.
+> PV(X) уменьшается.
+? A stock trades at 100. A European call with an exercise price of 95 expires in one year; the risk-free rate is 5%. The minimum value of the call is *closest* to:
+* 9.52.
+- 5.00.
+- 0.
+> 100 − 95/1,05 = 100 − 90,48.
+#= 100-95/1.05 ~ 9.52
+? A call option with an exercise price of 70 when the underlying trades at 64 is:
+* out of the money.
+- in the money.
+- at the money.
+> Покупать по 70 то, что стоит 64, незачем.
+?! Higher expected dividends on a stock will *most likely*:
+* decrease the value of a call on the stock.
+- increase the value of a call on the stock.
+- have no effect on option values.
+> Акция падает на дивиденд, а держатель опциона его не получает.
+?! As expiration approaches, with other factors constant, an at-the-money option's time value will:
+* decline toward zero.
+- increase.
+- remain constant.
+> Остаётся меньше времени на движение.
+?! Early exercise of an American call on a non-dividend-paying stock is:
+* never optimal, because selling the option is worth more.
+- optimal whenever the option is in the money.
+- optimal when interest rates are high.
+> Исполнив, теряешь time value.
+
+@@ DE9 | Option Replication Using Put–Call Parity | Паритет пут-колл | 40
+%% Одно уравнение, из которого выводится всё. Запомни его буквально и переставляй слагаемые.
+## Паритет
+**Protective put** (акция + put) и **fiduciary call** (call + безрисковая облигация на X) дают одинаковую выплату: max(S, X).
+$$S_0+p_0=c_0+\frac{X}{(1+r)^T}$$
+| В срок | Акция + put | Call + облигация |
+| S < X | S + (X − S) = X | 0 + X = X |
+| S ≥ X | S + 0 = S | (S − X) + X = S |
+Условия: одна акция, **одинаковые** X и T, **европейские** опционы.
+>> S = 52, X = 50, r = 5%, T = 1, c = 6,5. p = 6,5 + 47,62 − 52 = 2,12.
+#= 6.5+50/1.05-52 ~ 2.12
+## Синтетические позиции
+| Хочу | Делаю |
+| **Synthetic call** | S + p − PV(X): купить акцию и put, занять |
+| **Synthetic put** | c + PV(X) − S: купить call, вложить, продать акцию |
+| **Synthetic stock** | c + PV(X) − p |
+| **Synthetic bond** | S + p − c |
+| **Covered call** | S − c = PV(X) − p: как short put + облигация |
+!! Знак перед активом: плюс — купить (long), минус — продать (short). Перенёс через «=» — поменял знак.
+## Арбитраж
+Считаем обе стороны; дешёвую покупаем, дорогую продаём.
+>> S + p = 54,0; c + PV(X) = 54,6. Купить акцию и put, продать call и занять PV(X): 0,6 сегодня без риска.
+## Put–call–forward parity
+Акцию заменяет форвард + облигация: $S_0=\frac{F_0(T)}{(1+r)^T}$
+$$\frac{F_0(T)}{(1+r)^T}+p_0=c_0+\frac{X}{(1+r)^T}\ \Rightarrow\ c_0-p_0=\frac{F_0(T)-X}{(1+r)^T}$$
+При X = F₀(T) call и put стоят **одинаково**.
+## Стоимость компании как опцион
+Долг D (номинал), активы V. Акционеры: $\max(0,V-D)$ — **long call** на активы с X = D. Кредиторы: $\min(V,D)=D-\max(0,D-V)$ — **безрисковый долг минус put**. Отсюда:
+$$V_0=c_0+PV(D)-p_0$$
+Чем ближе V к D и выше волатильность, тем дороже put, то есть тем выше кредитный спред.
+== formulas
+Put–call parity :: S_0+p_0=c_0+\frac{X}{(1+r)^T} :: европейские, одинаковые X и T
+Put–call–forward :: c_0-p_0=\frac{F_0(T)-X}{(1+r)^T} :: вместо акции форвард
+Компания :: V_0=c_0+PV(D)-p_0 :: капитал — call на активы
+== terms
+Protective put :: акция плюс купленный put
+Fiduciary call :: call плюс безрисковая облигация с номиналом X
+Covered call :: акция минус проданный call
+Synthetic position :: воспроизведение инструмента другими
+== quiz
+? A European call and put have an exercise price of 40 and 1 year to expiration. The stock is at 42, the call costs 5.00, and the risk-free rate is 4%. The put price is *closest* to:
+* 1.46.
+- 3.00.
+- 1.00.
+> 5 + 38,46 − 42 = 1,46.
+#= 5+40/1.04-42 ~ 1.46
+? A fiduciary call consists of:
+* a long call and a risk-free bond.
+- a long call and a short stock.
+- a long stock and a long put.
+> Последнее — protective put.
+? A synthetic long put can be created by:
+* buying a call, lending PV(X), and shorting the stock.
+- selling a call, borrowing PV(X), and buying the stock.
+- buying a call and buying the stock.
+> p = c + PV(X) − S.
+? Shareholders' position in a levered company is *best* described as:
+* a long call on the firm's assets with an exercise price equal to the debt's face value.
+- a long put on the firm's assets.
+- a short call on the firm's assets.
+> Теряют не больше вложенного, рост — их.
+? If the exercise price equals the forward price, put–call–forward parity implies the call price is:
+* equal to the put price.
+- greater than the put price.
+- less than the put price.
+> Числитель F − X равен нулю.
+?! The stock price is 30, a put costs 2.50, a call with the same exercise price costs 4.00, and T is one year. If the PV of the exercise price is 27.90, an arbitrageur should:
+* buy the call and lend, and sell the stock and put.
+- buy the stock and put, and sell the call and borrow.
+- do nothing, because parity holds.
+> S + p = 32,50, c + PV(X) = 31,90. Дешёвую сторону (call и облигация) покупаем, дорогую продаём: 0,60 без риска.
+?! Which combination has the same payoff as a protective put?
+* A long call and a risk-free bond with a face value of X
+- A short call and a long stock
+- A long forward and a short put
+> max(S, X) в обоих случаях.
+?! The holders of a company's risky debt are effectively:
+* long a risk-free bond and short a put on the firm's assets.
+- long a call on the firm's assets.
+- long a risk-free bond and long a put on the firm's assets.
+> Если активов не хватит, разницу теряет кредитор.
+
+@@ DE10 | Valuing a Derivative Using a One-Period Binomial Model | Биномиальная модель | 35
+%% Три шага: u и d, risk-neutral probability, дисконт. Реальные вероятности не нужны.
+## Постановка
+Цена через период либо $S^u=uS_0$, либо $S^d=dS_0$. Без арбитража $d<1+r<u$.
+## Способ 1: hedge ratio
+Купим $h$ акций и продадим 1 call так, чтобы стоимость портфеля не зависела от исхода:
+$$h=\frac{c^u-c^d}{S^u-S^d}$$
+Портфель без риска → растёт под r → находим c₀:
+$$c_0=hS_0-\frac{hS^u-c^u}{1+r}$$
+>> S₀ = 100, u = 1,2, d = 0,9, X = 105, r = 5%. c^u = 15, c^d = 0. h = 15/30 = 0,5. Портфель: 0,5×90 = 45 в обоих случаях. c₀ = 50 − 45/1,05 = 7,14.
+#= 15/30 ~ 0.5
+#= 50-45/1.05 ~ 7.14
+## Способ 2: risk-neutral probability
+$$\pi=\frac{(1+r)-d}{u-d},\qquad c_0=\frac{\pi c^u+(1-\pi)c^d}{1+r}$$
+>> π = (1,05 − 0,9)/0,3 = 0,5. c₀ = (0,5×15)/1,05 = 7,14. Совпало.
+#= (1.05-0.9)/0.3 ~ 0.5
+#= 0.5*15/1.05 ~ 7.14
+Put на тех же данных: p^u = 0, p^d = 15 → p₀ = 7,14. Проверка паритетом: 100 + 7,14 = 7,14 + 105/1,05 = 107,14.
+#= 105/1.05+7.14 ~ 107.14
+## Что важно понять
+- **Реальная** вероятность роста и ожидаемая доходность акции **не входят** в формулу. Риск убран хеджем.
+- **Волатильность** входит через u и d: разброс больше — опцион дороже.
+- π — не прогноз, а вес, при котором акция в среднем приносит безрисковую ставку.
+!! Если в условии дают «вероятность роста 60%», это ловушка. Считай π сам.
+Если рыночная цена опциона выше модельной → продать опцион, купить h акций. Ниже → наоборот.
+== formulas
+Hedge ratio :: h=\frac{c^u-c^d}{S^u-S^d} :: акций на один опцион; у put отрицательный
+Risk-neutral probability :: \pi=\frac{1+r-d}{u-d} :: r — за период
+Цена опциона :: c_0=\frac{\pi c^u+(1-\pi)c^d}{1+r} :: дисконт по безрисковой
+== terms
+Hedge ratio :: число акций, делающее портфель безрисковым
+Risk-neutral probability :: вероятность, при которой все активы растут под r
+Up / down factor :: множители цены при росте и падении
+== quiz
+? A stock at 50 can move to 60 or 45 in one period. The risk-free rate is 4%. The risk-neutral probability of an up move is *closest* to:
+* 0.467.
+- 0.500.
+- 0.533.
+> u = 1,2, d = 0,9: (1,04 − 0,9)/0,3.
+#= (1.04-0.9)/0.3 ~ 0.467
+? Using the data above, the value of a call with an exercise price of 52 is *closest* to:
+* 3.59.
+- 3.73.
+- 4.00.
+> 0,4667 × 8/1,04 = 3,59.
+#= (0.14/0.3)*8/1.04 ~ 3.59
+? In the binomial model, which input is *not* required to value an option?
+* The actual probability of an up move
+- The risk-free rate
+- The size of the up and down moves
+> Она уже учтена в цене акции.
+? An option's hedge ratio for a call with payoffs of 12 and 0 when the stock is 90 or 70 is:
+* 0.60.
+- 1.67.
+- 0.17.
+> 12/20.
+#= 12/20 ~ 0.6
+? If the spread between the up and down factors widens, the value of a call will *most likely*:
+* increase.
+- decrease.
+- remain unchanged.
+> Это рост волатильности.
+?! A call's model value is 4.10 but it trades at 4.60. An arbitrageur should:
+* sell the call and buy h shares of the stock.
+- buy the call and sell h shares of the stock.
+- sell the call and sell h shares of the stock.
+> Дорогое продаём и хеджируем покупкой акций.
+?! A stock at 80 can move to 100 or 64. The risk-free rate is 5%. The value of a put with an exercise price of 80 is *closest* to:
+* 6.77.
+- 7.11.
+- 8.47.
+> u = 1,25, d = 0,8, π = 0,25/0,45 = 0,5556. p = 0,4444 × 16/1,05.
+#= (1-0.25/0.45)*16/1.05 ~ 6.77
+?! Risk-neutral pricing implies that the derivative's expected payoff is discounted at:
+* the risk-free rate.
+- the underlying's required return.
+- the option writer's cost of equity.
+> Риск убран через вероятности.
+

@@ -1,0 +1,948 @@
+@@ QM1 | Returns of Financial Assets and Instruments | Доходность финансовых активов | 60
+%% Из чего складывается требуемая доходность и почему ставка всегда состоит из слоёв. Это база для облигаций, акций и CAPM.
+## Три роли процентной ставки
+Одна и та же ставка $r$ читается тремя способами, и на экзамене проверяют, видишь ли ты все три:
+- **Required rate of return** — минимальная доходность, за которую инвестор согласен отдать деньги сегодня.
+- **Discount rate** — ставка, по которой будущие деньги приводятся к сегодняшним.
+- **Opportunity cost** — то, что ты теряешь, выбрав потребление или другой проект.
+## Слои ставки
+Номинальная ставка собирается как стопка премий:
+| Слой | За что платят |
+| Real risk-free rate | за отказ от потребления сегодня, без инфляции и риска |
+| Inflation premium | за ожидаемую потерю покупательной способности |
+| Default risk premium | за риск, что заёмщик не заплатит |
+| Liquidity premium | за то, что актив трудно быстро продать без скидки |
+| Maturity premium | за чувствительность цены длинных бумаг к ставкам |
+Первые два слоя вместе — это **nominal risk-free rate**, её приближение на рынке — доходность краткосрочных гособлигаций.
+Точная связь мультипликативная: $1+r_{nom} = (1+r_{real})(1+\pi)$. Сложение — только приближение, хорошее при низких ставках.
+>> Реальная безрисковая ставка 2%, инфляция 5%. Точно: $1.02\times1.05-1 = 7.10\%$. Приближённо: 7%. Если у корпоративной облигации доходность 10,5%, то суммарная премия за риск ≈ 3,4%.
+#= 1.02*1.05-1 ~ 0.071
+## Как сравнивать две бумаги
+Экзамен любит таблицу из 4–5 инструментов: срок, ликвидность, риск дефолта, доходность. Приём один: найди пару, у которой отличается **только один** признак, и вычти доходности. Разница и есть премия за этот признак.
+>> Бумага A: 2 года, высокая ликвидность, доходность 2,0%. Бумага B: 2 года, низкая ликвидность, 2,5%. Остальное одинаково. Премия за ликвидность = 0,5%.
+!! Maturity premium и default premium часто меняются одновременно (срок длиннее и рейтинг хуже). Вычитать такую пару нельзя: получишь сумму двух премий.
+## Реальная доходность после налогов
+Налог берут с номинальной доходности, поэтому порядок строгий: сначала налог, потом инфляция.
+$$r_{real,\,after\,tax} = \frac{1+r_{nom}(1-t)}{1+\pi}-1$$
+!! Частая ошибка — сначала снять инфляцию, а потом налог. Налоговая не делает скидку на инфляцию.
+== formulas
+Номинальная ставка (точно) :: 1+r_{nom}=(1+r_{real})(1+\pi) :: приближённо $r_{real}+\pi$
+Слои ставки :: r = r_{f,real} + \pi^e + DRP + LP + MP :: default, liquidity, maturity
+Реальная после налогов :: r_{real,AT}=\frac{1+r_{nom}(1-t)}{1+\pi}-1 :: сначала налог, потом инфляция
+== terms
+Required rate of return :: требуемая доходность: минимум, за который инвестор готов вложиться
+Opportunity cost :: альтернативные издержки: доходность, от которой отказываешься
+Real risk-free rate :: реальная безрисковая ставка, без инфляции
+Liquidity premium :: премия за сложность быстрой продажи без потери цены
+Maturity premium :: премия за повышенную чувствительность длинных бумаг к ставкам
+== quiz
+? The nominal risk-free rate is *best* described as the sum of the:
+* real risk-free rate and an inflation premium.
+- real risk-free rate and a default risk premium.
+- inflation premium and a liquidity premium.
+> Номинальная безрисковая ставка включает только компенсацию за время (real) и за ожидаемую инфляцию. Дефолт и ликвидность — уже риск конкретной бумаги.
+? Two bonds have identical maturity and default risk. Bond X is actively traded and yields 3.1%; Bond Y trades rarely and yields 3.8%. The 0.7% difference is *most likely*:
+* a liquidity premium.
+- a maturity premium.
+- an inflation premium.
+> Отличается только торгуемость, значит вся разница — премия за ликвидность.
+? An investor earns a nominal 8% return, is taxed at 25%, and inflation is 3%. The real after-tax return is *closest* to:
+* 2.91%.
+- 3.64%.
+- 5.00%.
+> Сначала налог: 8% × 0,75 = 6%. Потом инфляция: 1,06/1,03 − 1 = 2,91%. Ответ 3,64% получается при обратном порядке: (1,08/1,03 − 1) × 0,75.
+#= 1.06/1.03-1 ~ 0.0291
+#= (1.08/1.03-1)*0.75 ~ 0.0364
+? An individual decides to spend USD 1,000 today rather than invest it at 6%. The 6% rate is *best* described as:
+* an opportunity cost.
+- a maturity premium.
+- a real rate of return.
+> Потратив деньги, он отказывается от 6% — это альтернативные издержки потребления.
+? If expected inflation rises while all other premiums stay constant, the nominal required return on a corporate bond will *most likely*:
+* increase.
+- decrease.
+- remain unchanged because real rates are fixed.
+> Инфляционная премия — один из слоёв номинальной ставки. Растёт слой — растёт вся ставка.
+?! The real risk-free rate is 1.5% and expected inflation is 4%. Using the exact relationship, the nominal risk-free rate is *closest* to:
+* 5.56%.
+- 5.50%.
+- 6.00%.
+> 1,015 × 1,04 − 1 = 5,56%. Простая сумма 5,50% — приближение.
+#= 1.015*1.04-1 ~ 0.0556
+?! Which premium compensates investors for the greater price sensitivity of longer-dated debt to changes in market rates?
+* Maturity premium
+- Liquidity premium
+- Default risk premium
+> Чем длиннее бумага, тем сильнее её цена реагирует на ставки. За это платят maturity premium.
+?! An investor is comparing a 2-year BBB corporate bond with a 10-year A corporate bond of similar liquidity. The yield difference between them *most likely* reflects:
+* both default risk and maturity premiums.
+- only a maturity premium.
+- only a default risk premium.
+> Отличаются сразу два признака: рейтинг и срок. Разница доходностей смешивает обе премии, выделить одну нельзя.
+
+@@ QM2 | Types of Financial Returns | Виды доходности | 75
+%% Самый «счётный» модуль начала курса. Нужно мгновенно понимать, какую из доходностей просят, и считать её на калькуляторе.
+## Holding period return (HPR)
+Доходность за период владения, любой длины: изменение цены плюс доход, делённые на вложенное.
+$$R = \frac{P_1 - P_0 + I_1}{P_0}$$
+За несколько периодов доходности **перемножают**, а не складывают: $R = (1+R_1)(1+R_2)\dots-1$.
+>> Годовые доходности +20%, −10%, +5%. HPR за 3 года: $1.2\times0.9\times1.05-1=13.4\%$.
+#= 1.2*0.9*1.05-1 ~ 0.134
+## Три средних
+| Средняя | Когда применять |
+| Arithmetic | ожидаемая доходность на **один** следующий период |
+| Geometric | фактический темп роста капитала за **несколько** прошлых периодов |
+| Harmonic | средняя цена покупки при равных суммах (cost averaging) |
+Всегда верно: **AM ≥ GM ≥ HM**, равенство только если все числа одинаковы. Чем выше волатильность, тем больше разрыв: $GM \approx AM - \sigma^2/2$.
+>> Те же +20%, −10%, +5%: AM = 5,0%, GM = $1.134^{1/3}-1 = 4.28\%$.
+#= 1.134**(1/3)-1 ~ 0.0428
+>> Каждый месяц покупаешь акции на 1 000 по ценам 10, 12,5 и 8. Средняя цена — гармоническая: $3/(1/10+1/12.5+1/8)=9.84$, а не 10,17.
+#= 3/(1/10+1/12.5+1/8) ~ 9.836
+Если в данных выбросы, берут **trimmed mean** (отбрасывают крайние x%) или **winsorized mean** (заменяют крайние значения граничными).
+## Приведение к году
+Annualized return: $(1+R)^{c}-1$, где $c$ — сколько таких периодов в году. Неделя: $c=52$. 18 месяцев: $c = 12/18$.
+>> Доходность 0,2% за неделю: $1.002^{52}-1 = 10.95\%$. Доходность 20% за 15 месяцев: $1.2^{12/15}-1=15.7\%$.
+#= 1.002**52-1 ~ 0.1095
+#= 1.2**(12/15)-1 ~ 0.157
+!! Приведение к году предполагает, что результат можно повторять. Доход 5% за неделю не означает реальных 1 164% годовых.
+## Непрерывное начисление
+$r_{cc}=\ln(P_1/P_0)=\ln(1+R)$. Удобство в том, что такие доходности **складываются** по времени. Непрерывная доходность всегда меньше HPR (кроме нуля).
+KK $\ln$ на BA II Plus: `1.10` `LN` → 0.0953. Обратно: `0.0953` `2ND` `LN` ($e^x$) → 1.10.
+## Gross, net, real, leveraged
+- **Gross return** — после торговых издержек, но до комиссии за управление. По ней оценивают мастерство управляющего.
+- **Net return** — после всех комиссий. Это то, что получил инвестор.
+- **Pre-tax / after-tax** — до и после налогов. Важны вид дохода и срок владения.
+- **Real return** — очищена от инфляции, позволяет сравнивать страны и годы.
+- **Leveraged return** — доходность с заёмными деньгами:
+$$R_L = R_P + \frac{V_B}{V_E}(R_P - r_D)$$
+>> Своих 10 млн, заёмных 5 млн под 4%, портфель заработал 9%. $R_L = 9\% + 0.5\times(9\%-4\%) = 11.5\%$.
+#= 0.09+0.5*(0.09-0.04) ~ 0.115
+!! Плечо работает в обе стороны: если $R_P < r_D$, результат хуже, чем без долга.
+== formulas
+HPR :: R=\frac{P_1-P_0+I_1}{P_0} :: за любой период
+Геометрическая средняя :: \bar R_G=\left[\prod(1+R_t)\right]^{1/T}-1 :: темп роста за несколько периодов
+Гармоническая средняя :: \bar X_H=\frac{n}{\sum 1/X_i} :: средняя цена при равных суммах
+Приведение к году :: R_{ann}=(1+R)^{c}-1 :: c — число периодов в году
+Непрерывная доходность :: r_{cc}=\ln\frac{P_1}{P_0} :: складывается по времени
+Доходность с плечом :: R_L=R_P+\frac{V_B}{V_E}(R_P-r_D) :: V_B — долг, V_E — свои средства
+== terms
+Holding period return :: доходность за весь период владения
+Geometric mean return :: средний темп роста капитала с учётом сложного процента
+Harmonic mean :: средняя для цен при покупке на равные суммы
+Winsorized mean :: средняя, где крайние значения заменены граничными
+Gross return :: доходность до комиссии за управление
+Leveraged return :: доходность собственных средств с учётом долга
+== quiz
+? A fund returned 15%, −5%, and 10% over three years. The geometric mean annual return is *closest* to:
+* 6.32%.
+- 6.67%.
+- 20.18%.
+> (1,15 × 0,95 × 1,10)^(1/3) − 1 = 6,32%. 6,67% — арифметическая, 20,18% — накопленная за три года.
+#= (1.15*0.95*1.10)**(1/3)-1 ~ 0.0632
+#= 1.15*0.95*1.10-1 ~ 0.2018
+? An analyst wants a single number that best measures the rate at which USD 1 actually grew over ten past years. The *most appropriate* measure is the:
+* geometric mean return.
+- arithmetic mean return.
+- harmonic mean return.
+> Фактический темп роста за несколько периодов — геометрическая. Арифметическая его завышает.
+? An investor buys a fixed currency amount of a stock every month. The average price paid per share equals the:
+* harmonic mean of the prices.
+- geometric mean of the prices.
+- arithmetic mean of the prices.
+> При равных суммах дешёвых акций покупается больше, и средняя смещается вниз — это гармоническая.
+? A stock rises from USD 50 to USD 56 with no dividend. The continuously compounded return is *closest* to:
+* 11.33%.
+- 12.00%.
+- 12.75%.
+> ln(56/50) = 11,33%. Непрерывная доходность меньше HPR 12%.
+#= Math.log(56/50) ~ 0.1133
+? Which return measure is *most appropriate* for evaluating a portfolio manager's skill?
+* Gross return
+- Net return
+- After-tax return
+> Комиссия и налоги клиента не отражают мастерство. Оно видно в gross return (после торговых издержек, до management fee).
+?! A portfolio earns 6%. It is financed with 60% equity and 40% debt costing 5%. The leveraged return is *closest* to:
+* 6.67%.
+- 6.40%.
+- 7.50%.
+> 6% + (0,4/0,6) × (6% − 5%) = 6,67%.
+#= 0.06+0.4/0.6*0.01 ~ 0.0667
+?! For a set of positive, non-identical observations, which ordering is correct?
+* Arithmetic mean > geometric mean > harmonic mean
+- Geometric mean > arithmetic mean > harmonic mean
+- Harmonic mean > geometric mean > arithmetic mean
+> AM ≥ GM ≥ HM, равенство — только при одинаковых числах.
+?! A security returned 4.5% over 100 days. Based on a 365-day year, the annualized return is *closest* to:
+* 17.43%.
+- 16.43%.
+- 4.50%.
+> 1,045^(365/100) − 1 = 17,43%. Простое умножение 4,5% × 3,65 = 16,43% не учитывает сложный процент.
+#= 1.045**3.65-1 ~ 0.1743
+#= 0.045*3.65 ~ 0.1643
+
+@@ QM3 | Benchmarking Returns | Сравнение с эталоном: TWR, MWR и индексы | 70
+%% Две большие темы: кого «винить» за результат — управляющего или клиента, и как способ взвешивания меняет доходность индекса.
+## Money-weighted return (MWR)
+Это **IRR** всех денежных потоков инвестора: внесения — минус, изъятия и конечная стоимость — плюс. Учитывает, сколько денег было вложено в каждый момент, поэтому зависит от решений клиента.
+## Time-weighted return (TWR)
+Темп роста одного вложенного доллара. Считается в три шага:
+1. Оцени портфель **перед** каждым внешним потоком.
+2. Посчитай HPR каждого подпериода.
+3. Перемножь $(1+HPR)$ и, если период больше года, возьми геометрическую среднюю.
+>> t=0: купил 1 акцию за 200. t=1: купил вторую за 225, получил дивиденд 5. t=2: получил 2×5 и продал обе по 235.
+>> TWR: HPR₁ = (225−200+5)/200 = 15%; HPR₂ = (470−450+10)/450 = 6,67%. TWR = $\sqrt{1.15\times1.0667}-1 = 10.76\%$.
+>> MWR: потоки −200; −220; +480 → IRR = 9,39%. Ниже TWR: больше денег работало в слабый второй год.
+#= Math.sqrt(1.15*(480/450))-1 ~ 0.1075
+#= -200-220/1.0939+480/1.0939**2 ~ 0.0
+| Ситуация | Что использовать |
+| Управляющий **не** контролирует потоки (фонд акций) | TWR |
+| Управляющий сам решает, когда звать деньги (private equity) | MWR |
+!! Клиент внёс деньги прямо перед ростом → MWR > TWR. Внёс перед падением → MWR < TWR. Это готовый экзаменационный вопрос.
+KK IRR: `CF` `2ND` `CE/C`, затем `200 +/-` `ENTER` `↓`, `220 +/-` `ENTER` `↓↓`, `480` `ENTER`, `IRR` `CPT`.
+## Индексы: как взвешивать
+| Метод | Как считается | Смещение |
+| Price-weighted | сумма цен / делитель | дорогая акция весит больше; сплиты требуют менять делитель |
+| Equal-weighted | одинаковые веса | к малым компаниям; частый ребаланс |
+| Market-cap (float-adjusted) | вес = цена × акции в обращении | к уже выросшим и крупным; ребаланс сам собой |
+| Fundamental | вес по выручке, прибыли, дивидендам | к value; эффект против тренда |
+**Price return** — только цены. **Total return** — цены плюс реинвестированные дивиденды. В начальный день они равны, дальше total return ≥ price return.
+>> Акции A: 10 → 12, 1 000 шт.; B: 50 → 45, 100 шт. Price-weighted: (57/60 − 1) = −5%. Equal: (20% − 10%)/2 = +5%. Cap: (16 500/15 000 − 1) = +10%. Одни и те же акции, три разных «рынка».
+#= 57/60-1 ~ -0.05
+#= (12*1000+45*100)/(10*1000+50*100)-1 ~ 0.10
+**Rebalancing** — возвращение весов к целевым. **Reconstitution** — замена самих бумаг в индексе.
+!! При сплите в price-weighted индексе меняют **делитель**, чтобы значение индекса не изменилось. Капитализационный индекс на сплит не реагирует.
+== formulas
+MWR (IRR) :: \sum_{t=0}^{T}\frac{CF_t}{(1+MWR)^t}=0 :: учитывает размер и время потоков
+TWR (годовая) :: TWR=\left[\prod(1+HPR_t)\right]^{1/T}-1 :: потоки не влияют
+Price-weighted :: I=\frac{\sum P_i}{D} :: D — делитель, корректируется при сплите
+Доходность индекса :: R_I=\sum w_i R_i :: веса на начало периода
+== terms
+Money-weighted return :: внутренняя норма доходности всех потоков инвестора
+Time-weighted return :: темп роста одной вложенной единицы, не зависит от потоков
+Free float :: акции, реально доступные инвесторам
+Reconstitution :: изменение состава бумаг индекса
+Divisor :: делитель индекса, сохраняет сопоставимость после сплитов
+== quiz
+? A manager of a public equity fund has no control over client contributions and withdrawals. The *most appropriate* measure of the manager's performance is the:
+* time-weighted return.
+- money-weighted return.
+- holding period return on ending assets.
+> TWR убирает влияние внешних потоков, которыми управляющий не распоряжается.
+? A client makes a large contribution just before a period of poor performance. Relative to the time-weighted return, the money-weighted return will be:
+* lower.
+- higher.
+- the same.
+> Больше денег участвовало в плохом периоде, и IRR это отражает: MWR < TWR.
+? A 2-for-1 split of a constituent requires an adjustment of the divisor in an index that is:
+* price-weighted.
+- equal-weighted.
+- market-capitalization weighted.
+> При сплите цена падает вдвое без изменения стоимости. В price-weighted индексе это исказило бы сумму цен, поэтому меняют делитель.
+? An index starts with Stock A at 20 (100 shares) and Stock B at 40 (500 shares). They end at 25 and 38. The price-weighted return is *closest* to:
+* 5.00%.
+- 10.00%.
+- −2.27%.
+> (25+38)/(20+40) − 1 = 5%. Equal-weighted: (25% − 5%)/2 = 10%. Cap-weighted: 21 500/22 000 − 1 = −2,27%.
+#= 63/60-1 ~ 0.05
+#= (2500+19000)/(2000+20000)-1 ~ -0.0227
+? Which weighting method is *most likely* to require the most frequent rebalancing?
+* Equal weighting
+- Price weighting
+- Market-capitalization weighting
+> Как только цены сдвинулись, веса перестают быть равными. Капитализационный индекс подстраивается сам.
+?! An investor buys one share at 100. After one year she buys another at 120, and after two years sells both at 126 each. No dividends are paid. The annual time-weighted return is *closest* to:
+* 12.25%.
+- 9.67%.
+- 14.55%.
+> HPR₁ = 20%, HPR₂ = 5%. √(1,2 × 1,05) − 1 = 12,25%.
+#= Math.sqrt(1.26)-1 ~ 0.1225
+?! Compared with a market-cap-weighted index, a fundamentally weighted index *most likely* has a:
+* value tilt and a contrarian effect.
+- growth tilt and a momentum effect.
+- large-cap tilt and a momentum effect.
+> Веса по прибыли и выручке растут у недооценённых бумаг, а при ребалансе продают подорожавшее.
+?! Replacing securities in an index because they no longer meet inclusion criteria is called:
+* reconstitution.
+- rebalancing.
+- float adjustment.
+> Reconstitution меняет состав, rebalancing — только веса.
+
+@@ QM4 | The Time Value of Money in Finance | Временная стоимость денег | 90
+%% Фундамент всего экзамена. Если этот модуль отработан на калькуляторе до автоматизма, половина Fixed Income и Equities станет арифметикой.
+## Идея
+Сегодняшние деньги дороже завтрашних. Связь простая: $PV = \frac{FV}{(1+r)^t}$, при непрерывном начислении $PV = FV e^{-rt}$. Если начисление $m$ раз в год: $PV = FV(1+r/m)^{-mt}$.
+## Облигации: известны потоки
+- **Discount (zero-coupon) bond**: один платёж в конце, $PV=FV/(1+r)^t$.
+- **Coupon bond**: купоны (аннуитет) плюс номинал.
+- **Perpetual bond**: $PV = PMT/r$.
+- **Amortizing loan** (ипотека): равные платежи, внутри которых доля процентов падает, а тела растёт:
+$$A = \frac{r\cdot PV}{1-(1+r)^{-t}}$$
+>> Облигация: номинал 100, купон 6% годовых, 5 лет, доходность 8%. PV = 92,01.
+#= 6*(1-1.08**-5)/0.08+100/1.08**5 ~ 92.01
+KK `2ND` `CLR TVM`; `5` `N`; `8` `I/Y`; `6` `PMT`; `100` `FV`; `CPT` `PV` → −92.01. Минус означает «заплатить».
+!! Перед каждой задачей — `2ND` `CLR TVM`. Проверь, что P/Y = 1 (`2ND` `I/Y`). Половина ошибок на экзамене — от старых значений в памяти.
+## Акции: потоки растут
+- Постоянный дивиденд (привилегированная акция): $PV = D/r$.
+- **Gordon growth**: $PV = \frac{D_1}{r-g} = \frac{D_0(1+g)}{r-g}$, нужно $r>g$.
+- Два этапа: дисконтируешь дивиденды быстрой фазы по одному, а в её конце добавляешь терминальную стоимость.
+>> $D_0=2$, рост 4%, $r=9\%$: $PV=2.08/0.05=41.60$.
+#= 2*1.04/0.05 ~ 41.6
+## Обратная задача: вытащить ставку или рост из цены
+- Zero-coupon: $r=(FV/PV)^{1/t}-1$.
+- Купонная: это YTM, считается на калькуляторе (`CPT` `I/Y`).
+- Акция: $r = \frac{D_1}{P}+g$, $g = r-\frac{D_1}{P}$.
+- Через P/E: $\frac{P_0}{E_1} = \frac{D_1/E_1}{r-g}$ — forward P/E растёт с долей выплат и ростом, падает со ставкой.
+## Cash flow additivity и отсутствие арбитража
+Правило: приведённая стоимость суммы потоков равна сумме приведённых стоимостей. Значит, два набора одинаковых потоков обязаны стоить одинаково. Отсюда выводятся сразу три вещи:
+- **Forward rate**: вложить на 2 года сразу = вложить на год и переложиться. $(1+r_2)^2=(1+r_1)(1+f_{1,1})$.
+- **Forward FX**: купить валюту сейчас и положить под её ставку = держать свою валюту и купить форвард. $F = S\cdot e^{(r_f - r_d)T}$, где котировка — единиц иностранной за единицу своей.
+- **Option value**: портфель из акции и опциона, который стоит одинаково в обоих исходах, обязан приносить безрисковую ставку.
+>> $r_1=3\%$, $r_2=4\%$: $f = 1.04^2/1.03-1 = 5.01\%$.
+#= 1.04**2/1.03-1 ~ 0.0501
+!! Если спот-кривая растёт, форвардная ставка всегда **выше** обеих спот-ставок. Быстрая проверка ответа.
+== formulas
+PV одного потока :: PV=\frac{FV}{(1+r/m)^{mt}} :: непрерывно: FV·e^{-rt}
+Перпетуитет :: PV=\frac{PMT}{r} :: первый платёж через период
+Аннуитетный платёж :: A=\frac{r\,PV}{1-(1+r)^{-t}} :: ипотека, амортизируемый кредит
+Модель Гордона :: P_0=\frac{D_0(1+g)}{r-g} :: только при r > g
+Implied return акции :: r=\frac{D_1}{P_0}+g :: дивидендная доходность + рост
+Forward P/E :: \frac{P_0}{E_1}=\frac{D_1/E_1}{r-g} :: payout ÷ (r − g)
+Форвардная ставка :: (1+r_2)^2=(1+r_1)(1+f_{1,1}) :: из отсутствия арбитража
+== terms
+Discount bond :: бескупонная облигация, доход — разница цены и номинала
+Annuity :: равные платежи через равные промежутки
+Terminal value :: стоимость всех потоков после прогнозного периода
+Cash flow additivity :: PV суммы потоков равна сумме их PV
+No-arbitrage :: одинаковые потоки должны стоить одинаково
+== quiz
+? A 4-year annual-pay bond with a 5% coupon and par value of 100 is priced to yield 6%. Its price is *closest* to:
+* 96.53.
+- 100.00.
+- 103.55.
+> N=4, I/Y=6, PMT=5, FV=100 → PV=96,53. Купон ниже доходности — цена ниже номинала. 103,55 получится при доходности 4%.
+#= 5*(1-1.06**-4)/0.06+100/1.06**4 ~ 96.53
+? A stock just paid a dividend of 3.00. Dividends grow 5% forever and the required return is 11%. The value is *closest* to:
+* 52.50.
+- 50.00.
+- 28.64.
+> D₁ = 3,15; 3,15/0,06 = 52,50. 50,00 — если забыть нарастить дивиденд.
+#= 3*1.05/0.06 ~ 52.5
+? The 1-year spot rate is 4% and the 2-year spot rate is 5%. The 1-year rate one year from now implied by no-arbitrage is *closest* to:
+* 6.01%.
+- 5.50%.
+- 4.50%.
+> 1,05²/1,04 − 1 = 6,01%. Проверка: кривая растёт, форвард выше обеих спот-ставок.
+#= 1.05**2/1.04-1 ~ 0.0601
+? For a fully amortizing loan with level payments, over time the:
+* principal portion of each payment increases.
+- interest portion of each payment increases.
+- total payment increases with principal repaid.
+> Платёж постоянный. Остаток падает, процентов меньше — тела больше.
+? Holding growth and required return constant, a higher expected dividend payout ratio will *most likely* make the forward P/E:
+* higher.
+- lower.
+- unchanged.
+> P/E₁ = payout/(r − g). Больше числитель — выше P/E.
+?! A stock trades at 60 and is expected to pay a dividend of 2.40 next year. If the required return is 9%, the implied growth rate is *closest* to:
+* 5.0%.
+- 4.0%.
+- 13.0%.
+> g = r − D₁/P = 9% − 4% = 5%.
+#= 0.09-2.4/60 ~ 0.05
+?! A zero-coupon bond maturing in 6 years at 100 trades at 74.62. Its annual yield is *closest* to:
+* 5.00%.
+- 5.67%.
+- 4.23%.
+> (100/74,62)^(1/6) − 1 = 5%.
+#= (100/74.62)**(1/6)-1 ~ 0.05
+?! The principle of cash flow additivity implies that two investments with identical future cash flows:
+* must have the same present value.
+- must have the same maturity-weighted yield only.
+- may differ in price if investors have different tax rates and no arbitrage exists.
+> Если цены различаются, покупают дешёвый и продают дорогой набор до выравнивания.
+
+@@ QM5 | Statistical Characteristics of Asset Returns | Статистика доходностей | 75
+%% Язык, на котором говорит весь портфельный раздел: среднее, разброс, форма, связь.
+## Центр и положение
+**Mean** чувствительна к выбросам, **median** — нет, **mode** — самое частое значение. **Quantiles**: квартиль, квинтиль, дециль, процентиль. Позиция процентиля $y$: $L_y=(n+1)\frac{y}{100}$. **IQR** = Q3 − Q1.
+>> 9 упорядоченных чисел, 75-й процентиль: $L = 10\times0.75=7.5$ → середина между 7-м и 8-м числом.
+## Разброс
+- **Range** = max − min.
+- **Mean absolute deviation (MAD)** — среднее модулей отклонений.
+- **Sample variance** $s^2=\frac{\sum(X_i-\bar X)^2}{n-1}$. Делим на $n-1$, иначе оценка занижена.
+- **Coefficient of variation** $CV = s/\bar X$ — риск на единицу доходности, меньше лучше. Позволяет сравнивать активы разного масштаба.
+- **Target semideviation** — учитывает только отклонения **ниже цели B**: $s_{target}=\sqrt{\frac{\sum_{X_i\le B}(X_i-B)^2}{n-1}}$. Делим на $n-1$ по **всей** выборке, а не по числу плохих наблюдений.
+>> Доходности 4%, 9%, −2%, 7%, цель 5%. Ниже цели: 4 и −2. Сумма квадратов: 1 + 49 = 50. $\sqrt{50/3}=4.08\%$.
+#= Math.sqrt(50/3) ~ 4.082
+KK Статистика: `2ND` `DATA`, ввод X₀₁ `ENTER` `↓↓`…, затем `2ND` `STAT`, `↓` до $\bar x$, $S_x$ (выборочное), $\sigma_x$ (генеральное).
+## Форма распределения
+| Skewness | Порядок | Что значит для инвестора |
+| Positive (правый хвост) | mode < median < mean | частые мелкие убытки, редкие большие выигрыши |
+| Negative (левый хвост) | mean < median < mode | частые мелкие выигрыши, редкие большие убытки |
+**Kurtosis** у нормального распределения = 3. **Excess kurtosis** = kurtosis − 3.
+- **Leptokurtic** (excess > 0): толстые хвосты, крайние события чаще нормы. Так ведут себя реальные доходности.
+- **Platykurtic** (excess < 0): тонкие хвосты.
+!! Если считать риск по нормальному распределению, а доходности leptokurtic, риск больших потерь **занижается**.
+## Связь двух активов
+$$s_{XY}=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{n-1}, \qquad \rho_{XY}=\frac{s_{XY}}{s_X s_Y}$$
+Корреляция от −1 до +1, без единиц измерения. Три ограничения, которые любят спрашивать: меряет только **линейную** связь, чувствительна к **выбросам**, не доказывает **причинность**. Ложная связь — **spurious correlation**: совпадение, общий третий фактор или деление на одну и ту же переменную.
+== formulas
+Выборочная дисперсия :: s^2=\frac{\sum(X_i-\bar X)^2}{n-1} :: n − 1 — поправка на смещение
+Коэффициент вариации :: CV=\frac{s}{\bar X} :: риск на единицу доходности
+Target semideviation :: s_T=\sqrt{\frac{\sum_{X_i\le B}(X_i-B)^2}{n-1}} :: n — вся выборка
+Корреляция :: \rho_{XY}=\frac{Cov(X,Y)}{s_X s_Y} :: от −1 до +1
+Позиция процентиля :: L_y=(n+1)\frac{y}{100} :: данные упорядочены
+== terms
+Skewness :: асимметрия распределения
+Leptokurtic :: распределение с толстыми хвостами, excess kurtosis > 0
+Coefficient of variation :: стандартное отклонение, делённое на среднее
+Downside deviation :: разброс только ниже целевого уровня
+Spurious correlation :: ложная корреляция без реальной связи
+== quiz
+? A return distribution has a mean of 6%, a median of 7%, and a mode of 8%. The distribution is *most likely*:
+* negatively skewed.
+- positively skewed.
+- symmetric.
+> Mean < median < mode: среднее утянуто левым хвостом. Отрицательная асимметрия.
+? A distribution with excess kurtosis of 2.4 is *best* described as:
+* leptokurtic, with fatter tails than the normal distribution.
+- platykurtic, with thinner tails than the normal distribution.
+- mesokurtic, with the same tails as the normal distribution.
+> Excess > 0 — толстые хвосты, leptokurtic.
+? Fund A has a mean return of 10% and a standard deviation of 15%; Fund B has 6% and 8%. Based on the coefficient of variation:
+* Fund B has less risk per unit of return.
+- Fund A has less risk per unit of return.
+- the funds have equal risk per unit of return.
+> CV: A = 1,50; B = 1,33. Меньше — лучше.
+#= 8/6 ~ 1.333
+? The covariance of returns between X and Y is 0.012. Their standard deviations are 0.20 and 0.10. The correlation is *closest* to:
+* 0.60.
+- 0.24.
+- 0.06.
+> 0,012/(0,20 × 0,10) = 0,60.
+#= 0.012/0.02 ~ 0.6
+? Which statement about the correlation coefficient is *most accurate*?
+* A correlation of zero does not rule out a strong nonlinear relationship.
+- A correlation near 1 proves that one variable causes the other.
+- Correlation is unaffected by outliers.
+> Корреляция ловит только линейную связь. Парабола может дать ρ = 0 при жёсткой зависимости.
+?! Annual returns are 2%, 8%, −4%, and 10%. With a target of 3%, the target semideviation is *closest* to:
+* 4.08%.
+- 5.00%.
+- 3.54%.
+> Ниже цели: 2 и −4. Сумма квадратов: 1 + 49 = 50; √(50/3) = 4,08%. 5,00% получится при делении на 2, 3,54% — при делении на 4.
+#= Math.sqrt(50/2) ~ 5
+#= Math.sqrt(50/4) ~ 3.54
+?! An investor who dislikes infrequent large losses would *least* prefer a return distribution with:
+* negative skewness and high excess kurtosis.
+- positive skewness and low excess kurtosis.
+- zero skewness and zero excess kurtosis.
+> Отрицательная асимметрия — длинный левый хвост, высокий эксцесс делает его ещё толще.
+?! Sample variance is computed by dividing by n − 1 rather than n in order to:
+* obtain an unbiased estimate of the population variance.
+- reduce the influence of outliers.
+- express dispersion in the same units as the data.
+> Деление на n систематически занижает дисперсию генеральной совокупности.
+
+@@ QM6 | Statistical Distributions for Financial Asset Prices and Returns | Распределения цен и доходностей | 80
+%% Вероятности, условные ожидания, формула Байеса, нормальное и логнормальное распределения.
+## Ожидание и дисперсия по сценариям
+$E(X)=\sum P_i X_i$, $\sigma^2=\sum P_i (X_i-E(X))^2$. Здесь на $n-1$ **не** делим: вероятности заданы, это не выборка.
+>> Сценарии: 25% → +20%, 50% → +8%, 25% → −8%. E = 7%. Дисперсия: 0,25×169 + 0,5×1 + 0,25×225 = 99, σ = 9,95%.
+#= 0.25*20+0.5*8+0.25*-8 ~ 7
+#= Math.sqrt(0.25*169+0.5*1+0.25*225) ~ 9.95
+## Условные ожидания и дерево вероятностей
+**Total probability rule**: $E(X)=\sum E(X|S_j)P(S_j)$. Идёшь по дереву: умножаешь вдоль ветки, складываешь между ветками.
+>> Рост экономики 60%: EPS 5 (70%) или 4 (30%). Спад 40%: EPS 3 (50%) или 2 (50%). E(EPS|рост)=4,7; E(EPS|спад)=2,5; E(EPS)=3,82.
+#= 0.6*4.7+0.4*2.5 ~ 3.82
+## Bayes: обновление вероятности
+$$P(A|B)=\frac{P(B|A)}{P(B)}\,P(A)$$
+Словами: новая вероятность = (вероятность информации при событии ÷ безусловная вероятность информации) × старая вероятность.
+>> 10% компаний дефолтят. Модель ловит 80% дефолтных, но ошибочно помечает 5% здоровых. Модель подняла флаг. P(флаг) = 0,1×0,8 + 0,9×0,05 = 0,125. P(дефолт|флаг) = 0,08/0,125 = 64%.
+#= 0.08/(0.08+0.045) ~ 0.64
+!! Интуиция подсказывает 80%. Проще всего взять 1 000 компаний и посчитать людей: 80 верных флагов из 125.
+## Нормальное распределение
+Полностью описывается средним и дисперсией. Skewness = 0, kurtosis = 3. Линейная комбинация нормальных тоже нормальна, поэтому на нём стоит вся портфельная теория.
+| Интервал | Вероятность |
+| μ ± 1σ | ≈ 68% |
+| μ ± 1,645σ | 90% |
+| μ ± 1,96σ | 95% |
+| μ ± 2,58σ | 99% |
+Стандартизация: $Z=\frac{X-\mu}{\sigma}$. Для диверсифицированного портфеля нужны $n$ средних, $n$ дисперсий и $n(n-1)/2$ ковариаций.
+**Shortfall risk** — вероятность упасть ниже порога. **Safety-first ratio**: $SFR=\frac{E(R_P)-R_L}{\sigma_P}$, выбираем портфель с **наибольшим**. Если порог равен безрисковой ставке, это Sharpe ratio.
+## Логнормальное
+Если непрерывные доходности нормальны, то цена распределена **логнормально**: не бывает отрицательной и скошена вправо. Доходности моделируют нормальным, **цены** — логнормальным.
+## Ещё три распределения
+- **Student's t**: симметрично, хвосты толще нормального, один параметр — degrees of freedom. Чем больше df, тем ближе к нормальному.
+- **Chi-square** и **F**: не симметричны, ограничены нулём снизу. χ² — тест одной дисперсии, F — сравнение двух.
+== formulas
+Ожидание по сценариям :: E(X)=\sum P_iX_i :: дисперсия: ΣP(X−E)², без n − 1
+Bayes :: P(A|B)=\frac{P(B|A)}{P(B)}P(A) :: обновление вероятности
+Стандартизация :: Z=\frac{X-\mu}{\sigma} :: сколько σ от среднего
+Safety-first ratio :: SFR=\frac{E(R_P)-R_L}{\sigma_P} :: выбираем максимум
+Число ковариаций :: \frac{n(n-1)}{2} :: для n активов
+== terms
+Total probability rule :: безусловное ожидание как сумма условных с весами сценариев
+Prior probability :: вероятность до новой информации
+Posterior probability :: вероятность после новой информации
+Shortfall risk :: вероятность, что доходность окажется ниже порога
+Lognormal distribution :: распределение цен: неотрицательно, скошено вправо
+== quiz
+? Asset prices are often modeled with a lognormal rather than a normal distribution primarily because the lognormal distribution:
+* is bounded below by zero.
+- is symmetric around its mean.
+- has thinner tails than the normal distribution.
+> Цена не может стать отрицательной, логнормальное это гарантирует.
+? A portfolio has an expected return of 9% and a standard deviation of 12%. Assuming normality, the approximate 95% range for the return is:
+* −14.5% to 32.5%.
+- −3.0% to 21.0%.
+- −10.7% to 28.7%.
+> 9% ± 1,96 × 12%. Второй вариант — 68%, третий — 90%.
+#= 9-1.96*12 ~ -14.52
+#= 9+1.645*12 ~ 28.74
+? An investor's minimum acceptable return is 3%. Portfolio X: E(R)=10%, σ=14%. Portfolio Y: E(R)=8%, σ=9%. Using Roy's safety-first criterion the investor should choose:
+* Portfolio Y, because its ratio is 0.56.
+- Portfolio X, because its ratio is 0.50.
+- Portfolio X, because its expected return is higher.
+> SFR: X = 7/14 = 0,50; Y = 5/9 = 0,56. Берём большее.
+#= 5/9 ~ 0.556
+? 30% of firms beat earnings. Of those, 70% had raised guidance. Of firms that did not beat, 20% had raised guidance. A firm raises guidance. The probability that it beats earnings is *closest* to:
+* 60%.
+- 70%.
+- 35%.
+> P(raise) = 0,3×0,7 + 0,7×0,2 = 0,35. P(beat|raise) = 0,21/0,35 = 60%.
+#= 0.21/0.35 ~ 0.6
+? As the degrees of freedom increase, the Student's t-distribution:
+* converges to the standard normal distribution.
+- becomes more positively skewed.
+- develops fatter tails.
+> Больше наблюдений — меньше неопределённости в σ, хвосты сужаются к нормальным.
+?! A recession has a 30% probability. Expected EPS is 1.50 in a recession and 4.00 otherwise. The unconditional expected EPS is *closest* to:
+* 3.25.
+- 2.75.
+- 2.25.
+> 0,3 × 1,5 + 0,7 × 4,0 = 3,25.
+#= 0.3*1.5+0.7*4 ~ 3.25
+?! To fully describe a multivariate normal distribution for 10 stocks, the number of distinct correlations required is:
+* 45.
+- 90.
+- 100.
+> 10 × 9 / 2 = 45.
+?! Which distribution is *least likely* symmetric?
+* Chi-square distribution
+- Student's t-distribution
+- Standard normal distribution
+> χ² ограничено нулём слева и скошено вправо.
+
+@@ QM7 | Estimation and Hypothesis Testing | Оценивание и проверка гипотез | 95
+%% Самый «статистический» модуль. Экзамен проверяет логику: какие гипотезы, какой тест, что значит отвергнуть.
+## Выборка
+- **Simple random** — у каждого одинаковый шанс. **Stratified random** — делим на группы и берём из каждой пропорционально (так копируют облигационные индексы). **Cluster** — случайно выбираем группы целиком, дешевле, но менее точно.
+- Неслучайные: **convenience** (что под рукой) и **judgmental** (по усмотрению эксперта).
+## Central limit theorem
+При большом $n$ (обычно ≥ 30) распределение **выборочного среднего** приближается к нормальному, каким бы ни было исходное распределение. Среднее — μ, стандартная ошибка:
+$$s_{\bar X}=\frac{s}{\sqrt n}$$
+Чтобы вдвое сузить ошибку, нужно в **4 раза** больше наблюдений.
+## Доверительный интервал
+$\bar X \pm z_{\alpha/2}\,\frac{\sigma}{\sqrt n}$. Если σ неизвестна — берём $t$ с $n-1$ степенями свободы. Интервал шире, когда: выше доверие, больше σ, меньше n, используем t вместо z.
+>> Среднее 8%, s = 20%, n = 100. 95%: 8% ± 1,96×2% = от 4,1% до 11,9%.
+#= 8-1.96*2 ~ 4.08
+## Проверка гипотез: шесть шагов
+1. Сформулируй $H_0$ (в ней всегда знак равенства) и $H_a$ (то, что хочешь доказать).
+2. Выбери статистику. 3. Задай уровень значимости α. 4. Запиши правило решения. 5. Посчитай статистику. 6. Прими решение.
+$$t=\frac{\bar X-\mu_0}{s/\sqrt n}$$
+| | $H_0$ верна | $H_0$ неверна |
+| Отвергли $H_0$ | **Type I error** (α) | правильно (power = 1 − β) |
+| Не отвергли $H_0$ | правильно | **Type II error** (β) |
+Снижаешь α — растёт β. Уменьшить обе сразу можно только увеличив $n$.
+**p-value** — минимальный уровень значимости, при котором $H_0$ отвергается. $p<\alpha$ → отвергаем.
+!! Мы никогда не «принимаем» $H_0$, а только «не отвергаем». Вариант ответа со словом «accept» почти всегда неверный.
+!! Statistical significance ≠ economic significance. Результат может быть значим, но не окупать издержки, налоги и риск.
+## Какой тест выбрать
+| Что проверяем | Тест |
+| Одно среднее | t (n − 1) или z |
+| Разность средних, независимые выборки | t с pooled variance, $n_1+n_2-2$ |
+| Разность средних, зависимые выборки | paired comparisons t, $n-1$ |
+| Одна дисперсия | chi-square $\frac{(n-1)s^2}{\sigma_0^2}$ |
+| Две дисперсии | F = $s_1^2/s_2^2$ |
+| Корреляция | t = $\frac{r\sqrt{n-2}}{\sqrt{1-r^2}}$, $n-2$ |
+| Связь категорий (таблица сопряжённости) | chi-square, $(r-1)(c-1)$ |
+**Non-parametric** тесты (ранговые, Spearman) берут, когда данные — ранги, есть выбросы, распределение далеко от нормального при малой выборке или вопрос не о параметре.
+== formulas
+Стандартная ошибка среднего :: s_{\bar X}=\frac{s}{\sqrt n} :: n × 4 → ошибка ÷ 2
+Доверительный интервал :: \bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n} :: 90% 1,645; 95% 1,96; 99% 2,58
+t-статистика :: t=\frac{\bar X-\mu_0}{s/\sqrt n} :: df = n − 1
+Тест корреляции :: t=\frac{r\sqrt{n-2}}{\sqrt{1-r^2}} :: df = n − 2
+Мощность теста :: Power=1-\beta :: вероятность отвергнуть ложную H₀
+== terms
+Type I error :: отвергнуть верную нулевую гипотезу
+Type II error :: не отвергнуть ложную нулевую гипотезу
+p-value :: минимальный α, при котором H₀ отвергается
+Stratified random sampling :: случайный отбор внутри заранее выделенных групп
+Nonparametric test :: тест без предпосылок о распределении или на рангах
+== quiz
+? A researcher rejects a null hypothesis that is actually true. The researcher has made:
+* a Type I error.
+- a Type II error.
+- a decision with power equal to one.
+> Отвергли верную H₀ — ошибка первого рода, её вероятность α.
+? The p-value of a test is 0.03. At the 1% and 5% significance levels, the null hypothesis should be:
+* rejected at 5% but not at 1%.
+- rejected at 1% but not at 5%.
+- rejected at both levels.
+> p < 0,05, но p > 0,01.
+? To halve the standard error of the sample mean, the sample size must be:
+* quadrupled.
+- doubled.
+- halved.
+> Ошибка пропорциональна 1/√n.
+? A sample of 64 returns has a mean of 5% and a standard deviation of 16%. The t-statistic for a test that the true mean equals zero is *closest* to:
+* 2.50.
+- 0.31.
+- 20.00.
+> 5/(16/√64) = 5/2 = 2,5.
+#= 5/(16/8) ~ 2.5
+? Which test is *most appropriate* for comparing the mean returns of the same 30 funds before and after a regulatory change?
+* A paired comparisons test
+- A test with a pooled variance estimate
+- An F-test
+> Те же фонды — выборки зависимые, берём парный тест разностей.
+?! Decreasing the significance level from 5% to 1%, with the sample size unchanged, will *most likely*:
+* increase the probability of a Type II error.
+- increase the probability of a Type I error.
+- increase the power of the test.
+> Реже отвергаем — чаще пропускаем ложную H₀. β растёт, мощность падает.
+?! An analyst wants to test whether the variances of returns of two normally distributed funds are equal. The *most appropriate* test statistic is:
+* an F-statistic.
+- a chi-square statistic.
+- a t-statistic.
+> Одна дисперсия — χ², отношение двух — F.
+?! According to the central limit theorem, for large samples the distribution of the sample mean is approximately normal:
+* regardless of the distribution of the population.
+- only if the population is normally distributed.
+- only if the population variance is known.
+> В этом сила теоремы: форма исходного распределения не важна при достаточно большом n.
+
+@@ QM8 | The Return and Risk of a Financial Portfolio | Доходность и риск портфеля | 85
+%% В 2027 году этот модуль расширили: сюда вошла оптимизация портфеля. Дальше он повторяется в Portfolio Construction.
+## Доходность и риск портфеля
+Доходность — просто взвешенная средняя: $E(R_P)=\sum w_iE(R_i)$. Риск — **нет**, потому что активы частично гасят друг друга:
+$$\sigma_P^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho_{12}\sigma_1\sigma_2$$
+>> 60% акций (σ=20%), 40% облигаций (σ=8%), ρ=0,2. Дисперсия: 0,0144 + 0,001024 + 2×0,6×0,4×0,2×0,2×0,08 = 0,01696. σ = 13,02%. Взвешенная средняя σ была бы 15,2%.
+#= Math.sqrt(0.36*0.04+0.16*0.0064+2*0.6*0.4*0.2*0.2*0.08) ~ 0.1302
+| ρ | Что происходит |
+| +1 | диверсификации нет, σ — взвешенная средняя |
+| < +1 | σ портфеля **меньше** взвешенной средней |
+| −1 | можно собрать портфель с нулевым риском |
+## Ковариация по сценариям
+$Cov(R_i,R_j)=\sum P_s (R_{i,s}-E_i)(R_{j,s}-E_j)$. Если активы **независимы**, $E(XY)=E(X)E(Y)$ и ковариация равна нулю. Обратное неверно.
+## Minimum-variance portfolio
+Для двух активов вес первого в портфеле с минимальным риском:
+$$w_1^*=\frac{\sigma_2^2-\rho\sigma_1\sigma_2}{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2}$$
+>> σ₁=20%, σ₂=10%, ρ=0. $w_1=0.01/(0.04+0.01)=20\%$. Даже рискованный актив входит в самый безопасный портфель.
+#= 0.01/0.05 ~ 0.2
+## Граница эффективности
+- **Minimum-variance frontier** — для каждой доходности портфель с наименьшим риском.
+- **Global minimum-variance portfolio** — её крайняя левая точка.
+- **Efficient frontier** — часть границы **выше** этой точки: максимум доходности при каждом риске.
+## Выбор портфеля
+Полезность инвестора: $U=E(R)-\frac12A\sigma^2$, где $A$ — неприятие риска. Больше $A$ — круче кривые безразличия, осторожнее портфель. $A=0$ — risk-neutral, $A<0$ — risk-seeking.
+Добавляем безрисковый актив и получаем прямую — **capital allocation line (CAL)**:
+$$E(R_P)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_P$$
+Лучший рискованный портфель — тот, где CAL самая крутая (касательная). Если все инвесторы согласны в прогнозах, этот портфель — **рыночный**, а линия называется **capital market line (CML)**. Инвестор выбирает точку на линии: осторожный — ближе к $R_f$, агрессивный — берёт в долг и уходит правее M.
+!! Состав рискованной части одинаков для всех, меняется только доля безрискового актива. Это **two-fund separation**.
+== formulas
+Доходность портфеля :: E(R_P)=\sum w_iE(R_i) :: взвешенная средняя
+Дисперсия двух активов :: \sigma_P^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2 :: Cov = ρσ₁σ₂
+Вес min-variance :: w_1^*=\frac{\sigma_2^2-\rho\sigma_1\sigma_2}{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2} :: два актива
+Полезность :: U=E(R)-\tfrac12A\sigma^2 :: доходности в долях, не в процентах
+CAL :: E(R_P)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_P :: наклон — Sharpe ratio
+== terms
+Efficient frontier :: портфели с максимальной доходностью при каждом уровне риска
+Global minimum-variance portfolio :: портфель с наименьшим риском из всех возможных
+Capital allocation line :: линия комбинаций безрискового актива и рискованного портфеля
+Capital market line :: CAL, у которой рискованный портфель — рыночный
+Two-fund separation :: все держат одну рискованную корзину плюс безрисковый актив
+== quiz
+? A portfolio is 50% in Asset A (σ = 30%) and 50% in Asset B (σ = 10%) with a correlation of 1.0. The portfolio standard deviation is *closest* to:
+* 20.0%.
+- 15.8%.
+- 10.0%.
+> При ρ = 1 риск — взвешенная средняя: 20%. При ρ = 0 было бы 15,8%, при ρ = −1 — 10%.
+#= Math.sqrt(0.25*0.09+0.25*0.01)*100 ~ 15.81
+? Portfolios on the minimum-variance frontier that lie below the global minimum-variance portfolio are:
+* inefficient, because a higher return is available at the same risk.
+- efficient, because they have the lowest risk for their return.
+- unattainable without leverage.
+> На той же σ есть точка выше. Эффективна только верхняя часть границы.
+? An investor with a higher coefficient of risk aversion will *most likely* choose a portfolio on the capital allocation line with:
+* a larger allocation to the risk-free asset.
+- a higher standard deviation.
+- a different mix of risky assets.
+> Состав рискованной части тот же, меняется доля безрискового актива.
+? Two independent assets have standard deviations of 12% and 16%. An equally weighted portfolio has a standard deviation *closest* to:
+* 10.0%.
+- 14.0%.
+- 20.0%.
+> ρ = 0: √(0,25×144 + 0,25×256) = √100 = 10%.
+#= Math.sqrt(0.25*144+0.25*256) ~ 10
+? An investor has utility U = E(R) − 0.5Aσ² with A = 4. For a portfolio with E(R) = 12% and σ = 20%, utility is *closest* to:
+* 0.04.
+- 0.08.
+- 0.12.
+> 0,12 − 0,5 × 4 × 0,04 = 0,04. В процентах подставлять нельзя.
+#= 0.12-0.5*4*0.04 ~ 0.04
+?! With σ₁ = 25%, σ₂ = 15%, and a correlation of zero, the weight of Asset 1 in the minimum-variance portfolio is *closest* to:
+* 26.5%.
+- 37.5%.
+- 73.5%.
+> 0,0225/(0,0625 + 0,0225) = 26,5%.
+#= 0.0225/0.085 ~ 0.2647
+?! The slope of the capital allocation line is equal to the:
+* Sharpe ratio of the risky portfolio.
+- beta of the risky portfolio.
+- risk aversion coefficient of the investor.
+> Наклон = (E(R) − Rf)/σ.
+?! If the correlation between two assets decreases while weights and standard deviations are unchanged, the expected return of the portfolio:
+* is unchanged and its risk decreases.
+- decreases and its risk decreases.
+- increases and its risk is unchanged.
+> Корреляция входит только в формулу риска.
+
+@@ QM9 | Simulation of Financial Asset Prices and Returns | Симуляции: historical, bootstrap, Monte Carlo | 50
+%% Три способа сгенерировать «возможное будущее». Формул почти нет, спрашивают отличия и ограничения.
+## Historical simulation
+Берём фактические прошлые доходности и применяем их к сегодняшнему портфелю. **Плюсы**: не нужно предполагать распределение, корреляции и толстые хвосты уже «внутри» данных. **Минусы**: видит только то, что уже случалось; результат зависит от окна; нельзя ответить на вопрос «что, если».
+## Bootstrap resampling
+Из одной исходной выборки много раз случайно тянем наблюдения **с возвращением** и каждый раз считаем нужную статистику. Получаем распределение оценки и её стандартную ошибку без формул. Отличие от похожего метода **jackknife**: там каждый раз выбрасывают по одному наблюдению, и результат детерминирован.
+!! Bootstrap не создаёт новой информации. Если исходная выборка не похожа на генеральную совокупность, тысяча пересэмплирований этого не исправит.
+## Monte Carlo simulation
+Случайные числа берём из **заданных распределений**. Шаги:
+1. Определи, что оцениваешь (например, цену опциона), и начальные условия.
+2. Задай временную сетку и модель процесса.
+3. Выбери распределения и параметры факторов риска.
+4. Сгенерируй случайные значения, построй траекторию, посчитай результат.
+5. Повтори тысячи раз и усредни (для цены — с дисконтированием).
+**Где применяют**: сложные ценные бумаги (path-dependent опционы), VaR, пенсионные планы, стресс-тесты «что, если».
+**Ограничения**: даёт **статистическую оценку**, а не точный ответ; результат не лучше заложенных предпосылок; не объясняет причинно-следственные связи, в отличие от аналитических формул.
+## Сравнение
+| | Historical | Bootstrap | Monte Carlo |
+| Источник чисел | прошлое как есть | прошлое, перемешанное с возвращением | заданное распределение |
+| Нужны предпосылки о распределении | нет | нет | да |
+| Сценарии, которых не было | нет | комбинации бывших | да |
+>> Нужно оценить барьерный опцион, выплата которого зависит от всего пути цены. Формулы нет → Monte Carlo. Нужна стандартная ошибка медианы доходности → bootstrap.
+== terms
+Bootstrap :: многократная выборка с возвращением из исходных данных
+Monte Carlo simulation :: генерация исходов из заданных распределений
+Historical simulation :: применение прошлых изменений к текущему портфелю
+Path-dependent :: выплата зависит от траектории цены, а не только от конца
+Jackknife :: пересэмплирование с поочерёдным исключением одного наблюдения
+== quiz
+? In bootstrap resampling, observations are drawn from the original sample:
+* with replacement.
+- without replacement.
+- from an assumed normal distribution.
+> С возвращением — поэтому одно наблюдение может попасть в новую выборку несколько раз.
+? A key advantage of Monte Carlo simulation over historical simulation is that it can:
+* incorporate "what if" scenarios not present in past data.
+- avoid assumptions about return distributions.
+- provide exact rather than statistical estimates.
+> Monte Carlo не ограничен прошлым. Но распределения нужно задавать, а ответ остаётся оценкой.
+? Which is a limitation of historical simulation?
+* It assumes that the past is representative of the future.
+- It requires specifying a probability distribution for each risk factor.
+- It ignores correlations among risk factors.
+> Корреляции уже в данных, распределение задавать не надо. Слабое место — зависимость от прошлого.
+? An analyst needs to value a security whose payoff depends on the entire path of the underlying price and for which no formula exists. The *most appropriate* tool is:
+* Monte Carlo simulation.
+- the jackknife method.
+- a paired comparisons test.
+> Генерируем много путей, считаем выплаты, усредняем и дисконтируем.
+? Monte Carlo results are *best* described as:
+* statistical estimates that depend on the quality of model assumptions.
+- exact solutions that are independent of assumptions.
+- explanations of cause-and-effect relationships.
+> «Garbage in, garbage out»: неверное распределение даёт красивый, но неверный ответ.
+?! Bootstrap resampling is *most* useful for:
+* estimating the standard error of a statistic without an analytical formula.
+- eliminating bias from an unrepresentative sample.
+- generating market scenarios outside the range of observed data.
+> Это его главное применение. Плохую выборку он не исправит и новых значений не создаст.
+?! Which method is deterministic, producing the same result each time it is applied to a given sample?
+* Jackknife
+- Bootstrap
+- Monte Carlo simulation
+> Jackknife по очереди убирает каждое наблюдение, случайности нет.
+?! A simulation that applies actual daily factor changes from the last 500 days to today's portfolio is:
+* a historical simulation.
+- a bootstrap.
+- a Monte Carlo simulation.
+> Прошлые изменения применены как есть, без перемешивания и без заданного распределения.
+
+@@ QM10 | Applications of Simple Linear Regression in Finance | Простая линейная регрессия | 95
+%% Читать вывод регрессии: наклон, R², стандартная ошибка, ANOVA. Плюс оценка беты акции — любимое применение.
+## Модель
+$$Y_i=b_0+b_1X_i+\varepsilon_i$$
+$Y$ — зависимая, $X$ — независимая переменная. Метод наименьших квадратов выбирает линию с минимальной суммой квадратов остатков:
+$$\hat b_1=\frac{Cov(X,Y)}{Var(X)},\qquad \hat b_0=\bar Y-\hat b_1\bar X$$
+Линия всегда проходит через точку $(\bar X,\bar Y)$. **Наклон**: на сколько меняется $Y$ при росте $X$ на единицу. **Intercept**: значение $Y$ при $X=0$ — не всегда имеет смысл.
+>> Cov = 0,024, Var(X) = 0,016, средние X = 5%, Y = 9%. $b_1=1.5$; $b_0=9\%-1.5\times5\%=1.5\%$.
+#= 0.024/0.016 ~ 1.5
+## Четыре предпосылки и как видно их нарушение
+| Предпосылка | Нарушение на графике остатков |
+| **Linearity** | остатки изгибаются дугой |
+| **Homoskedasticity** — одинаковая дисперсия ошибок | «воронка»: разброс растёт с X (heteroskedasticity) |
+| **Independence** — ошибки не связаны | повторяющийся узор, волны (serial correlation) |
+| **Normality** остатков | длинные хвосты; при большой выборке не критично |
+## Разложение вариации (ANOVA)
+$SST=SSR+SSE$: вся вариация = объяснённая + необъяснённая.
+| Источник | df | Сумма квадратов | Mean square |
+| Regression | 1 | SSR | MSR = SSR/1 |
+| Error | n − 2 | SSE | MSE = SSE/(n − 2) |
+| Total | n − 1 | SST | |
+- $R^2=SSR/SST$ — доля объяснённой вариации. В простой регрессии $R^2=r^2$.
+- $F=MSR/MSE$ — значима ли регрессия в целом. В простой регрессии $F=t^2$ для наклона.
+- $s_e=\sqrt{MSE}$ — **standard error of estimate**, типичный размер ошибки. Меньше — лучше.
+>> n = 42, SST = 500, SSE = 200. SSR = 300; R² = 60%; MSE = 200/40 = 5; s_e = 2,24; F = 300/5 = 60.
+#= Math.sqrt(5) ~ 2.236
+## Проверка коэффициента
+$t=\frac{\hat b_1-B_1}{s_{\hat b_1}}$, df = n − 2. Проверяют против нуля (есть ли связь), а бету — часто против единицы.
+## Прогноз
+Подставь $X$ в уравнение: $\hat Y=\hat b_0+\hat b_1X_f$. **Prediction interval**: $\hat Y\pm t_{crit}\,s_f$. Он тем уже, чем меньше $s_e$, больше $n$ и чем ближе $X_f$ к среднему.
+## Функциональные формы
+| Модель | Уравнение | Как читать наклон |
+| Lin-lin | $Y=b_0+b_1X$ | единица X → $b_1$ единиц Y |
+| Log-lin | $\ln Y=b_0+b_1X$ | единица X → относительное изменение Y на $b_1$ |
+| Lin-log | $Y=b_0+b_1\ln X$ | относительное изменение X → абсолютное изменение Y |
+| Log-log | $\ln Y=b_0+b_1\ln X$ | эластичность: 1% X → $b_1$% Y |
+## Оценка CAPM
+Регрессия избыточной доходности акции на избыточную доходность рынка: наклон — **beta**, intercept — **alpha**, R² — доля систематического риска.
+!! Высокий R² не означает хорошую инвестицию или причинность. Он говорит лишь, что движение объясняется рынком.
+== formulas
+Наклон :: \hat b_1=\frac{Cov(X,Y)}{Var(X)} :: он же beta для акции и рынка
+Intercept :: \hat b_0=\bar Y-\hat b_1\bar X :: линия проходит через средние
+R² :: R^2=\frac{SSR}{SST}=1-\frac{SSE}{SST} :: в простой регрессии равен r²
+Standard error of estimate :: s_e=\sqrt{\frac{SSE}{n-2}} :: корень из MSE
+F-статистика :: F=\frac{SSR/1}{SSE/(n-2)} :: df: 1 и n − 2
+t наклона :: t=\frac{\hat b_1-B_1}{s_{\hat b_1}} :: df = n − 2
+== terms
+Homoskedasticity :: одинаковая дисперсия ошибок при любых X
+Coefficient of determination :: R², доля объяснённой вариации
+Standard error of estimate :: типичный размер ошибки регрессии
+Residual :: остаток: факт минус прогноз
+Indicator (dummy) variable :: переменная 0/1 для признака «да/нет»
+== quiz
+? The covariance between a stock's and the market's excess returns is 0.018 and the variance of market excess returns is 0.015. The stock's estimated beta is *closest* to:
+* 1.20.
+- 0.83.
+- 0.27.
+> 0,018/0,015 = 1,2.
+#= 0.018/0.015 ~ 1.2
+? A regression with 32 observations has SST = 800 and SSE = 240. The coefficient of determination is *closest* to:
+* 0.70.
+- 0.30.
+- 0.55.
+> SSR = 560; 560/800 = 0,70.
+? A plot of residuals against the independent variable shows a funnel shape widening to the right. This *most likely* indicates a violation of the assumption of:
+* homoskedasticity.
+- linearity.
+- normality.
+> Дисперсия ошибок растёт с X — гетероскедастичность.
+? In a simple linear regression, the slope coefficient of a log-log model is interpreted as:
+* the percentage change in Y for a 1% change in X.
+- the unit change in Y for a one-unit change in X.
+- the unit change in Y for a 1% change in X.
+> Лог с обеих сторон — эластичность.
+? A regression has an estimated slope of 1.40 with a standard error of 0.25. The t-statistic for testing whether the slope equals 1.0 is *closest* to:
+* 1.60.
+- 5.60.
+- 2.40.
+> (1,40 − 1,0)/0,25 = 1,6. 5,6 получится против нуля.
+#= 0.4/0.25 ~ 1.6
+?! A regression with 27 observations has SSR = 90 and SSE = 100. The F-statistic is *closest* to:
+* 22.5.
+- 0.9.
+- 24.3.
+> MSE = 100/25 = 4; F = 90/4 = 22,5.
+#= 90/(100/25) ~ 22.5
+?! All else equal, a prediction interval for the dependent variable will be narrowest when the forecasted independent variable is:
+* close to its sample mean.
+- far above its sample mean.
+- equal to zero.
+> Чем дальше от центра данных, тем менее надёжен прогноз.
+?! The estimated regression is Y = 2.0 + 0.8X. If X is forecast at 10, the predicted Y is:
+* 10.0.
+- 8.0.
+- 12.8.
+> 2 + 0,8 × 10 = 10.
+
+@@ QM11 | Introduction to Financial Data Science | Data science и ИИ в финансах | 45
+%% Новый для 2027 года акцент. Терминология и здравый смысл: что чем решают и где ломается.
+## Big data: четыре V
+**Volume** — объём, **Velocity** — скорость поступления (real-time), **Variety** — разнородность, **Veracity** — достоверность. Данные бывают **structured** (таблицы), **semi-structured** (HTML, JSON) и **unstructured** (тексты, фото, звук).
+**Alternative data** приходят из трёх источников: **люди** (соцсети, отзывы, поиски), **бизнес-процессы** (чеки, карты — «corporate exhaust»), **датчики** (спутники, геолокация, интернет вещей).
+!! Прежде чем использовать альтернативные данные, проверь происхождение и законность: персональные данные, права на сайт, существенную непубличную информацию.
+## Machine learning
+| Тип | Есть ли метки | Примеры |
+| **Supervised** | да, известен правильный ответ | прогноз дефолта (classification), прогноз цены (regression) |
+| **Unsupervised** | нет, ищем структуру | кластеризация компаний, снижение размерности |
+| **Deep learning** | и то, и другое | нейросети для текста, изображений |
+| **Reinforcement** | обучение на награде | алгоритмы исполнения заявок |
+Данные делят на **training** (обучить), **validation** (настроить) и **test** (честно проверить).
+- **Overfitting** — модель выучила шум: на обучении отлично, на новых данных плохо. Признак — большой разрыв качества.
+- **Underfitting** — модель слишком проста, плоха везде.
+- **Black box** — результат трудно объяснить клиенту и регулятору.
+>> Модель даёт точность 98% на обучающей выборке и 55% на тестовой. Это overfitting. Лечение: больше данных, проще модель, регуляризация.
+## Языковые модели (NLP и LLM)
+**Natural language processing** превращает текст в данные: тональность отчётов, поиск тем в звонках с инвесторами, проверка переписки комплаенсом. **Large language models** генерируют текст и отвечают на вопросы. Главный риск — **hallucination**: уверенный, но выдуманный ответ. Поэтому за вывод отвечает аналитик, источники проверяются, а конфиденциальные данные клиента не загружаются в чужой сервис.
+## Где применяют
+Кредитный скоринг, выявление мошенничества и AML, алгоритмическая торговля, robo-advisers, анализ альтернативных данных, автоматизация отчётов.
+**Processing-цепочка**: capture (сбор) → curation (очистка) → storage → search → transfer. **Visualization**: heat map, tree map, word cloud, mind map — для многомерных и текстовых данных.
+== terms
+Alternative data :: нетрадиционные данные: чеки, спутники, соцсети
+Supervised learning :: обучение на размеченных данных с известным ответом
+Overfitting :: модель запомнила шум и плохо работает на новых данных
+Natural language processing :: компьютерный анализ человеческого языка
+Hallucination :: правдоподобный, но ложный ответ языковой модели
+Veracity :: достоверность и качество данных
+== quiz
+? A model performs extremely well on training data but poorly on out-of-sample data. This is *most likely* a sign of:
+* overfitting.
+- underfitting.
+- low veracity.
+> Модель выучила шум обучающей выборки.
+? Grouping companies by similarity without any predefined labels is an example of:
+* unsupervised learning.
+- supervised learning.
+- regression.
+> Меток нет, алгоритм сам ищет структуру — кластеризация.
+? Satellite images of retailers' parking lots are *best* described as alternative data generated by:
+* sensors.
+- individuals.
+- business processes.
+> Спутники — датчики. Чеки были бы бизнес-процессом, отзывы — людьми.
+? A lender trains a model on past loans labeled "default" or "no default" to score new applicants. This is:
+* a supervised classification problem.
+- an unsupervised clustering problem.
+- a reinforcement learning problem.
+> Есть метки и категории — supervised classification.
+? The *most appropriate* response of an analyst using a large language model to draft research is to:
+* verify facts and sources independently before use.
+- rely on the output if it is internally consistent.
+- upload confidential client data to improve accuracy.
+> Модель может выдумать факт. Ответственность за разумную основу вывода остаётся на аналитике.
+?! The "veracity" characteristic of big data refers to:
+* the credibility and reliability of data sources.
+- the speed at which data are created.
+- the range of data formats.
+> Velocity — скорость, variety — форматы.
+?! Text from earnings calls is *best* classified as:
+* unstructured data.
+- structured data.
+- numerical time-series data.
+> Свободный текст не укладывается в таблицу без обработки.
+?! Which use of data science is *most likely* an application of natural language processing?
+* Measuring the tone of central bank statements
+- Optimizing portfolio weights
+- Computing value at risk from past returns
+> Анализ тональности текста — классическая задача NLP.

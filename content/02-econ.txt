@@ -1,0 +1,1209 @@
+@@ EC1 | The Firm and Market Structures | Фирма и структуры рынка | 70
+%% Когда фирма закрывается, как она ставит цену и почему у монополиста прибыль живёт долго, а у конкурентной фирмы — нет.
+## Прибыль: бухгалтерская и экономическая
+Economic profit = выручка − **все** издержки, включая альтернативные (например, требуемую доходность капитала). Нормальная прибыль — это экономическая прибыль, равная нулю.
+Главное правило для **любой** структуры рынка: прибыль максимальна там, где **MR = MC** (предельная выручка равна предельным издержкам).
+## Breakeven и shutdown
+| Ситуация | Краткий срок | Долгий срок |
+| P ≥ ATC | работаем, прибыль | остаёмся |
+| AVC ≤ P < ATC | работаем в убыток: покрываем часть постоянных | уходим |
+| P < AVC | закрываемся | уходим |
+**Breakeven point**: P = минимум ATC. **Shutdown point**: P = минимум AVC. То же через суммы: закрываемся, если TR < TVC.
+>> Цена 9, AVC 7, ATC 11. Каждая единица даёт 2 на покрытие постоянных издержек. Работаем в краткосрочном периоде, уходим в долгосрочном.
+## Эффект масштаба
+Долгосрочная кривая LRAC похожа на букву U. Падающая часть — **economies of scale** (специализация, скидки за объём), растущая — **diseconomies of scale** (бюрократия, координация). Низ — **minimum efficient scale**. В долгом сроке при совершенной конкуренции фирмы работают именно там.
+## Четыре структуры
+| | Perfect competition | Monopolistic | Oligopoly | Monopoly |
+| Продавцов | много | много | несколько | один |
+| Товар | одинаковый | различается | похожий или разный | без близких замен |
+| Барьеры входа | нет | низкие | высокие | очень высокие |
+| Власть над ценой | нет (price taker) | небольшая | заметная | большая |
+| Эконом. прибыль в долгом сроке | ноль | ноль | возможна | возможна |
+| Неценовая конкуренция | нет | реклама, бренд | да | реклама |
+При совершенной конкуренции спрос для фирмы горизонтален и **P = MR = MC**. Во всех остальных спрос наклонный, MR лежит ниже цены, и **P > MC**.
+**Monopolistic competition**: в краткосрочном периоде прибыль есть, затем приходят конкуренты, и P = ATC. Но выпуск меньше минимального эффективного — есть избыточная мощность.
+## Модели олигополии
+- **Kinked demand**: снижение цены конкуренты повторяют, повышение — нет. Поэтому цены «залипают».
+- **Cournot**: фирмы одновременно выбирают **объём**. Цена между монопольной и конкурентной.
+- **Nash equilibrium** (теория игр): никто не хочет менять стратегию в одиночку. Сговор выгоден всем, но каждому выгодно его нарушить.
+- **Stackelberg**: лидер ходит первым и получает больше.
+Сговор устойчивее, когда: мало фирм, товар одинаковый, заказы мелкие и частые, структура издержек похожая, угроза ответа реальна.
+## Концентрация рынка
+- **N-firm concentration ratio** — сумма долей N крупнейших. Просто, но не замечает слияний внутри топа и не учитывает барьеры входа.
+- **HHI** — сумма **квадратов** долей. Чувствителен к слияниям.
+>> Доли 40, 30, 20, 10%. CR₂ = 70%. HHI = 0,16 + 0,09 + 0,04 + 0,01 = 0,30.
+#= 0.4**2+0.3**2+0.2**2+0.1**2 ~ 0.30
+!! Обе меры не видят потенциального входа. На рынке с двумя фирмами, но без барьеров, цены могут быть конкурентными.
+== formulas
+Максимум прибыли :: MR=MC :: для любой структуры рынка
+Монополист :: MR=P\left(1-\frac{1}{|\varepsilon_P|}\right) :: ε — эластичность спроса по цене
+Breakeven / shutdown :: P=\min ATC \;/\; P=\min AVC :: точки безубыточности и закрытия
+HHI :: HHI=\sum s_i^2 :: сумма квадратов долей
+== terms
+Shutdown point :: цена, ниже которой фирма прекращает выпуск в краткосрочном периоде
+Economies of scale :: средние издержки падают с ростом выпуска
+Price taker :: фирма, которая не влияет на цену
+Nash equilibrium :: никому не выгодно менять стратегию в одиночку
+Herfindahl-Hirschman index :: мера концентрации, сумма квадратов рыночных долей
+== quiz
+? A firm in perfect competition faces a price of 12. Its average variable cost is 10 and its average total cost is 15. In the short run the firm should:
+* continue to operate.
+- shut down immediately.
+- raise its price to 15.
+> P > AVC: выручка покрывает переменные издержки и часть постоянных. Цену сама поднять не может.
+? In long-run equilibrium, firms in monopolistic competition *most likely*:
+* earn zero economic profit and have excess capacity.
+- earn positive economic profit because products are differentiated.
+- produce at the minimum of average total cost.
+> Вход новых фирм съедает прибыль, но из-за наклонного спроса выпуск остаётся левее минимума ATC.
+? The profit-maximizing output for a monopolist occurs where:
+* marginal revenue equals marginal cost.
+- price equals marginal cost.
+- price equals average total cost.
+> MR = MC работает для всех. P = MC — только для совершенной конкуренции.
+? A market has five firms with shares of 30%, 25%, 20%, 15%, and 10%. The HHI is *closest* to:
+* 0.225.
+- 0.750.
+- 0.200.
+> 0,09 + 0,0625 + 0,04 + 0,0225 + 0,01 = 0,225. 0,75 — это CR₃.
+#= 0.09+0.0625+0.04+0.0225+0.01 ~ 0.225
+? A limitation of both the concentration ratio and the HHI is that they:
+* do not consider the ease of entry by new competitors.
+- cannot be computed without cost data.
+- are unaffected by mergers of the largest firms.
+> Барьеры входа не видны ни там, ни там. HHI слияния как раз замечает.
+?! The kinked demand curve model of oligopoly assumes that competitors will:
+* match price decreases but not price increases.
+- match price increases but not price decreases.
+- match all price changes.
+> Повысишь — потеряешь клиентов, понизишь — все повторят. Поэтому цены стабильны.
+?! In the long run, a firm experiencing diseconomies of scale should *most likely*:
+* reduce its size to lower average cost.
+- increase output to spread fixed costs.
+- raise its marginal revenue.
+> Правее минимума LRAC рост удорожает единицу продукции.
+?! Collusion among oligopolists is *most likely* to succeed when:
+* there are few firms producing a homogeneous product.
+- products are highly differentiated.
+- cost structures differ significantly across firms.
+> Мало участников и одинаковый товар облегчают договорённость и контроль.
+
+@@ EC2 | Understanding Business Cycles | Деловые циклы | 55
+%% Какая фаза цикла сейчас, что происходит с запасами, занятостью и секторами, и какие индикаторы опережают события.
+## Фазы
+| Фаза | Выпуск и занятость | Инфляция |
+| **Recovery** | рост от дна, разрыв выпуска отрицательный; увольнения замедляются, найма ещё мало | умеренная, может падать |
+| **Expansion** | рост выше тренда, найм, капвложения | начинает ускоряться |
+| **Slowdown** | темп роста замедляется от пика, экономика ещё выше потенциала | продолжает расти |
+| **Contraction** | спад, увольнения, банкротства | падает с лагом |
+Три взгляда на цикл: **classical** (уровень ВВП), **growth cycle** (отклонение от тренда), **growth rate cycle** (темп роста).
+## Как ведут себя фирмы
+- **Труд**: сначала сокращают сверхурочные, потом людей. В начале подъёма сначала увеличивают часы, нанимают позже. Поэтому **безработица** снижается с запозданием.
+- **Капвложения**: в начале спада отменяют заказы на лёгкое оборудование; тяжёлые проекты реагируют позже. Растут, когда загрузка мощностей высока.
+- **Запасы**: inventory-sales ratio **растёт** в начале спада (продажи упали, склад полный) и **падает** в начале подъёма.
+!! Высокое отношение запасов к продажам — плохой сигнал: производство будут сокращать.
+## Кредитный цикл
+Кредит расширяется и сжимается сильнее и дольше делового цикла. Лёгкие деньги раздувают цены активов, особенно недвижимости. Спады, которые совпали с кредитным сжатием, обычно глубже и длиннее.
+## Сектора по фазам
+Подъём — **cyclical**: промышленность, материалы, товары длительного пользования, финансы. Спад — **defensive**: коммунальные услуги, здравоохранение, товары первой необходимости.
+Жильё чувствительно к ипотечным ставкам и начинает расти одним из первых. Экспорт зависит от роста за рубежом, импорт — от собственного.
+## Индикаторы
+| Leading (опережают) | Coincident (совпадают) | Lagging (запаздывают) |
+| новые заказы, недельные заявки по безработице, разрешения на строительство, фондовый индекс, спред 10Y − ставка ЦБ, средняя рабочая неделя | промышленное производство, реальные доходы, занятость вне с/х, продажи | длительность безработицы, inventory-sales ratio, удельные затраты на труд, prime rate, CPI услуг |
+**Diffusion index** — доля растущих компонентов индекса. Показывает, насколько широко движение.
+>> Спред 10-летних облигаций к ставке ЦБ сузился и стал отрицательным, заявки по безработице растут, индекс акций падает. Все три — опережающие: вероятен спад.
+!! Индекс акций — leading, занятость — coincident, а **длительность** безработицы — lagging. Эти три чаще всего путают.
+== terms
+Expansion :: фаза роста выше тренда
+Contraction :: фаза спада выпуска
+Leading indicator :: показатель, который меняется раньше экономики
+Lagging indicator :: показатель, который подтверждает уже случившееся
+Diffusion index :: доля компонентов индекса, меняющихся в одну сторону
+Inventory-sales ratio :: отношение запасов к продажам
+== quiz
+? Early in a contraction, the inventory-sales ratio *most likely*:
+* rises because sales fall faster than production is cut.
+- falls because firms immediately reduce inventories.
+- stays constant because production tracks sales.
+> Продажи упали, а склад ещё полон. Позже производство сокращают, и отношение нормализуется.
+? Which of the following is a leading economic indicator?
+* Building permits for new private housing
+- Industrial production
+- Average duration of unemployment
+> Производство — coincident, длительность безработицы — lagging.
+? In an early recovery, firms *most likely* respond to rising demand first by:
+* increasing overtime for existing workers.
+- hiring permanent employees.
+- building new plants.
+> Пока подъём не подтверждён, нанимать и строить рискованно.
+? Relative to business cycles, credit cycles *most likely*:
+* are longer and have greater amplitude.
+- are shorter and less volatile.
+- coincide exactly in timing and size.
+> Кредитные циклы длиннее, глубже и острее деловых.
+? A narrowing spread between the 10-year government yield and the overnight policy rate is *best* interpreted as signaling:
+* slower future economic growth.
+- faster future economic growth.
+- higher current industrial production.
+> Плоская или обратная кривая — ожидание замедления и снижения ставок.
+?! Which sector is *most likely* to perform relatively well during a contraction?
+* Utilities
+- Industrials
+- Consumer durables
+> Спрос на электричество и воду почти не зависит от фазы цикла.
+?! Unit labor costs are *best* classified as:
+* a lagging indicator.
+- a coincident indicator.
+- a leading indicator.
+> Затраты на труд растут в поздней фазе и падают уже после начала спада.
+?! In which phase is economic growth slowing from its peak rate while activity remains above potential and inflation is still rising?
+* Slowdown
+- Recovery
+- Contraction
+> Рост ещё есть, но темп падает, а инфляция по инерции растёт.
+
+@@ EC3 | Fiscal Policy | Фискальная политика | 45
+%% Налоги и расходы государства: инструменты, мультипликатор, лаги и спор о госдолге.
+## Кто чем управляет
+**Fiscal policy** — налоги и расходы правительства. **Monetary policy** — количество денег и ставка, это центральный банк. Цели похожи: стабильный рост, низкая инфляция. У фискальной ещё одна — перераспределение доходов.
+- **Expansionary**: расходы вверх или налоги вниз → дефицит растёт → спрос растёт.
+- **Contractionary**: наоборот.
+**Automatic stabilizers** работают без решений: в спад налоги падают, пособия растут. **Discretionary** — отдельные решения правительства.
+## Инструменты
+| Инструмент | Плюсы | Минусы |
+| **Transfer payments** (пособия) | помощь бедным | не создают ВВП напрямую |
+| **Current spending** (зарплаты, товары) | быстро влияют на спрос | трудно сократить |
+| **Capital spending** (дороги, школы) | повышают потенциал экономики | очень медленно |
+| **Indirect taxes** (НДС, акцизы) | можно ввести почти сразу, влияют на поведение | регрессивны |
+| **Direct taxes** (на доходы) | прогрессивны | долго принимать, ослабляют стимулы |
+Хорошая налоговая система: **simplicity, efficiency, fairness** (горизонтальная и вертикальная), **revenue sufficiency**.
+## Fiscal multiplier
+$$\frac{1}{1-c(1-t)}$$
+$c$ — предельная склонность к потреблению, $t$ — ставка налога. Больше $c$ — больше мультипликатор, больше $t$ — меньше.
+>> c = 0,8, t = 0,25: 1/(1 − 0,6) = 2,5. Расходы +10 млрд дают до +25 млрд спроса.
+#= 1/(1-0.8*0.75) ~ 2.5
+**Balanced budget multiplier** положителен: рост расходов, полностью оплаченный налогами, всё равно увеличивает спрос, потому что часть налогов люди и так бы сберегли.
+**Ricardian equivalence**: если люди понимают, что долг придётся вернуть налогами, они сберегут прибавку — и стимул не сработает.
+## Опасен ли госдолг
+**Да**: крупный долг ведёт к высоким налогам в будущем, может подорвать доверие и вызвать **crowding out** — государство занимает, ставки растут, частные инвестиции падают.
+**Нет**: долг держат свои граждане, он финансирует инфраструктуру, а в спад свободные мощности и так простаивают.
+Долг к ВВП снижается, когда темп роста экономики **выше** реальной ставки по долгу.
+## Три лага
+**Recognition** (заметить проблему) → **action** (принять решение) → **impact** (дождаться эффекта). Из-за них стимул может прийти, когда спад уже кончился.
+!! Не суди о политике только по размеру дефицита: в спад он растёт сам. Смотри на **structural (cyclically adjusted) deficit** — дефицит при полной занятости.
+== formulas
+Fiscal multiplier :: \frac{1}{1-c(1-t)} :: c = MPC, t — ставка налога
+== terms
+Automatic stabilizers :: налоги и пособия, которые сами сглаживают цикл
+Crowding out :: госзаимствования вытесняют частные инвестиции через ставки
+Ricardian equivalence :: люди сберегают снижение налогов, ожидая будущих налогов
+Structural deficit :: дефицит бюджета, который был бы при полной занятости
+Impact lag :: время от решения до влияния на экономику
+== quiz
+? If the marginal propensity to consume is 0.75 and the tax rate is 20%, the fiscal multiplier is *closest* to:
+* 2.50.
+- 4.00.
+- 1.67.
+> 1/(1 − 0,75 × 0,8) = 1/0,4 = 2,5. 4,00 — если забыть про налог.
+#= 1/(1-0.75*0.8) ~ 2.5
+? Which fiscal tool can *most likely* be implemented with the shortest delay?
+* A change in an excise tax
+- A new highway construction program
+- A reform of personal income tax brackets
+> Косвенные налоги можно изменить почти сразу, капитальные проекты занимают годы.
+? The time between recognizing an economic problem and adopting a policy to address it is the:
+* action lag.
+- recognition lag.
+- impact lag.
+> Проблему уже увидели, принимают решение — action lag.
+? According to Ricardian equivalence, a debt-financed tax cut will *most likely*:
+* have no effect on aggregate demand.
+- increase aggregate demand by the full multiplier.
+- decrease aggregate demand.
+> Люди сберегут прибавку, чтобы заплатить будущие налоги.
+? Government borrowing that raises interest rates and lowers private investment is known as:
+* crowding out.
+- automatic stabilization.
+- fiscal drag.
+> Конкуренция за сбережения поднимает ставки.
+?! During a recession, a rise in the budget deficit caused by lower tax receipts and higher unemployment benefits is *best* described as:
+* the effect of automatic stabilizers.
+- discretionary fiscal expansion.
+- monetary easing.
+> Решений никто не принимал, сработали встроенные механизмы.
+?! An increase in the tax rate will *most likely* cause the fiscal multiplier to:
+* decrease.
+- increase.
+- remain unchanged.
+> Больше утечка дохода в налоги на каждом круге — слабее эффект.
+?! The *best* indicator of whether fiscal policy is expansionary is a change in the:
+* structural budget deficit.
+- actual budget deficit.
+- level of government debt.
+> Фактический дефицит меняется и из-за цикла, структурный — только из-за политики.
+
+@@ EC4 | Monetary Policy | Денежно-кредитная политика | 60
+%% Как центральный банк двигает экономику одной ставкой, какие у него цели и когда инструмент перестаёт работать.
+## Роли центрального банка
+Монопольный выпуск денег, банк правительства, банк банков и **lender of last resort**, надзор и платёжная система, управление резервами, денежная политика. Главная цель почти везде — **price stability**.
+## Инструменты
+| Инструмент | Смягчение | Ужесточение |
+| **Policy rate** | снизить | повысить |
+| **Open market operations** | **купить** облигации — денег больше | **продать** |
+| **Reserve requirements** | снизить | повысить (применяют редко) |
+Money multiplier = 1 / норма резервирования. При 10% каждый доллар резервов может создать до 10 долларов депозитов.
+## Передаточный механизм
+Ставка ЦБ ↑ → рыночные ставки ↑, цены активов ↓, ожидания ухудшаются, валюта **укрепляется** → внутренний спрос и чистый экспорт ↓ → инфляция ↓.
+## Хороший центральный банк
+- **Independence**: operational (сам выбирает ставку) и target (сам выбирает цель).
+- **Credibility**: рынок верит, что цель будет достигнута. Тогда ожидания сами удерживают инфляцию.
+- **Transparency**: публикует прогнозы и объясняет решения.
+## Что таргетируют
+**Inflation targeting** — обычно около 2%, не ноль: запас от дефляции. **Exchange rate targeting** — курс к якорной валюте; тогда страна «импортирует» инфляцию и ставку якоря и теряет самостоятельность.
+## Нейтральная ставка
+**Neutral rate** = реальный трендовый рост + целевая инфляция. Ставка ниже нейтральной — политика стимулирует, выше — сдерживает.
+>> Тренд роста 2,5%, цель по инфляции 2%. Нейтральная 4,5%. Ставка 6% — политика contractionary.
+## Когда не работает
+- **Bond market vigilantes**: рынок не верит, что инфляция под контролем, и длинные ставки идут вверх вопреки ЦБ.
+- **Liquidity trap**: ставка у нуля, люди держат деньги, спрос не растёт.
+- **Deflation**: ставку не опустить глубоко ниже нуля.
+- Банки не хотят кредитовать даже при избытке резервов.
+Ответ на это — **quantitative easing (QE)**: масштабная покупка облигаций.
+## Вместе с фискальной
+| Фискальная | Монетарная | Итог |
+| мягкая | мягкая | сильный рост спроса |
+| жёсткая | жёсткая | спад спроса, ставки выше |
+| мягкая | жёсткая | ставки выше, доля **госсектора** растёт |
+| жёсткая | мягкая | ставки ниже, доля **частного сектора** растёт |
+!! Рост ставки при прочих равных **укрепляет** валюту: приходит капитал за доходностью. Экспорту от этого хуже.
+== formulas
+Нейтральная ставка :: r_{neutral}=g_{trend}+\pi_{target} :: сравниваем со ставкой ЦБ
+Money multiplier :: \frac{1}{\text{reserve requirement}} :: максимум создания денег
+Уравнение Фишера :: R_{nom}=R_{real}+\pi^e :: деньги нейтральны в долгом сроке
+== terms
+Open market operations :: покупка и продажа ценных бумаг центральным банком
+Neutral rate :: ставка, которая не ускоряет и не тормозит экономику
+Liquidity trap :: спрос на деньги бесконечно эластичен, стимул не работает
+Quantitative easing :: масштабные покупки активов при ставке около нуля
+Target independence :: ЦБ сам определяет цель по инфляции
+== quiz
+? A central bank that wants to tighten monetary policy through open market operations would:
+* sell government securities.
+- buy government securities.
+- lower the reserve requirement.
+> Продажа облигаций изымает деньги у банков, ставки растут.
+? The real trend growth rate is 2% and the inflation target is 3%. If the policy rate is 4%, monetary policy is:
+* expansionary.
+- contractionary.
+- neutral.
+> Нейтральная 5%, ставка ниже — политика стимулирует.
+? An unexpected increase in the policy rate will *most likely* cause the domestic currency to:
+* appreciate.
+- depreciate.
+- remain unchanged.
+> Более высокая доходность привлекает иностранный капитал.
+? Tight fiscal policy combined with easy monetary policy will *most likely*:
+* increase the private sector's share of GDP.
+- increase the public sector's share of GDP.
+- raise interest rates sharply.
+> Ставки низкие, госрасходы сокращаются — место занимает частный сектор.
+? A central bank that decides the policy rate but has its inflation target set by the government has:
+* operational independence but not target independence.
+- target independence but not operational independence.
+- neither type of independence.
+> Инструмент выбирает сам, цель задаёт правительство.
+?! Monetary policy is *least likely* to be effective when:
+* the economy is in a liquidity trap.
+- inflation expectations are well anchored.
+- the central bank is independent and transparent.
+> Дополнительные деньги просто оседают на счетах.
+?! A country that pegs its currency to the US dollar *most likely*:
+* gives up the ability to run an independent monetary policy.
+- gains the ability to set domestic inflation independently.
+- eliminates the need for foreign exchange reserves.
+> Чтобы держать курс, приходится следовать за ставкой якоря, и резервы нужны.
+?! With a reserve requirement of 8%, the maximum deposits that can be created from a new deposit of 100 are *closest* to:
+* 1,250.
+- 800.
+- 125.
+> 100 / 0,08 = 1 250.
+#= 100/0.08 ~ 1250
+
+@@ EC5 | Introduction to Geopolitics | Геополитика | 40
+%% Модуль без формул: словарь, институты и логика «вероятность — скорость — размер удара».
+## Кто действует
+**State actors** — государства; **non-state actors** — компании, НКО, влиятельные люди. Государства выбирают между **cooperation** и **non-cooperation**, исходя из национальных интересов: безопасность, экономика, культура. Мотивы сотрудничества: ресурсы, военная безопасность, стандартизация, soft power.
+## Глобализация и национализм
+Четыре архетипа страны:
+| | Не сотрудничает | Сотрудничает |
+| **Глобализация** | Hegemony — влияет на других своей мощью | Multilateralism — правила и взаимная торговля |
+| **Национализм** | Autarky — опора на себя | Bilateralism — попарные сделки |
+**Regionalism** — между двусторонним и многосторонним: сотрудничество группой соседей.
+Выгоды глобализации: больше продаж, дешевле издержки, доступ к ресурсам. Издержки: неравенство, более мягкие стандарты, взаимозависимость. Ответ бизнеса на риск: **reshoring** (вернуть производство), **nearshoring** (ближе к дому), несколько поставщиков, удвоение ставки на ключевом рынке.
+## Международные институты
+| | Задача |
+| **IMF** | стабильность валютной системы, краткосрочные кредиты при проблемах платёжного баланса |
+| **World Bank** | борьба с бедностью: длинные проекты развития, льготные кредиты и гранты |
+| **WTO** | правила торговли и разрешение торговых споров |
+!! IMF — «скорая помощь» для валюты и баланса платежей. World Bank — «стройка» дорог и школ. WTO денег не даёт.
+## Инструменты геополитики
+- **National security**: вооружённый конфликт, шпионаж, военные союзы.
+- **Economic**: санкции, пошлины, национализация, общие рынки и валюты.
+- **Financial**: ограничения на валюту, доступ к платёжным системам, запрет иностранных инвестиций.
+**Cabotage** — право перевозить пассажиров и грузы внутри чужой страны; запрет — тоже инструмент.
+## Геополитический риск для инвестора
+- **Event risk** — дата известна (выборы). **Exogenous risk** — внезапно (война, переворот). **Thematic risk** — развивается годами (климат, киберугрозы).
+- Оценка по трём осям: **likelihood** (вероятность), **velocity** (скорость удара), **size and nature of impact**.
+- Скорость: **high** — волатильность и бегство в качество; **medium** — издержки компаний; **low** — долгие темы, меняют аллокацию.
+Требуемая доходность растёт вместе с риском. Инструмент анализа — сценарии и **signposts**, заранее выбранные сигналы.
+>> Введены санкции на экспорт полупроводников: экономический инструмент, medium velocity — компании перестраивают цепочки поставок, маржа падает.
+== terms
+Autarky :: опора страны на собственные силы, минимум торговли
+Multilateralism :: участие в общих правилах и торговле многих стран
+Exogenous risk :: внезапный риск, который нельзя предвидеть
+Velocity :: скорость, с которой риск ударит по портфелю
+Cabotage :: право перевозок внутри другой страны
+== quiz
+? A country facing a sudden balance of payments crisis would *most likely* seek short-term financing from the:
+* International Monetary Fund.
+- World Trade Organization.
+- World Bank.
+> Это прямая задача IMF. World Bank финансирует долгосрочное развитие.
+? A scheduled national election with an uncertain outcome is *best* classified as:
+* event risk.
+- exogenous risk.
+- thematic risk.
+> Дата известна заранее — event risk.
+? A country that relies on self-sufficiency and limits external trade and finance is *best* described as following:
+* autarky.
+- hegemony.
+- multilateralism.
+> Самодостаточность плюс отказ от сотрудничества.
+? Trade sanctions and tariffs are *best* classified as:
+* economic tools of geopolitics.
+- financial tools of geopolitics.
+- national security tools of geopolitics.
+> Финансовые — про валюту и движение капитала, безопасность — про силу.
+? A company moves production from a distant country to one bordering its home market to reduce supply risk. This is an example of:
+* nearshoring.
+- reshoring.
+- cabotage.
+> Не домой (reshoring), а поближе.
+?! When assessing geopolitical risk, "velocity" refers to:
+* how quickly the risk affects a portfolio.
+- how likely the risk is to occur.
+- how many assets are affected.
+> Вероятность — likelihood, масштаб — size of impact.
+?! Climate change is *most likely* an example of:
+* thematic risk.
+- event risk.
+- exogenous risk.
+> Известный риск, который разворачивается десятилетиями.
+?! The primary function of the World Trade Organization is to:
+* provide a framework for trade negotiations and dispute settlement.
+- lend to countries with currency crises.
+- fund infrastructure in developing countries.
+> WTO — правила и споры, не кредиты.
+
+@@ EC6 | International Trade | Международная торговля | 45
+%% Кто выигрывает и проигрывает от торговли, пошлин и квот. Нужно уметь читать график потерь.
+## Выгоды и издержки
+**Выгоды**: специализация и эффект масштаба, больше выбор, ниже цены, конкуренция, обмен технологиями. **Издержки**: потеря рабочих мест в отраслях, конкурирующих с импортом, рост неравенства.
+**Absolute advantage** — производить с меньшими затратами. **Comparative advantage** — с меньшими **альтернативными** издержками. Торговля выгодна при наличии сравнительного преимущества, даже если одна страна всё делает лучше.
+>> Страна A за час делает 10 рубашек или 5 телефонов; B — 6 рубашек или 2 телефона. Телефон стоит A 2 рубашки, B — 3 рубашки. A специализируется на телефонах, B — на рубашках, хотя A сильнее в обоих.
+## Ограничения торговли
+Аргументы за: защита новых отраслей, национальная безопасность, рабочие места, доход бюджета.
+| | Tariff | Quota | VER (добровольное ограничение экспорта) |
+| Цена внутри страны | растёт | растёт | растёт |
+| Потребители | проигрывают | проигрывают | проигрывают |
+| Производители внутри | выигрывают | выигрывают | выигрывают |
+| Кто получает разницу | **бюджет** | получатели лицензий (quota rent) | **иностранный экспортёр** |
+**Export subsidy**: производители выигрывают, потребители и бюджет проигрывают, внутренняя цена растёт.
+**Deadweight loss** — чистая потеря общества: неэффективное внутреннее производство плюс потерянное потребление.
+## Малая и крупная страна
+Малая страна не влияет на мировую цену, поэтому от пошлины **всегда** проигрывает. Крупная может сбить мировую цену (улучшить **terms of trade**) и в теории выиграть, но мир в целом всё равно теряет, а партнёры могут ответить.
+!! У всех ограничений одинаковы потребители в минусе и производители в плюсе. Вопрос почти всегда про то, **кто получает деньги**.
+## Интеграция: каждая ступень включает предыдущую
+| Ступень | Что добавляется |
+| **Free trade area** | нет барьеров между участниками |
+| **Customs union** | + единая внешняя пошлина |
+| **Common market** | + свободное движение труда и капитала |
+| **Economic union** | + общие институты и экономическая политика |
+| **Monetary union** | + единая валюта |
+**Trade creation** — дешёвый партнёр заменяет дорогое своё (хорошо). **Trade diversion** — более дорогой партнёр по блоку вытесняет дешёвого внешнего поставщика (плохо).
+== terms
+Comparative advantage :: меньшие альтернативные издержки производства
+Deadweight loss :: чистая потеря благосостояния
+Quota rent :: доход тех, кто получил право импортировать по квоте
+Voluntary export restraint :: добровольное ограничение экспорта страной-продавцом
+Trade diversion :: вытеснение дешёвого внешнего импорта импортом из блока
+== quiz
+? Compared with a tariff, a voluntary export restraint *most likely* results in the price difference being captured by:
+* foreign exporters.
+- the importing country's government.
+- domestic consumers.
+> При пошлине деньги идут в бюджет, при VER — экспортёру.
+? Imposing a tariff in a small country will *most likely*:
+* reduce its national welfare.
+- improve its terms of trade.
+- lower the domestic price of the good.
+> Малая страна не влияет на мировую цену, остаётся только deadweight loss.
+? Members eliminate internal trade barriers, adopt common external tariffs, and allow free movement of labor and capital. This is *best* described as:
+* a common market.
+- a customs union.
+- an economic union.
+> Труд и капитал — признак common market. Общей политики пока нет.
+? Country X must give up 4 tons of wheat per car; Country Y gives up 3 tons per car. With trade:
+* Country Y should specialize in cars.
+- Country X should specialize in cars.
+- neither benefits because Y is more efficient in cars.
+> У Y ниже альтернативная стоимость автомобиля — сравнительное преимущество в машинах, у X — в пшенице.
+? Joining a trade bloc causes a country to switch from a low-cost non-member supplier to a higher-cost member supplier. This is:
+* trade diversion.
+- trade creation.
+- an improvement in the terms of trade.
+> Поставщик стал дороже — потеря эффективности.
+?! An import quota *most likely* benefits:
+* domestic producers.
+- domestic consumers.
+- foreign consumers.
+> Меньше конкуренции и выше цена.
+?! An export subsidy paid by a small country will *most likely*:
+* raise the domestic price of the exported good.
+- lower the domestic price of the exported good.
+- raise government revenue.
+> Производителю выгоднее экспортировать, внутренний рынок должен платить больше. Бюджет теряет.
+?! A country can benefit from international trade even if it has an absolute disadvantage in all goods because trade is based on:
+* comparative advantage.
+- absolute advantage.
+- terms of trade manipulation.
+> Важны альтернативные, а не абсолютные издержки.
+
+@@ EC7 | Capital Flows and the FX Market | Потоки капитала и валютный рынок | 55
+%% Кто торгует валютой, что такое реальный курс и чем страна платит за фиксированный курс.
+## Котировки
+Запись **A/B** (price/base) — сколько единиц A стоит **одна** единица B. USD/EUR = 1,10: один евро стоит 1,10 доллара. Базовая валюта — в знаменателе.
+**Direct quote** — цена иностранной валюты в своей. Рост котировки A/B означает: B **укрепилась**, A ослабла.
+## Изменение курса в процентах
+Считаем всегда для **базовой** валюты: $\frac{S_1}{S_0}-1$. Для другой валюты котировку переворачивают.
+>> USD/EUR с 1,20 до 1,08. Евро: 1,08/1,20 − 1 = **−10%**. Доллар: 1,20/1,08 − 1 = **+11,1%**. Не симметрично!
+#= 1.08/1.2-1 ~ -0.10
+#= 1.2/1.08-1 ~ 0.111
+## Реальный курс
+$$\text{Real}_{d/f}=S_{d/f}\times\frac{CPI_f}{CPI_d}$$
+Растёт реальный курс — иностранные товары для нас дорожают, наши становятся конкурентнее. Он растёт, когда растёт номинальный курс $S_{d/f}$ или иностранные цены, и падает, когда растут внутренние цены.
+## Рынок
+**Spot** (обычно T+2) и **forward**. По объёму больше всего **FX swaps**: ими продлевают форварды и фондируются. **Sell side** — крупные банки-дилеры. **Buy side** — компании, фонды, хедж-фонды, ЦБ, розница.
+## Валютные режимы
+| Режим | Суть |
+| **No separate legal tender** | чужая валюта (dollarization) или союз |
+| **Currency board** | жёсткий фиксированный курс, база полностью покрыта резервами |
+| **Fixed peg** | ±1% к якорю или корзине |
+| **Target zone** | коридор пошире, около ±2% |
+| **Crawling peg** | курс регулярно подстраивают на разницу инфляций |
+| **Managed float** | ЦБ вмешивается без объявленной цели |
+| **Independent float** | рынок решает сам |
+**Impossible trinity**: нельзя иметь одновременно фиксированный курс, свободное движение капитала и независимую денежную политику. Одно придётся отдать.
+## Торговый баланс и капитал
+$$X-M=(S-I)+(T-G)$$
+Дефицит торгового баланса обязан равняться притоку капитала. Девальвация улучшает баланс, если спрос на экспорт и импорт достаточно эластичен (**Marshall–Lerner condition**: $\omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0$). Сначала баланс часто ухудшается — **J-curve**: контракты уже подписаны по старым объёмам.
+**Absorption approach**: девальвация поможет, только если есть свободные мощности или сократятся внутренние расходы.
+## Ограничения на движение капитала
+Цели: снизить волатильность цен активов, удержать фиксированный курс, держать ставки низкими, защитить стратегические отрасли. Цена — административные издержки и недоверие инвесторов.
+== formulas
+Изменение базовой валюты :: \frac{S_1}{S_0}-1 :: для котировки A/B базовая — B
+Реальный курс :: S_{d/f}\times\frac{CPI_f}{CPI_d} :: d — своя валюта, f — иностранная
+Торговый баланс :: X-M=(S-I)+(T-G) :: сбережения минус инвестиции плюс бюджет
+Marshall–Lerner :: \omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0 :: девальвация улучшает баланс
+== terms
+Base currency :: валюта, единицу которой оценивают в котировке
+Currency board :: фиксированный курс при полном покрытии базы резервами
+Crawling peg :: фиксированный курс, который регулярно подстраивают
+J-curve :: торговый баланс сначала ухудшается после девальвации, потом улучшается
+Impossible trinity :: фиксированный курс, свободный капитал и своя политика несовместимы
+== quiz
+? The CHF/EUR exchange rate moves from 1.00 to 0.95. The euro has:
+* depreciated by 5.00%.
+- appreciated by 5.26%.
+- depreciated by 5.26%.
+> Базовая валюта — евро: 0,95/1,00 − 1 = −5%. Франк вырос на 5,26%.
+? If the nominal rate (domestic/foreign) is unchanged and domestic inflation exceeds foreign inflation, the real exchange rate will:
+* decrease, making domestic goods less competitive.
+- increase, making domestic goods more competitive.
+- remain unchanged.
+> CPI своей страны в знаменателе. Наши товары дорожают относительно иностранных.
+? A country with a fixed exchange rate and free capital flows *most likely* cannot have:
+* an independent monetary policy.
+- a trade surplus.
+- foreign currency reserves.
+> Невозможная троица.
+? A regime in which the exchange rate is adjusted periodically for inflation differentials is a:
+* crawling peg.
+- currency board.
+- managed float.
+> Курс «ползёт» по заранее понятным правилам.
+? Immediately after a currency depreciation, a country's trade balance often worsens before improving. This effect is known as the:
+* J-curve.
+- absorption effect.
+- Laffer curve.
+> Объёмы по контрактам ещё старые, а импорт уже дороже.
+?! A country has private saving of 200, investment of 250, taxes of 150, and government spending of 180. Its trade balance is:
+* a deficit of 80.
+- a surplus of 20.
+- a deficit of 20.
+> (200 − 250) + (150 − 180) = −80.
+#= (200-250)+(150-180) ~ -80
+?! The largest segment of the FX market by turnover is *most likely*:
+* FX swaps.
+- outright forwards.
+- currency options.
+> Свопы используют для продления позиций и фондирования.
+?! Which participant is *best* described as sell side in the FX market?
+* A large dealing bank
+- A corporation hedging imports
+- A pension fund
+> Дилеры создают рынок, остальные приходят к ним как клиенты.
+
+@@ EC8 | Exchange Rate Calculations | Расчёты валютных курсов | 60
+%% Чистая арифметика: кросс-курсы, форварды, пункты. Легко набрать полный балл, если следить, кто в знаменателе.
+## Кросс-курс
+Расставь котировки так, чтобы общая валюта **сократилась**, как дробь:
+$$\frac{A}{C}=\frac{A}{B}\times\frac{B}{C}$$
+>> USD/EUR = 1,10 и JPY/USD = 150. JPY/EUR = 150 × 1,10 = 165. Если дано USD/EUR = 1,10 и USD/GBP = 1,32, то EUR/GBP = 1,32/1,10 = 1,20.
+#= 1.32/1.10 ~ 1.2
+## Форвардный курс из ставок
+Если вложить деньги дома или за рубежом с форвардом, результат должен совпасть — это **covered interest rate parity**:
+$$F_{A/B}=S_{A/B}\times\frac{1+r_A\cdot\frac{T}{360}}{1+r_B\cdot\frac{T}{360}}$$
+Ставка валюты числителя — в числителе. При непрерывном начислении: $F=S e^{(r_A-r_B)T}$.
+>> S(USD/EUR) = 1,1000; $r_{USD}$ = 5%, $r_{EUR}$ = 3%, 1 год. F = 1,10 × 1,05/1,03 = 1,1214.
+#= 1.1*1.05/1.03 ~ 1.1214
+Правило для проверки: **валюта с более высокой ставкой торгуется на форварде с дисконтом**. Здесь доллар дороже по ставке → на форварде евро стоит больше долларов.
+## Форвардные пункты
+Разница F − S, записанная в последних знаках котировки. Для большинства пар 1 пункт = 0,0001, для пар с иеной = 0,01.
+>> S = 1,1000, пункты +214 → F = 1,1000 + 0,0214 = 1,1214. Пункты положительны — базовая валюта с **премией**.
+| | Базовая валюта | Ставки |
+| F > S | forward premium | $r_B < r_A$ |
+| F < S | forward discount | $r_B > r_A$ |
+## Арбитраж
+Если рыночный форвард не равен расчётному, деньги можно заработать без риска:
+1. Рыночный F **выше** расчётного → базовая валюта на форварде переоценена.
+2. Займи в валюте A, купи B на споте, вложи под $r_B$.
+3. Продай B на форварде, верни кредит. Остаток — прибыль.
+>> S(USD/EUR) = 1,10, ставки 5% и 3%, рыночный F = 1,13. Заняли 1,10 USD → 1 EUR → 1,03 EUR → ×1,13 = 1,1639 USD. Вернули 1,155. Прибыль 0,0089 USD на каждый евро.
+#= 1.03*1.13-1.1*1.05 ~ 0.0089
+!! Форвардный курс — **не прогноз** будущего спота. Это просто условие отсутствия арбитража при сегодняшних ставках.
+!! Ставки в задаче годовые, а срок — 90 дней. Не забудь умножить на 90/360.
+== formulas
+Кросс-курс :: \frac{A}{C}=\frac{A}{B}\times\frac{B}{C} :: общая валюта сокращается
+Форвардный курс :: F_{A/B}=S_{A/B}\frac{1+r_A T/360}{1+r_B T/360} :: ставка числителя в числителе
+Форвардные пункты :: (F-S)\times 10{,}000 :: для иены × 100
+Непрерывно :: F=Se^{(r_A-r_B)T} :: A — цена, B — база
+== terms
+Cross rate :: курс двух валют, полученный через третью
+Forward points :: разница форварда и спота в пунктах
+Forward premium :: базовая валюта на форварде дороже, чем на споте
+Covered interest rate parity :: форвард определяется спотом и разницей ставок
+== quiz
+? USD/EUR is 1.2000 and USD/GBP is 1.5000. The EUR/GBP rate is *closest* to:
+* 1.2500.
+- 0.8000.
+- 1.8000.
+> 1,50/1,20 = 1,25 евро за фунт.
+#= 1.5/1.2 ~ 1.25
+? The spot rate is MXN/USD 18.00. One-year rates are 10% in MXN and 4% in USD. The one-year forward rate is *closest* to:
+* 19.04.
+- 17.02.
+- 18.00.
+> 18 × 1,10/1,04 = 19,04. Песо с высокой ставкой — на форварде дешевле.
+#= 18*1.1/1.04 ~ 19.04
+#= 18*1.04/1.1 ~ 17.02
+? The spot USD/EUR rate is 1.0850 and the 6-month forward points are −45. The forward rate is:
+* 1.0805.
+- 1.0895.
+- 1.0400.
+> 1,0850 − 0,0045 = 1,0805.
+? If the base currency trades at a forward premium, its interest rate is:
+* lower than that of the price currency.
+- higher than that of the price currency.
+- equal to that of the price currency.
+> Низкую ставку компенсирует ожидаемый по форварду рост курса.
+? A no-arbitrage forward exchange rate is *best* described as:
+* a function of the spot rate and the interest rate differential.
+- an unbiased forecast of the future spot rate.
+- a rate set by the central bank.
+> Форвард выводится из арбитража, а не из прогнозов.
+?! JPY/USD spot is 150.00. The 90-day rates (annualized, 360 days) are 1% for JPY and 5% for USD. The 90-day forward rate is *closest* to:
+* 148.52.
+- 144.29.
+- 151.50.
+> 150 × (1 + 0,01/4)/(1 + 0,05/4) = 148,52.
+#= 150*1.0025/1.0125 ~ 148.52
+?! AUD/USD is 1.5000 and AUD/NZD is 0.9000. The NZD/USD cross rate is *closest* to:
+* 1.6667.
+- 1.3500.
+- 0.6000.
+> (AUD/USD)/(AUD/NZD) = 1,5/0,9 = 1,6667 NZD за USD.
+#= 1.5/0.9 ~ 1.6667
+?! The market forward for A/B is above its no-arbitrage value. An arbitrageur would *most likely*:
+* borrow A, buy B spot, lend B, and sell B forward.
+- borrow B, buy A spot, lend A, and buy B forward.
+- sell B spot and sell B forward.
+> Переоценённое продают: базовую валюту B — на форварде, а купить её нужно на споте.
+
+@@ CF1 | Organizational Forms, Corporate Issuer Features, and Ownership | Формы бизнеса и собственность | 40
+%% Кто отвечает по долгам, кто платит налог и чем публичная компания отличается от частной.
+## Формы бизнеса
+| | Ответственность владельца | Налог | Капитал |
+| **Sole proprietorship** | неограниченная | личный доход | только свой |
+| **General partnership** | неограниченная у всех | личный доход | партнёры |
+| **Limited partnership** | GP — неограниченная, LP — в пределах вклада | личный доход | шире за счёт LP |
+| **LLC** | ограниченная | обычно личный доход | средний |
+| **Corporation** | ограниченная | сама компания, затем дивиденды акционера | практически без ограничений |
+Корпорация — отдельное **юридическое лицо**: владеет имуществом, заключает договоры, может быть истцом и ответчиком. Собственность отделена от управления.
+**Double taxation**: прибыль облагается у компании, затем ещё раз как дивиденд у акционера.
+>> Прибыль до налога 100, налог компании 20%, всё выплачено дивидендами, налог на дивиденды 10%. Акционер получает 100 × 0,8 × 0,9 = 72. Эффективная ставка 28%.
+#= 100*0.8*0.9 ~ 72
+## Public vs private
+| | Public | Private |
+| Торговля акциями | биржа, ликвидно | договорные сделки, ограничения |
+| Раскрытие | обязательное и регулярное | небольшое |
+| Инвесторы | любые | квалифицированные |
+| Цена | видна каждый день | оценка |
+**Free float** — доля акций, реально доступная рынку, без крупных стратегических владельцев.
+## Как компания становится публичной
+- **IPO**: продаёт новые акции, деньги получает **компания**; андеррайтер.
+- **Direct listing**: торгуются существующие акции, новых денег **нет**, дешевле.
+- **SPAC**: пустая оболочка собирает деньги на бирже, затем покупает частную компанию.
+- **Acquisition** публичной компанией.
+Обратный путь: **LBO** (выкуп с долгом) или **MBO** (выкуп менеджментом), обычно с премией к рынку.
+Число публичных компаний на развитых рынках падает: слияния, доступный частный капитал, издержки раскрытия.
+!! Public/private — это про **торговлю акциями и раскрытие**, а не про государство. Государственная компания может быть публичной.
+== terms
+Limited liability :: ответственность только в пределах вложенных денег
+Double taxation :: налог на прибыль компании и затем на дивиденды
+Direct listing :: выход на биржу без выпуска новых акций и андеррайтера
+SPAC :: публичная компания-оболочка для покупки частной фирмы
+Free float :: доля акций в свободном обращении
+== quiz
+? In a limited partnership, the partner with unlimited liability is the:
+* general partner.
+- limited partner.
+- managing shareholder.
+> GP управляет и отвечает всем имуществом, LP — только вкладом.
+? A corporation earns 200 before tax, pays 25% corporate tax, and distributes all after-tax profit. Shareholders pay 20% tax on dividends. The effective tax rate on the profit is *closest* to:
+* 40%.
+- 45%.
+- 25%.
+> 1 − 0,75 × 0,80 = 40%.
+#= 1-0.75*0.8 ~ 0.4
+? A company wants its shares to trade publicly but does not need to raise capital. The *most appropriate* method is:
+* a direct listing.
+- an initial public offering.
+- a leveraged buyout.
+> Существующие акции просто допускаются к торгам.
+? Which feature *best* distinguishes a corporation from a sole proprietorship?
+* Separation of ownership and management
+- Pass-through taxation
+- Unlimited liability of owners
+> У корпорации отдельное юрлицо и наёмный менеджмент.
+? Compared with public companies, private companies *most likely* have:
+* fewer disclosure requirements.
+- more liquid shares.
+- a larger number of shareholders.
+> Нет биржи — меньше обязанностей раскрывать.
+?! A management buyout of a listed company *most likely* results in the company:
+* becoming private.
+- issuing new shares to the public.
+- increasing its free float.
+> Менеджмент выкупает акции, и компания уходит с биржи.
+?! The proceeds from newly issued shares in an IPO are received by:
+* the issuing company.
+- existing shareholders only.
+- the stock exchange.
+> Primary market: деньги за новые акции идут эмитенту.
+?! A special purpose acquisition company is *best* described as:
+* a listed shell that raises cash to acquire a private business.
+- a private equity fund with limited partners.
+- a subsidiary that holds securitized assets.
+> Сначала деньги и листинг, потом поиск цели.
+
+@@ CF2 | Investors and Other Stakeholders | Инвесторы и другие заинтересованные стороны | 40
+%% Почему кредитор и акционер хотят от одной и той же компании разного.
+## Два типа требований
+| | Lenders | Shareholders |
+| Требование | договорное, приоритетное | остаточное (residual) |
+| Доход | фиксирован, верхний предел — проценты | не ограничен сверху |
+| Убыток | до суммы кредита | до суммы вложений |
+| Срок | есть | нет |
+| Голос | нет, но есть ковенанты | да |
+| Отношение к риску | хотят **меньше** риска и плеча | готовы на **больше** |
+Стоимость капитала акционера похожа на **call** на активы компании: если активы больше долга — всё лишнее его, если меньше — теряет вложенное, и не более.
+>> Активы 100, долг 80. Рискованный проект: 50% → активы 140, 50% → 60. Кредитор в плохом сценарии теряет 20, а в хорошем не получает ничего сверх 80. Акционер: 60 или 0. Среднее активов не изменилось, а стоимость перетекла к акционеру.
+## Стороны и их интересы
+- **Board** — защищает акционеров, нанимает CEO. **Managers** — зарплата, бонус, сохранение места.
+- **Employees** — оплата, безопасность, стабильность. **Customers** — качество, цена, сервис.
+- **Suppliers** — оплата вовремя, долгие отношения; дают короткий кредит. **Governments** — налоги, занятость, соблюдение законов.
+**Shareholder theory**: главное — стоимость для акционеров. **Stakeholder theory**: учитывать интересы всех.
+## ESG
+Инвесторы учитывают **environmental, social, governance**, потому что вред, который компания причиняет другим (**negative externalities**), всё чаще возвращается к ней штрафами, налогами и потерей клиентов.
+- **Environmental**: физический риск (погода) и переходный (новые правила, технологии). **Stranded assets** — активы, которые обесценились раньше срока.
+- **Social**: труд, безопасность продуктов, данные клиентов, местные сообщества.
+- **Governance**: структура совета, вознаграждение, права акционеров. Легче всего измерить и дольше всего учитывается аналитиками.
+!! Кредиторам ESG важен в основном через **downside**, а акционерам — и через риск, и через возможности. Длинным облигациям он важнее, чем коротким.
+== terms
+Residual claim :: право на то, что осталось после всех обязательств
+Stakeholder theory :: компания учитывает интересы всех сторон, а не только акционеров
+Negative externality :: издержки, которые компания перекладывает на общество
+Stranded assets :: активы, обесценившиеся раньше срока, например запасы угля
+Transition risk :: риск потерь при переходе к низкоуглеродной экономике
+== quiz
+? Compared with shareholders, lenders to a company *most likely* prefer:
+* lower financial leverage and more stable cash flows.
+- higher-risk projects with greater upside.
+- larger share repurchases.
+> Их доход ограничен, а убытки реальны — выгоднее стабильность.
+? The maximum loss of a shareholder in a corporation is:
+* the amount invested.
+- unlimited.
+- the amount invested plus a share of the company's debt.
+> Ограниченная ответственность.
+? Coal reserves that lose value because of new emission rules are *best* described as:
+* stranded assets.
+- restricted assets.
+- contingent liabilities.
+> Их нельзя выгодно использовать до конца срока службы.
+? Which stakeholder provides short-term financing in the form of trade credit?
+* Suppliers
+- Customers
+- Employees
+> Отсрочка платежа — краткосрочный кредит поставщика.
+? A company's equity can be viewed as similar to:
+* a call option on the company's assets.
+- a put option on the company's debt.
+- a short position in the company's assets.
+> Неограниченный рост и ограниченный убыток.
+?! ESG factors are *most likely* to have a greater impact on the credit analysis of:
+* long-maturity bonds.
+- overnight commercial paper.
+- three-month treasury bills.
+> Экологические и социальные риски реализуются годами.
+?! Under stakeholder theory, corporate governance should:
+* balance the interests of all groups affected by the company.
+- focus solely on maximizing share price.
+- prioritize the interests of lenders.
+> Акционеры — лишь одна из сторон.
+?! An increase in the risk of a company's projects, with no change in expected asset value, *most likely*:
+* transfers value from debtholders to shareholders.
+- transfers value from shareholders to debtholders.
+- has no effect on either group.
+> Рост разброса увеличивает стоимость «опциона» акционеров за счёт кредиторов.
+
+@@ CF3 | Corporate Governance: Conflicts, Mechanisms, Risks, and Benefits | Корпоративное управление | 40
+%% Конфликты интересов и механизмы, которые их сдерживают. В кейсах ищи: кто агент, кто принципал, что пошло не так.
+## Principal–agent
+Собственник (principal) нанимает менеджера (agent), а тот знает больше и имеет свои цели. Формы конфликта:
+- **Insufficient effort** — мало внимания бизнесу.
+- **Inappropriate risk** — слишком осторожно (карьера привязана к одной фирме) или слишком рискованно (бонус в опционах: есть upside, нет downside).
+- **Empire building** — рост ради размера. **Entrenchment** — копирует конкурентов, избегает перемен, чтобы удержать место.
+- **Self-dealing** — личные траты за счёт компании.
+Другие пары: **controlling vs minority shareholders** (особенно с акциями двух классов), **shareholders vs creditors** (риск и дивиденды), совет против акционеров.
+**Agency costs** — прямые (аудит, контроль) и косвенные (упущенные решения).
+## Механизмы
+| Механизм | Что даёт |
+| **Общее собрание** | ежегодное (AGM), внеочередное; **ordinary resolution** — простое большинство, **special resolution** — квалифицированное |
+| **Board** | независимые директора, комитеты |
+| **Audit committee** | отчётность, внешний и внутренний аудит, контроль |
+| **Nominating/governance** | кандидаты в совет, кодексы |
+| **Compensation** | зарплаты и бонусы менеджмента |
+| **Covenants, indenture, collateral** | защита кредиторов |
+| **Activist shareholders, proxy fight, takeover** | внешнее давление на слабый менеджмент |
+| **Закон и whistleblower** | внешние правила и сигналы изнутри |
+**Cumulative voting** — можно отдать все голоса одному кандидату, помогает миноритариям. **Staggered board** — директоров меняют по частям, поэтому захватить контроль труднее.
+>> 4 места в совете, 100 акций. При statutory voting — по 100 голосов за каждое место. При cumulative — 400 голосов можно отдать одному кандидату.
+## Чем грозит и что даёт
+**Плохое управление**: слабый контроль, мошенничество, штрафы, репутация, дорогой долг, дефолт. **Хорошее**: операционная эффективность, меньше издержек, ниже кредитный спред, выше оценка.
+!! Председатель совета и CEO в одном лице (CEO duality), большой пакет опционов, мало независимых директоров — «красные флаги» в вопросах.
+== terms
+Principal–agent relationship :: один нанимает другого действовать в своих интересах
+Agency costs :: издержки из-за конфликта интересов агента и принципала
+Cumulative voting :: право отдать все голоса одному кандидату
+Staggered board :: директоров избирают по частям в разные годы
+Proxy fight :: борьба за голоса акционеров для смены совета
+== quiz
+? A CEO acquires unrelated businesses mainly to increase the size of the company and his own compensation. This is *best* described as:
+* empire building.
+- entrenchment.
+- self-dealing.
+> Рост ради размера и статуса. Entrenchment — действия ради сохранения места.
+? Which voting method *most likely* helps minority shareholders gain board representation?
+* Cumulative voting
+- Statutory voting
+- Staggered elections
+> Можно сосредоточить голоса на одном кандидате.
+? Oversight of the external auditor is *most likely* the responsibility of the:
+* audit committee.
+- compensation committee.
+- chief financial officer.
+> Подчинять аудитора тем, кого он проверяет, нельзя.
+? Excessive use of stock option grants in executive pay *most likely* creates an incentive for managers to:
+* take excessive risk.
+- avoid all risk.
+- increase dividends.
+> Опцион выигрывает от роста и почти не теряет от падения.
+? A dual-class share structure *most likely* creates a conflict between:
+* controlling and minority shareholders.
+- shareholders and creditors.
+- managers and employees.
+> Контроль непропорционален вложенным деньгам.
+?! A staggered board *most likely*:
+* makes it more difficult for a hostile acquirer to gain control quickly.
+- allows all directors to be replaced at one annual meeting.
+- increases the influence of short-term shareholders.
+> За год меняется лишь часть директоров.
+?! A strong corporate governance system is *most likely* associated with:
+* a lower cost of debt.
+- a higher default risk.
+- lower operating efficiency.
+> Меньше агентских рисков — уже спред.
+?! Bond covenants primarily protect:
+* creditors from actions that benefit shareholders at their expense.
+- managers from shareholder lawsuits.
+- minority shareholders from controlling shareholders.
+> Ограничивают новый долг, дивиденды, продажу активов.
+
+@@ CF4 | Working Capital and Liquidity | Оборотный капитал и ликвидность | 55
+%% Знакомая по банку тема. Здесь важны точные формулы и терминология CFA.
+## Cash conversion cycle
+$$CCC = DOH + DSO - DPO$$
+| Показатель | Формула | Смысл |
+| **DOH** (days of inventory on hand) | Inventory / COGS × 365 | сколько дней лежит товар |
+| **DSO** (days sales outstanding) | Receivables / Revenue × 365 | сколько ждём денег от клиента |
+| **DPO** (days payable outstanding) | Payables / COGS × 365 | сколько дней нас кредитует поставщик |
+Короче цикл — меньше нужно внешнего финансирования. Сократить: быстрее продавать склад, быстрее собирать долги, дольше платить. Отрицательный CCC возможен (ритейлер продаёт раньше, чем платит).
+>> Запасы 40, COGS 365, дебиторка 60, выручка 730, кредиторка 50. DOH = 40, DSO = 30, DPO = 50. CCC = 20 дней.
+#= 40/365*365+60/730*365-50/365*365 ~ 20
+## Цена скидки поставщика
+Условия **2/10 net 30**: скидка 2%, если платишь до 10-го дня, иначе полная сумма на 30-й день.
+$$EAR=\left(1+\frac{\%скидки}{1-\%скидки}\right)^{365/(\text{доп. дни})}-1$$
+>> 2/10 net 30: (1 + 0,02/0,98)^{365/20} − 1 = 44,6%. Если банк кредитует под 25%, скидку выгодно брать.
+#= (1+0.02/0.98)**(365/20)-1 ~ 0.446
+!! Дополнительные дни — это 30 − 10 = 20, а не 30.
+## Источники ликвидности
+**Primary** — обычная работа: деньги на счетах, краткосрочные кредиты, поток от операций. **Secondary** — меняют положение компании: продажа активов, пересмотр долга, банкротство.
+**Drags** задерживают поступления (просроченная дебиторка, устаревшие запасы). **Pulls** ускоряют выплаты (поставщик требует раньше, урезан лимит).
+| Коэффициент | Формула |
+| **Current** | Current assets / Current liabilities |
+| **Quick** | (Cash + Marketable securities + Receivables) / CL |
+| **Cash** | (Cash + Marketable securities) / CL |
+Quick не включает запасы и предоплаты. Если current высокий, а quick низкий, компания сидит на складе.
+## Подход к финансированию оборотного капитала
+| | Conservative | Moderate | Aggressive |
+| Чем финансируют оборотные активы | длинный долг и капитал | постоянную часть — длинным, сезонную — коротким | коротким долгом |
+| Плюсы | надёжность, нет рефинансирования | баланс | дешевле, гибче |
+| Минусы | дороже, меньше гибкости | — | риск, что не продлят |
+== formulas
+Cash conversion cycle :: CCC=DOH+DSO-DPO :: меньше — лучше
+DOH, DPO :: \frac{Inventory}{COGS}\times365,\;\frac{Payables}{COGS}\times365 :: оба к COGS
+DSO :: \frac{Receivables}{Revenue}\times365 :: к выручке
+Цена отказа от скидки :: \left(1+\frac{d}{1-d}\right)^{365/n}-1 :: n — дополнительные дни
+Quick ratio :: \frac{Cash+Securities+Receivables}{CL} :: без запасов
+== terms
+Drag on liquidity :: задержка поступлений
+Pull on liquidity :: ускорение выплат
+Trade credit :: отсрочка платежа от поставщика
+Net working capital :: оборотные активы минус краткосрочные обязательства (без денег и долга)
+== quiz
+? A company has days of inventory on hand of 45, days sales outstanding of 38, and days payable outstanding of 52. Its cash conversion cycle is:
+* 31 days.
+- 135 days.
+- 59 days.
+> 45 + 38 − 52 = 31.
+? A supplier offers terms of 1/10 net 40. The effective annual cost of forgoing the discount is *closest* to:
+* 13.0%.
+- 9.6%.
+- 12.2%.
+> (1 + 0,01/0,99)^(365/30) − 1 = 13,0%. 9,6% — если взять 40 дней, 12,2% — простое умножение.
+#= (1+0.01/0.99)**(365/30)-1 ~ 0.130
+#= (1+0.01/0.99)**(365/40)-1 ~ 0.096
+? Which of the following is a drag on liquidity?
+* An increase in uncollected receivables
+- A reduction in a bank line of credit
+- Suppliers demanding earlier payment
+> Drag — задержка притока. Два других — pulls.
+? A company has a high current ratio but a low quick ratio. The *most likely* reason is a large balance of:
+* inventory.
+- receivables.
+- marketable securities.
+> Запасы есть в current, но не в quick.
+? Financing permanent and seasonal current assets mainly with short-term debt is *best* described as:
+* an aggressive approach.
+- a conservative approach.
+- a moderate approach.
+> Дешевле и гибче, но с риском рефинансирования.
+?! All else equal, which action will *most likely* shorten the cash conversion cycle?
+* Extending the time taken to pay suppliers
+- Offering customers longer payment terms
+- Holding more safety stock
+> Растёт DPO, который вычитается.
+?! Selling a production plant to meet short-term obligations is an example of using:
+* a secondary source of liquidity.
+- a primary source of liquidity.
+- a pull on liquidity.
+> Меняется операционная структура компании.
+?! A company has cash of 20, marketable securities of 10, receivables of 45, inventory of 60, and current liabilities of 50. The quick ratio is *closest* to:
+* 1.50.
+- 2.70.
+- 0.60.
+> (20 + 10 + 45)/50 = 1,5.
+#= 75/50 ~ 1.5
+
+@@ CF5 | Capital Investments and Capital Allocation | Капитальные вложения | 75
+%% NPV, IRR, ROIC и реальные опционы. Обязательный навык на калькуляторе и частая тема собеседований.
+## Виды проектов
+**Going concern** (поддержание, замена, экономия затрат), **regulatory compliance** (вынужденные), **expansion** (рост существующего), **new lines of business** (самые рискованные).
+Процесс: идеи → анализ → отбор и план → мониторинг и пост-аудит.
+## Какие потоки считать
+1. Только **денежные**, а не бухгалтерская прибыль.
+2. Только **приростные** (incremental): с проектом минус без проекта.
+3. **After-tax**.
+4. **Sunk costs** — не включать. **Opportunity costs** — включать. **Externalities** (например, **cannibalization**) — включать.
+5. **Financing costs не вычитать**: они уже в ставке дисконтирования.
+!! Проценты по кредиту в потоках проекта — двойной счёт. Самая популярная ловушка.
+## NPV и IRR
+$$NPV=\sum_{t=0}^{T}\frac{CF_t}{(1+r)^t},\qquad \sum\frac{CF_t}{(1+IRR)^t}=0$$
+NPV > 0 — принимаем: столько стоимости добавит проект. IRR > требуемой ставки — принимаем.
+>> Вложили 1 000, получаем 400, 500, 400. При 10%: NPV = −1 000 + 363,6 + 413,2 + 300,5 = 77,4. IRR = 14,3%.
+#= -1000+400/1.1+500/1.21+400/1.331 ~ 77.4
+#= -1000+400/1.1433+500/1.1433**2+400/1.1433**3 ~ 0
+KK `CF` `2ND` `CE/C`; `1000 +/-` `ENTER` `↓`; `400` `ENTER` `↓↓`; `500` `ENTER` `↓↓`; `400` `ENTER`; `NPV` `10` `ENTER` `↓` `CPT`; `IRR` `CPT`.
+**Когда они спорят.** Для независимых проектов ответ одинаков. Для **mutually exclusive** ранжирование может различаться из-за разного размера или времени потоков. Верь **NPV**: он меряет деньги и предполагает реинвестирование под стоимость капитала. IRR предполагает реинвестирование под сам IRR.
+**Multiple IRR**: если знак потоков меняется больше одного раза, решений может быть несколько или ни одного.
+## ROIC
+$$ROIC=\frac{NOPAT}{\text{Average invested capital}}$$
+ROIC > WACC — компания создаёт стоимость. Плюс: считается по отчётности, снаружи. Минус: бухгалтерский, прошлый, усреднённый.
+## Типичные ошибки
+- **Inertia** — бюджет «как в прошлом году плюс чуть-чуть».
+- Любимые проекты начальства, ориентир на EPS или ROE вместо NPV.
+- Проценты в потоках, забытая инфляция: номинальные потоки — с номинальной ставкой.
+- Игнорирование альтернатив и sunk cost.
+## Real options
+Право, но не обязанность изменить проект. Стоимость опциона **добавляется**: NPV проекта = NPV без опциона − цена опциона + ценность опциона.
+| Опцион | Пример |
+| **Timing** | подождать с решением |
+| **Sizing** | расширить или бросить (**abandonment**) |
+| **Flexibility** | менять цену или объём, сырьё |
+| **Fundamental** | сам проект зависит от цены базового актива: шахта, скважина |
+== formulas
+NPV :: NPV=\sum\frac{CF_t}{(1+r)^t} :: принимаем при NPV > 0
+IRR :: \sum\frac{CF_t}{(1+IRR)^t}=0 :: принимаем при IRR > r
+ROIC :: \frac{NOPAT}{\text{Avg invested capital}} :: сравниваем с WACC
+Проект с опционом :: NPV-\text{Cost}_{opt}+\text{Value}_{opt} :: опцион только добавляет ценность
+== terms
+Sunk cost :: уже понесённые затраты, на решение не влияют
+Cannibalization :: новый продукт отбирает продажи у старого
+Mutually exclusive projects :: можно выбрать только один
+Hurdle rate :: минимальная доходность для принятия проекта
+Abandonment option :: право прекратить проект
+== quiz
+? Which cash flow should be excluded from a capital budgeting analysis?
+* The cost of a market study completed last year
+- The lost rent from using an owned building
+- The decline in sales of an existing product
+> Исследование — sunk cost. Аренда — opportunity cost, падение продаж — cannibalization.
+? Two mutually exclusive projects have the following results at a 10% cost of capital: Project A: NPV 50, IRR 14%; Project B: NPV 42, IRR 18%. The company should choose:
+* Project A.
+- Project B.
+- both projects.
+> При конфликте побеждает NPV: он показывает прирост стоимости в деньгах.
+? A project costs 500 and returns 200 a year for three years. At 8%, its NPV is *closest* to:
+* 15.4.
+- 100.0.
+- −46.3.
+> PMT 200, N 3, I/Y 8 → 515,4 − 500 = 15,4.
+#= 200*(1-1.08**-3)/0.08-500 ~ 15.4
+? Interest expense on debt used to fund a project should be:
+* excluded from cash flows because it is reflected in the discount rate.
+- deducted from cash flows after tax.
+- added to the initial outlay.
+> Иначе стоимость финансирования учтена дважды.
+? A company can stop a project after one year if demand is weak. This is *best* described as:
+* a sizing (abandonment) option.
+- a timing option.
+- a fundamental option.
+> Право бросить проект меняет его размер после начала.
+?! A project has cash flows of −100, +260, and −165. The analyst should be *most* concerned about:
+* multiple IRRs.
+- a negative payback period.
+- a missing terminal value.
+> Знак меняется дважды — возможны два IRR. Полагаемся на NPV.
+?! NOPAT is 36, and average invested capital is 240. With a WACC of 12%, the company:
+* creates value because ROIC is 15%.
+- destroys value because ROIC is 12%.
+- breaks even because ROIC equals WACC.
+> 36/240 = 15% > 12%.
+#= 36/240 ~ 0.15
+?! A project has an NPV of −5 without a flexibility option. The option costs 3 and is worth 10. The project's total NPV is:
+* 2.
+- 5.
+- −8.
+> −5 − 3 + 10 = 2.
+
+@@ CF6 | Capital Structure | Структура капитала | 70
+%% WACC, теоремы Модильяни — Миллера и три объяснения, почему компании выбирают именно такое плечо.
+## WACC
+$$WACC=w_d r_d(1-t)+w_p r_p+w_e r_e$$
+Проценты вычитаются из налога, дивиденды — нет, поэтому $(1-t)$ только у долга. Веса — по **рыночной** стоимости или целевые. Ставки — **предельные** (сколько стоит новый капитал сегодня), а не исторический купон.
+>> Долг 40%, доналоговая ставка 7%, налог 20%, капитал 60% под 13%. WACC = 0,4×5,6% + 0,6×13% = 10,04%.
+#= 0.4*0.07*0.8+0.6*0.13 ~ 0.1004
+## Что определяет структуру
+- **Business risk**: стабильность выручки, операционный рычаг. Предсказуемый поток выдерживает больше долга.
+- **Активы**: ликвидные и материальные — хороший залог. **Жизненный цикл**: стартап — капитал; рост — немного долга; зрелость — больше долга, buybacks.
+- **Рынок**: низкие ставки и спреды подталкивают к долгу. **Налоговая ставка**: выше — щит ценнее.
+## Modigliani–Miller
+| | Без налогов | С налогами |
+| **Proposition I** | $V_L=V_U$: структура не важна | $V_L=V_U+tD$: долг добавляет налоговый щит |
+| **Proposition II** | $r_e=r_0+(r_0-r_d)\frac{D}{E}$ | $r_e=r_0+(r_0-r_d)(1-t)\frac{D}{E}$ |
+| WACC | постоянен | падает с ростом долга |
+Смысл Proposition II: долг дешёвый, но капитал становится дороже ровно настолько, что WACC без налогов не меняется.
+>> $r_0$ = 10%, $r_d$ = 6%, D/E = 0,5, без налогов: $r_e$ = 10% + 4%×0,5 = 12%. WACC = 1/3×6% + 2/3×12% = 10%.
+#= 6/3+12*2/3 ~ 10
+## Static trade-off theory
+$$V_L=V_U+tD-PV(\text{Costs of financial distress})$$
+Налоговый щит растёт, но растут и издержки финансовых трудностей: прямые (юристы, банкротство) и косвенные (уходят клиенты и сотрудники). **Optimal capital structure** — где WACC минимален, а стоимость максимальна.
+## Другие объяснения
+- **Pecking order**: из-за асимметрии информации выбирают сначала **внутренние средства**, затем **долг**, и в последнюю очередь **акции**.
+- **Agency costs / free cash flow hypothesis**: долг дисциплинирует менеджеров, лишних денег на глупые проекты нет.
+- **Signaling**: выпуск акций рынок читает как «акции переоценены».
+**Target capital structure** отличается от оптимальной: рынок меняется, выпуск ценных бумаг стоит денег, менеджмент ловит удобный момент.
+!! В задачах на WACC часто дают и балансовые, и рыночные веса. Нужны рыночные (или target, если они указаны).
+== formulas
+WACC :: w_dr_d(1-t)+w_pr_p+w_er_e :: веса рыночные или целевые
+MM I с налогами :: V_L=V_U+tD :: щит = ставка налога × долг
+MM II без налогов :: r_e=r_0+(r_0-r_d)\frac{D}{E} :: r₀ — стоимость капитала без долга
+MM II с налогами :: r_e=r_0+(r_0-r_d)(1-t)\frac{D}{E} :: растёт медленнее
+Trade-off :: V_L=V_U+tD-PV(CFD) :: CFD — издержки финансовых трудностей
+== terms
+Tax shield :: экономия на налоге благодаря процентам
+Costs of financial distress :: издержки угрозы дефолта, прямые и косвенные
+Pecking order theory :: сначала свои средства, потом долг, потом акции
+Target capital structure :: структура, к которой стремится менеджмент
+== quiz
+? A company has market values of 300 for debt and 700 for equity. Its pre-tax cost of debt is 6%, cost of equity is 12%, and tax rate is 25%. The WACC is *closest* to:
+* 9.75%.
+- 10.20%.
+- 9.00%.
+> 0,3 × 6% × 0,75 + 0,7 × 12% = 9,75%. 10,20% — без налогового щита.
+#= 0.3*0.06*0.75+0.7*0.12 ~ 0.0975
+? According to Modigliani–Miller without taxes, as a company increases its use of debt:
+* the cost of equity rises and the WACC is unchanged.
+- the cost of equity is unchanged and the WACC falls.
+- the cost of equity falls and the WACC rises.
+> Дешёвый долг в точности компенсируется подорожавшим капиталом.
+? According to the pecking order theory, managers prefer to finance first with:
+* internally generated funds.
+- new debt.
+- new common stock.
+> Чем меньше информации раскрывает способ, тем он предпочтительнее.
+? With a corporate tax rate of 25%, an unlevered firm is worth 1,000. If it permanently issues 400 of debt to repurchase shares, and distress costs are ignored, its value becomes:
+* 1,100.
+- 1,000.
+- 1,400.
+> 1 000 + 0,25 × 400 = 1 100.
+#= 1000+0.25*400 ~ 1100
+? In the static trade-off theory, the optimal capital structure is reached when:
+* the marginal tax benefit of debt equals the marginal cost of financial distress.
+- the company uses 100% debt.
+- the cost of equity equals the cost of debt.
+> Дальше каждый новый доллар долга вредит больше, чем помогает.
+?! The *most appropriate* cost of debt to use in a WACC calculation is the:
+* current yield to maturity on the company's debt, after tax.
+- average coupon rate on existing debt.
+- historical interest expense divided by total liabilities.
+> Нужна цена нового капитала сегодня, с учётом налога.
+?! Which company can *most likely* support the highest financial leverage?
+* A regulated water utility
+- A biotechnology start-up
+- A cyclical luxury car maker
+> Стабильный поток и материальные активы.
+?! An announcement of a large equity issue *most likely* leads to a decline in the share price because investors:
+* interpret it as a signal that the shares are overvalued.
+- expect interest expense to rise.
+- expect the tax shield to increase.
+> Менеджеры знают больше и продают, когда дорого.
+
+@@ CF7 | Business Models | Бизнес-модели | 35
+%% Как компания зарабатывает: кто клиент, за что платит, по какой цене. Словарь для кейсов.
+## Из чего состоит модель
+- **Customers**: кто, B2B или B2C, география, сегменты.
+- **Offering**: что продаём и какую задачу клиента решаем. **Value proposition** — почему выберут нас.
+- **Channels**: direct sales (своя команда), через посредников (дистрибьютор, ритейлер), **drop shipping**, **omnichannel**, агентская модель.
+- **Pricing**, **value chain** (внутренние шаги, создающие ценность) и **supply chain** (все шаги, включая чужие).
+- **Profitability and unit economics**: сколько зарабатываем на единице.
+>> Продажа 50, переменные затраты 30, постоянные 100 000. Contribution margin = 20 на единицу, точка безубыточности 5 000 штук.
+#= 100000/20 ~ 5000
+## Ценообразование
+| Подход | Суть |
+| **Value-based** | по ценности для клиента |
+| **Cost-based** | издержки + наценка |
+| **Price discrimination** | разным группам — разные цены: **tiered** (по объёму), **dynamic** (по времени), **auction** |
+| **Bundling** | набор дешевле, чем по отдельности |
+| **Razors-and-blades** | дешёвая основа, дорогие расходники |
+| **Penetration pricing** | низкая цена ради доли рынка |
+| **Freemium** | базовое бесплатно, расширенное — за деньги |
+| **Hidden revenue** | пользователь не платит, платит рекламодатель |
+Вместо продажи: **subscription** (предсказуемая выручка), **leasing**, **licensing**, **franchising**, **fractional ownership**.
+## Типы моделей
+- **Private label / contract manufacturer** — производит под чужим брендом. **Value-added reseller** — дополняет продукт установкой и сервисом. **Licensing** — отдаёт бренд или технологию за роялти.
+- **Network effects**: каждый новый пользователь делает сервис ценнее для других. **One-sided** — мессенджер, **two-sided** — маркетплейс, где покупатели нужны продавцам и наоборот.
+- **Platform** связывает стороны, в отличие от **linear** бизнеса, который сам создаёт ценность. **Crowdsourcing** — контент создают пользователи.
+## Модели финансовых организаций
+Банки зарабатывают на **spread** между кредитами и депозитами и на комиссиях. Управляющие — на проценте от активов. Биржи и платёжные системы — на объёме операций.
+!! Network effect и economies of scale — разные вещи. Первое повышает **ценность** для клиента, второе снижает **издержки** компании.
+== terms
+Value proposition :: причина, по которой клиент выбирает именно этот продукт
+Unit economics :: выручка и затраты на единицу товара или клиента
+Network effect :: ценность растёт с числом пользователей
+Razors-and-blades pricing :: низкая цена основы и высокая маржа на расходниках
+Freemium :: бесплатная база и платные функции
+== quiz
+? A printer is sold near cost while ink cartridges carry high margins. This pricing model is:
+* razors-and-blades.
+- penetration pricing.
+- bundling.
+> Маржа живёт в расходниках.
+? A marketplace becomes more attractive to sellers as the number of buyers grows. This is *best* described as:
+* a two-sided network effect.
+- an economy of scale.
+- price discrimination.
+> Две группы делают платформу ценнее друг для друга.
+? An airline charges more for the same seat as the departure date approaches. This is an example of:
+* dynamic pricing.
+- cost-based pricing.
+- tiered pricing.
+> Цена зависит от времени и спроса.
+? A product sells for 80 with variable costs of 50. With fixed costs of 60,000, the breakeven volume is:
+* 2,000 units.
+- 750 units.
+- 1,200 units.
+> 60 000 / (80 − 50) = 2 000.
+#= 60000/30 ~ 2000
+? A social media company provides its service free to users and sells advertising. This model relies on:
+* hidden revenue.
+- freemium pricing.
+- licensing.
+> Пользователь не платит ничего, платит третья сторона. При freemium часть пользователей платит.
+?! The difference between a value chain and a supply chain is that the value chain:
+* covers only the activities performed within the company.
+- includes all suppliers from raw materials to the end customer.
+- excludes marketing and sales.
+> Supply chain охватывает и чужие звенья.
+?! A manufacturer that produces goods sold under a retailer's brand is *best* described as:
+* a contract (private label) manufacturer.
+- a value-added reseller.
+- a franchisor.
+> Бренд принадлежит ритейлеру.
+?! A company sets a low initial price, accepting losses, in order to gain market share quickly. This is:
+* penetration pricing.
+- value-based pricing.
+- auction pricing.
+> Цель — масштаб, прибыль потом.

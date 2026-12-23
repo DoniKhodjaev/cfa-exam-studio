@@ -1,0 +1,968 @@
+@@ EQ1 | Equity Instrument Features | Виды долевых инструментов | 40
+%% Обыкновенные, привилегированные, конвертируемые, депозитарные расписки и частный капитал.
+## Обыкновенные акции
+Остаточное право на активы и прибыль, право голоса, бессрочны, дивиденды не обязательны. Доход: рост цены + дивиденды + **курсовая разница** для иностранных акций.
+**Callable** common — компания может выкупить по заданной цене (выгодно эмитенту). **Putable** — инвестор может продать обратно (выгодно инвестору, поэтому дороже).
+## Привилегированные акции
+Дивиденд фиксирован, приоритет перед обыкновенными, обычно без голоса, выплата **не обязательна** (в отличие от купона).
+| Вид | Особенность |
+| **Cumulative** | пропущенные дивиденды копятся, их выплатят раньше обыкновенных |
+| **Non-cumulative** | пропуск теряется |
+| **Participating** | доплата, если прибыль выше порога |
+| **Convertible** | можно обменять на обыкновенные; меньше риск, есть рост |
+| **Callable / putable** | как у обыкновенных |
+>> Cumulative preferred, дивиденд 5 в год, два года не платили. В третьем году до обыкновенных нужно выплатить 15 на акцию.
+**Риск по убыванию**: common > preferred non-cumulative > preferred cumulative > putable preferred. **Callable** рискованнее, чем обычная: рост ограничен ценой выкупа.
+## Иностранные акции
+- **Direct investing** — на чужой бирже, в чужой валюте, другие правила и ликвидность.
+- **Depository receipts**: банк держит акции и выпускает расписки. **Sponsored** — с участием компании, держатель имеет голос; **unsponsored** — голос у банка.
+- **GDR** — за пределами США и страны компании, обычно в долларах. **ADR** — в США. **Basket of listed DRs** — ETF из расписок. **Global registered shares** — одна акция на нескольких биржах в разных валютах.
+!! DR в долларах не убирает **валютный риск**: цена акций в местной валюте всё равно пересчитывается по курсу.
+## Public vs private equity
+| | Public | Private |
+| Ликвидность | высокая | низкая |
+| Цена | рынок | переговоры |
+| Раскрытие | обширное | ограниченное |
+| Фокус менеджмента | квартальные ожидания | долгий срок |
+Виды: **venture capital** (ранние стадии), **LBO / MBO**, **PIPE** (частная сделка с публичной компанией со скидкой, быстрые деньги).
+== terms
+Cumulative preferred :: невыплаченные дивиденды накапливаются
+Participating preferred :: дополнительный дивиденд при хорошей прибыли
+American depository receipt :: расписка на иностранную акцию, торгуемая в США
+Sponsored DR :: выпущена с участием компании, права голоса у инвестора
+PIPE :: частное размещение акций публичной компании
+== quiz
+? Which equity security is *most likely* to have the lowest risk for the investor?
+* Putable cumulative preferred shares
+- Callable non-cumulative preferred shares
+- Common shares
+> Право продать обратно и накопление дивидендов защищают инвестора.
+? A company has not paid dividends for two years on its cumulative preferred shares with an annual dividend of 4.00. To pay a common dividend this year it must first pay preferred holders, per share:
+* 12.00.
+- 8.00.
+- 4.00.
+> Два пропущенных плюс текущий: 3 × 4.
+? In an unsponsored depository receipt, voting rights are held by the:
+* depository bank.
+- investor.
+- foreign company.
+> При sponsored голос у инвестора.
+? A callable common share, compared with an otherwise identical non-callable share, will *most likely* have:
+* a lower price.
+- a higher price.
+- the same price.
+> Право принадлежит компании, рост для инвестора ограничен.
+? An investor in a US-dollar-denominated ADR on a Japanese company is:
+* exposed to JPY/USD exchange rate risk.
+- not exposed to currency risk because the ADR trades in dollars.
+- exposed to currency risk only when dividends are paid.
+> Цена ADR = цена в иенах, пересчитанная в доллары.
+?! Compared with a public company, a private company's management *most likely*:
+* faces less pressure for short-term results.
+- can raise equity capital more easily.
+- has greater disclosure requirements.
+> Нет квартальных ожиданий рынка.
+?! A PIPE transaction is *best* described as:
+* a sale of equity by a public company to private investors.
+- an initial public offering by a private company.
+- a buyout of a public company by its managers.
+> Быстрый капитал, обычно со скидкой к рынку.
+?! Preferred shareholders differ from bondholders because preferred dividends are:
+* not a legal obligation of the company.
+- always tax deductible for the company.
+- senior to interest payments.
+> Пропуск дивиденда — не дефолт.
+
+@@ EQ2 | Equity Jurisdictions, Classes, and the Voting Process | Юрисдикции, классы акций, голосование | 30
+%% Новый отдельный модуль 2027 года: чьи права сильнее, чем отличаются классы и как голосуют.
+## Юрисдикция
+Права акционера определяют закон страны регистрации, правила биржи и устав компании. Отличия:
+- **Common law** (США, Великобритания): судебные прецеденты, обычно сильнее защита миноритариев и кредиторов. **Civil law** (континентальная Европа): кодексы, решения судов вторичны.
+- Структура совета: **one-tier** (исполнительные и независимые вместе) или **two-tier** (наблюдательный совет отдельно от правления).
+- Право первой покупки новых акций (**preemptive rights**): в Европе часто обязательно, в США редко.
+- Собственность: **dispersed** или **concentrated** — семьи, государство, **пирамиды** и **перекрёстное владение** усиливают контроль без пропорциональных денег.
+## Классы акций
+**Economic rights** — дивиденды и доля в имуществе. **Voting rights** — влияние. Они могут не совпадать.
+>> Class A: 1 голос, 90 млн акций, торгуются. Class B: 10 голосов, 10 млн акций у основателя. У основателя 10% капитала и 100/190 = 52,6% голосов.
+#= 100/190 ~ 0.526
+Плюсы двух классов: основатель держит долгосрочный курс. Минусы: миноритарии не могут сменить менеджмент. Акции с меньшими правами часто торгуются **с дисконтом**. Средство — **sunset provision**: особые права истекают через срок или событие.
+## Как голосуют
+1. Компания назначает **record date** — кто в реестре, тот и голосует.
+2. Рассылает **proxy materials**. 3. Акционер голосует лично или через представителя (**proxy**).
+| Участник | Роль |
+| **Custodian / broker** | хранит акции, передаёт голос владельца |
+| **Proxy adviser** | даёт рекомендации, как голосовать |
+| **Institutional investor** | голосует в интересах клиентов по своей политике |
+| **Activist** | предлагает свои кандидатуры, собирает голоса — **proxy contest** |
+Вопросы: избрание директоров, аудитор, вознаграждение (**say on pay**, часто совещательное), слияния, изменения устава, предложения акционеров.
+**Statutory voting**: голоса по каждому месту отдельно. **Cumulative**: все голоса можно отдать одному.
+!! Акции, одолженные для short sale, голосуют у **нового покупателя**, а не у кредитора бумаг. Чтобы проголосовать, их надо отозвать до record date.
+== terms
+Dual-class shares :: два класса с разным числом голосов
+Record date :: дата, на которую определяют имеющих право голоса или дивиденда
+Proxy :: доверенность голосовать от имени акционера
+Preemptive right :: право первым купить новые акции и сохранить долю
+Sunset provision :: условие, по которому особые права класса истекают
+== quiz
+? A founder owns 5 million Class B shares with 10 votes each; the public owns 45 million Class A shares with 1 vote each. The founder's share of votes is *closest* to:
+* 53%.
+- 10%.
+- 91%.
+> 50/(50 + 45) = 52,6%, при 10% капитала.
+#= 50/95 ~ 0.526
+? Preemptive rights protect existing shareholders from:
+* dilution when new shares are issued.
+- losses when the share price falls.
+- cumulative voting.
+> Можно купить новые акции пропорционально своей доле.
+? A company that provides recommendations to institutional investors on how to vote is a:
+* proxy adviser.
+- custodian.
+- transfer agent.
+> Кастодиан хранит бумаги и передаёт голос.
+? Compared with superior-voting shares, inferior-voting shares of the same company *most likely* trade at:
+* a discount.
+- a premium.
+- the same price, because economic rights are always equal.
+> За контроль рынок платит.
+? A shareholder who has lent shares to a short seller and wishes to vote them should:
+* recall the shares before the record date.
+- vote after the ex-dividend date.
+- instruct the short seller to vote on his behalf.
+> Голосует тот, кто записан владельцем на record date.
+?! A two-tier board structure separates:
+* the supervisory board from the management board.
+- voting from non-voting shareholders.
+- the audit committee from the compensation committee.
+> Типично для Германии.
+?! A provision under which superior voting rights expire after ten years is a:
+* sunset provision.
+- staggered board.
+- poison pill.
+> Права «заходят», как солнце.
+?! Cross-holdings between companies *most likely*:
+* allow control that exceeds economic ownership.
+- strengthen the rights of minority shareholders.
+- increase the free float.
+> Контроль умножается без пропорциональных вложений.
+
+@@ EQ3 | Equity Issuance and Trading | Выпуск и торговля акциями | 70
+%% Первичный и вторичный рынок, маржа, короткие продажи, виды заявок, ликвидность.
+## Primary market
+**IPO** — первый выпуск, **seasoned (secondary) offering** — следующий. **Underwritten**: банк гарантирует цену и выкупает остаток. **Best efforts**: только старается. **Private placement** — квалифицированным инвесторам, дешевле, но цена ниже. **Shelf registration** — выпуск частями. **Rights offering** — право купить новые акции пропорционально доле. **Dutch auction** — цену определяют заявки.
+**Underpricing** IPO: акции в первый день часто растут — инвесторы платят за риск ниже, а компания «оставляет деньги на столе».
+## Secondary market
+Даёт **ликвидность** и **price discovery**, что удешевляет капитал на первичном рынке.
+| Тип | Как находят цену |
+| **Quote-driven** (dealer, OTC) | дилер ставит bid и ask |
+| **Order-driven** (биржа) | правила сводят заявки: приоритет цены, затем показа и времени |
+| **Brokered** | брокер ищет контрагента для уникальных активов |
+**Call market** — торги в определённые моменты, **continuous** — всё время. **Off-exchange**: **dark pools** — крупные заявки без показа, меньше влияния на цену, но хуже прозрачность.
+## Заявки
+| Инструкция | Смысл |
+| **Market** | исполнить сразу по лучшей цене; цена не гарантирована |
+| **Limit** | не хуже заданной; исполнение не гарантировано |
+| **Stop** | становится рыночной, когда цена дойдёт до уровня |
+| **Hidden / iceberg** | размер скрыт полностью или частично |
+| **Day, GTC, IOC, FOK** | срок действия |
+Stop-loss sell ставят **ниже** рынка, stop buy — **выше** (защита короткой позиции).
+!! После срабатывания stop становится **market** order: при резком падении исполнится намного ниже уровня.
+## Маржинальная покупка
+$$\text{Leverage}=\frac{1}{\text{Initial margin}}$$
+Цена margin call для длинной позиции:
+$$P=P_0\left(\frac{1-\text{Initial margin}}{1-\text{Maintenance margin}}\right)$$
+>> Купил по 50, initial 40%, maintenance 25%. P = 50×0,6/0,75 = 40. Плечо 2,5: рост акции на 10% даёт 25% до процентов и комиссий.
+#= 50*0.6/0.75 ~ 40
+## Short selling
+Занял акцию, продал, позже купил дешевле и вернул. Платит дивиденды владельцу, вносит маржу. Прибыль ограничена (цена не ниже нуля), **убыток не ограничен**.
+## Ликвидность
+- **Bid–ask spread**, **market depth**, **price impact**.
+- **Free float** = акции − у инсайдеров и стратегов. **Average daily volume (ADV)** = объём / дни.
+- **Дней на выход** = позиция / (ADV × допустимая доля объёма).
+>> Позиция 600 тыс. акций, ADV 400 тыс., торгуем не больше 15% объёма: 600/(400×0,15) = 10 дней.
+#= 600/(400*0.15) ~ 10
+**Индексы акций**: broad market, multi-market, sector, style (value/growth, large/small).
+== formulas
+Плечо :: \frac{1}{\text{Initial margin}} :: 40% маржи → 2,5×
+Margin call (long) :: P_0\frac{1-IM}{1-MM} :: IM — начальная, MM — поддерживающая маржа
+Float :: \text{Shares outstanding}-\text{Insider/strategic} :: в долях или штуках
+Дней на выход :: \frac{Position}{ADV\times\text{участие}} :: чем больше, тем хуже ликвидность
+== terms
+Underwritten offering :: банк гарантирует размещение и цену
+Price discovery :: процесс, в котором торги выявляют справедливую цену
+Limit order :: заявка с предельной ценой
+Dark pool :: внебиржевая площадка без показа заявок
+Maintenance margin :: минимальная доля собственных средств на счёте
+== quiz
+? An investor buys shares at 80 with a 50% initial margin and a 30% maintenance margin. A margin call first occurs at a price *closest* to:
+* 57.14.
+- 56.00.
+- 40.00.
+> 80 × 0,5/0,7 = 57,14.
+#= 80*0.5/0.7 ~ 57.14
+? A trader who wants to be certain of the price limit but not of execution should use a:
+* limit order.
+- market order.
+- stop order.
+> Market гарантирует исполнение, но не цену.
+? A short seller's potential loss is:
+* unlimited.
+- limited to the initial sale proceeds.
+- limited to the margin deposited.
+> Цена может расти без предела.
+? In an underwritten offering, the risk that the issue cannot be sold at the offering price is borne by the:
+* investment bank.
+- issuing company.
+- stock exchange.
+> При best efforts риск остаётся у компании.
+? An order-driven market with price and time precedence gives priority to the order that:
+* offers the best price, then arrived first.
+- is the largest.
+- was placed by a dealer.
+> Сначала цена, затем время.
+?! A stock has 100 million shares outstanding, of which insiders hold 25 million and a strategic investor holds 15 million. The free float is:
+* 60 million.
+- 75 million.
+- 85 million.
+> 100 − 25 − 15.
+?! A stop-buy order is *most likely* used by an investor who:
+* has a short position and wants to limit losses.
+- has a long position and wants to limit losses.
+- wants to buy only if the price falls.
+> Ставится выше рынка: цена растёт — покупаем и закрываем short.
+?! A trader buys stock with 40% initial margin. The stock rises 12%. Ignoring interest and commissions, the return on equity invested is:
+* 30%.
+- 12%.
+- 20%.
+> 12% × 1/0,4 = 30%.
+#= 0.12/0.4 ~ 0.3
+
+@@ EQ4 | Sources of Equity Returns | Дивиденды, выкуп, сплиты | 45
+%% Хронология дивиденда, эффект сплита и выкупа, полная доходность.
+## Дивиденды
+**Regular**, **extra (special)**, **liquidating** (возврат капитала). **DRIP** — автоматическое реинвестирование. Хронология:
+| Дата | Что происходит |
+| **Declaration** | совет объявил |
+| **Ex-dividend** | купивший в этот день и позже дивиденда **не** получит; цена падает примерно на его размер |
+| **Holder-of-record** | кто в реестре; при расчётах T+1 совпадает с ex-date, при T+2 — на день позже |
+| **Payment** | деньги пришли |
+!! Последний день, чтобы купить «с дивидендом», — рабочий день **перед** ex-date.
+## Stock dividend, split, reverse split
+Денег нет: акций больше, цена ниже, капитализация и доля инвестора **те же**.
+>> 100 акций по 90. Сплит 3-к-1 → 300 по 30. Reverse 1-к-5 → 20 по 450. Stock dividend 10% → 110 по 81,82.
+#= 90/1.1 ~ 81.82
+Сплит часто делают после роста (доступность), reverse split — после падения (чтобы не снять с биржи).
+## Share repurchase
+Способы: **open market** (гибко), **fixed-price tender**, **Dutch auction tender**, **private negotiation** (greenmail). Для богатства акционера выкуп по рыночной цене **равен** дивиденду той же суммы, если налоги одинаковы.
+Влияние на EPS:
+- За свои деньги: EPS растёт, если E/P выше, чем потерянный after-tax доход на эти деньги.
+- На заёмные: EPS растёт, если **earnings yield (E/P) > after-tax cost of debt**.
+Влияние на book value на акцию: выкуп по цене **выше** BVPS снижает его, **ниже** — повышает.
+>> E/P = 5%, долг после налога 3% → EPS вырастет. Но выросло и плечо, поэтому рост EPS — ещё не рост стоимости.
+Причины выкупа: сигнал «мы дёшевы», гибкость (не обещание, как дивиденд), компенсация размывания опционами, увеличение плеча, налог.
+## Доходность
+$$\text{Price return}=\frac{P_1-P_0}{P_0},\qquad \text{Total return}=\frac{P_1-P_0+D}{P_0}$$
+>> Купил по 40, получил 1,2, продал по 43. Price return 7,5%, total return 10,5%.
+#= (43-40+1.2)/40 ~ 0.105
+Коэффициенты: **dividend payout** = D/NI, **dividend yield** = D/P, **dividend coverage** = NI/D (лучше FCFE / (дивиденды + выкуп)). Coverage меньше 1 — выплаты неустойчивы.
+== formulas
+Total return :: \frac{P_1-P_0+D_1}{P_0} :: рост цены + дивиденд
+Цена после сплита :: P\times\frac{\text{старых}}{\text{новых}} :: капитализация не меняется
+EPS после выкупа :: \frac{NI-\text{after-tax cost of funds}}{\text{Shares}-\text{Buyback}} :: растёт при E/P > cost
+Dividend coverage :: \frac{NI}{D} :: или FCFE/(D + выкуп)
+== terms
+Ex-dividend date :: первый день, когда акция торгуется без права на дивиденд
+Special dividend :: разовая дополнительная выплата
+Reverse stock split :: объединение акций, цена растёт
+Tender offer :: предложение выкупить акции у всех по заданной цене
+Earnings yield :: E/P, обратная величина P/E
+== quiz
+? To receive a declared dividend, an investor must buy the shares:
+* before the ex-dividend date.
+- on the ex-dividend date.
+- before the payment date.
+> С ex-date акция торгуется уже без дивиденда.
+? After a 2-for-1 stock split, an investor's proportional ownership of the company:
+* is unchanged.
+- doubles.
+- is halved.
+> Акций вдвое больше у всех.
+? A company borrows to repurchase shares. EPS will *most likely* increase if the:
+* earnings yield exceeds the after-tax cost of borrowing.
+- after-tax cost of borrowing exceeds the earnings yield.
+- market price exceeds book value per share.
+> Потерянная прибыль меньше эффекта от сокращения акций.
+? A share bought at 25 pays a dividend of 0.75 and is sold at 24. The total return is *closest* to:
+* −1.0%.
+- −4.0%.
+- 3.0%.
+> (24 − 25 + 0,75)/25 = −1%.
+#= -0.25/25 ~ -0.01
+? A repurchase at a price above book value per share will:
+* decrease book value per share.
+- increase book value per share.
+- leave book value per share unchanged.
+> Из капитала ушло больше, чем приходилось на выкупленные акции.
+?! Assuming equal tax treatment, a share repurchase at market price and a cash dividend of the same total amount:
+* have the same effect on shareholders' wealth.
+- differ because repurchases always create value.
+- differ because dividends always destroy value.
+> Меняется форма, а не богатство.
+?! Which sequence of dates is correct?
+* Declaration, ex-dividend, payment
+- Ex-dividend, declaration, payment
+- Declaration, payment, ex-dividend
+> Record date — между ex-dividend и payment (или совпадает с ex-date).
+?! A company has 10 million shares, net income of 20 million, and a share price of 40. It uses idle cash earning nothing to buy back 1 million shares. The new EPS is *closest* to:
+* 2.22.
+- 2.00.
+- 1.82.
+> 20/9 = 2,22.
+#= 20/9 ~ 2.22
+
+@@ EQ5 | Introduction to Equity Valuation | Введение в оценку акций | 35
+%% Цена против стоимости, три семейства моделей и чем отличаются рыночная капитализация и enterprise value.
+## Цена и стоимость
+**Intrinsic value** — стоимость, которую дал бы полностью информированный инвестор. Стоимость > цены → **undervalued**, покупаем. Стоимость < цены → **overvalued**.
+Прежде чем действовать, спроси: насколько велик разрыв, насколько я уверен в модели и входных данных, следят ли за бумагой другие аналитики, и **почему** рынок вернётся к моей оценке.
+!! Чем меньше аналитиков следит за акцией, тем правдоподобнее ошибка рынка. Для крупной известной компании большой разрыв чаще означает ошибку в **твоей** модели.
+## Четыре «стоимости»
+| | Что это | Когда полезно |
+| **Book value** | активы − обязательства по балансу | банки, материальные активы |
+| **Market cap** | цена × число акций | стоимость капитала сегодня |
+| **Enterprise value (EV)** | market cap + долг + preferred + minority − деньги и краткосрочные вложения | сравнение компаний с разным плечом, поглощения |
+| **Liquidation value** | что останется при продаже по частям | угроза банкротства |
+>> Капитализация 500, долг 200, деньги 80. EV = 620. Покупатель получит бизнес, долг и кассу.
+#= 500+200-80 ~ 620
+P/B > 1 означает, что рынок ждёт доходности выше требуемой (ROE > r).
+## Три семейства моделей
+| Модель | Идея | Плюсы | Минусы |
+| **Present value (DCF)** | сумма будущих выплат | теоретически верно | очень чувствительна к r и g |
+| **Multiplier** | сравнение по P/E, EV/EBITDA | просто, быстро, рынок | если вся группа переоценена, ошибёмся вместе с ней |
+| **Asset-based** | активы − обязательства по рыночной цене | частные, ресурсные, ликвидируемые | не видит нематериального и роста |
+Лучшая практика — использовать **несколько** моделей и сопоставить результат. Модель выбирают под доступные данные и саму компанию.
+== formulas
+Enterprise value :: MV_{equity}+MV_{debt}+Pref+NCI-Cash :: цена всего бизнеса
+Book value per share :: \frac{\text{Equity}-\text{Pref}}{\text{Shares}} :: для P/B
+== terms
+Intrinsic value :: внутренняя стоимость на основе фундаментальных данных
+Enterprise value :: рыночная стоимость бизнеса вместе с долгом без денег
+Asset-based valuation :: оценка по рыночной стоимости активов минус обязательства
+Multiplier model :: оценка через сопоставление коэффициентов
+== quiz
+? A company has 20 million shares at 15, debt of 120 million, preferred stock of 30 million, and cash of 50 million. Enterprise value is:
+* 400 million.
+- 300 million.
+- 500 million.
+> 300 + 120 + 30 − 50 = 400.
+#= 300+120+30-50 ~ 400
+? An analyst estimates an intrinsic value of 48 for a stock trading at 40. The stock appears to be:
+* undervalued.
+- overvalued.
+- fairly valued.
+> Стоимость выше цены.
+? Asset-based valuation is *most appropriate* for:
+* a company with mainly tangible assets facing liquidation.
+- a fast-growing software company.
+- a consulting firm.
+> У остальных ценность в людях и росте, на балансе её нет.
+? A weakness of the multiplier approach is that:
+* the entire comparison group may be mispriced.
+- it requires long-term cash flow forecasts.
+- it cannot be applied to unprofitable companies under any circumstances.
+> Относительная оценка. Для убыточных есть P/S и EV/S.
+? Two companies operate identical businesses, but one has much more debt. The *most appropriate* measure for comparing the value of the operations is:
+* enterprise value.
+- market capitalization.
+- book value of equity.
+> EV не зависит от структуры капитала.
+?! A stock that trades at a price-to-book ratio above 1 *most likely* indicates that investors expect the company to earn:
+* a return on equity above its required return.
+- a return on equity below its required return.
+- zero economic profit.
+> Капитал стоит больше бухгалтерского, если приносит больше требуемого.
+?! Present value models are *most* criticized for:
+* sensitivity to assumptions about growth and required return.
+- ignoring the time value of money.
+- relying on prices of comparable companies.
+> Малое изменение r − g сильно меняет результат.
+?! An analyst's model shows a widely followed large-cap stock to be 60% undervalued. The *most appropriate* first step is to:
+* re-examine the model and its inputs.
+- buy the stock immediately.
+- assume the market is irrational.
+> Вероятнее ошибка модели, чем такой промах рынка.
+
+@@ EQ6 | Discounted Cash Flow (DCF) and Growth Models | DCF и модели роста | 85
+%% DDM, FCFE, FCFF, residual income. Считаем двухэтапную модель и привилегированные акции.
+## Что дисконтируем и под какую ставку
+| Модель | Поток | Ставка | Получаем |
+| **DDM** | дивиденды | required return on equity | капитал |
+| **FCFE** | деньги акционерам | required return on equity | капитал |
+| **FCFF** | деньги всем | **WACC** | бизнес; минус долг = капитал |
+| **Residual income** | прибыль сверх требуемой | required return on equity | book value + PV(RI) |
+!! FCFF — с WACC, FCFE — с ценой капитала. Перепутанная пара — самая частая ошибка и на экзамене, и в кейсах.
+**DDM** годится, если дивиденды стабильны и отражают прибыль. **FCFE** — если не платит или платит не столько, сколько может. **FCFF** — если плечо меняется. **Residual income** — если нет дивидендов и FCF отрицателен.
+$$RI=NI-r_e\times\text{Book value}_{beg}$$
+>> NI 12, капитал 80, r = 10%: RI = 4. Компания создаёт стоимость.
+#= 12-0.1*80 ~ 4
+## Constant growth (Gordon)
+$$V_0=\frac{D_0(1+g)}{r-g}=\frac{D_1}{r-g},\qquad g=b\times ROE$$
+$b=1-\text{payout}$ — доля реинвестирования. Подходит зрелым компаниям с ростом около темпа экономики. Не работает при $g\ge r$.
+>> ROE 12%, payout 40% → g = 7,2%.
+#= 0.6*0.12 ~ 0.072
+## Multistage
+1. Дивиденды быстрой фазы дисконтируем по одному.
+2. В конце фазы: $P_n=\frac{D_{n+1}}{r-g_L}$. 3. Приводим $P_n$ на $n$ лет назад.
+>> D₀ = 1; рост 15% два года, потом 5%; r = 10%. D₁ = 1,15; D₂ = 1,3225; D₃ = 1,3886. P₂ = 1,3886/0,05 = 27,77. V₀ = 1,045 + (1,3225 + 27,77)/1,21 = 25,09.
+#= 1.15/1.1+(1.3225+1.3225*1.05/0.05)/1.21 ~ 25.09
+!! $P_2$ стоит **на конец 2-го года**, хотя считается из $D_3$. Дисконтируем на 2 года, а не на 3.
+**Two-stage** — быстрый рост, потом устойчивый. **Three-stage** — рост, переход, зрелость: для молодых компаний. **H-model** — рост плавно снижается.
+## Привилегированные акции
+Бессрочные: $V_0=\frac{D}{r}$. Со сроком: PV дивидендов + номинал.
+**Опционы**: callable → **дешевле** (право у компании). Putable, convertible → **дороже** (право у инвестора).
+>> Номинал 100, дивиденд 6%, r = 7,5%: V = 80.
+#= 6/0.075 ~ 80
+## Слабые места
+Терминальная стоимость — часто 60–80% ответа. При r = 9% рост 4% → множитель 20, рост 5% → 25: один процентный пункт меняет ответ на четверть. Поэтому результат показывают **диапазоном** (таблица чувствительности).
+== formulas
+Gordon growth :: V_0=\frac{D_1}{r-g} :: при r > g
+Sustainable growth :: g=b\times ROE :: b = 1 − payout
+Двухэтапная DDM :: V_0=\sum_{t=1}^{n}\frac{D_t}{(1+r)^t}+\frac{D_{n+1}/(r-g_L)}{(1+r)^n} :: P_n приводим на n лет
+Residual income :: NI-r_eB_0 :: V₀ = B₀ + ΣPV(RI)
+Preferred :: \frac{D}{r} :: бессрочная, без опционов
+== terms
+Dividend discount model :: стоимость акции как PV будущих дивидендов
+Sustainable growth rate :: рост без нового выпуска акций при той же структуре капитала
+Residual income :: прибыль сверх требуемой на балансовый капитал
+Terminal value :: стоимость в конце прогнозного периода
+== quiz
+? Free cash flow to the firm should be discounted at the:
+* weighted average cost of capital.
+- required return on equity.
+- after-tax cost of debt.
+> Поток принадлежит всем поставщикам капитала.
+? A stock just paid a dividend of 2.00. Dividends are expected to grow 20% for one year and 4% thereafter. With a required return of 10%, the value is *closest* to:
+* 40.00.
+- 41.60.
+- 34.67.
+> D₁ = 2,40; D₂ = 2,496; P₁ = 2,496/0,06 = 41,60; V₀ = (2,40 + 41,60)/1,10 = 40,00.
+#= (2.4+2.4*1.04/0.06)/1.1 ~ 40
+? A company has an ROE of 15% and a dividend payout ratio of 60%. Its sustainable growth rate is:
+* 6.0%.
+- 9.0%.
+- 15.0%.
+> (1 − 0,6) × 15% = 6%.
+#= 0.4*0.15 ~ 0.06
+? Relative to an otherwise identical straight preferred share, a callable preferred share should be valued:
+* lower.
+- higher.
+- the same.
+> Эмитент выкупит, когда ему выгодно.
+? A perpetual preferred share with a 5.50 annual dividend is priced at 68.75. The market's required return is:
+* 8.00%.
+- 5.50%.
+- 7.25%.
+> 5,5/68,75 = 8%.
+#= 5.5/68.75 ~ 0.08
+?! A company that has never paid a dividend but generates stable free cash flow is *best* valued with:
+* an FCFE model.
+- a constant growth dividend discount model.
+- an asset-based model.
+> FCFE показывает, сколько могла бы платить.
+?! Net income is 45, beginning book value of equity is 300, and the required return on equity is 12%. Residual income is:
+* 9.
+- 36.
+- 45.
+> 45 − 36 = 9.
+#= 45-0.12*300 ~ 9
+?! In a two-stage dividend discount model, increasing the assumed long-term growth rate slightly will *most likely*:
+* increase the terminal value more than proportionally.
+- decrease the terminal value.
+- affect only the first-stage dividends.
+> Знаменатель r − g мал, любое изменение усиливается.
+
+@@ EQ7 | Relative Value Equity Valuation Approaches | Относительная оценка: мультипликаторы | 65
+%% P/E, P/B, P/S, P/CF, EV/EBITDA: когда какой и как связать с фундаментом.
+## Два способа получить «правильный» мультипликатор
+1. **Comparables** — смотрим, сколько рынок платит за похожие компании (**law of one price**).
+2. **Forecasted fundamentals** — выводим из роста, риска, выплат:
+$$\frac{P_0}{E_1}=\frac{D_1/E_1}{r-g}=\frac{1-b}{r-g}$$
+>> Payout 40%, r = 11%, g = 7%: justified forward P/E = 0,4/0,04 = 10. Торгуется по 14 → переоценена, если предпосылки верны.
+#= 0.4/0.04 ~ 10
+!! Больший payout сам по себе не всегда поднимает P/E: меньше реинвестиций → ниже g. Это «dividend displacement of earnings».
+## Trailing, current, forward
+**Trailing** — прибыль за последние 12 месяцев (факт, но может содержать разовое). **Current** — текущий год, часть факт, часть прогноз. **Forward (leading)** — прогноз на следующие 12 месяцев; логичнее, но зависит от прогноза. При растущей прибыли forward P/E **ниже** trailing.
+## Какой мультипликатор выбрать
+| Multiple | Плюсы | Минусы |
+| **P/E** | прибыль — главный драйвер | не работает при убытке, зависит от учёта и плеча |
+| **P/B** | почти всегда положителен, банки | не видит нематериального, инфляция искажает |
+| **P/S** | для убыточных и цикличных, трудно исказить | не видит затрат и плеча |
+| **P/CF** | труднее манипулировать | определений много, лучше FCF |
+| **EV/EBITDA** | сравнивает компании с **разным плечом**, амортизацией | EBITDA не учитывает капвложения и WC |
+| **EV/Sales** | как P/S, но с учётом долга | не видит маржи |
+>> Компания A: P/E 12, D/E 2,0. Компания B: P/E 16, D/E 0,1. Дешевизна A может быть просто ценой риска. EV/EBITDA покажет: 9 против 9.
+## Peer group
+Похожий **бизнес**, размер, рост, риск, маржа, регион. Берут медиану, чтобы убрать выбросы. **Harmonic mean** — для мультипликаторов портфеля.
+**Time-series**: сравнить с собственной историей. **Cross-sectional**: сравнить с аналогами сегодня.
+## Цикл
+У цикличных компаний на **дне** прибыль мала и P/E **высок**, на пике — наоборот (Molodovsky effect). Лечат нормализованной прибылью.
+== formulas
+Justified forward P/E :: \frac{P_0}{E_1}=\frac{1-b}{r-g} :: b — доля реинвестирования
+Justified trailing P/E :: \frac{P_0}{E_0}=\frac{(1-b)(1+g)}{r-g} :: больше forward в (1+g) раз
+EV/EBITDA :: \frac{MV_{eq}+Debt-Cash}{EBITDA} :: разное плечо
+P/B и ROE :: \frac{P_0}{B_0}=\frac{ROE-g}{r-g} :: P/B > 1 при ROE > r
+== terms
+Law of one price :: одинаковые активы должны стоить одинаково
+Trailing P/E :: цена к прибыли за прошлые 12 месяцев
+Forward P/E :: цена к прогнозной прибыли
+Peer group :: группа сопоставимых компаний
+== quiz
+? A company retains 70% of its earnings, has a required return of 12%, and is expected to grow at 9%. Its justified forward P/E is:
+* 10.0.
+- 23.3.
+- 8.3.
+> 0,30/0,03 = 10. Если подставить долю реинвестирования вместо payout, выйдет 23,3.
+#= 0.3/0.03 ~ 10
+? Which multiple is *most appropriate* for comparing companies with very different capital structures?
+* EV/EBITDA
+- P/E
+- P/B
+> И числитель, и знаменатель до распределения между долгом и капиталом.
+? For a company with steadily growing earnings, the forward P/E is:
+* lower than the trailing P/E.
+- higher than the trailing P/E.
+- equal to the trailing P/E.
+> Та же цена, больше прибыль.
+? An analyst wants to value an unprofitable start-up relative to its peers. The *most appropriate* multiple is:
+* price-to-sales.
+- price-to-earnings.
+- dividend yield.
+> Прибыли нет, а выручка есть.
+? A company has a market cap of 900, debt of 300, cash of 100, and EBITDA of 110. Its EV/EBITDA is:
+* 10.0.
+- 8.2.
+- 11.8.
+> (900 + 300 − 100)/110 = 10.
+#= 1100/110 ~ 10
+?! At the bottom of a business cycle, the trailing P/E of a cyclical company is *most likely* to be:
+* unusually high.
+- unusually low.
+- unaffected by the cycle.
+> Прибыль почти нулевая, а цена уже смотрит вперёд.
+?! All else equal, which change would *most likely* increase the justified P/E?
+* A lower required return
+- A lower growth rate
+- A higher level of systematic risk
+> Меньше r − g.
+?! The price-to-book ratio is *most* useful when valuing:
+* banks with mostly liquid financial assets.
+- software companies with large internally developed intangibles.
+- service firms with few tangible assets.
+> Баланс банка близок к рыночной стоимости.
+
+@@ EQ8 | Financial Statement Forecasting in Equity Valuation | Прогноз отчётности для оценки | 45
+%% Как прогноз превращается в стоимость. Практическое продолжение FS12.
+## Зачем модель
+Прогноз отчётности связывает **историю** о компании с **числом**. Он показывает, какие предпосылки важны, и позволяет быстро пересчитать оценку после новостей.
+## Как строят
+1. Выбрать **драйверы**: объём и цена, доля рынка, загрузка, клиенты и средний чек.
+2. Отчёт о прибылях → баланс → денежный поток, проверка: деньги в CFS = деньгам в балансе.
+3. Потоки (дивиденды, FCFE, FCFF) → терминальная стоимость → дисконт.
+4. Сценарии и чувствительность.
+| Тип компании | Главное в модели |
+| Зрелая | маржа, выплаты, рост около ВВП |
+| Растущая | размер рынка, доля, срок до прибыли, потребность в капитале |
+| Цикличная | положение в цикле, нормализованная прибыль |
+| Банк | кредитный портфель, маржа, резервы, капитал; FCFF не применим |
+| Ресурсная | цена сырья, запасы, себестоимость добычи |
+## Что проверить в чужой модели
+- Рост выручки против роста рынка: компания не может вечно расти быстрее отрасли.
+- Рост без капвложений и оборотного капитала — ошибка.
+- Маржа растёт каждый год без причины. - Ставка налога и долг согласованы.
+- Терминальный рост ≤ номинальный рост экономики. - Доля терминальной стоимости в ответе.
+>> FCFF: 50, 55, 60 за три года, затем рост 3%, WACC 9%. TV₃ = 60×1,03/0,06 = 1 030. EV = 45,9 + 46,3 + 46,3 + 795,3 = 933,8. Долг 200, деньги 34, акций 100 → 7,68 на акцию. TV даёт 85%.
+#= 50/1.09+55/1.09**2+60/1.09**3+1030/1.09**3 ~ 933.8
+#= (933.8-200+34)/100 ~ 7.68
+## От EV к цене акции
+$$\text{Цена акции}=\frac{EV-\text{Debt}-\text{Preferred}-\text{NCI}+\text{Cash}}{\text{Diluted shares}}$$
+!! Берём **diluted** shares: опционы сотрудников заберут часть стоимости.
+**Exit multiple** — другой способ для TV: EBITDA последнего года × отраслевой EV/EBITDA. Полезно сравнить с методом роста: какой рост подразумевает мультипликатор.
+== formulas
+Терминальная стоимость FCFF :: TV_n=\frac{FCFF_{n+1}}{WACC-g} :: g ≤ рост экономики
+Цена акции из EV :: \frac{EV-Debt-Pref-NCI+Cash}{\text{Diluted shares}} :: мост от бизнеса к акции
+== terms
+Value driver :: показатель, от которого сильнее всего зависит стоимость
+Exit multiple :: мультипликатор для терминальной стоимости
+Scenario analysis :: оценка при согласованных наборах предпосылок
+Base case :: наиболее вероятный сценарий
+== quiz
+? An analyst forecasts FCFF of 40 next year growing at 2% forever with a WACC of 10%. The company has debt of 150 and cash of 25. Equity value is:
+* 375.
+- 500.
+- 350.
+> EV = 40/0,08 = 500; 500 − 150 + 25 = 375.
+#= 40/0.08-150+25 ~ 375
+? Which assumption in a long-term forecast is *least* reasonable?
+* Perpetual growth of 9% in an economy growing at 5% nominally
+- Capital expenditures rising with revenue
+- A margin that reverts toward the industry average
+> Компания стала бы больше экономики.
+? The number of shares used to convert equity value to value per share should *most appropriately* be:
+* diluted shares.
+- authorized shares.
+- free-float shares.
+> С учётом опционов и конвертируемых бумаг.
+? For a bank, an analyst would *least likely* rely on:
+* FCFF discounted at WACC.
+- net interest margin forecasts.
+- forecasts of loan loss provisions.
+> Долг для банка — сырьё, а не источник финансирования, поэтому FCFF теряет смысл.
+? If the terminal value represents 90% of the estimated value, the analyst should *most likely*:
+* test the sensitivity of the result to long-term growth and discount rate.
+- conclude that the model is accurate.
+- remove the terminal value from the valuation.
+> Почти весь ответ зависит от двух чисел — покажи их диапазон.
+?! Estimating terminal value as 8 times final-year EBITDA is an example of:
+* an exit multiple approach.
+- a perpetual growth approach.
+- an asset-based approach.
+> Стоимость через рыночный мультипликатор.
+?! A model shows revenue doubling in five years with no increase in fixed assets or working capital. This *most likely*:
+* overstates free cash flow.
+- understates free cash flow.
+- has no effect on free cash flow.
+> Рост требует вложений, они уменьшают свободный поток.
+?! For a company early in its life cycle, the *most* critical forecast input is *most likely*:
+* market size and achievable market share.
+- the dividend payout ratio.
+- the current net profit margin.
+> Прибыли и дивидендов ещё нет.
+
+@@ EQ9 | Industry and Competitive Analysis | Анализ отрасли | 50
+%% Как определить отрасль, измерить её и понять, кто удержит прибыль.
+## Зачем
+Отрасль объясняет большую часть различий в прибыльности и доходности. Анализ нужен для понимания бизнеса, отбора идей, прогноза и сравнения.
+## Как группируют компании
+- **По товарам и услугам** — основной способ. Системы: **GICS** (S&P/MSCI), **ICB** (FTSE), **TRBC**. Уровни: sector → industry group → industry → sub-industry. Относят по главному источнику **выручки**.
+- **По чувствительности к циклу**: cyclical (авто, жильё) и non-cyclical (defensive и growth).
+- **Статистически**: по корреляции доходностей. Минус: может дать случайные группы.
+- По географии, размеру, ESG.
+!! Аналитик делает **peer group** уже, чем классификация: похожая деятельность, те же факторы спроса и затрат. Компания с двумя крупными сегментами попадает в две группы.
+## Измерить отрасль
+Размер (продажи), рост против ВВП, прибыльность (ROIC против WACC), концентрация, доли и их устойчивость.
+**Доля рынка стабильна**, если: высокие издержки переключения, долгие циклы продукта, мало новинок. **Высокая концентрация** обычно, но не всегда, даёт власть над ценой; важнее, на чём конкурируют. **Загрузка мощностей**: избыток → ценовая война. Физические мощности строят и закрывают долго, услуги перестраиваются быстро.
+## Five Forces
+| Сила | Конкуренция сильнее, когда |
+| **Rivalry** | много равных игроков, медленный рост, высокие постоянные затраты, одинаковый товар, трудно уйти |
+| **New entrants** | низкие барьеры |
+| **Substitutes** | есть дешёвая замена, легко переключиться |
+| **Buyers** | мало крупных покупателей, стандартный товар |
+| **Suppliers** | мало поставщиков, уникальный ресурс |
+Сильные силы → низкая прибыль отрасли.
+>> Авиаперевозки: одинаковый продукт, высокие постоянные издержки, сильные поставщики (два производителя самолётов), чувствительные к цене клиенты. Поэтому ROIC годами ниже WACC.
+## PESTLE
+**Political, Economic, Social, Technological, Legal, Environmental** — внешние силы, влияющие на рост и риски.
+## Жизненный цикл отрасли
+| Стадия | Признаки |
+| **Embryonic** | медленный рост, высокие цены, много провалов |
+| **Growth** | быстрый рост, цены падают, конкуренция слабая |
+| **Shakeout** | рост замедляется, избыток мощностей, уходят слабые |
+| **Mature** | рост как у экономики, консолидация, стабильные доли |
+| **Decline** | отрицательный рост, ценовые войны, слияния |
+== terms
+GICS :: международная классификация отраслей S&P и MSCI
+Barriers to entry :: препятствия для новых конкурентов
+Shakeout :: стадия, когда слабые уходят из отрасли
+Peer group :: узкая группа сопоставимых компаний
+PESTLE :: внешние факторы: политика, экономика, общество, технологии, право, экология
+== quiz
+? Slowing growth, excess capacity, and cost cutting as weaker companies fail are characteristic of the:
+* shakeout stage.
+- growth stage.
+- mature stage.
+> На зрелой стадии слабые уже ушли, доли стабильны.
+? Which condition *most likely* increases rivalry within an industry?
+* High fixed costs and undifferentiated products
+- Rapid demand growth
+- Low exit barriers
+> Каждый борется за загрузку, снижая цену.
+? Commercial classification systems such as GICS assign a company to an industry based primarily on:
+* its principal business activity.
+- its statistical correlation with other stocks.
+- its country of incorporation.
+> Смотрят на главный источник выручки.
+? An industry with high concentration and little new capacity *most likely* has:
+* greater pricing power.
+- lower barriers to entry.
+- weaker returns on invested capital.
+> Мало игроков и нет избытка — можно держать цену.
+? Buyer power in an industry is *most likely* high when:
+* a few large customers buy most of the output.
+- switching costs for customers are high.
+- the product is unique.
+> Крупный покупатель диктует условия.
+?! A new carbon regulation affecting cement producers is *best* analyzed under which framework?
+* PESTLE
+- DuPont
+- The industry life cycle
+> Legal / Environmental факторы.
+?! Compared with companies in cyclical industries, non-cyclical companies *most likely* have:
+* more stable earnings through the business cycle.
+- greater sensitivity to GDP growth.
+- higher operating leverage.
+> Спрос слабо зависит от фазы.
+?! Market shares in an industry tend to be *most* stable when:
+* switching costs are high and product innovation is slow.
+- barriers to entry are low.
+- new products are introduced frequently.
+> Клиенты остаются, повода уйти нет.
+
+@@ EQ10 | Company Analysis: Past, Present, and Future | Анализ компании | 45
+%% От отрасли к компании: стратегия, выручка, операционный рычаг, капитал.
+## Стратегия
+| Стратегия | В чём | Что видно в цифрах |
+| **Cost leadership** | самые низкие издержки | высокая доля, масштаб, низкая маржа, высокая оборачиваемость |
+| **Differentiation** | уникальность, готовы платить больше | высокая gross margin, расходы на R&D и маркетинг |
+| **Focus** | одно из двух в узкой нише | небольшой размер, верные клиенты |
+Застрять посередине — худший вариант.
+## Выручка
+Разложи на драйверы: **объём × цена** или рынок × доля. **Pricing power** проверяется просто: компания поднимает цену, а доля и маржа не падают.
+Экономический смысл: органический рост, поглощения, валюта, структура продаж (mix) — оцени отдельно.
+>> Выручка +12%: из них 8% — купленная компания, 3% — курс, 1% — органический рост. История намного слабее заголовка.
+## Операционная прибыльность
+$$DOL=\frac{\%\Delta\text{Operating income}}{\%\Delta\text{Sales}}=\frac{Q(P-V)}{Q(P-V)-F}$$
+Большие постоянные издержки → высокий DOL → прибыль сильнее колеблется.
+>> Q = 1 000, P = 20, V = 12, F = 5 000. DOL = 8 000/3 000 = 2,67. Продажи +10% → операционная прибыль +26,7%.
+#= 8000/3000 ~ 2.67
+$$DFL=\frac{\text{EBIT}}{\text{EBIT}-\text{Interest}},\qquad DTL=DOL\times DFL$$
+## Капитал
+- **Working capital**: CCC против конкурентов, причины различий.
+- **Capital investments**: ROIC против WACC, доля поддерживающих вложений, история поглощений.
+- **Capital structure**: Debt/EBITDA, coverage, сроки погашения, валюта долга.
+**Источники и использование денег**: откуда пришли, куда ушли — лучше всего показывает, что менеджмент делает, а не говорит.
+## Будущее
+Базовый прогноз + что может его сломать. Прошлое полезно, если структура отрасли и стратегия не изменились.
+!! Высокая gross margin при низкой operating margin — дорогие продажи и администрация, а не проблема продукта.
+== formulas
+Operating leverage :: DOL=\frac{Q(P-V)}{Q(P-V)-F} :: чувствительность EBIT к продажам
+Financial leverage :: DFL=\frac{EBIT}{EBIT-Interest} :: чувствительность прибыли к EBIT
+Total leverage :: DTL=DOL\times DFL :: чувствительность прибыли к продажам
+== terms
+Cost leadership :: стратегия самых низких издержек
+Differentiation :: стратегия уникального продукта
+Pricing power :: способность поднять цену без потери клиентов
+Operating leverage :: доля постоянных издержек, усиливающая колебания прибыли
+Organic growth :: рост без поглощений и курсовых эффектов
+== quiz
+? A company sells 5,000 units at 40 with variable cost of 25 and fixed costs of 45,000. Its degree of operating leverage is:
+* 2.5.
+- 1.7.
+- 4.4.
+> 75 000/(75 000 − 45 000) = 2,5.
+#= 75000/30000 ~ 2.5
+? High gross margins, heavy spending on research and brand advertising *most likely* indicate a strategy of:
+* differentiation.
+- cost leadership.
+- low-cost focus.
+> Клиент платит за уникальность.
+? A company's reported revenue grew 15%, of which acquisitions contributed 9% and currency 4%. Organic growth is *closest* to:
+* 2%.
+- 15%.
+- 6%.
+> 15 − 9 − 4.
+? With DOL of 3.0, a 5% decline in sales will *most likely* cause operating income to:
+* decline by 15%.
+- decline by 5%.
+- decline by 1.7%.
+> 3 × 5%.
+? Evidence of pricing power is *strongest* when a company:
+* raises prices without losing market share or margin.
+- gains share after cutting prices.
+- maintains prices while input costs fall.
+> Клиенты остаются и после повышения.
+?! A company has EBIT of 80 and interest of 20. A 10% increase in EBIT will increase pretax income by *approximately*:
+* 13.3%.
+- 10.0%.
+- 25.0%.
+> DFL = 80/60 = 1,33.
+#= 80/60*10 ~ 13.3
+?! A company with a cost leadership strategy *most likely* exhibits:
+* high asset turnover and thin margins.
+- low asset turnover and high margins.
+- high research spending relative to sales.
+> Зарабатывает объёмом.
+?! A company consistently earns ROIC below its WACC while making large acquisitions. This *most likely* suggests:
+* value-destroying capital allocation.
+- efficient use of leverage.
+- strong organic growth.
+> Каждый вложенный доллар приносит меньше своей стоимости.
+
+@@ EQ11 | Equity Analyst Research Reports | Аналитические отчёты | 30
+%% Новый модуль 2027 года. Пригодится прямо в работе: структура отчёта и разница sell-side и buy-side.
+## Из чего состоит отчёт
+| Раздел | Что там |
+| **Front page** | рекомендация, целевая цена, текущая цена, ключевые цифры, суть идеи в 3–4 предложениях |
+| **Investment thesis** | почему рынок ошибается и что это исправит (**catalysts**) |
+| **Company and industry** | бизнес, доля, конкуренция |
+| **Financial analysis and forecasts** | драйверы, прогноз, сравнение с **consensus** |
+| **Valuation** | методы, предпосылки, чувствительность |
+| **Risks** | что может опровергнуть идею, в обе стороны |
+| **ESG и governance** | существенные факторы |
+| **Disclosures** | конфликты интересов, определения рейтингов |
+**Initiating coverage** — первый большой отчёт. Затем короткие **notes** по событиям.
+!! Факты и мнения в отчёте должны быть чётко разделены, а у рекомендации — разумная основа. Это требование и Standard V.
+## Sell-side и buy-side
+| | Sell-side | Buy-side |
+| Где работает | брокер, инвестбанк | фонд, управляющая компания |
+| Читатель | клиенты, публика | свой портфельный менеджер |
+| Охват | несколько компаний одной отрасли, глубоко | шире, только нужное фонду |
+| Результат | рекомендация, целевая цена | решение о позиции |
+| Конфликт | инвестбанк, доступ к менеджменту, комиссии | свои позиции |
+Sell-side рекомендации смещены к «Buy». Поэтому изменение рейтинга или прогноза информативнее самого уровня.
+**Independent research** — без торговли и инвестбанка, доход от подписки.
+## Почему оценки расходятся
+Аналитики видят одни и те же отчёты, но различаются: рост и маржа, требуемая доходность, метод и группа аналогов, горизонт, вероятности сценариев.
+>> Аналитик A: g = 3%, r = 9%, FCFE₁ = 6 → 100. Аналитик B: g = 4%, r = 9% → 120. Один процентный пункт роста — 20% цены.
+#= 6/0.06 ~ 100
+#= 6/0.05 ~ 120
+Читая чужой отчёт, найди одну-две предпосылки, которые дают основную часть разницы с твоей оценкой.
+== terms
+Investment thesis :: обоснование, почему бумага оценена неверно
+Catalyst :: событие, которое приблизит цену к стоимости
+Sell-side analyst :: аналитик брокера, пишет для клиентов
+Buy-side analyst :: аналитик фонда, пишет для своего управляющего
+Consensus estimate :: средний прогноз аналитиков по рынку
+== quiz
+? Research prepared by an analyst at an asset manager for internal portfolio managers is *best* described as:
+* buy-side research.
+- sell-side research.
+- independent research.
+> Своя компания покупает — buy-side.
+? An event expected to cause the market price to move toward the analyst's estimate of value is a:
+* catalyst.
+- covenant.
+- benchmark.
+> Например, запуск продукта или продажа подразделения.
+? Two analysts use the same model and cash flow forecasts but reach different values. The *most likely* reason is different assumptions about:
+* the discount rate or long-term growth.
+- the historical income statement.
+- the current share price.
+> Прошлое и цена у всех одни.
+? Relative to buy-side analysts, sell-side analysts *most likely* face a conflict of interest from:
+* investment banking relationships of their employer.
+- the performance fees of their fund.
+- the fund's existing holdings.
+> Остальные два — конфликты buy-side.
+? In a research report, forecasts of future earnings should be:
+* clearly distinguished from facts.
+- omitted because they are uncertain.
+- presented as facts if based on management guidance.
+> Требование честной подачи.
+?! The front page of an equity research report *most likely* includes:
+* the recommendation, target price, and summary of the thesis.
+- the full derivation of the discount rate.
+- a complete list of the company's customers.
+> Читатель должен понять идею за минуту.
+?! Given the known bias in sell-side ratings, investors *most likely* find greater information in:
+* changes in ratings and estimates.
+- the average level of ratings.
+- the number of "Buy" ratings.
+> Уровень завышен у всех, а изменение — новость.
+?! A report that begins coverage of a company with detailed analysis is called:
+* an initiation report.
+- a maintenance note.
+- a consensus report.
+> Дальше выходят короткие обновления.
+
+@@ EQ12 | The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models | CAPM, рыночная модель и факторы | 55
+%% Откуда берётся требуемая доходность капитала. В 2027 раздел о многофакторных моделях расширен.
+## CAPM
+$$E(R_i)=R_f+\beta_i\,[E(R_m)-R_f]$$
+В скобках — **equity risk premium (ERP)**. Рынок платит только за **systematic** риск: остальной убирается диверсификацией бесплатно.
+>> Rf = 4%, ERP = 5%, β = 1,3 → 10,5%.
+#= 4+1.3*5 ~ 10.5
+Откуда вводные: Rf — доходность долгих гособлигаций; β — регрессия на индекс, часто **adjusted** = 2/3 × raw + 1/3 × 1 (бета тянется к единице); ERP — исторический или прогнозный.
+>> Raw β = 1,6 → adjusted 1,4.
+#= 2/3*1.6+1/3 ~ 1.4
+## Market model
+$$R_i=\alpha_i+\beta_iR_m+\varepsilon_i$$
+Это **статистическая** модель: описывает, что было. CAPM — **равновесная теория**: говорит, что должно быть. По рыночной модели разделяют риск:
+$$\sigma_i^2=\beta_i^2\sigma_m^2+\sigma_\varepsilon^2$$
+>> β = 1,2, σ_m = 15%, σ_i = 25%. Систематическая: 0,0324, общая 0,0625, специфическая 0,0301. R² = 52%.
+#= (1.2*0.15)**2/0.0625 ~ 0.518
+## Бета без долга
+Если акция не торгуется, берут бету аналога, очищают от его долга и накладывают свой:
+$$\beta_{asset}=\beta_{equity}\frac{1}{1+(1-t)\frac{D}{E}}$$
+>> Аналог: β = 1,5, D/E = 0,5, t = 20% → β_asset = 1,071. Наша D/E = 1,0 → β = 1,071×1,8 = 1,93.
+#= 1.5/1.4 ~ 1.071
+#= 1.5/1.4*1.8 ~ 1.93
+## APT и многофакторные модели
+**Arbitrage pricing theory**: доходность линейно зависит от нескольких факторов. Предпосылок меньше, чем у CAPM, но теория **не называет** факторы и не требует рыночного портфеля.
+$$E(R_i)=R_f+\beta_{i,1}\lambda_1+\dots+\beta_{i,K}\lambda_K$$
+| Тип модели | Факторы |
+| **Macroeconomic** | сюрпризы инфляции, ВВП, ставок |
+| **Fundamental** | размер, value, прибыльность, моментум |
+| **Statistical** | главные компоненты, без названия |
+**Fama–French 3**: рынок (MKT), размер (**SMB** — малые минус крупные), стоимость (**HML** — высокий B/M минус низкий). **Carhart** добавил momentum (**WML/UMD**). Пятифакторная — прибыльность (**RMW**) и инвестиции (**CMA**).
+>> Rf 3%; β_mkt 1,1; β_SMB 0,4; β_HML −0,2; премии 5%, 2%, 3%. E(R) = 3 + 5,5 + 0,8 − 0,6 = 8,7%.
+#= 3+1.1*5+0.4*2-0.2*3 ~ 8.7
+!! Отрицательный β_HML — акция ведёт себя как **growth**. Положительный β_SMB — как **small cap**.
+**Bond yield plus risk premium** — быстрая альтернатива: доходность собственных облигаций + 3–5%.
+== formulas
+CAPM :: E(R_i)=R_f+\beta_i[E(R_m)-R_f] :: только систематический риск
+Adjusted beta :: \tfrac23\beta_{raw}+\tfrac13 :: тянется к единице
+Unlevered beta :: \beta_a=\frac{\beta_e}{1+(1-t)D/E} :: обратно: умножить на скобку
+Разложение риска :: \sigma_i^2=\beta_i^2\sigma_m^2+\sigma_\varepsilon^2 :: R² = систематическая/общая
+Fama–French :: R_f+\beta_1MKT+\beta_2SMB+\beta_3HML :: + WML у Carhart
+== terms
+Equity risk premium :: ожидаемая доходность рынка сверх безрисковой
+Arbitrage pricing theory :: многофакторная теория на основе отсутствия арбитража
+SMB :: доходность малых компаний минус крупных
+HML :: доходность value минус growth
+Pure-play method :: оценка беты по торгуемому аналогу
+== quiz
+? The risk-free rate is 3%, the expected market return is 9%, and a stock's beta is 1.4. The required return on the stock is:
+* 11.4%.
+- 12.6%.
+- 15.6%.
+> 3 + 1,4 × (9 − 3) = 11,4%. 15,6% — если принять 9% за премию.
+#= 3+1.4*6 ~ 11.4
+#= 3+1.4*9 ~ 15.6
+? Under the CAPM, investors are compensated for bearing:
+* systematic risk only.
+- total risk.
+- company-specific risk only.
+> Специфический риск убирается диверсификацией.
+? Compared with the CAPM, arbitrage pricing theory:
+* does not specify the identity of the risk factors.
+- requires that all investors hold the market portfolio.
+- uses only one risk factor.
+> Факторы приходится подбирать самому.
+? A stock has a positive loading on SMB and a negative loading on HML. The stock *most likely* behaves like a:
+* small-cap growth stock.
+- small-cap value stock.
+- large-cap growth stock.
+> SMB > 0 — малая, HML < 0 — growth.
+? A comparable company has an equity beta of 1.20, D/E of 0.60, and a tax rate of 25%. Its asset beta is *closest* to:
+* 0.83.
+- 0.75.
+- 1.74.
+> 1,2/(1 + 0,75 × 0,6) = 0,828.
+#= 1.2/1.45 ~ 0.83
+?! A stock's raw beta is 0.70. Its adjusted beta using the Blume method is:
+* 0.80.
+- 0.70.
+- 0.90.
+> 2/3 × 0,7 + 1/3 = 0,80.
+#= 2/3*0.7+1/3 ~ 0.8
+?! A stock has a beta of 0.8; the market standard deviation is 20% and the stock's is 32%. The proportion of total variance that is systematic is:
+* 25%.
+- 50%.
+- 75%.
+> (0,8 × 0,2)²/0,32² = 0,0256/0,1024 = 25%.
+#= 0.16**2/0.32**2 ~ 0.25
+?! The bond yield plus risk premium approach estimates the cost of equity by adding a premium to:
+* the yield on the company's own long-term debt.
+- the yield on short-term government bills.
+- the expected dividend yield.
+> Акция рискованнее облигации той же компании.

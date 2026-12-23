@@ -1,0 +1,327 @@
+import { useEffect, useMemo, useState } from "react";
+import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS } from "../lib/content.js";
+import { useStore, setTag, TAGS, errKey, set, PASS } from "../lib/store.js";
+import { startTraining, startExam, pick, goTo, finishRun, startModuleTest } from "../lib/session.js";
+import { Options, Explain } from "../ui/Question.jsx";
+import { T } from "../lib/inline.jsx";
+import { Head, pct, mmss, useTick, useKeys, ruDate } from "../ui/bits.jsx";
+
+export function Practice() {
+  const s = useStore();
+  const [codes, setCodes] = useState(() => {
+    const done = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
+    return done.length ? done : ["QM"];
+  });
+  const [n, setN] = useState(20);
+  const [timed, setTimed] = useState(false);
+  const [filter, setFilter] = useState("all");
+  const [msg, setMsg] = useState("");
+  const toggle = (c) => setCodes((x) => (x.includes(c) ? x.filter((y) => y !== c) : [...x, c]));
+  const go = () => {
+    setMsg("");
+    if (!codes.length) return setMsg("Выбери хотя бы одну тему.");
+    if (!startTraining({ codes, n, timed, filter }))
+      setMsg(filter === "wrong" ? "В этих темах нет ошибок в журнале. Выбери другой набор вопросов." : "Для такого выбора вопросов нет. Добавь тему.");
+  };
+  const resume = s.run && !s.run.done && Object.keys(s.run.picks).length > 0;
+
+  return (
+    <div className="page">
+      <Head title="Практика" sub={`${COUNTS.questions} вопросов с разбором и ${COUNTS.gens} видов расчётных задач, в которых числа каждый раз новые.`} />
+      {resume && (
+        <p className="note">
+          Не закончено: {s.run.title}, {Object.keys(s.run.picks).length} из {s.run.ids.length}. <a href="#/run">Продолжить</a>
+        </p>
+      )}
+      <div className="cols">
+        <section>
+          <h2>Тренировка</h2>
+          <fieldset>
+            <legend>Темы</legend>
+            <div className="chips">
+              {TOPICS.map((t) => (
+                <button key={t.code} type="button" className="chip" aria-pressed={codes.includes(t.code)} onClick={() => toggle(t.code)}>
+                  {t.ru}
+                </button>
+              ))}
+            </div>
+            <button type="button" className="link" onClick={() => setCodes(codes.length === TOPICS.length ? [] : TOPICS.map((t) => t.code))}>
+              {codes.length === TOPICS.length ? "Снять все" : "Выбрать все"}
+            </button>
+          </fieldset>
+          <fieldset>
+            <legend>Вопросы</legend>
+            <Radio name="f" value={filter} set={setFilter} opts={[["all", "Любые"], ["new", "Ещё не решал"], ["wrong", "Из журнала ошибок"], ["calc", "Только расчёты"]]} />
+          </fieldset>
+          <fieldset>
+            <legend>Сколько</legend>
+            <Radio name="n" value={n} set={setN} opts={[[10, "10"], [20, "20"], [30, "30"], [60, "60"]]} />
+          </fieldset>
+          <fieldset>
+            <legend>Режим</legend>
+            <Radio name="t" value={timed} set={setTimed} opts={[[false, "Разбор после каждого ответа"], [true, "На время, 90 секунд на вопрос"]]} />
+          </fieldset>
+          {msg && (
+            <p className="warn" role="alert">
+              {msg}
+            </p>
+          )}
+          <button className="btn main" onClick={go}>
+            Начать тренировку
+          </button>
+        </section>
+        <Mocks s={s} />
+      </div>
+    </div>
+  );
+}
+
+const Radio = ({ name, value, set: f, opts }) => (
+  <div className="chips">
+    {opts.map(([v, l]) => (
+      <label key={String(v)} className="chip">
+        <input type="radio" name={name} checked={value === v} onChange={() => f(v)} />
+        {l}
+      </label>
+    ))}
+  </div>
+);
+
+function Mocks({ s }) {
+  const forms = [
+    [1, "Пробный 1"],
+    [2, "Пробный 2"],
+    [3, "Пробный 3"],
+    ["R", "Случайный вариант"],
+  ];
+  return (
+    <section>
+      <h2>Пробный экзамен</h2>
+      <p>
+        180 вопросов, две сессии по 135 минут, веса тем как на экзамене 2027 года. Вопросы вариантов 1–3 не встречаются ни в уроках, ни друг у друга; расчётные задачи — с новыми числами. Случайный вариант составлен из того же запаса, поэтому вопросы в нём могут повторяться.
+      </p>
+      {s.exam && (
+        <p className="note">
+          Начат {s.exam.form === "R" ? "случайный вариант" : `пробный ${s.exam.form}`}: сессия {s.exam.sec}, осталось {mmss(s.exam.left)}. <a href="#/exam">Продолжить</a>
+        </p>
+      )}
+      <ul className="forms">
+        {forms.map(([f, name]) => {
+          const res = s.exams.map((x, i) => ({ ...x, i })).filter((x) => x.form === f);
+          const last = res.at(-1);
+          return (
+            <li key={f}>
+              <span>
+                <b>{name}</b>
+                <small>
+                  {last ? (
+                    <a href={`#/result/${last.i}`}>
+                      {pct(last.ok / last.ids.length)}, {ruDate(last.ts)}
+                    </a>
+                  ) : (
+                    "ещё не решал"
+                  )}
+                </small>
+              </span>
+              <button className="btn" onClick={() => (s.exam ? confirmNew(f) : startExam(f))}>
+                {last ? "Решить ещё раз" : "Начать"}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+const confirmNew = (f) => (location.hash = `#/exam-new/${f}`);
+
+export function ExamNew({ form }) {
+  const s = useStore();
+  const f = form === "R" ? "R" : +form;
+  return (
+    <div className="page narrow">
+      <Head back={{ href: "#/practice", label: "Практика" }} title="Начать новый пробный?" />
+      <p>Начатый пробный экзамен будет удалён вместе с ответами ({s.exam ? Object.keys(s.exam.ans).length : 0} из 180). Вернуть его не получится.</p>
+      <div className="btns">
+        <button className="btn main" onClick={() => startExam(f)}>
+          Удалить и начать новый
+        </button>
+        <a className="btn" href="#/exam">
+          Продолжить начатый
+        </a>
+      </div>
+    </div>
+  );
+}
+
+// ---------- Прохождение набора ----------
+export function Run() {
+  const s = useStore();
+  const { run } = s;
+  const live = !!run && !run.done;
+  useTick(live && run.limit > 0);
+  const q = useMemo(() => (run ? getQ(run.ids[Math.min(run.i, run.ids.length - 1)]) : null), [run?.ids, run?.i]);
+  const order = useMemo(() => (q ? optionOrder(q, run.seed) : []), [q, run?.seed]);
+  const leftSec = run?.limit ? run.limit - (Date.now() - run.started) / 1000 : 0;
+  useEffect(() => {
+    if (live && run.limit > 0 && leftSec <= 0) finishRun();
+  });
+
+  const cur = run?.picks[run.i];
+  const now = run?.fb === "now";
+  const lastQ = run && run.i === run.ids.length - 1;
+  const forward = () => {
+    if (lastQ) finishRun();
+    else goTo(run.i + 1);
+    window.scrollTo(0, 0);
+  };
+  const choose = (k) => {
+    if (now && cur) return;
+    pick(run.i, k);
+  };
+  useKeys((ev) => {
+    if (!live) return;
+    const k = { 1: 0, 2: 1, 3: 2, a: 0, b: 1, c: 2, ф: 0, и: 1, с: 2 }[ev.key.toLowerCase()];
+    if (k !== undefined) choose(order[k]);
+    if (ev.key === "Enter" && cur && ev.target.tagName !== "BUTTON" && ev.target.tagName !== "A") forward();
+  });
+
+  if (!run)
+    return (
+      <div className="page narrow">
+        <Head title="Тренировка не начата" />
+        <p>
+          Выбери темы и число вопросов на странице <a href="#/practice">«Практика»</a>.
+        </p>
+      </div>
+    );
+  if (run.done) return <Summary run={run} s={s} />;
+
+  const answered = Object.keys(run.picks).length;
+  return (
+    <div className="page quiz">
+      <div className="quiz-top">
+        <span>{run.title}</span>
+        <span className="tnum">
+          {run.i + 1} из {run.ids.length}
+        </span>
+        {run.limit > 0 && <span className={`tnum ${leftSec < 60 ? "warn" : ""}`}>{mmss(leftSec)}</span>}
+      </div>
+      <span className="steps" aria-hidden="true">
+        {run.ids.map((_, i) => (
+          <i key={i} className={i === run.i ? "cur" : run.picks[i] ? (now ? (run.picks[i].ok ? "ok" : "no") : "did") : ""} />
+        ))}
+      </span>
+      <T as="p" className="q" s={q.q} />
+      <Options q={q} order={order} picked={cur?.p} reveal={now && !!cur} onPick={choose} />
+      {now && cur && (
+        <>
+          <p className={cur.ok ? "verdict ok" : "verdict no"} role="status">
+            {cur.ok ? "Верно" : "Неверно. Вопрос добавлен в журнал ошибок."}
+          </p>
+          <Explain key={q.id} q={q} picked={cur.p} />
+          {!cur.ok && <Tags id={q.id} s={s} />}
+        </>
+      )}
+      <div className="btns quiz-nav">
+        {!now && run.i > 0 && (
+          <button className="btn" onClick={() => goTo(run.i - 1)}>
+            Назад
+          </button>
+        )}
+        <button className="btn main" disabled={now && !cur} onClick={forward}>
+          {lastQ ? (now ? "Показать результат" : "Завершить тест") : "Следующий вопрос"}
+        </button>
+        {!lastQ && answered > 0 && (
+          <button className="link" onClick={finishRun}>
+            Закончить сейчас
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export function Tags({ id, s }) {
+  const cur = s.err[errKey(id)]?.tag;
+  return (
+    <fieldset className="tags">
+      <legend>Почему ошибся?</legend>
+      <div className="chips">
+        {TAGS.map((t) => (
+          <button key={t} type="button" className="chip" aria-pressed={cur === t} onClick={() => setTag(id, cur === t ? undefined : t)}>
+            {t}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
+function Summary({ run, s }) {
+  const list = run.ids.map((id, i) => ({ q: getQ(id), i, p: run.picks[i] }));
+  const ok = list.filter((x) => x.p?.ok).length;
+  const pass = run.score >= PASS;
+  const next = run.kind === "module" ? ORDER[ORDER.indexOf(run.m) + 1] : null;
+  const wrong = list.filter((x) => !x.p?.ok);
+  return (
+    <div className="page quiz">
+      <Head title={`${pct(run.score)}: ${ok} из ${run.ids.length}`} sub={`${run.title}, ${mmss(run.spent)}`} />
+      {run.kind === "module" && (
+        <p>
+          {pass
+            ? "Урок засчитан, клавиша на карте загорелась."
+            : "До зачёта нужно 70%. Прочитай разбор ниже, вернись к уроку и попробуй ещё раз: расчётные задачи будут с новыми числами."}
+        </p>
+      )}
+      {run.kind === "topic" && <p>{pass ? "Тему можно считать закрытой. Ошибки вернутся на повторение завтра." : "Ниже 70%. Начни с модулей, где ошибок больше всего, и повтори тест через неделю."}</p>}
+      <div className="btns">
+        {run.kind === "module" && pass && next && (
+          <a className="btn main" href={`#/m/${next}`}>
+            Следующий урок: {MODULES[next].ru}
+          </a>
+        )}
+        {run.kind === "module" && (
+          <button className={`btn ${pass ? "" : "main"}`} onClick={() => startModuleTest(run.m)}>
+            Пройти ещё раз
+          </button>
+        )}
+        <a className="btn" href={run.back} onClick={() => set({ run: null })}>
+          {run.kind === "module" ? "К уроку" : run.kind === "topic" ? "К теме" : "Готово"}
+        </a>
+      </div>
+      {wrong.length > 0 && <h2>Разбор ошибок</h2>}
+      {wrong.map(({ q, i, p }) => (
+        <Reviewed key={i} q={q} n={i + 1} picked={p?.p} seed={run.seed} s={s} />
+      ))}
+      {ok > 0 && (
+        <details>
+          <summary>
+            Верные ответы: {ok}
+          </summary>
+          {list
+            .filter((x) => x.p?.ok)
+            .map(({ q, i, p }) => (
+              <Reviewed key={i} q={q} n={i + 1} picked={p.p} seed={run.seed} s={s} />
+            ))}
+        </details>
+      )}
+    </div>
+  );
+}
+
+export function Reviewed({ q, n, picked, seed, s }) {
+  const ok = picked === q.ok;
+  return (
+    <section className="reviewed">
+      <p className="muted">
+        Вопрос {n}, {topicOf(q.m).ru.toLowerCase()}
+        {picked === undefined && ", без ответа"}
+      </p>
+      <T as="p" className="q" s={q.q} />
+      <Options q={q} order={optionOrder(q, seed)} picked={picked} reveal onPick={() => {}} />
+      <Explain q={q} picked={picked} />
+      {!ok && s.err[errKey(q.id)] && <Tags id={q.id} s={s} />}
+    </section>
+  );
+}

@@ -1,0 +1,139 @@
+// Разбор текстовой разметки уроков (content/*.txt) в структуру для приложения.
+// Описание разметки — в README.
+
+// Делит строку по регулярному выражению, не заходя внутрь $...$ и `...`
+function splitOutside(line, re) {
+  const holes = [];
+  const masked = line.replace(/\$[^$]*\$|`[^`]*`/g, (m) => {
+    holes.push(m);
+    return `\u0001${holes.length - 1}\u0002`;
+  });
+  return masked
+    .split(re)
+    .map((p) => p.replace(/\u0001(\d+)\u0002/g, (_, i) => holes[+i]).trim())
+    .filter(Boolean);
+}
+
+const splitBullets = (s) => splitOutside(s, /(?:^|\s)- (?=\S)/);
+const splitNumbers = (s) => splitOutside(s, /(?:^|\s)\d{1,2}\. (?=\S)/);
+
+function cells(line) {
+  return splitOutside(line.replace(/^\|/, "").replace(/\|\s*$/, "") + " ", /\|/).length === 0
+    ? []
+    : (() => {
+        // сохраняем пустые ячейки
+        const holes = [];
+        const masked = line.replace(/\$[^$]*\$|`[^`]*`/g, (m) => {
+          holes.push(m);
+          return `\u0001${holes.length - 1}\u0002`;
+        });
+        return masked
+          .replace(/^\|/, "")
+          .replace(/\|\s*$/, "")
+          .split("|")
+          .map((p) => p.replace(/\u0001(\d+)\u0002/g, (_, i) => holes[+i]).trim());
+      })();
+}
+
+export function parseContent(text) {
+  const modules = [];
+  let m = null;
+  let mode = "theory";
+  let q = null;
+
+  const push = (b) => m.blocks.push(b);
+  const last = () => m.blocks[m.blocks.length - 1];
+
+  text.split("\n").forEach((raw, i) => {
+    const line = raw.trimEnd();
+    const n = i + 1;
+    if (!line.trim()) return;
+
+    if (line.startsWith("@@ ")) {
+      const [id, en, ru, min] = line.slice(3).split("|").map((s) => s.trim());
+      m = { id, en, ru, min: +min, why: "", blocks: [], formulas: [], terms: [], quiz: [], checks: [], line: n };
+      modules.push(m);
+      mode = "theory";
+      q = null;
+      return;
+    }
+    if (line.startsWith("%% ")) {
+      m.why += (m.why ? " " : "") + line.slice(3);
+      return;
+    }
+    if (line.startsWith("== ")) {
+      mode = line.slice(3).trim();
+      q = null;
+      return;
+    }
+    if (line.startsWith("#= ")) {
+      const k = line.lastIndexOf("~");
+      m.checks.push({ expr: line.slice(3, k).trim(), val: line.slice(k + 1).trim(), line: n });
+      return;
+    }
+
+    if (mode === "formulas") {
+      const [name, tex, note = ""] = line.split(" :: ").map((s) => s.trim());
+      m.formulas.push({ name, tex, note, line: n });
+      return;
+    }
+    if (mode === "terms") {
+      const k = line.indexOf(" :: ");
+      m.terms.push({ en: line.slice(0, k).trim(), ru: line.slice(k + 4).trim(), line: n });
+      return;
+    }
+    if (mode === "quiz") {
+      if (line.startsWith("? ") || line.startsWith("?! ")) {
+        const mock = line.startsWith("?! ");
+        q = { id: `${m.id}.${m.quiz.length + 1}`, m: m.id, q: line.slice(mock ? 3 : 2).trim(), opts: [], ok: -1, exp: "", mock, line: n };
+        m.quiz.push(q);
+      } else if (line.startsWith("* ")) {
+        q.ok = q.opts.length;
+        q.opts.push(line.slice(2).trim());
+        q.nOk = (q.nOk || 0) + 1;
+      } else if (line.startsWith("- ")) {
+        q.opts.push(line.slice(2).trim());
+      } else if (line.startsWith("> ")) {
+        q.exp += (q.exp ? " " : "") + line.slice(2).trim();
+      } else {
+        m.bad = [...(m.bad || []), `${n}: ${line.slice(0, 60)}`];
+      }
+      return;
+    }
+
+    // Теория
+    if (line.startsWith("## ")) return push({ t: "h", s: line.slice(3).trim() });
+    if (line.startsWith(">> ")) {
+      if (last()?.t === "ex" && last().line === n - 1) {
+        last().p.push(line.slice(3));
+        last().line = n;
+      } else push({ t: "ex", p: [line.slice(3)], line: n });
+      return;
+    }
+    if (line.startsWith("!! ")) return push({ t: "trap", s: line.slice(3) });
+    if (line.startsWith("KK ")) return push({ t: "keys", s: line.slice(3) });
+    if (line.startsWith("$$") && line.endsWith("$$") && line.length > 4) return push({ t: "math", s: line.slice(2, -2) });
+    if (line.startsWith("|")) {
+      const row = cells(line);
+      if (last()?.t === "table" && last().line === n - 1) {
+        last().rows.push(row);
+        last().line = n;
+      } else push({ t: "table", rows: [row], line: n });
+      return;
+    }
+    if (/^- /.test(line)) {
+      const items = splitBullets(line);
+      if (last()?.t === "ul") last().li.push(...items);
+      else push({ t: "ul", li: items });
+      return;
+    }
+    if (/^\d{1,2}\. /.test(line)) {
+      const items = splitNumbers(line);
+      if (last()?.t === "ol") last().li.push(...items);
+      else push({ t: "ol", li: items });
+      return;
+    }
+    push({ t: "p", s: line });
+  });
+  return modules;
+}

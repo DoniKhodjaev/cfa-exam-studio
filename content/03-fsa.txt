@@ -1,0 +1,1017 @@
+@@ FS1 | Introduction to Financial Statement Analysis | Введение в анализ отчётности | 40
+%% Где какая информация лежит, кто за неё отвечает и чем отличаются аудиторские заключения.
+## Шесть шагов анализа
+1. **Цель и контекст** — какой вопрос, кому, в каком формате. 2. **Сбор данных**. 3. **Обработка** — корректировки, коэффициенты, графики. 4. **Анализ и интерпретация**. 5. **Выводы и рекомендации**. 6. **Follow-up**.
+## Что входит в отчётность
+| Отчёт | Что показывает |
+| **Balance sheet** | активы, обязательства и капитал **на дату** |
+| **Income statement** | результат **за период** |
+| **Statement of comprehensive income** | прибыль + **OCI** (переоценки, курсовые разницы, часть пенсий) |
+| **Statement of changes in equity** | движение капитала |
+| **Cash flow statement** | операционные, инвестиционные, финансовые потоки |
+| **Notes** | учётная политика, оценки, сегменты, события после даты |
+**MD&A** (комментарии менеджмента) — тренды, ликвидность, риски; обычно **не аудируются**. **Proxy statement** — вопросы голосования, вознаграждение, совет. **Segment reporting**: сегмент раскрывают, если на него приходится ≥ 10% выручки, активов или прибыли.
+Документы SEC: **10-K** (год), **10-Q** (квартал, не аудирован), **8-K** (важное событие), **DEF 14A** (proxy).
+## Аудиторское заключение
+| Мнение | Когда |
+| **Unqualified (unmodified)** | отчётность достоверна во всех существенных аспектах |
+| **Qualified** | есть отдельное исключение |
+| **Adverse** | отчётность существенно искажена |
+| **Disclaimer of opinion** | аудитор не смог составить мнение |
+Аудит даёт **reasonable assurance**, а не гарантию. За отчётность отвечает **менеджмент**, а не аудитор. **Key audit matters** — самые сложные места проверки.
+!! Чистое заключение не означает, что компания хорошая или что её акции стоит покупать. Только то, что цифры честно представлены по правилам.
+## Кто устанавливает правила
+**IASB** → IFRS, **FASB** → US GAAP. Это standard-setters. **Регуляторы** (SEC, FCA) следят за исполнением; их координирует **IOSCO**. Качества информации: **relevance** (в том числе materiality) и **faithful representation**; усиливают их comparability, verifiability, timeliness, understandability.
+Другие источники: звонки с инвесторами, пресс-релизы, отраслевые отчёты, **peer companies**, собственные проверки (поставщики, клиенты).
+== terms
+Other comprehensive income :: доходы и расходы, минующие отчёт о прибылях и убытках
+MD&A :: комментарии менеджмента к отчётности, обычно без аудита
+Qualified opinion :: заключение аудитора с оговоркой
+Materiality :: существенность: влияет ли информация на решение пользователя
+Proxy statement :: документ к голосованию: совет, вознаграждение
+== quiz
+? Which section of an annual report is *least likely* to be audited?
+* Management's discussion and analysis
+- Notes to the financial statements
+- Statement of cash flows
+> Примечания — часть отчётности и аудируются. MD&A — комментарии менеджмента.
+? An auditor concludes that financial statements materially misrepresent the company's position. The opinion will be:
+* adverse.
+- qualified.
+- a disclaimer.
+> Искажение существенное и всеобъемлющее — adverse. Disclaimer — когда мнение составить не удалось.
+? Details about executive compensation are *most likely* found in the:
+* proxy statement.
+- auditor's report.
+- statement of cash flows.
+> Proxy statement рассылают акционерам перед голосованием.
+? Responsibility for the preparation of financial statements rests with:
+* management.
+- the external auditor.
+- the securities regulator.
+> Аудитор выражает мнение, но отчётность готовит менеджмент.
+? Unrealized gains on securities classified at fair value through OCI are reported in:
+* other comprehensive income.
+- net income.
+- financing cash flows.
+> Прибыль их не видит до продажи (для долговых бумаг), они попадают в OCI.
+?! Which organization is a standard-setting body rather than a regulatory authority?
+* International Accounting Standards Board
+- US Securities and Exchange Commission
+- International Organization of Securities Commissions
+> IASB пишет IFRS. SEC — регулятор, IOSCO координирует регуляторов.
+?! In the financial statement analysis framework, computing ratios and preparing common-size statements is part of:
+* processing data.
+- collecting data.
+- developing conclusions.
+> Сырые данные превращаются в пригодные для анализа.
+?! The two fundamental qualitative characteristics of useful financial information are:
+* relevance and faithful representation.
+- comparability and timeliness.
+- verifiability and understandability.
+> Остальные четыре только усиливают полезность.
+
+@@ FS2 | Analyzing Income Statements | Отчёт о прибылях и убытках | 90
+%% Признание выручки, капитализация или расход, разовые статьи и EPS. Самый расчётный модуль FSA.
+## Выручка: пять шагов
+1. Определить **договор**. 2. Выделить **performance obligations**. 3. Определить **цену сделки** (с учётом вероятных скидок и возвратов). 4. **Распределить** цену по обязанностям. 5. Признать выручку, когда обязанность **выполнена** — в момент или постепенно.
+Долгосрочный договор: выручка по степени выполнения, например по доле затрат.
+>> Контракт 100, плановые затраты 80, за год потрачено 20. Выполнено 25%: выручка 25, затраты 20, прибыль 5.
+#= 100*20/80 ~ 25
+**Principal or agent?** Principal контролирует товар до передачи и показывает выручку **gross**. Agent показывает только комиссию — **net**. На прибыль не влияет, на маржу — сильно.
+Деньги получены раньше → обязательство **unearned (deferred) revenue**.
+## Расходы: expense или capitalize
+| | Капитализировать | Списать сразу |
+| Прибыль в первый год | выше | ниже |
+| Прибыль потом | ниже (амортизация) | выше |
+| Активы и капитал | выше | ниже |
+| **CFO** | **выше** | ниже |
+| **CFI** | **ниже** | выше |
+| Суммарный денежный поток | одинаков (без налогов) | одинаков |
+| Волатильность прибыли | ниже | выше |
+**Capitalized interest** при строительстве актива: уходит в CFI, а не в CFO, и завышает coverage. Аналитик добавляет его обратно к процентам.
+## Разовые статьи
+- **Discontinued operations** — отдельной строкой, **за вычетом налога**, исключают из прогноза.
+- **Unusual or infrequent items** — внутри операционных, до налога, с раскрытием.
+- **Изменение учётной политики** — **retrospective**, пересчитываем прошлое.
+- **Изменение оценки** (срок службы) — **prospective**, только вперёд.
+- **Исправление ошибки** — пересчёт прошлых отчётов, сигнал о слабом контроле.
+## EPS
+$$Basic\ EPS=\frac{NI-\text{Preferred dividends}}{\text{Weighted average shares}}$$
+Сплит и stock dividend учитывают **с начала года** для всех акций, существовавших до них. Новый выпуск и buyback — с даты сделки.
+**Diluted EPS** — «что если все превратят в акции»:
+- **Convertible preferred** (if-converted): не вычитаем дивиденд, добавляем акции.
+- **Convertible debt**: добавляем проценты после налога, добавляем акции.
+- **Options** (treasury stock method): новые акции = $N\left(1-\frac{\text{Exercise}}{\text{Avg price}}\right)$.
+>> NI = 1 000, pref 100, 400 акций. Опционы на 100 акций с ценой 30 при средней 40. Basic = 900/400 = 2,25. Новых акций 100×(1 − 30/40) = 25. Diluted = 900/425 = 2,12.
+#= 900/425 ~ 2.12
+!! **Antidilutive** бумаги (после которых EPS **вырос**) в расчёт не входят. Diluted EPS никогда не больше basic.
+## Common-size и маржи
+Каждая строка ÷ выручка. **Gross margin, operating margin, pretax margin, net margin** показывают, на каком уровне теряется прибыль.
+== formulas
+Basic EPS :: \frac{NI-D_{pref}}{\text{WA shares}} :: только привилегированные дивиденды
+Diluted EPS (долг) :: \frac{NI-D_{pref}+Int(1-t)}{\text{WA shares}+\text{conv. shares}} :: if-converted
+Treasury stock method :: \Delta\text{shares}=N\left(1-\frac{X}{P_{avg}}\right) :: при X < P
+Net profit margin :: \frac{NI}{Revenue} :: каждая строка ÷ выручку
+== terms
+Performance obligation :: обещание передать отдельный товар или услугу
+Capitalize :: отразить затраты как актив и списывать постепенно
+Discontinued operations :: выбывающая часть бизнеса, отдельной строкой после налога
+Antidilutive security :: бумага, конвертация которой повысила бы EPS
+Treasury stock method :: опционы исполнены, на выручку выкуплены акции по средней цене
+== quiz
+? Compared with expensing a cost, capitalizing it will *most likely* result in the current year in:
+* higher net income and higher cash flow from operations.
+- higher net income and lower cash flow from operations.
+- lower net income and higher cash flow from investing.
+> Отток переезжает из CFO в CFI, а расход в прибыли откладывается.
+? A company has net income of 500,000, preferred dividends of 50,000, 100,000 shares on January 1, and issues 40,000 shares on July 1. Basic EPS is *closest* to:
+* 3.75.
+- 3.21.
+- 4.17.
+> Средневзвешенно 120 000 акций; 450 000/120 000 = 3,75.
+#= 450000/120000 ~ 3.75
+? A company sells goods on behalf of a third party for 1,000 and keeps a 10% commission without ever controlling the goods. It should report revenue of:
+* 100.
+- 1,000.
+- 900.
+> Не контролирует товар — agent, выручка net.
+? A change in the estimated useful life of equipment is accounted for:
+* prospectively.
+- retrospectively.
+- as a correction of a prior-period error.
+> Это изменение оценки, а не политики.
+? A company has 200 warrants with an exercise price of 20 outstanding; the average share price for the year is 25. Under the treasury stock method, the increase in the share count for diluted EPS is:
+* 40.
+- 160.
+- 200.
+> 200 × (1 − 20/25) = 40.
+#= 200*(1-20/25) ~ 40
+?! In a construction contract worth 600 with expected total costs of 480, costs of 120 are incurred in Year 1. Using costs as the measure of progress, Year 1 revenue is:
+* 150.
+- 120.
+- 30.
+> 120/480 = 25% × 600 = 150. 30 — это прибыль.
+#= 600*120/480 ~ 150
+?! Discontinued operations are reported on the income statement:
+* net of tax, below income from continuing operations.
+- before tax, within operating income.
+- only in other comprehensive income.
+> Отдельная строка после прибыли от продолжающейся деятельности.
+?! A company with net income of 1,000 and 500 shares has convertible bonds with after-tax interest of 90 convertible into 30 shares. Diluted EPS is:
+* 2.00.
+- 2.06.
+- 1.89.
+> 1 090/530 = 2,06 > 2,00 — бумага антиразводняющая, исключаем. Diluted = basic = 2,00.
+#= 1090/530 ~ 2.06
+
+@@ FS3 | Analyzing Balance Sheets | Анализ баланса | 60
+%% Нематериальные активы, гудвил, финансовые инструменты и common-size баланс.
+## Нематериальные активы
+| | Как появился | Учёт |
+| **Purchased** | куплен отдельно | по цене покупки |
+| **Internally developed** | создан сам | обычно **расход**. IFRS: research — расход, development можно капитализировать при выполнении условий. US GAAP: почти всё в расход, кроме ПО |
+| **Acquired in business combination** | вместе с компанией | по справедливой стоимости; остаток — goodwill |
+**Finite-lived** амортизируют и проверяют при признаках обесценения. **Indefinite-lived** (бренд, лицензия) не амортизируют, но тестируют **ежегодно**.
+## Goodwill
+$$Goodwill=\text{Цена покупки}-\text{Fair value чистых идентифицируемых активов}$$
+Не амортизируется, ежегодно тестируется на обесценение. Обесценение снижает прибыль, но **не деньги**, и не восстанавливается. Если цена ниже стоимости активов (**bargain purchase**), разница сразу идёт в прибыль.
+>> Купили за 500, fair value активов 620, обязательств 200. Goodwill = 500 − 420 = 80.
+#= 500-(620-200) ~ 80
+!! Аналитики часто убирают goodwill из активов и списания из прибыли, чтобы сравнивать компанию, которая растёт покупками, с той, что растёт сама. Внутренне созданный goodwill на балансе **никогда** не появляется.
+## Финансовые активы
+| Категория IFRS | Аналог US GAAP | Баланс | Нереализованная прибыль |
+| **Amortized cost** | Held-to-maturity | амортизированная стоимость | не признаётся |
+| **FVOCI** | Available-for-sale (только долг) | fair value | в **OCI** |
+| **FVPL** | Trading | fair value | в **прибыли** |
+Amortized cost подходит, если держим бумагу ради купонов и номинала. По US GAAP акции всегда идут по fair value через прибыль. Проценты и дивиденды попадают в прибыль во всех категориях.
+>> Купили облигацию за 1 000, к концу года стоит 1 030, купон 40. FVPL: прибыль +70. FVOCI: прибыль +40, OCI +30. Amortized cost: +40.
+## Долгосрочные обязательства
+Кредиты и облигации — по **amortized cost**. **Deferred tax liability** — налог, который заплатим позже. Обязательства по аренде, пенсиям — отдельные модули.
+## Common-size баланс и ликвидность
+Каждая строка ÷ total assets. Видно структуру: доля запасов, гудвила, долга. Коэффициенты: current, quick, cash (ликвидность); debt-to-equity, debt-to-assets, **financial leverage** = Assets/Equity (платёжеспособность).
+Баланс показывает не рыночную стоимость: часть статей по исторической цене, а многое ценное (репутация, люди) вообще не отражено.
+== formulas
+Goodwill :: P_{acq}-FV(\text{net identifiable assets}) :: активы минус обязательства
+Financial leverage :: \frac{\text{Avg total assets}}{\text{Avg total equity}} :: множитель капитала
+Debt-to-equity :: \frac{\text{Total debt}}{\text{Total equity}} :: только процентный долг
+== terms
+Goodwill :: превышение цены покупки над стоимостью чистых активов
+Identifiable intangible :: нематериальный актив, который можно выделить: патент, лицензия
+FVPL :: справедливая стоимость с отражением изменений в прибыли
+FVOCI :: справедливая стоимость с отражением изменений в прочем совокупном доходе
+Common-size balance sheet :: баланс, где каждая строка — доля от активов
+== quiz
+? A company pays 900 for a target whose identifiable assets have a fair value of 1,000 and liabilities of 350. Goodwill is:
+* 250.
+- 550.
+- 100.
+> 900 − (1 000 − 350) = 250.
+#= 900-650 ~ 250
+? Under US GAAP, unrealized gains on available-for-sale debt securities are reported in:
+* other comprehensive income.
+- net income.
+- neither net income nor other comprehensive income.
+> AFS соответствует FVOCI. Trading — в прибыль, HTM — нигде.
+? Under IFRS, which expenditure on an internal project *must* be expensed as incurred?
+* Research costs
+- Development costs that meet capitalization criteria
+- The cost of a purchased patent
+> Research — всегда расход, development — при выполнении условий капитализируется.
+? An impairment of goodwill will *most likely*:
+* reduce net income but not operating cash flow.
+- reduce both net income and operating cash flow.
+- be reversed if the acquired unit recovers.
+> Неденежный расход. Восстанавливать обесценение гудвила нельзя.
+? An investor buys a bond for 980. At year-end it is worth 1,010 and it paid a coupon of 45. If classified at FVPL, the total effect on pretax income is:
+* 75.
+- 45.
+- 30.
+> Купон 45 + нереализованная прибыль 30.
+?! An intangible asset with an indefinite useful life is:
+* tested for impairment at least annually and not amortized.
+- amortized over 40 years.
+- amortized over the shorter of its legal and economic life.
+> Амортизация бывает только при конечном сроке.
+?! A common-size balance sheet expresses each item as a percentage of:
+* total assets.
+- total equity.
+- revenue.
+> Для отчёта о прибылях — выручка, для баланса — активы.
+?! When comparing a company that grows by acquisitions with one that grows internally, an analyst would *most likely*:
+* exclude goodwill from assets and related impairments from income.
+- add internally generated goodwill to the balance sheet.
+- amortize goodwill over five years.
+> Так убирают различие, возникшее только из способа роста.
+
+@@ FS4 | Analyzing Statements of Cash Flows I | Отчёт о движении денежных средств I | 75
+%% Собрать CFO прямым и косвенным методом и знать, куда IFRS и US GAAP кладут проценты и дивиденды.
+## Три раздела
+**CFO** — обычная деятельность. **CFI** — покупка и продажа долгосрочных активов и финансовых вложений. **CFF** — долг и капитал.
+| Статья | US GAAP | IFRS |
+| Проценты **уплаченные** | CFO | CFO **или** CFF |
+| Проценты **полученные** | CFO | CFO **или** CFI |
+| Дивиденды **полученные** | CFO | CFO **или** CFI |
+| Дивиденды **уплаченные** | **CFF** | CFO **или** CFF |
+| Налоги | CFO | CFO, либо CFI/CFF, если относятся к ним |
+!! Компания по IFRS, которая относит уплаченные проценты в CFF, показывает более высокий CFO, чем такая же по US GAAP. Перед сравнением приводи к одному виду.
+**Неденежные операции** (покупка здания за акции, конвертация облигаций) в отчёт не входят, раскрываются отдельно.
+## Связь с балансом
+Начало + поступление − выбытие = конец. Любую неизвестную строку находят так.
+>> Дебиторка: 100 → 120, выручка 500. Собрано с клиентов = 500 − 20 = **480**.
+## Косвенный метод (CFO из прибыли)
+1. Начинаем с **net income**.
+2. **+** неденежные расходы: амортизация, обесценение, рост deferred tax liability.
+3. **−** прибыль (**+** убыток) от продажи активов: деньги от продажи целиком в CFI.
+4. **Working capital**: рост оборотного **актива** — минус, рост **обязательства** — плюс.
+>> NI 100, амортизация 30, прибыль от продажи станка 10, дебиторка +15, запасы −5, кредиторка +8. CFO = 100 + 30 − 10 − 15 + 5 + 8 = 118.
+#= 100+30-10-15+5+8 ~ 118
+!! Запасы **снизились** → деньги освободились → **плюс**. Знак для активов всегда обратный.
+## Прямой метод
+| Строка | Как получить |
+| Cash from customers | Revenue − ΔAR + ΔUnearned revenue |
+| Cash to suppliers | −(COGS + ΔInventory − ΔAP) |
+| Cash to employees | −(Wages expense − ΔWages payable) |
+| Interest / taxes paid | −(Expense − ΔPayable − ΔDTL) |
+>> COGS 300, запасы +20, кредиторка +12. Поставщикам заплачено 300 + 20 − 12 = 308.
+#= 300+20-12 ~ 308
+Оба метода дают **одинаковый CFO**. Прямой показывает источники, косвенный — почему прибыль не равна деньгам. По US GAAP при прямом методе нужна ещё и сверка с прибылью.
+## CFI: продажа актива
+$$\text{Выручка от продажи}=\text{Балансовая стоимость проданного}+\text{Прибыль}$$
+Balance: PP&E gross начало + покупки − первоначальная стоимость проданного = конец. То же с накопленной амортизацией.
+== formulas
+Косвенный метод :: CFO=NI+\text{Noncash}-\text{Gains}-\Delta CA+\Delta CL :: только операционные статьи
+Деньги от клиентов :: Revenue-\Delta AR+\Delta Unearned :: Δ — конец минус начало
+Деньги поставщикам :: COGS+\Delta Inv-\Delta AP :: отток
+Выручка от продажи актива :: \text{Book value}+\text{Gain} :: целиком в CFI
+== terms
+Direct method :: CFO через реальные поступления и выплаты
+Indirect method :: CFO через корректировки чистой прибыли
+Noncash investing and financing :: сделки без денег, раскрываются в примечаниях
+Working capital changes :: изменения дебиторки, запасов, кредиторки
+== quiz
+? Under US GAAP, dividends paid to shareholders are classified as a cash outflow from:
+* financing activities.
+- operating activities.
+- investing activities.
+> Дивиденды уплаченные — единственные из процентов и дивидендов, что по US GAAP в CFF.
+? Net income is 250, depreciation is 60, a gain on sale of land is 20, receivables rose by 35, and payables rose by 15. Cash flow from operations is:
+* 270.
+- 310.
+- 340.
+> 250 + 60 − 20 − 35 + 15 = 270.
+#= 250+60-20-35+15 ~ 270
+? Revenue is 900. Receivables rose from 80 to 110. Cash collected from customers is:
+* 870.
+- 930.
+- 790.
+> 900 − 30 = 870.
+? An asset with a carrying value of 40 is sold at a gain of 12. The cash inflow from investing activities is:
+* 52.
+- 12.
+- 40.
+> Вся сумма продажи в CFI, а прибыль вычитается из CFO.
+? A company issues shares to acquire a building. In the statement of cash flows, the transaction is:
+* disclosed as a noncash activity.
+- reported as an investing outflow and a financing inflow.
+- reported only as a financing inflow.
+> Денег не было — в самом отчёте нет.
+?! COGS is 600, inventory decreased by 25, and accounts payable decreased by 10. Cash paid to suppliers is:
+* 585.
+- 615.
+- 565.
+> 600 − 25 + 10 = 585.
+#= 600-25+10 ~ 585
+?! Under IFRS, interest paid may be classified as:
+* either an operating or a financing activity.
+- an operating activity only.
+- either an investing or a financing activity.
+> По US GAAP — только операционная.
+?! Compared with the direct method, the indirect method of presenting operating cash flow:
+* results in the same total cash flow from operations.
+- results in higher cash flow from operations.
+- shows cash received from customers.
+> Разная подача, один итог.
+
+@@ FS5 | Analyzing Statements of Cash Flows II | Отчёт о движении денежных средств II | 50
+%% Оценить качество денег: откуда они, на что ушли, сколько свободных. FCFF и FCFE понадобятся в оценке акций.
+## Как читать
+1. Главный источник: у зрелой компании это **CFO**, у молодой — CFF.
+2. CFO против чистой прибыли: CFO **стабильно ниже** NI — тревожный сигнал.
+3. Что в CFO: прибыль или разовое растягивание кредиторки?
+4. CFI: инвестируют в рост или распродают активы? 5. CFF: занимают, чтобы платить дивиденды?
+Common-size: каждую строку ÷ выручку либо ÷ сумму притоков.
+>> Прибыль растёт на 15% в год, а CFO не меняется, дебиторка растёт быстрее выручки. Возможно, выручку признают раньше времени.
+## Free cash flow
+**FCFF** — деньги, доступные **всем** поставщикам капитала:
+$$FCFF=NI+NCC+Int(1-t)-FCInv-WCInv$$
+$$FCFF=CFO+Int(1-t)-FCInv$$
+**FCFE** — деньги, доступные **акционерам**:
+$$FCFE=CFO-FCInv+\text{Net borrowing}$$
+FCInv — покупка основных средств минус выручка от их продажи.
+>> CFO 200, проценты 20, налог 25%, капвложения 90, новый долг 50, погашено 15. FCFF = 200 + 15 − 90 = 125. FCFE = 200 − 90 + 35 = 145.
+#= 200+20*0.75-90 ~ 125
+#= 200-90+35 ~ 145
+!! Проценты добавляем, **только если** они были вычтены из CFO. По IFRS, если проценты в CFF, корректировка не нужна.
+!! FCFE может быть **больше** FCFF, если компания много занимает.
+## Коэффициенты
+| Performance | Формула |
+| Cash flow-to-revenue | CFO / Revenue |
+| Cash return on assets | CFO / Avg total assets |
+| Cash return on equity | CFO / Avg equity |
+| Cash-to-income | CFO / Operating income |
+| Coverage | Формула |
+| Debt coverage | CFO / Total debt |
+| Interest coverage | (CFO + Interest paid + Taxes paid) / Interest paid |
+| Reinvestment | CFO / Cash paid for long-term assets |
+| Dividend payment | CFO / Dividends paid |
+Cash-to-income заметно ниже 1 несколько лет подряд — прибыль не превращается в деньги.
+== formulas
+FCFF из CFO :: CFO+Int(1-t)-FCInv :: проценты добавить, если они в CFO
+FCFF из прибыли :: NI+NCC+Int(1-t)-FCInv-WCInv :: NCC — неденежные расходы
+FCFE :: CFO-FCInv+\text{Net borrowing} :: новый долг минус погашения
+Cash-to-income :: \frac{CFO}{\text{Operating income}} :: качество прибыли
+== terms
+Free cash flow to the firm :: деньги для всех, кто дал капитал
+Free cash flow to equity :: деньги, доступные акционерам
+Net borrowing :: новые займы минус погашения
+Cash flow quality :: насколько прибыль подтверждена деньгами
+== quiz
+? A company reports CFO of 500, capital expenditures of 200, after-tax interest of 30 (included in CFO), and net borrowing of −50. FCFF is:
+* 330.
+- 250.
+- 280.
+> 500 + 30 − 200 = 330. 250 — это FCFE.
+#= 500+30-200 ~ 330
+#= 500-200-50 ~ 250
+? For a mature company, the *most* sustainable primary source of cash is:
+* operating activities.
+- issuing debt.
+- selling long-term assets.
+> Активы и лимиты заёмных средств когда-нибудь кончатся.
+? A company's cash flow from operations has been well below net income for several years. This *most likely* suggests:
+* low earnings quality.
+- conservative revenue recognition.
+- high depreciation expense.
+> Прибыль не подтверждается деньгами. Высокая амортизация, наоборот, подняла бы CFO над прибылью.
+? FCFE is *best* described as cash available to:
+* common shareholders after reinvestment and debt payments.
+- all capital providers after reinvestment.
+- lenders before interest payments.
+> После капвложений и расчётов с кредиторами.
+? CFO is 90, interest paid is 15, and taxes paid are 25 (both included in CFO). The cash flow interest coverage ratio is *closest* to:
+* 8.7.
+- 6.0.
+- 7.0.
+> (90 + 15 + 25)/15 = 8,67.
+#= 130/15 ~ 8.67
+?! If a company reporting under IFRS classifies interest paid as a financing activity, the calculation of FCFF from CFO should:
+* not add back after-tax interest.
+- add back after-tax interest.
+- subtract after-tax interest.
+> CFO уже до процентов.
+?! FCFE exceeds FCFF. The *most likely* explanation is that the company:
+* had large positive net borrowing.
+- had large capital expenditures.
+- paid no dividends.
+> FCFE = FCFF − проценты после налога + чистые займы.
+?! An analyst uses net income of 80, depreciation of 30, after-tax interest of 10, capital expenditures of 50, and an increase in working capital of 12. FCFF is:
+* 58.
+- 82.
+- 48.
+> 80 + 30 + 10 − 50 − 12 = 58.
+#= 80+30+10-50-12 ~ 58
+
+@@ FS6 | Analysis of Inventories | Анализ запасов | 65
+%% FIFO, LIFO, средняя стоимость: как метод меняет прибыль, налоги и коэффициенты.
+## Что входит в стоимость
+**Включаем**: покупка, переработка, доставка до склада, обычные производственные накладные. **Сразу в расход**: сверхнормативные потери, хранение готовой продукции, администрация, продажи.
+$$COGS=\text{Beginning}+\text{Purchases}-\text{Ending}$$
+## Методы
+| | FIFO | LIFO (только US GAAP) | Weighted average |
+| В COGS | старые цены | новые цены | средние |
+| В запасах | новые цены | старые цены | средние |
+**При росте цен и стабильных запасах:**
+| Показатель | FIFO | LIFO |
+| COGS | ниже | **выше** |
+| Прибыль и налог | выше | ниже |
+| Запасы, working capital | выше | ниже |
+| **CFO** | ниже (больше налог) | **выше** |
+| Current ratio | выше | ниже |
+| Inventory turnover | ниже | выше |
+| Debt/Assets | ниже | выше |
+При падении цен всё наоборот. FIFO даёт лучший **баланс** (текущие цены), LIFO — лучший **отчёт о прибылях** (текущие затраты).
+>> Покупки: 10 шт. по 5, 10 шт. по 7. Продано 12. FIFO COGS = 50 + 14 = 64; запасы 8×7 = 56. LIFO COGS = 70 + 10 = 80; запасы 40. Average: 12×6 = 72.
+#= 10*5+2*7 ~ 64
+#= 10*7+2*5 ~ 80
+!! Единственный денежный эффект выбора метода — **налог**. Физически товар и поставщики те же.
+## LIFO reserve
+Reserve = запасы по FIFO − запасы по LIFO. Перевод компании с LIFO на FIFO:
+- Запасы + reserve; COGS − **изменение** reserve; капитал + reserve × (1 − t); налог + reserve × t.
+**LIFO liquidation**: продали больше, чем купили, в COGS попали дешёвые старые слои → маржа временно и **искусственно** выросла.
+## Списание
+| | IFRS | US GAAP |
+| Оценка | min(cost, **NRV**) | то же, но для LIFO и retail — lower of cost or market |
+| Восстановление | **разрешено** до первоначальной стоимости | **запрещено** |
+NRV = цена продажи − затраты на завершение и продажу.
+>> Себестоимость 100, цена 95, затраты на продажу 8. NRV = 87, списание 13. Через год NRV = 110: IFRS — восстановить 13 (до 100), US GAAP — оставить 87.
+## Что искать в раскрытиях
+Сырьё и незавершёнка растут — ждут спроса. **Готовая** продукция растёт быстрее выручки, а сырьё падает — товар не продаётся, впереди списания.
+== formulas
+COGS :: Beg+Purchases-End :: работает для любого метода
+NRV :: \text{Selling price}-\text{Costs to complete and sell} :: сравниваем с cost
+Запасы FIFO из LIFO :: Inv_{LIFO}+\text{LIFO reserve} :: reserve — в примечаниях
+COGS FIFO из LIFO :: COGS_{LIFO}-\Delta\text{LIFO reserve} :: изменение за год
+== terms
+Net realizable value :: цена продажи минус затраты на завершение и продажу
+LIFO reserve :: разница запасов по FIFO и LIFO
+LIFO liquidation :: списание старых дешёвых слоёв, маржа временно завышена
+Weighted average cost :: метод средней стоимости
+== quiz
+? In a period of rising prices and stable inventory quantities, a company using LIFO rather than FIFO will *most likely* report:
+* higher cash flow from operations.
+- higher net income.
+- higher ending inventory.
+> COGS выше, прибыль ниже, налог ниже — денег больше.
+? Under IFRS, inventory previously written down to net realizable value:
+* may be written back up, but not above original cost.
+- may not be written up under any circumstances.
+- may be written up to current fair value.
+> По US GAAP восстановление запрещено.
+? Beginning inventory is 20 units at 10. During the year 30 units are bought at 12. 35 units are sold. FIFO cost of goods sold is:
+* 380.
+- 410.
+- 392.
+> 20×10 + 15×12 = 380. LIFO: 360 + 50 = 410. Average: 35 × 11,2 = 392.
+#= 20*10+15*12 ~ 380
+#= 35*(560/50) ~ 392
+? A company reports inventory of 250 under LIFO and a LIFO reserve of 60. Inventory under FIFO would be:
+* 310.
+- 190.
+- 250.
+> 250 + 60.
+? Which cost is included in the cost of inventory?
+* Freight to bring raw materials to the factory
+- Storage of finished goods awaiting sale
+- Abnormal waste of materials
+> Доставка — часть стоимости. Остальное — расходы периода.
+?! Finished goods inventory is growing much faster than sales while raw materials are declining. This *most likely* signals:
+* weakening demand and potential write-downs.
+- expected growth in future sales.
+- a shift from LIFO to FIFO.
+> Товар копится, а закупки уже режут.
+?! A LIFO liquidation in an inflationary environment *most likely* results in a gross margin that is:
+* temporarily higher and not sustainable.
+- permanently higher.
+- temporarily lower.
+> В COGS попали старые дешёвые слои.
+?! LIFO COGS is 800. The LIFO reserve rose from 90 to 120 during the year. FIFO COGS is:
+* 770.
+- 830.
+- 680.
+> 800 − (120 − 90) = 770.
+#= 800-30 ~ 770
+
+@@ FS7 | Analysis of Long-Term Assets | Долгосрочные активы | 60
+%% Амортизация, обесценение, переоценка, выбытие. Главное — как решение менеджмента меняет прибыль сегодня и завтра.
+## Амортизация
+- **Straight-line**: (Cost − Salvage) / Life.
+- **Double-declining balance**: 2/Life × остаточная стоимость, ликвидационную **не вычитаем**, но ниже неё не опускаемся.
+- **Units-of-production**: по выработке.
+Ускоренный метод: сначала прибыль ниже, позже выше. Более длинный срок или большая ликвидационная стоимость → меньше амортизация → выше прибыль сегодня.
+>> Станок 100, ликвидационная 10, 5 лет. SL: 18 в год. DDB: 1-й год 40% × 100 = 40, 2-й год 40% × 60 = 24.
+#= (100-10)/5 ~ 18
+**Component depreciation** (IFRS требует): части с разным сроком амортизируют отдельно.
+## Модели учёта PP&E
+| | Cost model | Revaluation model (только IFRS) |
+| На балансе | cost − амортизация − обесценение | fair value − последующая амортизация |
+| Рост стоимости | не отражается | в **revaluation surplus** (OCI), если только не отменяет прошлый убыток |
+| Падение | обесценение в прибыль | сначала съедает surplus, затем в прибыль |
+**Investment property** (IFRS): cost или fair value, изменения — в **прибыль**.
+## Обесценение
+| | IFRS | US GAAP |
+| Когда | Carrying > **recoverable amount** | 1) Carrying > **недисконтированные** потоки |
+| Убыток | Carrying − recoverable | 2) Carrying − **fair value** |
+| Recoverable | max(fair value − costs to sell; **value in use**) | — |
+| Восстановление | разрешено (кроме goodwill) | запрещено для held-for-use |
+>> Carrying 100; недисконтированные потоки 105; PV потоков 85; fair value за вычетом продажи 80. IFRS: recoverable = 85, убыток 15. US GAAP: 100 < 105 — обесценения **нет**.
+!! Тест US GAAP двухступенчатый: сначала **recoverability** по недисконтированным потокам, только потом убыток. IFRS одноступенчатый и срабатывает раньше.
+**После обесценения**: активы и капитал ниже, в этом году прибыль и ROA ниже, в следующие — амортизация меньше, поэтому прибыль, ROA и оборачиваемость **выше**. Деньги не меняются.
+## Выбытие
+Продажа: gain/loss = выручка − балансовая. Списание (abandonment): убыток на балансовую. **Held for sale**: амортизация прекращается, оценка — меньшее из балансовой и fair value за вычетом затрат на продажу.
+## Что считает аналитик
+- Средний возраст ≈ Accumulated depreciation / Depreciation expense.
+- Средний срок службы ≈ Gross PP&E / Depreciation expense.
+- Остаточный срок ≈ Net PP&E / Depreciation expense.
+- **Fixed asset turnover** = Revenue / Avg net PP&E.
+>> Gross 500, накоплено 300, расход 50. Возраст 6 лет, срок 10, осталось 4. Скоро крупные капвложения.
+== formulas
+Straight-line :: \frac{Cost-Salvage}{Life} :: поровну каждый год
+DDB :: \frac{2}{Life}\times\text{Beginning book value} :: без вычета salvage
+Recoverable amount (IFRS) :: \max(FV-CTS,\;VIU) :: убыток = carrying − recoverable
+Остаточный срок :: \frac{\text{Net PP\&E}}{\text{Depreciation}} :: чем меньше, тем ближе капвложения
+== terms
+Impairment :: обесценение: балансовая стоимость выше возмещаемой
+Value in use :: приведённая стоимость будущих потоков от актива
+Revaluation model :: учёт по справедливой стоимости, только IFRS
+Derecognition :: списание актива с баланса
+Salvage (residual) value :: ликвидационная стоимость в конце срока
+== quiz
+? Under US GAAP, an asset held for use is impaired if its carrying amount exceeds:
+* the undiscounted expected future cash flows.
+- its fair value less costs to sell.
+- its value in use.
+> Первый шаг — тест на возмещаемость недисконтированными потоками.
+? Under IFRS, an asset has a carrying amount of 200, fair value less costs to sell of 160, and value in use of 175. The impairment loss is:
+* 25.
+- 40.
+- 0.
+> Recoverable = max(160, 175) = 175. Убыток 25.
+? In the year after recognizing an impairment loss, a company's return on assets will *most likely* be:
+* higher than it would have been without the impairment.
+- lower than it would have been without the impairment.
+- unaffected by the impairment.
+> Амортизация и активы меньше, числитель больше, знаменатель меньше.
+? A machine costs 50,000 with a salvage value of 5,000 and a 5-year life. Second-year depreciation under the double-declining balance method is:
+* 12,000.
+- 9,000.
+- 20,000.
+> Год 1: 40% × 50 000 = 20 000. Год 2: 40% × 30 000 = 12 000.
+#= 0.4*30000 ~ 12000
+? Gross PP&E is 800, accumulated depreciation is 200, and annual depreciation expense is 80. The estimated remaining useful life is:
+* 7.5 years.
+- 10.0 years.
+- 2.5 years.
+> Net PP&E 600/80 = 7,5. Весь срок 10, возраст 2,5.
+#= 600/80 ~ 7.5
+?! Under the IFRS revaluation model, an initial increase in the fair value of land above cost is recognized in:
+* other comprehensive income.
+- net income.
+- retained earnings directly.
+> Идёт в revaluation surplus внутри капитала.
+?! Extending the estimated useful life of equipment will *most likely*:
+* increase net income in the current year.
+- increase depreciation expense in the current year.
+- reduce total assets in the current year.
+> Амортизация меньше — прибыль и активы выше.
+?! A long-lived asset reclassified as held for sale is:
+* no longer depreciated.
+- depreciated on an accelerated basis.
+- carried at value in use.
+> Меньшее из балансовой и fair value за вычетом затрат на продажу, амортизация остановлена.
+
+@@ FS8 | Topics in Long-Term Liabilities and Equity | Аренда, пенсии, вознаграждение акциями | 55
+%% Три темы, где обязательство легко спрятать. Проверяют, что попадает на баланс и в какую строку прибыли.
+## Аренда у арендатора (lessee)
+При аренде дольше года на балансе появляются **right-of-use asset** и **lease liability** = PV платежей.
+| | IFRS (все) и US GAAP **finance lease** | US GAAP **operating lease** |
+| В прибыли | проценты + амортизация (в начале больше) | **одна ровная** сумма в операционных расходах |
+| Уплата процентов | US GAAP: CFO; IFRS: CFO или CFF | CFO |
+| Уплата тела | **CFF** | **CFO** |
+| EBIT, EBITDA | выше | ниже |
+**Finance lease** (US GAAP), если выполнено хотя бы одно: переход собственности, выгодный выкуп, срок ≈ большая часть жизни актива, PV платежей ≈ вся справедливая стоимость, специализированный актив.
+>> Платёж 100 в конце года, 3 года, 8%. Обязательство 257,7. Первый год: проценты 20,6, амортизация 85,9, всего 106,5. При operating lease — ровно 100.
+#= 100*(1-1.08**-3)/0.08 ~ 257.7
+#= 0.08*257.71+257.71/3 ~ 106.5
+!! Finance lease завышает CFO относительно operating: выплата тела уходит в CFF. Суммарный денежный поток одинаков.
+## Аренда у арендодателя (lessor)
+**Finance lease**: списывает актив, признаёт дебиторку и процентный доход. **Operating lease**: оставляет актив, признаёт арендный доход и амортизацию.
+## Пенсии
+| | Defined contribution | Defined benefit |
+| Обещание | взнос | **выплата** на пенсии |
+| Кто несёт риск | сотрудник | **работодатель** |
+| На балансе | ничего (кроме долга по взносам) | **funded status** = fair value активов плана − обязательство |
+Дефицит (активов меньше) — чистое обязательство. В IFRS в прибыль идут service cost и net interest, а **remeasurements** — в OCI и никогда не попадают в прибыль.
+>> Обязательство 900, активы плана 750. На балансе чистое обязательство 150 — аналитик добавит его к долгу.
+## Вознаграждение акциями
+Расход = **fair value на дату предоставления (grant date)**, распределённая на срок до получения прав (**vesting period**). Денег нет, но доли акционеров размываются. Fair value опционов растёт с ожидаемой волатильностью и сроком — менеджмент может занизить расход предпосылками.
+**Stock options, restricted stock, RSU** — расход признаётся, даже если опцион потом не исполнен. **Stock appreciation rights** платятся деньгами по росту цены, размывания нет.
+== formulas
+Lease liability :: \sum\frac{\text{Payment}}{(1+r)^t} :: в дату начала аренды
+Funded status :: FV(\text{plan assets})-PBO :: минус — чистое обязательство
+Расход по опционам в год :: \frac{FV_{grant}}{\text{Vesting period}} :: равномерно
+== terms
+Right-of-use asset :: право пользования арендованным активом
+Funded status :: активы пенсионного плана минус обязательство
+Vesting date :: дата, когда сотрудник получает право на акции
+Grant date :: дата предоставления, на неё оценивают стоимость
+Defined benefit plan :: план с обещанной суммой пенсии
+== quiz
+? For a lessee, compared with an operating lease under US GAAP, a finance lease in its first year results in:
+* higher total expense and higher operating cash flow.
+- lower total expense and lower operating cash flow.
+- the same total expense and higher financing cash flow.
+> Проценты в начале велики, а выплата тела уходит в CFF.
+? In a defined contribution pension plan, investment risk is borne by:
+* the employee.
+- the employer.
+- the plan's actuary.
+> Работодатель обещает только взнос.
+? A company's pension obligation is 1,200 and plan assets are 1,050. The balance sheet shows:
+* a net pension liability of 150.
+- a net pension asset of 150.
+- a pension liability of 1,200 and a pension asset of 1,050.
+> Показывают сальдо, funded status.
+? Compensation expense for employee stock options is based on the fair value of the options on the:
+* grant date, recognized over the vesting period.
+- exercise date, recognized immediately.
+- vesting date, recognized over the option's life.
+> Дата предоставления фиксирует оценку.
+? A lessor reporting an operating lease will:
+* keep the leased asset on its balance sheet and depreciate it.
+- derecognize the asset and record a lease receivable.
+- record interest income on the lease.
+> Дебиторка и проценты — признаки finance lease.
+?! Annual lease payments of 50 are due at each year-end for 4 years. At 6%, the initial lease liability is *closest* to:
+* 173.3.
+- 200.0.
+- 188.7.
+> N 4, I/Y 6, PMT 50 → 173,3. 200 — сумма без дисконтирования.
+#= 50*(1-1.06**-4)/0.06 ~ 173.3
+?! Under IFRS, remeasurements of a defined benefit plan are recognized in:
+* other comprehensive income and not reclassified to profit or loss.
+- profit or loss immediately.
+- other comprehensive income and later amortized to profit or loss.
+> По US GAAP часть потом амортизируется в прибыль, по IFRS — нет.
+?! Assuming lower expected volatility when valuing employee stock options will *most likely*:
+* reduce compensation expense.
+- increase compensation expense.
+- have no effect on compensation expense.
+> Опцион дешевле — расход меньше.
+
+@@ FS9 | Analysis of Income Taxes | Налог на прибыль | 65
+%% Отложенные налоги: почему налог в отчёте не равен уплаченному. Запомни две строки таблицы, и модуль решён.
+## Две прибыли
+| Финансовый учёт | Налоговый учёт |
+| Accounting profit (EBT) | **Taxable income** |
+| **Income tax expense** | **Taxes payable** (к уплате за год) |
+| Carrying amount актива | **Tax base** |
+$$\text{Income tax expense}=\text{Taxes payable}+\Delta DTL-\Delta DTA$$
+## Временные и постоянные разницы
+**Temporary** — со временем исчезнут, создают отложенный налог:
+| | Carrying > Tax base | Carrying < Tax base |
+| **Актив** | **DTL** | **DTA** |
+| **Обязательство** | **DTA** | **DTL** |
+**Permanent** — не исчезнут никогда (штрафы, необлагаемые проценты). Отложенного налога нет, но меняют эффективную ставку.
+>> Станок 100. В отчётности амортизация 20, в налоговой 40. Carrying 80 > tax base 60 → DTL = 20 × 25% = 5. Сейчас платим меньше, потом больше.
+#= 20*0.25 ~ 5
+Частые источники: **DTL** — ускоренная амортизация для налогов. **DTA** — резерв по гарантиям, предоплаченная выручка, обложенная сразу, **tax loss carryforwards**.
+>> Гарантийный резерв 40: расход признан, а налоговая признает его при выплате. Carrying обязательства 40 > base 0 → DTA = 40 × 25% = 10.
+## Изменение ставки
+DTL и DTA пересчитывают по **новой** ставке. Ставка снизилась: обе уменьшились. Если DTL больше DTA, прибыль **вырастет**.
+>> DTL 50 и DTA 20 при ставке 25%. Новая ставка 20%: DTL 40, DTA 16. Чистое обязательство 30 → 24, выигрыш 6 в прибыли.
+#= (50-20)*(1-20/25) ~ 6
+## Реальность DTA
+DTA ценен, только если будет прибыль, чтобы его использовать. US GAAP: **valuation allowance** — резерв под часть, которую вряд ли используют. Снижение резерва **увеличивает** прибыль — удобный способ манипуляции. IFRS признаёт DTA сразу только в вероятной сумме.
+## Ставки
+- **Statutory** — по закону. **Effective** = Tax expense / EBT. **Cash tax rate** = Cash taxes / EBT.
+Для прогноза прибыли берут effective, для прогноза денежного потока — cash. Причины отличия от statutory раскрываются в таблице **rate reconciliation**: другие страны, льготы, постоянные разницы, разовые пересчёты.
+!! DTL, который не вернётся (компания растёт и всё время покупает новое оборудование), аналитик относит к **капиталу**. Если вернётся — к обязательствам.
+== formulas
+Налоговый расход :: Tax\ expense=Tax\ payable+\Delta DTL-\Delta DTA :: связь двух учётов
+DTL / DTA :: (\text{Carrying}-\text{Tax base})\times t :: знак — по таблице
+Effective tax rate :: \frac{\text{Tax expense}}{EBT} :: для прогноза прибыли
+Cash tax rate :: \frac{\text{Cash taxes paid}}{EBT} :: для прогноза денег
+== terms
+Tax base :: стоимость актива или обязательства для налоговой
+Temporary difference :: разница, которая со временем исчезнет
+Permanent difference :: разница, которая не исчезнет, отложенного налога не создаёт
+Valuation allowance :: резерв под DTA, который вряд ли удастся использовать
+Tax loss carryforward :: право зачесть убытки против будущей прибыли
+== quiz
+? A company uses straight-line depreciation for reporting and accelerated depreciation for tax. This *most likely* creates:
+* a deferred tax liability.
+- a deferred tax asset.
+- a permanent difference.
+> Carrying актива выше налоговой базы — DTL.
+? Taxes payable are 90. During the year the DTL increased by 15 and the DTA increased by 5. Income tax expense is:
+* 100.
+- 110.
+- 80.
+> 90 + 15 − 5 = 100.
+? A company has a net deferred tax liability. A reduction in the enacted tax rate will *most likely*:
+* increase net income.
+- decrease net income.
+- have no effect on net income.
+> Обязательство уменьшилось, расход по налогу ниже.
+? A fine paid to a regulator is not deductible for tax purposes. This results in:
+* an effective tax rate higher than the statutory rate.
+- a deferred tax asset.
+- a deferred tax liability.
+> Постоянная разница: налог тот же, а бухгалтерская прибыль меньше.
+? Equipment has a carrying amount of 300 and a tax base of 220. With a 30% tax rate the company reports:
+* a DTL of 24.
+- a DTA of 24.
+- a DTL of 66.
+> (300 − 220) × 30% = 24, carrying выше базы.
+#= 80*0.3 ~ 24
+?! An increase in the valuation allowance against deferred tax assets will *most likely*:
+* reduce net income.
+- increase net income.
+- affect only the statement of cash flows.
+> Менеджмент меньше верит в использование DTA, расход по налогу растёт.
+?! When a deferred tax liability is not expected to reverse, analysts *most appropriately* treat it as:
+* equity.
+- short-term debt.
+- a contingent asset.
+> Платить не придётся — по сути это средства акционеров.
+?! Warranty expense is recognized when goods are sold but deductible for tax only when paid. This creates:
+* a deferred tax asset.
+- a deferred tax liability.
+- no deferred tax.
+> Обязательство в отчётности больше налоговой базы — DTA.
+
+@@ FS10 | Financial Reporting Quality | Качество отчётности | 50
+%% Отличить честные цифры от «нарисованных». Очень прикладной модуль: им пользуются кредитные аналитики каждый день.
+## Два разных качества
+**Reporting quality** — насколько отчёт полезен и честен. **Earnings quality** — насколько результат устойчив и достаточен. Низкое качество отчётности мешает судить о прибыли. А честный отчёт о слабой прибыли — это высокое reporting и низкое earnings quality.
+## Спектр качества
+1. По GAAP, полезно для решений, прибыль **устойчива**. 2. По GAAP, полезно, но прибыль неустойчива. 3. По GAAP, но **смещённые** выборы. 4. По GAAP, но **earnings management**. 5. **Не** соответствует GAAP. 6. **Fraud** — выдумано.
+| Conservative | Aggressive |
+| занижает прибыль сейчас | завышает прибыль сейчас |
+| короткий срок службы, большие резервы | длинный срок службы, малые резервы |
+| можно «достать» прибыль позже | позже придётся платить |
+**Cookie-jar reserves** — избыточный резерв в хорошие годы, чтобы сгладить плохие. **Big bath** — списать всё сразу в плохой год.
+## Треугольник мошенничества
+**Opportunity** (слабый контроль, сложная структура) + **motivation** (бонусы, ковенанты, ожидания рынка) + **rationalization** (оправдание себе).
+Кто сдерживает: регулятор, аудитор, частные договоры (ковенанты). Их пределы: аудит выборочный и полагается на данные компании.
+## Приёмы
+| Область | Как завышают |
+| Выручка | раннее признание, **channel stuffing** (загрузить дистрибьютора), **bill-and-hold** |
+| Расходы | капитализация обычных затрат, длинный срок амортизации |
+| Резервы | занижение по плохим долгам, гарантиям, DTA |
+| Запасы | выбор метода, LIFO liquidation, отложенное списание |
+| **CFO** | растянуть кредиторку, продать дебиторку, отнести расходы в CFI |
+| Подача | **non-GAAP** прибыль без «неудобных» расходов |
+Non-GAAP: US-правила требуют показать ближайший GAAP-показатель не менее заметно и сверку между ними.
+## Красные флаги
+- Выручка растёт быстрее, чем у конкурентов, без объяснений; **DSO растёт**.
+- CFO постоянно ниже чистой прибыли. Запасы растут быстрее продаж.
+- Капитализируют то, что у других в расходах. Сделки со связанными сторонами.
+- Рост в последнем квартале. Частая смена аудитора или финдиректора. Много «разовых» расходов каждый год.
+>> Выручка +12%, дебиторка +35%, CFO −10%, чистая прибыль +15%. Три флага сразу: похоже на раннее признание выручки.
+!! Один флаг — повод задать вопрос, а не обвинить. На экзамене верный ответ обычно «проверить дальше», а не «это мошенничество».
+== terms
+Earnings management :: осознанное сглаживание или завышение прибыли в рамках правил
+Channel stuffing :: отгрузка дистрибьюторам сверх спроса ради выручки
+Cookie-jar reserve :: избыточный резерв, чтобы позже поднять прибыль
+Bill-and-hold :: выставили счёт, но товар остался у продавца
+Non-GAAP measure :: показатель вне стандартов: adjusted EBITDA
+== quiz
+? A company reports accurately, in compliance with GAAP, that most of its profit came from a one-time land sale. This is *best* described as:
+* high reporting quality and low earnings quality.
+- low reporting quality and high earnings quality.
+- low reporting quality and low earnings quality.
+> Отчёт честный, но прибыль не повторится.
+? Shipping excess goods to distributors near quarter-end to increase revenue is known as:
+* channel stuffing.
+- a bill-and-hold transaction.
+- a big bath.
+> Спроса нет, товар просто сдвинут по каналу сбыта.
+? Which choice is *most* aggressive with respect to current-period income?
+* Extending the useful lives of equipment
+- Increasing the allowance for doubtful accounts
+- Expensing development costs as incurred
+> Амортизация меньше — прибыль сегодня больше.
+? Which combination is the strongest warning sign of premature revenue recognition?
+* Rising days sales outstanding and CFO below net income
+- Falling days sales outstanding and CFO above net income
+- Rising depreciation and falling capital expenditures
+> Выручка есть, денег нет.
+? The three conditions typically present in fraudulent reporting are opportunity, motivation, and:
+* rationalization.
+- regulation.
+- materiality.
+> Fraud triangle.
+?! A company takes a very large restructuring charge in a year that is already poor so that future earnings look better. This is an example of:
+* big bath accounting.
+- channel stuffing.
+- conservative tax planning.
+> Списать всё сразу и обеспечить себе «рост».
+?! A company can temporarily increase reported cash flow from operations by:
+* delaying payments to suppliers.
+- accelerating purchases of inventory.
+- lengthening depreciation lives.
+> Срок амортизации на CFO не влияет (кроме налога), закупки его снижают.
+?! When a US-listed company presents a non-GAAP financial measure, it must:
+* reconcile it to the most directly comparable GAAP measure.
+- obtain a separate audit opinion on it.
+- omit the comparable GAAP measure to avoid confusion.
+> И показать GAAP-показатель не менее заметно.
+
+@@ FS11 | Financial Analysis Techniques | Коэффициенты и DuPont | 80
+%% Все коэффициенты в одном месте. Это надо знать наизусть: формулы встретятся ещё в Equities и Fixed Income.
+## Средние или на конец
+Если в числителе поток (выручка, COGS), а в знаменателе остаток — бери **среднее** за период. Если обе величины балансовые — на конец.
+## Activity
+| Ratio | Формула |
+| Inventory turnover / DOH | COGS / Avg inventory; 365 / turnover |
+| Receivables turnover / DSO | Revenue / Avg receivables; 365 / turnover |
+| Payables turnover / DPO | Purchases / Avg payables; 365 / turnover |
+| Working capital turnover | Revenue / Avg working capital |
+| Fixed asset turnover | Revenue / Avg net fixed assets |
+| Total asset turnover | Revenue / Avg total assets |
+## Liquidity
+Current, quick, cash. **Defensive interval** = (Cash + securities + receivables) / дневные денежные расходы — сколько дней проживём без притоков.
+## Solvency
+| Ratio | Формула |
+| Debt-to-assets, debt-to-capital, debt-to-equity | Total debt / … |
+| Financial leverage | Avg assets / Avg equity |
+| Debt-to-EBITDA | Total debt / EBITDA |
+| Interest coverage | **EBIT** / Interest |
+| Fixed charge coverage | (EBIT + lease payments) / (Interest + lease payments) |
+## Profitability
+| Ratio | Формула |
+| Gross, operating, pretax, net margin | … / Revenue |
+| Operating ROA | Operating income / Avg assets |
+| ROA | NI / Avg assets |
+| Return on invested capital | EBIT(1 − t) / Avg (debt + equity) |
+| ROE | NI / Avg equity |
+| Return on common equity | (NI − pref dividends) / Avg common equity |
+## DuPont
+Три множителя:
+$$ROE=\underbrace{\frac{NI}{Rev}}_{\text{margin}}\times\underbrace{\frac{Rev}{Assets}}_{\text{turnover}}\times\underbrace{\frac{Assets}{Equity}}_{\text{leverage}}$$
+Пять множителей — margin раскладывается на tax burden, interest burden и EBIT margin:
+$$ROE=\frac{NI}{EBT}\times\frac{EBT}{EBIT}\times\frac{EBIT}{Rev}\times\frac{Rev}{Assets}\times\frac{Assets}{Equity}$$
+>> Маржа 5%, оборот 1,2, плечо 2,5 → ROE 15%. В прошлом году: 7% × 1,2 × 1,8 = 15,1%. ROE почти тот же, но качество хуже: прибыльность заменили долгом.
+#= 0.05*1.2*2.5 ~ 0.15
+#= 0.07*1.2*1.8 ~ 0.1512
+!! Tax burden = NI/EBT = 1 − t. **Больше** — лучше: меньше отдали на налог. То же с interest burden = EBT/EBIT.
+## Как интерпретировать
+Сравнивай с **прошлым** компании, с **отраслью** и с **целями**. Смотри на группу: DSO растёт и DOH падает — может, компания продаёт в кредит всем подряд. Различия учёта (LIFO, аренда) сначала выровняй.
+## Отраслевые
+Банки: **capital adequacy**, net interest margin. Ритейл: **same-store sales**, выручка на м². Отели: **ADR**, occupancy, RevPAR. Страховщики: combined ratio. Сервисы: выручка на сотрудника.
+Прогноз: коэффициенты + ожидаемая выручка → pro forma. Проверяют через **sensitivity**, **scenario** и simulation.
+== formulas
+DuPont (3) :: ROE=\frac{NI}{Rev}\times\frac{Rev}{A}\times\frac{A}{E} :: маржа × оборот × плечо
+DuPont (5) :: \frac{NI}{EBT}\cdot\frac{EBT}{EBIT}\cdot\frac{EBIT}{Rev}\cdot\frac{Rev}{A}\cdot\frac{A}{E} :: налог × проценты × EBIT margin × оборот × плечо
+Interest coverage :: \frac{EBIT}{Interest} :: сколько раз покрываем проценты
+Fixed charge coverage :: \frac{EBIT+Lease}{Interest+Lease} :: с учётом аренды
+Inventory turnover :: \frac{COGS}{\text{Avg inventory}} :: DOH = 365 / turnover
+Defensive interval :: \frac{Cash+Sec+AR}{\text{Daily cash expenses}} :: дней без притоков
+== terms
+DuPont analysis :: разложение ROE на составляющие
+Tax burden :: NI/EBT, доля прибыли после налога
+Interest burden :: EBT/EBIT, доля прибыли после процентов
+Same-store sales :: рост продаж в уже открытых магазинах
+Sensitivity analysis :: что будет при изменении одной предпосылки
+== quiz
+? A company has a net profit margin of 6%, total asset turnover of 1.5, and financial leverage of 2.0. ROE is:
+* 18%.
+- 9%.
+- 12%.
+> 6% × 1,5 × 2 = 18%.
+#= 0.06*1.5*2 ~ 0.18
+? A company's ROE is unchanged from last year, but its net margin fell and asset turnover was constant. Its financial leverage *must* have:
+* increased.
+- decreased.
+- remained constant.
+> Произведение то же, один множитель упал — другой вырос.
+? Revenue is 1,460 and average receivables are 160. Days sales outstanding is *closest* to:
+* 40 days.
+- 9 days.
+- 46 days.
+> 1 460/160 = 9,125 оборота; 365/9,125 = 40.
+#= 365/(1460/160) ~ 40
+? In the five-way DuPont decomposition, a rise in the ratio of EBT to EBIT, all else equal:
+* increases ROE.
+- decreases ROE.
+- leaves ROE unchanged.
+> Проценты съедают меньшую долю EBIT.
+? EBIT is 240, interest expense is 40, and lease payments are 20. The fixed charge coverage ratio is *closest* to:
+* 4.3.
+- 6.0.
+- 4.0.
+> (240 + 20)/(40 + 20) = 4,33.
+#= 260/60 ~ 4.33
+?! Which ratio is *most* useful for comparing the revenue growth of a retailer without the effect of new stores?
+* Same-store sales growth
+- Total asset turnover
+- Gross margin
+> Только магазины, работавшие и в прошлом периоде.
+?! Cash is 30, marketable securities are 20, receivables are 40, and daily cash expenditures are 1.5. The defensive interval ratio is:
+* 60 days.
+- 33 days.
+- 90 days.
+> 90/1,5 = 60.
+?! A company's inventory turnover is much higher than its industry's while revenue growth is slower. This *most likely* indicates that it:
+* may hold insufficient inventory and lose sales.
+- has obsolete inventory.
+- uses more conservative revenue recognition.
+> Быстрый оборот не всегда достоинство: возможно, полки пустые.
+
+@@ FS12 | Introduction to Financial Statement Modeling | Финансовое моделирование | 50
+%% Как из прогноза выручки получить три отчёта и какие ошибки мышления портят прогноз. Прямая подготовка к кейсам на собеседовании.
+## Порядок сборки
+1. **Revenue**: рост рынка × доля, или объём × цена, или рост ВВП + надбавка.
+2. **COGS** — % от выручки или по товарам. 3. **SG&A**: переменная часть — % выручки, постоянная — по росту затрат.
+4. **EBIT** → проценты (долг × ставка) → налог (effective rate) → **NI**.
+5. **Working capital** через DSO, DOH, DPO. 6. **Capex** (поддержание + рост) и амортизация. 7. **Структура капитала**: долг и buyback.
+8. Собрать баланс и CFS; деньги — балансирующая строка.
+>> Выручка 1 000, рост 8%. Gross margin 40%, SG&A 25%, проценты 20, налог 25%. NI = (1 080×0,15 − 20)×0,75 = 106,5.
+#= (1080*0.15-20)*0.75 ~ 106.5
+## Подходы к выручке
+**Top-down** — от экономики к компании. **Bottom-up** — от магазинов, продуктов, клиентов. **Hybrid** — оба, помогает найти противоречия.
+## Инфляция
+Рост затрат можно переложить на клиента в зависимости от **эластичности спроса**, конкуренции и структуры отрасли. Если затраты выросли, а цены подняли на ту же **сумму**, валовая прибыль в деньгах сохранится, а **margin в процентах упадёт**.
+>> Цена 100, затраты 60: маржа 40%. Затраты +10, цена +10: прибыль та же 40, но маржа 40/110 = 36,4%.
+#= 40/110 ~ 0.364
+## Конкуренция: пять сил Портера
+Сильнее конкуренция, покупатели, поставщики, заменители, угроза входа → слабее контроль над ценой → ниже маржа в прогнозе.
+## Поведенческие ошибки аналитика
+| Bias | Проявление | Лекарство |
+| **Overconfidence** | слишком узкий диапазон | сценарии, учёт своих прошлых ошибок |
+| **Illusion of control** | модель на 500 строк кажется точнее | оставлять важные переменные |
+| **Conservatism** | цепляемся за старый прогноз | правила обновления |
+| **Representativeness** | «похоже на Amazon» | base rates отрасли |
+| **Confirmation** | ищем только подтверждения | читать противоположное мнение |
+## Горизонт
+Зависит от стратегии инвестора, цикличности отрасли и требований работодателя. Цикличной компании нужен горизонт до **нормализованной** прибыли — середины цикла. **Terminal value** строится на долгосрочных предпосылках: рост в вечность не выше роста экономики. Учитывай **inflection points** — моменты, когда прошлое перестаёт объяснять будущее: регулирование, технологии, конец патента.
+== terms
+Pro forma statements :: прогнозные отчёты
+Top-down approach :: прогноз от экономики и отрасли к компании
+Bottom-up approach :: прогноз от продуктов и клиентов к компании
+Normalized earnings :: прибыль в середине цикла
+Inflection point :: момент, когда прошлые тренды перестают работать
+== quiz
+? Forecasting revenue by multiplying the expected market size by the company's expected market share is an example of:
+* a top-down approach.
+- a bottom-up approach.
+- a time-series approach.
+> Идём от рынка к компании.
+? Input costs rise by 5 per unit and a company raises its price by exactly 5 per unit. Its gross margin percentage will:
+* decrease.
+- increase.
+- remain unchanged.
+> Прибыль в деньгах та же, а выручка больше.
+? An analyst keeps a prior earnings forecast almost unchanged after significant new information. This is *most likely* an example of:
+* conservatism bias.
+- overconfidence bias.
+- representativeness bias.
+> Новую информацию недооценивают, цепляясь за старую оценку.
+? Revenue of 500 is expected to grow 10%. Operating margin is 20%, interest expense is 10, and the tax rate is 30%. Forecast net income is *closest* to:
+* 70.
+- 77.
+- 100.
+> (550 × 20% − 10) × 0,7 = 70.
+#= (550*0.2-10)*0.7 ~ 70
+? For a highly cyclical company, a forecast horizon should *most appropriately* extend until:
+* earnings reach a normalized mid-cycle level.
+- the current fiscal year ends.
+- the peak of the next cycle.
+> Пик или дно исказили бы терминальную стоимость.
+?! Adding many detailed inputs to a model in the belief that it becomes more accurate is *best* described as:
+* illusion of control.
+- confirmation bias.
+- conservatism bias.
+> Сложность создаёт чувство контроля, а не точность.
+?! In a sales-based pro forma model, accounts receivable are *most likely* projected using:
+* expected days sales outstanding and forecast revenue.
+- expected days payable outstanding and forecast COGS.
+- historical growth in total assets.
+> AR = Revenue × DSO / 365.
+?! Strong threat of substitutes and low switching costs *most likely* lead an analyst to forecast:
+* limited pricing power.
+- rising gross margins.
+- lower price elasticity of demand.
+> Клиент легко уйдёт — цену не поднять.

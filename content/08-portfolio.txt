@@ -1,0 +1,585 @@
+@@ PC1 | Portfolio Risk and Return: Part I | Риск и доходность портфеля, часть 1 | 60
+%% Риск двух активов, полезность инвестора и эффективная граница. Расчёт σ портфеля нужен почти на каждом экзамене.
+## Что показывает история
+Малые компании > крупные > корпоративные облигации > гособлигации > векселя — и по доходности, и по риску. Распределения доходностей: **отрицательная skewness** (редкие большие падения), **избыточный kurtosis** (толстые хвосты). Поэтому одной σ недостаточно, важна и ликвидность.
+## Отношение к риску
+**Risk averse** — за риск требует доходность, **risk neutral** — смотрит только на доходность, **risk seeking** — любит риск. Теория предполагает первое.
+$$U=E(R)-\tfrac12A\sigma^2$$
+$A$ — неприятие риска: больше → осторожнее. Доходность и σ — **в долях**.
+>> E(R) = 10%, σ = 20%, A = 4: U = 0,10 − 0,5×4×0,04 = 0,02. То же, что гарантированные 2%.
+#= 0.1-0.5*4*0.04 ~ 0.02
+**Indifference curve** — комбинации с одинаковой полезностью; наклонена вверх, чем круче, тем больше неприятие.
+## Риск двух активов
+$$\sigma_p^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho_{12}\sigma_1\sigma_2$$
+>> 60% акции (σ 20%), 40% облигации (σ 8%), ρ = 0,2. Дисперсия = 0,0144 + 0,001024 + 0,001536 = 0,01696; σ = 13,0%. Средневзвешенная была бы 15,2%.
+#= (0.36*0.04+0.16*0.0064+2*0.6*0.4*0.2*0.2*0.08)**0.5 ~ 0.130
+#= 0.6*0.2+0.4*0.08 ~ 0.152
+| ρ | Эффект |
+| +1 | диверсификации нет, σ = средневзвешенной |
+| < 1 | σ **меньше** средневзвешенной |
+| −1 | можно собрать портфель с нулевым риском |
+При многих равных активах: $\sigma_p^2=\frac{\bar\sigma^2}{N}+\frac{N-1}{N}\overline{Cov}$ → остаётся только **средняя ковариация**.
+!! Диверсификация не снижает **доходность**: она всегда средневзвешенная. Снижается только риск. В этом и «бесплатный обед».
+## Эффективная граница
+**Minimum-variance frontier** — наименьший риск для каждой доходности. **Global minimum-variance portfolio (GMV)** — самая левая точка. **Efficient frontier** — часть границы **выше** GMV.
+Добавляем безрисковый актив → прямая **capital allocation line (CAL)**:
+$$E(R_p)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\,\sigma_p$$
+Наклон — **Sharpe ratio**. Лучшая CAL касается границы: **optimal risky portfolio** — один для всех. Дальше каждый сам выбирает долю безрискового (**two-fund separation**): точка касания CAL и своей indifference curve.
+$$w^*=\frac{E(R_i)-R_f}{A\sigma_i^2}$$
+>> E(R) = 9%, Rf = 3%, σ = 15%, A = 4 → w* = 0,06/0,09 = 67% в рисковом портфеле.
+#= 0.06/(4*0.0225) ~ 0.667
+== formulas
+Полезность :: U=E(R)-\tfrac12A\sigma^2 :: в долях, а не в процентах
+Риск двух активов :: \sigma_p^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2 :: не забудь корень
+CAL :: E(R_p)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_p :: наклон — Sharpe
+Оптимальная доля :: w^*=\frac{E(R_i)-R_f}{A\sigma_i^2} :: доля рискового портфеля
+== terms
+Risk aversion :: неприятие риска, требует премии
+Efficient frontier :: лучшие портфели при каждом риске
+Global minimum-variance portfolio :: рисковый портфель с наименьшим риском
+Capital allocation line :: комбинации безрискового актива и рискового портфеля
+Two-fund separation :: все держат один рисковый портфель и безрисковый актив
+== quiz
+? A portfolio is 50% in asset A (σ = 10%) and 50% in asset B (σ = 20%). The correlation is 0. Portfolio standard deviation is *closest* to:
+* 11.2%.
+- 15.0%.
+- 1.25%.
+> √(0,0025 + 0,01) = 0,1118. 15% — при ρ = 1, а 1,25% — это дисперсия.
+#= (0.0025+0.01)**0.5 ~ 0.112
+? An investor with a risk aversion coefficient of 5 considers a portfolio with an expected return of 12% and standard deviation of 16%. The utility is *closest* to:
+* 0.056.
+- 0.080.
+- −0.280.
+> 0,12 − 2,5 × 0,0256 = 0,056.
+#= 0.12-2.5*0.0256 ~ 0.056
+? The slope of the capital allocation line is:
+* the Sharpe ratio of the risky portfolio.
+- the beta of the risky portfolio.
+- the investor's risk aversion coefficient.
+> Доплата за единицу общего риска.
+? As the number of equally weighted assets in a portfolio increases, portfolio variance approaches:
+* the average covariance of the assets.
+- zero.
+- the average variance of the assets.
+> Общий риск не диверсифицируется.
+? According to two-fund separation, investors with different risk aversion will differ in:
+* the proportion invested in the risk-free asset.
+- the composition of their risky portfolio.
+- the Sharpe ratio of their portfolio.
+> Рисковая часть у всех одна.
+?! The efficient frontier consists of portfolios on the minimum-variance frontier that lie:
+* above the global minimum-variance portfolio.
+- below the global minimum-variance portfolio.
+- to the left of the minimum-variance frontier.
+> Ниже GMV есть портфель с тем же риском и большей доходностью.
+?! Combining two risky assets will reduce portfolio risk below the weighted average of their standard deviations if their correlation is:
+* less than +1.
+- less than 0 only.
+- exactly −1 only.
+> Любая корреляция ниже единицы помогает.
+?! The risk-free rate is 2%. A risky portfolio has an expected return of 10% and standard deviation of 18%. A portfolio on the CAL with a standard deviation of 9% has an expected return of:
+* 6.0%.
+- 5.0%.
+- 7.0%.
+> Половина в рисковом: 2 + 0,5 × 8.
+#= 2+8/18*9 ~ 6
+?! A more risk-averse investor will have indifference curves that are:
+* steeper.
+- flatter.
+- downward sloping.
+> За единицу риска требует больше доходности.
+?! Historical equity returns are *most likely* characterized by:
+* negative skewness and excess kurtosis.
+- positive skewness and no excess kurtosis.
+- a perfectly normal distribution.
+> Большие падения случаются чаще нормального.
+?! Assets X and Y have standard deviations of 12% and 24% and a correlation of −1. The weight of X that gives a zero-risk portfolio is *closest* to:
+* 67%.
+- 50%.
+- 33%.
+> w × 12 = (1 − w) × 24 → w = 2/3.
+#= 24/36 ~ 0.667
+
+@@ PC2 | Portfolio Risk and Return: Part II | Риск и доходность портфеля, часть 2 | 60
+%% CML, SML, бета и четыре показателя результата. Важно помнить, какой риск в знаменателе.
+## Capital market line
+Если все согласны в прогнозах, лучший рисковый портфель — **рыночный**. CAL с рынком = **CML**:
+$$E(R_p)=R_f+\frac{E(R_m)-R_f}{\sigma_m}\,\sigma_p$$
+Левее рынка — часть в безрисковом (**lending**), правее — взяли в долг (**borrowing**).
+>> Rf 3%, рынок 9%, σ_m 15%. Свои 100 + заём 50: w = 1,5 → E(R) = 12%, σ = 22,5%.
+#= 3+1.5*6 ~ 12
+## Два вида риска
+**Systematic (market, nondiversifiable)** — ставки, рецессия. **Nonsystematic (specific)** — забастовка, суд. Рынок платит **только** за систематический: от второго можно избавиться бесплатно.
+Примерно 30 разных акций убирают большую часть специфического.
+$$\beta_i=\frac{Cov(R_i,R_m)}{\sigma_m^2}=\rho_{i,m}\frac{\sigma_i}{\sigma_m}$$
+>> ρ = 0,6; σ_i = 30%; σ_m = 18% → β = 1,0.
+#= 0.6*30/18 ~ 1.0
+β рынка = 1, безрискового = 0. β портфеля — средневзвешенная.
+## CAPM и SML
+$$E(R_i)=R_f+\beta_i[E(R_m)-R_f]$$
+| | CML | SML |
+| Ось X | σ (общий риск) | **β** (систематический) |
+| Что на линии | только эффективные портфели | **любой** правильно оценённый актив |
+| Наклон | Sharpe рынка | премия рынка |
+Бумага **выше** SML → **недооценена** (alpha > 0) → покупать. **Ниже** → переоценена.
+>> Rf 3%, премия 6%, β 1,2 → требуется 10,2%. Ожидаешь 12% → alpha +1,8%, покупать.
+#= 12-(3+1.2*6) ~ 1.8
+Предпосылки CAPM: инвесторы не любят риск и рациональны, нет издержек и налогов, один период, одинаковые ожидания, активы делимы, никто не влияет на цену.
+## Оценка результата
+| Мера | Формула | Риск | Когда |
+| **Sharpe** | $\frac{R_p-R_f}{\sigma_p}$ | общий | весь капитал в этом портфеле |
+| **Treynor** | $\frac{R_p-R_f}{\beta_p}$ | систематический | часть большего портфеля |
+| **M²** | $(R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f$ | общий | то же ранжирование, что Sharpe, но в процентах |
+| **Jensen's alpha** | $R_p-[R_f+\beta_p(R_m-R_f)]$ | систематический | сколько заработано сверх CAPM |
+>> Rp 14%, Rf 4%, σ 20%, β 1,1; Rm 11%, σ_m 16%. Sharpe 0,50; Treynor 9,09%; M² = 12%; alpha = 2,3%.
+#= 10/20 ~ 0.5
+#= 10/1.1 ~ 9.09
+#= 10*16/20+4 ~ 12
+#= 14-(4+1.1*7) ~ 2.3
+**M² alpha** = M² − Rm = 1%.
+!! Ранжирование по Sharpe и Treynor может разойтись, если в портфеле много **несистематического** риска. Недиверсифицированный фонд хорош по Treynor и плох по Sharpe.
+Строим портфель: добавляем бумаги с положительной alpha; вес пропорционален $\frac{\alpha_i}{\sigma^2_{\varepsilon i}}$ — **information ratio** = α/σ_ε.
+== formulas
+Beta :: \beta=\frac{Cov(R_i,R_m)}{\sigma_m^2}=\rho\frac{\sigma_i}{\sigma_m} :: рынок = 1
+CML :: E(R_p)=R_f+\frac{E(R_m)-R_f}{\sigma_m}\sigma_p :: общий риск
+Sharpe :: \frac{R_p-R_f}{\sigma_p} :: недиверсифицированный инвестор
+Treynor :: \frac{R_p-R_f}{\beta_p} :: диверсифицированный
+M-squared :: (R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f :: сравнить с Rm
+Jensen's alpha :: R_p-[R_f+\beta_p(R_m-R_f)] :: выше SML — положительная
+== terms
+Systematic risk :: риск рынка в целом, не устраняется
+Nonsystematic risk :: риск отдельной компании, устраняется
+Security market line :: график CAPM в осях бета — доходность
+Jensen's alpha :: доходность сверх требуемой по CAPM
+== quiz
+? A stock has a correlation with the market of 0.75 and a standard deviation of 28%; the market's standard deviation is 14%. The stock's beta is:
+* 1.50.
+- 2.00.
+- 0.375.
+> 0,75 × 28/14.
+#= 0.75*2 ~ 1.5
+? A security that plots above the security market line is:
+* undervalued.
+- overvalued.
+- correctly valued.
+> Обещает больше, чем требуется за его бету.
+? The horizontal axis of the capital market line measures:
+* standard deviation.
+- beta.
+- nonsystematic risk.
+> Бета — на SML.
+? A fund returned 11% with a beta of 0.8 and standard deviation of 18%. The risk-free rate is 3% and the market returned 12%. Jensen's alpha is:
+* 0.8%.
+- −1.0%.
+- 0.44%.
+> 11 − (3 + 0,8 × 9) = 0,8%.
+#= 11-(3+0.8*9) ~ 0.8
+? The *most appropriate* measure for evaluating a fund that represents an investor's entire portfolio is the:
+* Sharpe ratio.
+- Treynor ratio.
+- Jensen's alpha.
+> Важен весь риск, а не только систематический.
+?! A portfolio returned 13% with a standard deviation of 25%. The risk-free rate is 3%, the market return is 10%, and the market's standard deviation is 15%. M-squared is:
+* 9.0%.
+- 13.0%.
+- 6.0%.
+> 10 × 15/25 + 3 = 9%. Хуже рынка на 1%.
+#= 10*15/25+3 ~ 9
+?! Which type of risk is *not* compensated by higher expected returns in equilibrium?
+* Nonsystematic risk
+- Systematic risk
+- Interest rate risk affecting all assets
+> Его можно убрать бесплатно.
+?! An investor borrows at the risk-free rate of 4% to invest 140% of her wealth in the market portfolio, which has an expected return of 9%. Her expected return is:
+* 11.0%.
+- 12.6%.
+- 9.0%.
+> 4 + 1,4 × 5.
+#= 4+1.4*5 ~ 11
+?! A stock has a beta of 1.6 and an expected return of 13%. The risk-free rate is 3% and the market premium is 7%. The stock should be:
+* sold, because its expected return is below the required return.
+- bought, because its expected return exceeds the market return.
+- held, because it is fairly priced.
+> Требуется 14,2%.
+#= 3+1.6*7 ~ 14.2
+?! Two funds rank differently by Sharpe and Treynor ratios. The *most likely* reason is that one fund:
+* has substantial nonsystematic risk.
+- has a beta equal to 1.
+- holds only the market portfolio.
+> Treynor его не видит, а Sharpe наказывает.
+?! A portfolio is invested 30% in the risk-free asset, 40% in a stock with a beta of 1.5, and 30% in a stock with a beta of 0.8. The portfolio beta is:
+* 0.84.
+- 1.15.
+- 1.20.
+> 0 + 0,60 + 0,24.
+#= 0.4*1.5+0.3*0.8 ~ 0.84
+
+@@ PC3 | Portfolio Management: An Overview | Обзор управления портфелем | 25
+%% Качественный модуль: процесс, типы клиентов, виды фондов. Читается за вечер.
+## Почему портфель
+**Diversification ratio** = σ портфеля равных весов / средняя σ акций: чем меньше, тем лучше диверсификация. Портфель снижает риск, но не спасает от общего падения: в кризис корреляции растут.
+## Процесс
+1. **Planning**: понять клиента, написать **IPS**. 2. **Execution**: **asset allocation** (главный источник различий в результате), анализ бумаг, построение портфеля, торговля. 3. **Feedback**: мониторинг, **rebalancing**, отчёт о результатах.
+## Клиенты
+| | Горизонт | Терпимость к риску | Доход | Ликвидность |
+| **Individuals** | разный | разная | разный | разная |
+| **DB pension** | длинный | высокая | зрелым — выше | низкая |
+| **Endowments, foundations** | очень длинный | высокая | на выплаты (в США фонды ≥ 5%) | низкая |
+| **Banks** | короткий | низкая | платить проценты | **высокая** |
+| **Insurance — life** | длинный | низкая | — | высокая |
+| **Insurance — P&C** | **короткий** | низкая | — | **высокая** |
+| **Investment companies** | разный | разная | разный | высокая (выкуп паёв) |
+| **Sovereign wealth funds** | разный | разная | разный | разная |
+**Defined benefit (DB)**: работодатель обещал пенсию, риск инвестиций на **нём**. **Defined contribution (DC)**: работник сам выбирает и сам несёт риск.
+>> Компания уходит от DB к DC: риск рынка и долголетия переходит к сотрудникам.
+## Индустрия
+**Active** (обогнать индекс), **passive** (повторить), **smart beta** (правила и факторы). **Traditional** и **alternative** управляющие. **Buy-side** управляет, **sell-side** продаёт услуги. Тренды: рост passive, big data, robo-advisers.
+## Pooled products
+| Продукт | Как устроен |
+| **Open-end mutual fund** | паи выпускают и гасят по **NAV** в конце дня; держит деньги на выкуп |
+| **Closed-end fund** | число паёв фиксировано, торгуется на бирже с **премией или дисконтом** к NAV |
+| **ETF** | на бирже весь день, близко к NAV благодаря **creation/redemption** в натуре; эффективнее по налогу |
+| **SMA** | отдельный счёт, бумаги принадлежат клиенту |
+| **Hedge fund, PE** | для квалифицированных |
+**Load fund** — с комиссией за вход или выход, **no-load** — только за управление. Money market funds — короткие и надёжные.
+!! Закрытый фонд может торговаться **ниже** NAV годами, ETF — почти никогда.
+== terms
+Defined benefit plan :: пенсия обещана работодателем, риск на нём
+Defined contribution plan :: риск инвестиций несёт работник
+Net asset value :: стоимость активов фонда на один пай
+Separately managed account :: счёт с бумагами в собственности клиента
+Smart beta :: пассивное следование факторным правилам
+== quiz
+? In a defined contribution pension plan, investment risk is borne by:
+* the employee.
+- the employer.
+- the plan trustee.
+> Обещан взнос, а не пенсия.
+? Which investor *most likely* has a short time horizon and high liquidity needs?
+* A property and casualty insurer
+- A university endowment
+- A young defined benefit plan
+> Страховые случаи наступают неожиданно и скоро.
+? The first step in the portfolio management process is to:
+* understand the client's needs and prepare an investment policy statement.
+- determine the asset allocation.
+- select individual securities.
+> Planning → execution → feedback.
+? Shares of a closed-end fund:
+* may trade at a premium or discount to net asset value.
+- are redeemed by the fund at net asset value daily.
+- are created and redeemed in kind by authorized participants.
+> Последнее — ETF.
+? Rebalancing a portfolio is part of which step in the process?
+* Feedback
+- Planning
+- Execution
+> Вместе с мониторингом и отчётом.
+?! Compared with open-end mutual funds, exchange-traded funds *most likely*:
+* can be traded throughout the day at market prices.
+- are priced once per day.
+- must hold more cash for redemptions.
+> Выкуп идёт бумагами, а не деньгами.
+?! An institution established to provide ongoing financial support for a university is:
+* an endowment.
+- a sovereign wealth fund.
+- a defined benefit plan.
+> Горизонт практически бесконечный.
+?! The diversification ratio of an equally weighted portfolio falls when:
+* correlations among the holdings decrease.
+- correlations among the holdings increase.
+- the average standard deviation of holdings decreases with no change in correlation.
+> σ портфеля становится меньше относительно средней.
+?! A bank's investment portfolio is *most likely* managed with an emphasis on:
+* liquidity and low risk.
+- long-term capital growth.
+- high-yield illiquid assets.
+> Деньги вкладчиков могут понадобиться завтра.
+?! A fund with a sales charge at purchase is called:
+* a load fund.
+- a no-load fund.
+- a closed-end fund.
+> No-load берёт только плату за управление.
+?! Passive management *most likely* seeks to:
+* replicate the return of an index.
+- outperform an index through security selection.
+- time market movements.
+> Минимум издержек и ошибок слежения.
+
+@@ PC4 | Basics of Portfolio Planning and Construction | IPS и построение портфеля | 35
+%% Письменный договор с клиентом: цели, терпимость к риску, ограничения. Частый вопрос — конфликт willingness и ability.
+## IPS
+**Investment policy statement** — документ до начала инвестирования. Защищает обе стороны. Разделы: описание клиента, цель документа, обязанности сторон, процедуры, **цели**, **ограничения**, правила, оценка результатов и эталон, приложения (**SAA** и **rebalancing policy**). Пересматривают регулярно и при изменении обстоятельств.
+## Цели
+**Risk objectives**: **absolute** («не потерять больше 5% за год с вероятностью 95%») или **relative** («tracking error ≤ 2% к индексу»).
+**Return objectives**: absolute («7% номинальных», «инфляция + 3%») или relative («обогнать индекс на 1%»). Цель по доходности должна **соответствовать** риску.
+## Терпимость к риску
+| | **Ability** (способность) | **Willingness** (готовность) |
+| От чего | горизонт, капитал, обязательства, стабильность дохода | психология, опыт, взгляды |
+| Как узнать | цифры | анкета, беседа |
+| Ability | Willingness | Что делать |
+| Выше | Ниже | брать **нижнюю**, но объяснить клиенту последствия |
+| Ниже | Выше | брать **нижнюю**: способность ограничивает |
+>> Врач, 35 лет, большой доход, капитал, расходы малы — ability высокая. «Не сплю, если счёт падает» — willingness низкая. Итог: ниже среднего + разъяснение.
+!! Итог определяет **меньшее** из двух. Нельзя уговаривать клиента на больший риск, чем он готов принять.
+## Ограничения: TTLLU
+- **Time horizon** — длиннее → больше риска можно. - **Tax** — тип счёта, ставка. - **Liquidity** — ближайшие крупные расходы. - **Legal and regulatory** — трасты, инсайдеры, лимиты. - **Unique** — религия, **ESG**, концентрированная позиция.
+**ESG подходы**: negative screening (исключить), positive / best-in-class, ESG integration, thematic, engagement/active ownership, impact investing. Могут сузить набор бумаг и изменить эталон.
+## Построение
+1. **Capital market expectations** — доходность, σ, корреляции. 2. **Asset classes**: внутри класса корреляция высокая, между классами — низкая. 3. **Strategic asset allocation (SAA)** — долгосрочные веса из IPS и ожиданий. 4. **Risk budgeting** — сколько риска и где. 5. **Tactical asset allocation (TAA)** — временное отклонение. 6. **Security selection**.
+**Rebalancing** — вернуть веса; по календарю или при выходе за коридор.
+**Core–satellite**: основа — пассивная и дешёвая, спутники — активные. Меньше комиссий и лишних встречных сделок.
+$$\text{Результат}\approx\text{SAA (систематический риск)}+\text{TAA}+\text{Selection}$$
+== terms
+Investment policy statement :: письменный документ о целях и ограничениях клиента
+Ability to take risk :: объективная способность перенести потери
+Willingness to take risk :: психологическая готовность к потерям
+Strategic asset allocation :: долгосрочное распределение по классам
+Tactical asset allocation :: временное отклонение ради прогноза
+Core–satellite :: пассивная основа и активные дополнения
+== quiz
+? A client has a high ability but low willingness to take risk. The adviser should *most appropriately*:
+* base the portfolio on the lower risk tolerance and discuss the implications.
+- base the portfolio on the client's ability.
+- use the average of the two without discussion.
+> Меньшее из двух + разъяснение.
+? "Returns should exceed the benchmark by 1% per year over a market cycle" is:
+* a relative return objective.
+- an absolute return objective.
+- a relative risk objective.
+> Сравнивает с эталоном.
+? Which factor *most* increases an investor's ability to take risk?
+* A long time horizon and stable income
+- A strong interest in investing
+- Previous experience with gains
+> Остальное — про willingness.
+? Deviating temporarily from policy weights to exploit short-term forecasts is:
+* tactical asset allocation.
+- strategic asset allocation.
+- rebalancing.
+> Rebalancing, наоборот, возвращает к политике.
+? A large tuition payment due in one year is *best* classified in the IPS as:
+* a liquidity requirement.
+- a unique circumstance.
+- a legal constraint.
+> Известный отток денег.
+?! Asset classes should be defined so that correlations are:
+* high within classes and low between classes.
+- low within classes and high between classes.
+- equal within and between classes.
+> Тогда распределение между ними даёт диверсификацию.
+?! An investor excludes shares of tobacco and weapons companies from the portfolio. This approach is:
+* negative screening.
+- impact investing.
+- best-in-class selection.
+> Best-in-class выбирает лучших внутри отрасли.
+?! An IPS should *most appropriately* be reviewed:
+* regularly and whenever the client's circumstances change.
+- only when the market falls.
+- only at the client's request.
+> Например, наследство, развод, выход на пенсию.
+?! Compared with an all-active approach, a core–satellite portfolio *most likely*:
+* reduces total management fees.
+- increases the number of offsetting trades among managers.
+- eliminates tracking error.
+> Большая часть — дешёвый индекс.
+?! A trust's portfolio must produce income for one beneficiary and preserve capital for another, as required by its governing law. This is *best* described as:
+* a legal and regulatory constraint.
+- a tax concern.
+- a time horizon constraint only.
+> Правила траста обязательны.
+?! "The probability of losing more than 8% in any 12-month period should be below 5%" is:
+* an absolute risk objective.
+- a relative risk objective.
+- an absolute return objective.
+> Без сравнения с эталоном.
+
+@@ PC5 | The Behavioral Biases of Individuals | Поведенческие ошибки | 40
+%% Пятнадцать ошибок и один вопрос: «что описано в примере?». Учи по ключевым словам.
+## Две группы
+**Cognitive errors** — сбой в логике и статистике; **лечатся** информацией и расчётом. **Emotional biases** — чувства; их обычно **учитывают** (адаптируются), потому что исправить трудно.
+## Cognitive: belief perseverance
+| Ошибка | Признак |
+| **Conservatism** | слишком медленно меняет прогноз на новые данные |
+| **Confirmation** | ищет только то, что подтверждает мнение |
+| **Representativeness** | судит по стереотипу: **base-rate neglect**, **sample-size neglect** |
+| **Illusion of control** | верит, что влияет на случай; слишком частые сделки |
+| **Hindsight** | «я так и знал» |
+## Cognitive: processing
+| Ошибка | Признак |
+| **Anchoring and adjustment** | привязан к первому числу (цене покупки) |
+| **Mental accounting** | деньги в разных «конвертах», а портфель не видит |
+| **Framing** | ответ зависит от формулировки: «потерять» или «заработать» |
+| **Availability** | судит по тому, что легко вспоминается (реклама, новости) |
+## Emotional
+| Ошибка | Признак |
+| **Loss aversion** | потеря болит сильнее радости; **disposition effect**: продаёт выигравшие, держит убыточные |
+| **Overconfidence** | переоценивает своё знание, мало диверсифицирует; **self-attribution**: успехи мои, провалы — рынок |
+| **Self-control** | тратит сейчас, не копит |
+| **Status quo** | ничего не меняет |
+| **Endowment** | своё кажется ценнее |
+| **Regret aversion** | боится ошибиться: слишком осторожен или идёт за толпой (**herding**) |
+>> «Не продам акции отца, хотя в портфеле их 70%» — **endowment**. «Продам, когда вернётся к 100, за сколько купил» — **anchoring** плюс **loss aversion**.
+!! Status quo — просто не меняет. Endowment — не меняет, потому что **своё** ценнее. Regret — не меняет, потому что боится **ошибиться**. Ищи причину в тексте.
+Conservatism — недооценивает новое, representativeness — переоценивает.
+## Рыночные аномалии
+**Momentum** — herding и availability. **Bubbles** — overconfidence, confirmation, regret. **Value** — **halo effect**: у хорошей компании переоценивают и акцию; **home bias** — покупают знакомое.
+Лечат: IPS, правила ребалансировки, checklist, запись причин решения, взгляд на весь портфель.
+== terms
+Representativeness bias :: суждение по стереотипу и малой выборке
+Anchoring bias :: привязка к первоначальному числу
+Disposition effect :: рано продают прибыльное, долго держат убыточное
+Mental accounting :: раздельный учёт денег по «конвертам»
+Endowment bias :: своё кажется дороже, чем чужое
+Regret-aversion bias :: бездействие из страха ошибиться
+== quiz
+? An investor holds losing positions in the hope of breaking even and quickly sells winners. This behavior is *best* explained by:
+* loss aversion.
+- hindsight bias.
+- conservatism bias.
+> Disposition effect.
+? Cognitive errors differ from emotional biases in that cognitive errors:
+* are more easily corrected through better information and education.
+- stem from impulse and intuition.
+- must always be accommodated.
+> Эмоции — исправить трудно, поэтому подстраиваются.
+? An analyst raises her forecast only slightly after a company reports results far above expectations. She *most likely* exhibits:
+* conservatism bias.
+- representativeness bias.
+- availability bias.
+> Держится за прежнее мнение.
+? An investor keeps "safe" college savings in bonds and "fun money" in options without considering total risk. This is:
+* mental accounting.
+- framing bias.
+- status quo bias.
+> Корреляции между «конвертами» забыты.
+? An investor refuses to sell inherited shares because he considers them special, though he would not buy them at this price. The bias is:
+* endowment.
+- status quo.
+- anchoring.
+> Причина — владение.
+?! A fund manager attributes gains to skill and losses to bad luck. This is:
+* self-attribution bias.
+- confirmation bias.
+- regret-aversion bias.
+> Часть overconfidence.
+?! After reading many news reports about airline accidents, an investor overestimates the risk of airline stocks. This is:
+* availability bias.
+- illusion of control.
+- anchoring bias.
+> Легко вспоминается — кажется частым.
+?! An investor selects a fund because it had three excellent years, ignoring that most such funds later revert to the average. This is:
+* representativeness bias.
+- status quo bias.
+- loss aversion.
+> Base-rate и sample-size neglect.
+?! An employee never changes the default fund in his retirement plan although his circumstances have changed. The bias is *most likely*:
+* status quo.
+- endowment.
+- overconfidence.
+> Простая инерция, без привязанности.
+?! An investor buys a popular stock because "everyone owns it, and I would feel terrible missing out". This behavior *most likely* reflects:
+* regret aversion leading to herding.
+- hindsight bias.
+- conservatism bias.
+> Ошибиться вместе со всеми не так обидно.
+?! A client chooses a treatment described as "90% success" but rejects the identical one described as "10% failure". This is:
+* framing bias.
+- confirmation bias.
+- representativeness bias.
+> Меняется формулировка, а не содержание.
+
+@@ PC6 | Introduction to Risk Management | Введение в риск-менеджмент | 30
+%% Не избегать риска, а выбирать его осознанно. Термины, governance и четыре способа изменить риск.
+## Суть
+**Risk management** — процесс, в котором организация определяет, **сколько** риска хочет, измеряет, сколько имеет, и приводит одно к другому. Цель — не минимум риска, а **максимум ценности** при допустимом.
+**Risk exposure** — насколько организация открыта риску.
+## Рамка (framework)
+**Governance** → идентификация и измерение → инфраструктура → политика и процессы → мониторинг, снижение, управление → коммуникация → стратегический анализ.
+- **Risk governance**: сверху вниз, от совета директоров. Задаёт **risk tolerance**. Помогают **CRO** и risk management committee. **Enterprise risk management** — смотрит на всю организацию, а не по отделам.
+- **Risk tolerance**: сколько готовы потерять и где не готовы вообще. Определяют **до** кризиса.
+- **Risk budgeting**: распределить допустимый риск по активам и стратегиям по их характеристикам (VaR, бета, дюрация). Даже простой бюджет заставляет считать компромиссы.
+>> Совет решил: годовой VaR ≤ 5% капитала. Бюджет: 60% риска акции, 25% кредит, 15% валюта. У управляющего акциями всё израсходовано → новая сделка только вместо старой.
+## Источники риска
+| Финансовые | Нефинансовые |
+| **Market** — ставки, цены, курсы | **Settlement**, **legal**, **compliance** |
+| **Credit** — контрагент не платит | **Model** — ошибка модели, **tail risk** — недооценка хвостов |
+| **Liquidity** — нельзя продать без скидки | **Operational** — люди, системы, мошенничество, кибер |
+| | **Solvency** — закончились деньги |
+Для человека: **mortality** (умер рано) и **longevity** (деньги кончились раньше).
+Риски **взаимодействуют**: рыночный убыток → margin call → ликвидность → дефолт. Вместе хуже суммы.
+**Wrong-way risk**: вероятность дефолта контрагента растёт вместе с его долгом перед тобой.
+## Как измерить
+σ, **beta**, **duration**, **delta / gamma / vega / rho**, **VaR**, **CVaR** (средний убыток за VaR), **stress testing**, сценарии.
+**VaR** имеет три части: сумма, вероятность, срок. «1-дневный 5% VaR 3 млн» — в 5% дней убыток **не меньше** 3 млн.
+!! VaR — **минимальный** убыток в худших случаях, а не максимальный. Самая частая ловушка раздела.
+## Как изменить
+| Способ | Пример |
+| **Avoid / prevent** | не входить в рынок |
+| **Accept** | **self-insurance**: резерв; диверсификация |
+| **Transfer** | **страхование**, surety bond |
+| **Shift** | **деривативы** — меняют распределение исходов |
+Выбор — по издержкам и выгоде.
+== terms
+Risk governance :: система решений о риске от совета директоров
+Risk tolerance :: приемлемый уровень потерь
+Risk budgeting :: распределение допустимого риска по направлениям
+Value at risk :: минимальный убыток за срок с заданной вероятностью
+Wrong-way risk :: риск контрагента растёт вместе с его долгом
+Self-insurance :: сознательное принятие риска с резервом
+== quiz
+? The primary goal of risk management is to:
+* take risks that are consistent with the organization's goals and tolerance.
+- minimize all risks.
+- eliminate financial losses.
+> Без риска нет и дохода.
+? A 1-week 5% VaR of 2 million means that:
+* there is a 5% probability of losing at least 2 million in one week.
+- the maximum loss in one week is 2 million.
+- there is a 95% probability of losing 2 million in one week.
+> Минимальный убыток в худших 5%.
+? Buying an insurance policy is an example of:
+* risk transfer.
+- risk shifting.
+- risk avoidance.
+> Shifting — деривативы.
+? Setting the organization's risk tolerance is primarily the responsibility of:
+* the governing body, such as the board.
+- individual portfolio managers.
+- external auditors.
+> Сверху вниз.
+? Which is a non-financial risk?
+* Operational risk
+- Credit risk
+- Market risk
+> Люди, процессы, системы.
+?! Allocating the acceptable level of risk among investments according to their risk characteristics is:
+* risk budgeting.
+- risk governance.
+- risk shifting.
+> Бюджет, только в единицах риска.
+?! The average loss given that the loss exceeds VaR is measured by:
+* conditional VaR.
+- beta.
+- vega.
+> Expected shortfall.
+?! The risk that an individual outlives his financial assets is:
+* longevity risk.
+- mortality risk.
+- solvency risk.
+> Mortality — умереть слишком рано.
+?! A company sets aside reserves to cover small losses instead of purchasing insurance. This is:
+* self-insurance.
+- risk transfer.
+- risk avoidance.
+> Риск принят сознательно.
+?! A trading loss forces a fund to sell illiquid bonds at deep discounts to meet margin calls. This illustrates:
+* the interaction between market risk and liquidity risk.
+- pure model risk.
+- compliance risk.
+> Вместе хуже, чем по отдельности.
+?! An enterprise view of risk management means that risks are:
+* considered across the whole organization together.
+- managed separately by each business unit.
+- limited to financial risks.
+> Иначе не видно компенсаций и концентрации.
