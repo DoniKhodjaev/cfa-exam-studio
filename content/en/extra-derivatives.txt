@@ -1,0 +1,18 @@
+t6twa|> Daily collateral keeps one side from building up a large debt to the other.
+qq4cp|> The protection seller receives a premium and pays if a credit event occurs.
+8it38|> Only the difference changes hands: 0.6% × 10 million × 90/360. The notional is not exchanged.
+5tfcj|> The payoff to the buyer is 8 and the premium is 4. The breakeven is 54.
+5ard1|> Dollars will be needed, so the company buys them now at a fixed rate.
+365fu|> The swap offsets changes in the fair value of the debt. The opposite case, floating debt turned into fixed, is a cash flow hedge.
+9s90k|> (2,000 + 20) × 1.05. Storage costs are added, income is subtracted.
+zdwr6|> Buying the asset with borrowed money and holding it replicates the forward. No view on the future is needed.
+2x0yh|> 110 − 105/1.04^0.5. Discount the forward price, not the spot.
+oycjj|> 1.04/1.015 − 1 = 2.46% for six months, times 2.
+jjgl4|> (81.10 − 82.40) × 100 × 10. The loss is taken from the account the same day.
+8qn6q|> (1 − 0.900)/(0.970 + 0.935 + 0.900).
+etikj|> 50 − 48/1.04. The bound exceeds the exercise value of 2, because the strike is paid only in a year.
+iza4b|> 7 − (64 − 60).
+6hixz|> p = c + X/(1 + r) − S = 5 + 47.62 − 48.
+2zt69|> Above the strike the call earns, below it the short put loses: a straight line, like a forward.
+s2kgw|> The payoffs are 8 and 0: (8 − 0)/(60 − 42).
+ivmnt|> (1.03 − 0.84)/(1.20 − 0.84). It is not a forecast but the weight at which the asset earns the risk-free rate.

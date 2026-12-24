@@ -1,0 +1,209 @@
+@@ QM1
+== quiz
+? Over one year a bond earned a nominal return of 7.5% while inflation was 2.3%. The real return is *closest* to:
+* 5.08%
+- 5.20%
+- 9.97%
+> 1,075/1,023 − 1. Простая разность 5,20% — приближение, на экзамене считают точно.
+#= (1.075/1.023-1)*100 ~ 5.08
+? A lender charges a government-backed borrower 6% for one year and a small private company 9% on identical terms. The 3% difference *most likely* reflects:
+* default and liquidity premiums.
+- a maturity premium.
+- an inflation premium.
+> Срок и валюта одинаковы, поэтому maturity и inflation premium у обоих равны. Отличаются риск дефолта и возможность перепродать кредит.
+? A 1-year Treasury bill yields 4.2%, a 10-year Treasury bond 5.0%, a liquid 10-year corporate bond 6.6%, and an illiquid bond of the same company and maturity 7.3%. The liquidity premium of the illiquid bond is *closest* to:
+* 0.7%.
+- 2.3%.
+- 0.8%.
+> Сравниваем бумаги, у которых отличается только ликвидность: 7,3 − 6,6. Разница 0,8 между казначейскими — это maturity premium.
+#= 7.3-6.6 ~ 0.7
+
+@@ QM2
+== quiz
+? An investor puts USD 1,000 into a stock each month and pays 10.00, 8.00, and 12.50 per share. The average cost per share is *closest* to:
+* 9.84
+- 10.17
+- 10.00
+> Одинаковая сумма каждый месяц — harmonic mean: 3/(1/10 + 1/8 + 1/12,5). На дешёвую цену покупается больше акций, поэтому среднее ниже арифметического.
+#= 3/(1/10+1/8+1/12.5) ~ 9.84
+? Continuously compounded returns for three consecutive months are 2.1%, −0.8%, and 1.5%. The three-month holding period return is *closest* to:
+* 2.84%
+- 2.80%
+- 0.94%
+> Логарифмические доходности складываются: 2,8%. Обратно в обычную: e^0,028 − 1.
+#= (Math.exp(0.028)-1)*100 ~ 2.84
+? An analyst replaces the lowest and highest 2.5% of observations with the values at the 2.5th and 97.5th percentiles and then averages the data. The result is *best* described as a:
+* winsorized mean.
+- trimmed mean.
+- harmonic mean.
+> Winsorized — крайние значения заменяют, число наблюдений прежнее. Trimmed — крайние значения выбрасывают.
+
+@@ QM3
+== quiz
+? A portfolio starts the year at 100 and is worth 120 at mid-year, when the client withdraws 60. It ends the year at 63. The time-weighted return is *closest* to:
+* 26.0%
+- 23.0%
+- 25.0%
+> Два подпериода: 120/100 и 63/60. Перемножаем: 1,20 × 1,05. Изъятие клиента на TWR не влияет.
+#= (1.2*63/60-1)*100 ~ 26.0
+? A price-weighted index contains three stocks priced at 90, 60, and 30, and its divisor is 3. The 90 stock then splits 3-for-1. The new divisor is *closest* to:
+* 2.0
+- 3.0
+- 2.5
+> Индекс до сплита 180/3 = 60. После сплита сумма цен 30 + 60 + 30 = 120, индекс не должен измениться: 120/60.
+#= 120/(180/3) ~ 2.0
+? Compared with a market-cap-weighted index of the same stocks, an equal-weighted index *most likely* has a tilt toward:
+* smaller companies.
+- larger companies.
+- recent price winners.
+> Маленькая компания получает тот же вес, что и гигант. К недавним победителям, наоборот, тянется взвешивание по капитализации.
+
+@@ QM4
+== quiz
+? An investor deposits 5,000 at the end of each year for 8 years and earns 6% a year. The value at the end of year 8 is *closest* to:
+* 49,487
+- 52,457
+- 31,049
+> `8` `N` `6` `I/Y` `5000 +/-` `PMT` `CPT` `FV`. 52 457 получится при взносах в начале года, 31 049 — это сегодняшняя стоимость.
+#= 5000*(1.06**8-1)/0.06 ~ 49487
+? A 5-year zero-coupon bond with a face value of 100 has a yield of −0.5%. Its price is *closest* to:
+* 102.54
+- 97.52
+- 100.00
+> 100/0,995^5. При отрицательной доходности цена выше номинала.
+#= 100/0.995**5 ~ 102.54
+? A mortgage of 240,000 has a 20-year term and a stated annual rate of 4.8%, compounded monthly. The level monthly payment is *closest* to:
+* 1,557
+- 1,000
+- 1,960
+> Ставка за месяц 0,4%, платежей 240. 1 000 — только тело кредита, 1 960 — тело плюс проценты первого месяца.
+#= 240000*0.004/(1-1.004**-240) ~ 1557
+
+@@ QM5
+== quiz
+? Eleven annual returns sorted in ascending order are −6, −2, 0, 1, 3, 4, 6, 7, 9, 12, and 15 per cent. Using the position (n + 1)y/100, the 75th percentile is *closest* to:
+* 9%
+- 7%
+- 12%
+> Позиция 12 × 0,75 = 9. Девятое значение по порядку — 9%.
+#= [-6,-2,0,1,3,4,6,7,9,12,15][12*0.75-1] ~ 9
+? Annual returns were 4%, 8%, −2%, and 10%. The mean absolute deviation is *closest* to:
+* 4.0%
+- 5.3%
+- 4.6%
+> Среднее 5%. Модули отклонений 1, 3, 7, 5, их среднее 4. Варианты 5,3 и 4,6 — выборочное и генеральное σ.
+#= (1+3+7+5)/4 ~ 4.0
+? Two series are both driven by population growth and show a correlation of 0.95 with each other, although neither affects the other. The relationship is *best* described as:
+* a spurious correlation.
+- a nonlinear relationship.
+- an outlier effect.
+> Обе величины связаны с третьей. Корреляция есть, причинной связи нет.
+
+@@ QM6
+== quiz
+? A bank finds that 5% of borrowers default. Its scoring model flags 80% of borrowers who later default and 10% of those who do not. The probability that a flagged borrower defaults is *closest* to:
+* 29.6%
+- 80.0%
+- 42.1%
+> Bayes: 0,05 × 0,80 = 0,040; ложные сигналы 0,95 × 0,10 = 0,095. 0,040/(0,040 + 0,095). Дефолтов мало, поэтому большинство сигналов ложные.
+#= 0.04/(0.04+0.095)*100 ~ 29.6
+? An analyst expects EPS of 4.00 with probability 20%, 5.00 with probability 50%, and 5.50 with probability 30%. The standard deviation of EPS is *closest* to:
+* 0.52
+- 0.27
+- 0.76
+> Ожидание 4,95. Дисперсия 0,2 × 0,95² + 0,5 × 0,05² + 0,3 × 0,55² = 0,2725, корень 0,52. Вариант 0,27 — это дисперсия.
+#= Math.sqrt(0.2*0.95**2+0.5*0.05**2+0.3*0.55**2) ~ 0.52
+? Returns are normally distributed with a mean of 8% and a standard deviation of 12%. The probability of a return below −4% is *closest* to:
+* 16%
+- 32%
+- 2.5%
+> z = (−4 − 8)/12 = −1. За пределами одного σ лежит 32%, в левом хвосте половина.
+
+@@ QM7
+== quiz
+? A sample of 100 daily returns has a mean of 0.05% and a standard deviation of 0.80%. Using a reliability factor of 1.96, the 95% confidence interval for the mean is *closest* to:
+* −0.11% to 0.21%.
+- −1.52% to 1.62%.
+- −0.03% to 0.13%.
+> Стандартная ошибка 0,80/√100 = 0,08. Плюс-минус 1,96 × 0,08 = 0,157. Широкий вариант забыл поделить на √n.
+#= 0.05-1.96*0.08 ~ -0.11
+? A 95% confidence interval for a mean return runs from −0.4% to 1.9%. A two-sided test of a zero mean at the 5% significance level will *most likely*:
+* fail to reject the null hypothesis.
+- reject the null hypothesis.
+- be inconclusive without the p-value.
+> Ноль лежит внутри интервала, значит, он совместим с данными. Интервал 95% и тест на 5% — одно и то же решение.
+? Two variables have a sample correlation of 0.35 based on 38 observations. The t-statistic for testing whether the correlation differs from zero is *closest* to:
+* 2.24
+- 2.10
+- 2.16
+> t = r√(n − 2)/√(1 − r²) = 0,35 × 6/√0,8775.
+#= 0.35*6/Math.sqrt(1-0.35**2) ~ 2.24
+
+@@ QM8
+== quiz
+? A portfolio holds 60% in asset A (variance 0.04) and 40% in asset B (variance 0.01). Their covariance is 0.006. The portfolio standard deviation is *closest* to:
+* 13.7%
+- 16.0%
+- 12.6%
+> 0,36 × 0,04 + 0,16 × 0,01 + 2 × 0,6 × 0,4 × 0,006 = 0,01888, корень 13,7%. 16% — средневзвешенная σ, 12,6% — без ковариации.
+#= Math.sqrt(0.36*0.04+0.16*0.01+2*0.6*0.4*0.006)*100 ~ 13.7
+? The number of distinct covariances needed to calculate the variance of a portfolio of 20 stocks is:
+* 190.
+- 400.
+- 380.
+> n(n − 1)/2 = 20 × 19/2. Cov(A, B) и Cov(B, A) — одно число.
+#= 20*19/2 ~ 190
+? A portfolio has a standard deviation of 12% and a new asset has a standard deviation of 24%. Adding a small position in the asset reduces portfolio risk if its correlation with the portfolio is below:
+* 0.50.
+- 0.25.
+- 1.00.
+> Условие: ρ < σ портфеля/σ актива = 12/24. Рискованный сам по себе актив может снижать риск портфеля.
+#= 12/24 ~ 0.50
+
+@@ QM9
+== quiz
+? A share price starts at 100, and a simulation draws a continuously compounded return of −12%. The simulated price is *closest* to:
+* 88.69
+- 88.00
+- 89.29
+> 100 × e^(−0,12). При такой записи цена никогда не станет отрицательной.
+#= 100*Math.exp(-0.12) ~ 88.69
+? A bank ranks its last 500 daily results from worst to best. The 5% one-day VaR based on historical simulation is *best* estimated by the:
+* 25th worst result.
+- 5th worst result.
+- average of the 25 worst results.
+> 5% от 500 — это 25-й худший день. Среднее 25 худших дней — уже CVaR.
+#= 500*0.05 ~ 25
+
+@@ QM10
+== quiz
+? A regression of sales growth on GDP growth gives a slope of 2.5 with a standard error of 0.8. The critical t-value is 2.02. The slope is *best* described as:
+* significant, with t of about 3.1.
+- not significant, with t of about 1.5.
+- significant, with t of about 2.0.
+> t = 2,5/0,8 = 3,125 больше 2,02. Гипотезу о нулевом наклоне отвергаем.
+#= 2.5/0.8 ~ 3.1
+? A simple linear regression has an R² of 0.64 and a negative slope. The correlation between the two variables is *closest* to:
+* −0.80
+- 0.80
+- −0.41
+> |r| = √R² = 0,80, знак берём у наклона.
+#= -Math.sqrt(0.64) ~ -0.80
+? In the model ln(Y) = 4.0 + 0.08X, a one-unit increase in X is associated with approximately:
+* an 8% increase in Y.
+- a 0.08-unit increase in Y.
+- a 0.08% increase in Y.
+> Log-lin: наклон — относительное изменение Y на единицу X.
+
+@@ QM11
+== quiz
+? A model has a high error on both the training data and the validation data. The model is *most likely*:
+* underfitted.
+- overfitted.
+- well generalized.
+> Модель слишком простая и не поймала связь даже на обучающих данных. При overfitting ошибка на обучении низкая.
+? Splitting data into training, validation, and test samples *most likely* helps an analyst to:
+* assess performance on unseen data.
+- increase the number of features.
+- avoid the need for labeled data.
+> На тестовой части модель не училась, поэтому ошибка там честная.

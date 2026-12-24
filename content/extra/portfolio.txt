@@ -1,0 +1,104 @@
+@@ PC1
+== quiz
+? The risk-free rate is 3%. The optimal risky portfolio has an expected return of 11% and a standard deviation of 20%. An investor who wants a standard deviation of 8% should expect a return *closest* to:
+* 6.2%
+- 4.4%
+- 7.0%
+> Доля рискового портфеля 8/20 = 40%. 3% + 0,4 × (11% − 3%).
+#= 3+8/20*(11-3) ~ 6.2
+? On a graph of expected return against standard deviation, the indifference curves of a risk-neutral investor are:
+* horizontal.
+- upward sloping.
+- downward sloping.
+> Ему важна только доходность. Вверх идут кривые того, кто риск не любит.
+? Two assets each have a standard deviation of 20% and a correlation of −1. The combination that removes all risk puts a weight in the first asset *closest* to:
+* 50%
+- 20%
+- 100%
+> При ρ = −1 вес равен σ₂/(σ₁ + σ₂) = 20/40.
+#= 20/(20+20)*100 ~ 50
+
+@@ PC2
+== quiz
+? A portfolio has 30% in a stock with a beta of 1.4, 50% in a stock with a beta of 0.9, and 20% in the risk-free asset. Its beta is *closest* to:
+* 0.87
+- 1.15
+- 0.77
+> 0,3 × 1,4 + 0,5 × 0,9 + 0,2 × 0. У безрискового актива бета ноль.
+#= 0.3*1.4+0.5*0.9 ~ 0.87
+? A stock has a beta of 1.2 and a standard deviation of 30%. The market's standard deviation is 15%. The share of the stock's variance that is systematic is *closest* to:
+* 36%
+- 60%
+- 64%
+> β²σ_m² = 0,0324 из 0,0900. Остальные 64% можно убрать диверсификацией.
+#= (1.2*15)**2/30**2*100 ~ 36
+? An investor holds only one actively managed fund as her whole portfolio. The *most appropriate* measure of its performance is the:
+* Sharpe ratio.
+- Treynor ratio.
+- beta of the fund.
+> Других активов нет, поэтому важен весь риск, а не только систематический.
+
+@@ PC3
+== quiz
+? A closed-end fund has a net asset value of 25.00 per share and trades at 23.00. The fund trades at a:
+* discount of 8.0%.
+- discount of 8.7%.
+- premium of 8.0%.
+> 23/25 − 1. Считаем относительно NAV, а не цены.
+#= (23/25-1)*100 ~ -8.0
+? Compared with a life insurer, a property and casualty insurer *most likely* has:
+* a shorter investment horizon.
+- lower liquidity needs.
+- more predictable claims.
+> Аварии и пожары не предскажешь, деньги могут понадобиться сразу.
+
+@@ PC4
+== quiz
+? A portfolio starts at its target of 60% equities and 40% bonds, with a rebalancing range of ±5%. Equities rise 25% and bonds do not change. The manager should *most appropriately*:
+* sell equities, which are now about 65%.
+- do nothing, as equities are about 63%.
+- buy equities to follow the trend.
+> 75/115 = 65,2%: вышли за границу 65%. Ребалансировка продаёт подорожавшее.
+#= 75/115*100 ~ 65.2
+? A client says she can accept losses but will need the entire portfolio for a house in 18 months. Her overall risk tolerance is *best* described as:
+* low, because her ability to take risk is low.
+- high, because her willingness is high.
+- moderate, as the average of the two.
+> Берут меньшее из способности и готовности. Через полтора года убыток не успеет отыграться.
+? An IPS states that the portfolio may not hold bonds rated below BBB−. This statement is *best* classified as:
+* a constraint.
+- a return objective.
+- a capital market expectation.
+> Ограничение задаёт рамки, внутри которых ищут доходность.
+
+@@ PC5
+== quiz
+? An investor estimates the chance of a market crash from the headlines she read this week. She *most likely* exhibits:
+* availability bias.
+- anchoring bias.
+- loss aversion bias.
+> Что легко вспомнить, то и кажется вероятным.
+? A client sees a stock as a bargain at 40 only because it once traded at 90. The client *most likely* exhibits:
+* anchoring and adjustment bias.
+- endowment bias.
+- status quo bias.
+> Якорь — старая цена. Стоимость зависит от будущих денег, а не от прошлого максимума.
+? Which bias is *most likely* corrected by giving the investor better information and training?
+* Conservatism bias
+- Loss aversion bias
+- Regret-aversion bias
+> Это cognitive error: ошибка в обработке данных. Эмоциональные смещения не исправляют, а учитывают в портфеле.
+
+@@ PC6
+== quiz
+? A portfolio of 40 million has a one-day 5% VaR of 600,000. Over 200 trading days, the number of days with a loss of at least 600,000 is expected to be *closest* to:
+* 10
+- 5
+- 20
+> 200 × 5%. Насколько больше 600 000 будет убыток, VaR не говорит.
+#= 200*0.05 ~ 10
+? A bank uses derivatives to pass currency risk to another party. This way of managing risk is *best* described as:
+* risk shifting.
+- risk avoidance.
+- self-insurance.
+> Shifting — через деривативы, transfer — через страховку, avoidance — не браться за дело вовсе.

@@ -1,0 +1,181 @@
+@@ EQ1
+== quiz
+? Participating preference shares pay a fixed dividend of 5 and share equally, per share, in any common dividend above 3. If the common dividend is 4, the dividend per preference share is:
+* 6.
+- 5.
+- 9.
+> Фиксированные 5 плюс участие в превышении: 4 − 3 = 1.
+#= 5+(4-3) ~ 6
+? Compared with an otherwise identical share without a put feature, a putable common share *most likely* has:
+* a higher price and lower risk.
+- a lower price and higher risk.
+- the same price and lower risk.
+> Право продать акцию обратно по известной цене ставит пол под убыток. За него инвестор платит.
+
+@@ EQ2
+== quiz
+? A shareholder owns 200 shares in a company that elects five directors by cumulative voting. The maximum number of votes the shareholder can give to one candidate is:
+* 1,000.
+- 200.
+- 40.
+> 200 × 5 голосов можно отдать одному кандидату. При statutory voting — не больше 200 за каждого.
+#= 200*5 ~ 1000
+? An activist fund with a 4% stake will *most likely* try to change a company's strategy by:
+* soliciting proxies from other shareholders.
+- appointing directors without a vote.
+- converting its shares into debt.
+> Своих голосов мало, поэтому нужны чужие доверенности: proxy contest.
+
+@@ EQ3
+== quiz
+? The best bid for a stock is 24.95 and the best ask is 25.00. A limit order to buy at 24.90 is *best* described as:
+* behind the market.
+- making a new market.
+- a marketable order.
+> Цена хуже лучшей заявки на покупку, поэтому ордер ждёт. New market — внутри спреда, marketable — от 25,00.
+? A company offers existing holders one new share at 16 for every four shares held. The shares trade at 20 before the offer. The theoretical ex-rights price is *closest* to:
+* 19.20
+- 18.00
+- 20.00
+> (4 × 20 + 1 × 16)/5.
+#= (4*20+16)/5 ~ 19.20
+? A registration that allows a listed company to sell shares in several portions over time, when conditions suit it, is *best* described as:
+* a shelf registration.
+- a private placement.
+- a rights offering.
+> Документы готовят один раз, а продают частями.
+
+@@ EQ4
+== quiz
+? A share trades at 42.00 when the company pays a 5% stock dividend. Other factors constant, the price after the stock dividend is *closest* to:
+* 40.00
+- 42.00
+- 39.90
+> 42/1,05: акций стало на 5% больше, стоимость компании прежняя.
+#= 42/1.05 ~ 40.00
+? A share closes at 31.50 on the day before the ex-dividend date. The declared dividend is 0.80. Ignoring taxes and market movements, the opening price on the ex-dividend date is *closest* to:
+* 30.70
+- 31.50
+- 32.30
+> Новый покупатель дивиденда не получит, поэтому цена ниже на 0,80.
+#= 31.5-0.8 ~ 30.70
+
+@@ EQ5
+== quiz
+? The gap between market price and intrinsic value is *most likely* to be large for:
+* small companies with little analyst coverage.
+- large companies in major market indexes.
+- short-term government securities.
+> Чем меньше людей ищут ошибку в цене, тем дольше она живёт.
+? A real estate holding company has properties with a market value of 800, other assets of 50, and debt of 350. There are 20 million shares (amounts in millions). Its asset-based value per share is *closest* to:
+* 25.00
+- 42.50
+- 22.50
+> (800 + 50 − 350)/20. Метод подходит, когда у активов есть понятная рыночная цена.
+#= (800+50-350)/20 ~ 25.00
+
+@@ EQ6
+== quiz
+? A company pays no dividend now but is expected to pay its first dividend of 1.50 at the end of year 4. Dividends will then grow 4% a year forever. With a required return of 10%, the value today is *closest* to:
+* 18.78
+- 25.00
+- 17.08
+> V₃ = 1,50/(0,10 − 0,04) = 25 — за год до первого дивиденда. Дисконтируем на 3 года, а не на 4.
+#= 1.5/0.06/1.1**3 ~ 18.78
+? A non-callable preferred share with a par value of 100 pays an annual dividend of 6 and matures in 5 years. If the required return is 8%, its value is *closest* to:
+* 92.01
+- 75.00
+- 100.00
+> Срок есть, поэтому считаем как облигацию. 75,00 — это бессрочный вариант 6/0,08.
+#= 6*(1-1.08**-5)/0.08+100/1.08**5 ~ 92.01
+
+@@ EQ7
+== quiz
+? Peers trade at an EV/EBITDA of 7.5. A company has EBITDA of 80, net debt of 150, and 25 million shares (amounts in millions). The estimated value per share is *closest* to:
+* 18.00
+- 24.00
+- 30.00
+> EV = 600. Капитал 600 − 150 = 450, на акцию 18. 24 получится, если забыть о долге.
+#= (7.5*80-150)/25 ~ 18.00
+? An analyst prefers price-to-cash-flow to P/E mainly because, compared with earnings, cash flow is:
+* harder to manipulate.
+- always positive.
+- unaffected by investment spending.
+> Начисления и оценки меняют прибыль, но не деньги.
+? A stock's P/E is 12 and its peers average 16. The *most appropriate* conclusion is that the stock:
+* may deserve a lower P/E if its growth or risk is worse.
+- is undervalued by 25% regardless of its fundamentals.
+- must have lower accounting quality than its peers.
+> Низкий мультипликатор — вопрос, а не ответ. Сначала сравни рост, риск и рентабельность.
+
+@@ EQ8
+== quiz
+? A company had revenue of 500. An analyst forecasts 8% growth and an EBITDA margin of 22%. Forecast EBITDA is *closest* to:
+* 118.8
+- 110.0
+- 128.3
+> 500 × 1,08 × 0,22. Маржа применяется к прогнозной выручке, а не к прошлой.
+#= 500*1.08*0.22 ~ 118.8
+? Forecast revenue is 730 and an analyst assumes days sales outstanding of 45. Using a 365-day year, forecast receivables are *closest* to:
+* 90
+- 60
+- 81
+> 730/365 = 2 в день, умножаем на 45.
+#= 730/365*45 ~ 90
+
+@@ EQ9
+== quiz
+? A market of 2,000 grows 5% in a year, and a company's share rises from 10% to 11%. The company's revenue growth is *closest* to:
+* 15.5%
+- 6.0%
+- 15.0%
+> Было 200, стало 2 100 × 11% = 231. Темпы перемножаются: 1,05 × 1,10.
+#= (2000*1.05*0.11/200-1)*100 ~ 15.5
+? The growth of video conferencing reduces demand for business air travel. In a Five Forces analysis of airlines, this is an example of:
+* the threat of substitutes.
+- the threat of new entrants.
+- the bargaining power of suppliers.
+> Другая отрасль закрывает ту же потребность. Новый игрок был бы ещё одной авиакомпанией.
+
+@@ EQ10
+== quiz
+? A company raises prices by 3% and its sales volume falls by 1%. Its revenue changes by an amount *closest* to:
+* 2.0%
+- 4.0%
+- 3.0%
+> 1,03 × 0,99 − 1 = 1,97%. Спрос почти не отреагировал: признак pricing power.
+#= (1.03*0.99-1)*100 ~ 2.0
+? A company has had negative free cash flow for three years and pays its dividend with new borrowing. An analyst should be *most* concerned about:
+* the sustainability of the dividend.
+- the company's excess liquidity.
+- the understatement of leverage.
+> Дивиденд держится на кредиторах. Когда они откажут, его урежут.
+
+@@ EQ11
+== quiz
+? A report sets a 12-month target price of 60 for a stock trading at 50 with an expected dividend of 1. The expected total return is *closest* to:
+* 22%
+- 20%
+- 2%
+> (60 − 50 + 1)/50.
+#= (60-50+1)/50*100 ~ 22
+? A sell-side analyst values a bank client's shares while her firm hopes to win the client's bond mandate. A reader of the report should *most appropriately*:
+* look for the disclosed conflict and discount the rating.
+- ignore the numbers and rely on the rating alone.
+- assume the report was written by the client.
+> Конфликт раскрывают в конце отчёта. Расчёты могут быть полезны, рекомендацию читай осторожно.
+
+@@ EQ12
+== quiz
+? The risk-free rate is 3.0% and the market premium is 5.0%. A stock has a beta of 1.1, an SMB loading of 0.4, and an HML loading of −0.2. The expected SMB and HML returns are 2.0% and 3.0%. The required return from the Fama–French model is *closest* to:
+* 8.7%
+- 9.9%
+- 8.5%
+> 3,0 + 1,1 × 5,0 + 0,4 × 2,0 − 0,2 × 3,0. Знак при HML отрицательный: акция роста.
+#= 3+1.1*5+0.4*2-0.2*3 ~ 8.7
+? In the market model a stock has an alpha of 0.2% and a beta of 0.9. The market returns 4.0% and the stock returns 5.3%. The company-specific return is *closest* to:
+* 1.5%
+- 1.3%
+- 1.7%
+> Ожидалось 0,2 + 0,9 × 4,0 = 3,8%. Остаток 5,3 − 3,8.
+#= 5.3-(0.2+0.9*4) ~ 1.5

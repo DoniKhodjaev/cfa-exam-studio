@@ -1,0 +1,225 @@
+@@ FI1
+== quiz
+? A bond with a par value of 1,000 has a 7% coupon paid quarterly. Each coupon payment is:
+* 17.50.
+- 35.00.
+- 70.00.
+> 1 000 × 7%/4.
+#= 1000*0.07/4 ~ 17.50
+? A covenant that requires the issuer to publish audited financial statements every year is *best* described as:
+* an affirmative covenant.
+- a negative covenant.
+- a cross-default clause.
+> Affirmative — что делать обязан. Negative — чего делать нельзя без согласия кредиторов.
+
+@@ FI2
+== quiz
+? A fully amortizing loan of 100,000 has a 3-year term, an 8% interest rate, and equal annual payments. The principal repaid in the first year is *closest* to:
+* 30,803
+- 33,333
+- 38,803
+> Платёж 38 803, проценты первого года 8 000. Остальное — тело долга.
+#= 100000*0.08/(1-1.08**-3)-8000 ~ 30803
+? A bond's coupon rises by 25 basis points each time the issuer's credit rating is cut. The bond is *best* described as:
+* a credit-linked coupon bond.
+- a payment-in-kind bond.
+- a deferred coupon bond.
+> Инвестор защищён от понижения рейтинга, но эмитенту такой купон добавляет расходов в плохое время.
+
+@@ FI3
+== quiz
+? In a best-efforts offering, the investment bank *most likely*:
+* sells what it can for a commission.
+- buys the whole issue from the issuer.
+- guarantees the offering price.
+> Риск непроданных бумаг остаётся у эмитента. В underwritten offering его берёт банк.
+
+@@ FI4
+== quiz
+? A company that funds long-term equipment with 60-day commercial paper is *most* exposed to:
+* rollover risk.
+- call risk.
+- extension risk.
+> Каждые 60 дней нужно находить новых покупателей. Если рынок закроется, долг нечем вернуть.
+? A lender in a repo wants more protection against a fall in the value of the collateral. It should *most appropriately*:
+* increase the haircut.
+- lower the repo rate.
+- accept a longer term.
+> Чем больше запас стоимости залога над суммой займа, тем меньше потери при его падении.
+
+@@ FI5
+== quiz
+? In a multiple-price government bond auction, each successful competitive bidder pays:
+* its own bid price.
+- the lowest accepted price.
+- the average accepted price.
+> В single-price аукционе все платят одну цену отсечения.
+
+@@ FI6
+== quiz
+? A 3-year bond with a 5% coupon paid semiannually has a yield-to-maturity of 4%. Its price per 100 of par is *closest* to:
+* 102.80
+- 97.25
+- 105.00
+> `6` `N` `2` `I/Y` `2.5` `PMT` `100` `FV` `CPT` `PV`. Купон выше доходности, поэтому цена выше номинала.
+#= 2.5*(1-1.02**-6)/0.02+100/1.02**6 ~ 102.80
+? Three bonds have the same yield and maturity. When yields rise by 1%, the smallest percentage price drop will *most likely* be in the bond with a coupon of:
+* 9%.
+- 5%.
+- 0%.
+> Высокий купон возвращает деньги раньше, поэтому дюрация ниже.
+
+@@ FI7
+== quiz
+? For a bond trading at a discount to par, which order is correct?
+* Coupon rate < current yield < yield-to-maturity
+- Yield-to-maturity < current yield < coupon rate
+- Current yield < coupon rate < yield-to-maturity
+> Current yield делит купон на низкую цену, а YTM добавляет ещё рост цены к номиналу.
+? A corporate bond yields 6.10%. The interpolated government yield for its maturity is 4.35% and the interpolated swap rate is 4.60%. The bond's G-spread is *closest* to:
+* 175 bps
+- 150 bps
+- 25 bps
+> G-spread считают к государственной кривой: 6,10 − 4,35. К свопам — это I-spread, 150 б. п.
+#= (6.1-4.35)*100 ~ 175
+
+@@ FI8
+== quiz
+? A floating-rate note pays the market reference rate plus 80 basis points each quarter. The reference rate was 4.20% at the last reset. Using 90/360, the interest on 1,000,000 of par for the quarter is *closest* to:
+* 12,500
+- 10,500
+- 50,000
+> (4,20% + 0,80%) × 90/360 × 1 000 000.
+#= 1000000*0.05*90/360 ~ 12500
+? A 90-day money market instrument is priced at 98.75 per 100 of face value. Its add-on rate for a 360-day year is *closest* to:
+* 5.06%
+- 5.00%
+- 5.13%
+> 1,25/98,75 × 4: делим на вложенные деньги. Discount rate делит на номинал и даёт 5,00%.
+#= (100-98.75)/98.75*360/90*100 ~ 5.06
+
+@@ FI9
+== quiz
+? The 1-year spot rate is 2.00% and the 2-year spot rate is 3.00%. The 2-year par rate is *closest* to:
+* 2.99%
+- 2.50%
+- 4.01%
+> Коэффициенты 0,9804 и 0,9426: (1 − 0,9426)/(0,9804 + 0,9426). 4,01% — это форвард 1y1y.
+#= (1-1/1.03**2)/(1/1.02+1/1.03**2)*100 ~ 2.99
+
+@@ FI10
+== quiz
+? An investor with a 10-year horizon buys a bond with a Macaulay duration of 7.8. Yields fall right after the purchase and stay lower. The realized horizon return will *most likely* be:
+* below the original yield.
+- equal to the original yield.
+- above the original yield.
+> Duration gap 7,8 − 10 отрицательный: главный риск — реинвестирование купонов под меньшую ставку.
+? A 3-year zero-coupon bond is bought at a yield of 6% and sold after one year, when its yield is still 6%. The horizon return is *closest* to:
+* 6.0%
+- 2.0%
+- 18.0%
+> Цена шла по траектории постоянной доходности, поэтому прироста или потери капитала сверх неё нет.
+
+@@ FI11
+== quiz
+? An investor holds a par amount of 50 million in a bond with a full price of 102 and a modified duration of 4.5. If its yield rises by 10 basis points, the loss is *closest* to:
+* 229,500
+- 225,000
+- 2,295,000
+> Рыночная стоимость 51 млн × 4,5 × 0,001. Берём полную цену, а не номинал.
+#= 50000000*1.02*4.5*0.001 ~ 229500
+? Which change will *most likely* increase the modified duration of an option-free bond?
+* A decrease in its yield-to-maturity
+- An increase in its coupon rate
+- The passage of time between coupon dates
+> При низкой доходности далёкие выплаты весят больше. Рост купона и ход времени дюрацию сокращают.
+
+@@ FI12
+== quiz
+? A portfolio has 40% in a bond with a duration of 3 and convexity of 12 and 60% in a bond with a duration of 8 and convexity of 90. For a parallel yield increase of 100 basis points, its value changes by an amount *closest* to:
+* −5.71%
+- −6.00%
+- −6.29%
+> Дюрация 6,0, выпуклость 58,8. −6,00% + 0,5 × 58,8 × 0,01² = −5,71%. Поправка на выпуклость всегда в плюс.
+#= -(0.4*3+0.6*8)+0.5*(0.4*12+0.6*90)*0.01 ~ -5.71
+
+@@ FI13
+== quiz
+? The 30-year rate rises by 50 basis points while all other rates stay the same. A portfolio has a 30-year key rate duration of 3.2 and an effective duration of 7.0. Its value changes by an amount *closest* to:
+* −1.6%
+- −3.5%
+- −0.6%
+> Сдвинулась одна точка кривой: −3,2 × 0,5%. Эффективная дюрация нужна для параллельного сдвига.
+#= -3.2*0.5 ~ -1.6
+
+@@ FI14
+== quiz
+? A lender has an exposure of 5,000,000, a probability of default of 3%, and a loss given default of 45%. The expected loss is *closest* to:
+* 67,500
+- 150,000
+- 82,500
+> 5 000 000 × 3% × 45%. 82 500 получится, если взять recovery rate вместо LGD.
+#= 5000000*0.03*0.45 ~ 67500
+? A rating agency changes the outlook on a BBB− issuer from stable to negative. Prices of the issuer's bonds fell two months earlier. This *best* illustrates that:
+* ratings tend to lag market pricing.
+- ratings replace the need for analysis.
+- outlooks always lead to a downgrade.
+> Спреды реагируют раньше агентств. Рейтинг — один из источников, а не ответ.
+
+@@ FI15
+== quiz
+? In sovereign credit analysis, the quality of a country's institutions is used mainly to assess its:
+* willingness to repay debt.
+- currency mix of reserves.
+- volume of exports.
+> Суверена нельзя обанкротить через суд, поэтому желание платить важно не меньше способности.
+
+@@ FI16
+== quiz
+? A company has total debt of 900, cash of 150, and EBITDA of 250. Its net debt to EBITDA is *closest* to:
+* 3.0
+- 3.6
+- 4.2
+> (900 − 150)/250. Без вычета денег получится 3,6.
+#= (900-150)/250 ~ 3.0
+? A first-lien loan of 80 is backed by collateral that sells for 100. The company also has unsecured debt of 60 and no other assets. Unsecured creditors recover *closest* to:
+* 33%
+- 71%
+- 0%
+> Сначала 80 обеспеченному кредитору, остаток 20 делят на 60.
+#= (100-80)/60*100 ~ 33
+
+@@ FI17
+== quiz
+? The originator of a securitized pool keeps the equity tranche. For investors in the senior tranche this is *most likely*:
+* favourable, because interests are aligned.
+- unfavourable, because it adds leverage.
+- irrelevant, because losses are shared equally.
+> Первые потери несёт тот, кто выдавал кредиты, поэтому плохие он в пул не положит.
+
+@@ FI18
+== quiz
+? Compared with credit card receivables, the collateral of an ABS backed by auto loans *most likely*:
+* amortizes over the life of the deal.
+- revolves during a lockout period.
+- has no physical security behind it.
+> Автокредит гасится по графику и обеспечен машиной. Карточный пул возобновляется.
+? A solar ABS allows the issuer to add new loans to the pool for a limited time after closing. This feature is *best* described as:
+* a pre-funding period.
+- an early amortization trigger.
+- a clean-up call.
+> Часть собранных денег ждёт на счёте, пока найдутся подходящие кредиты.
+
+@@ FI19
+== quiz
+? A borrower buys a home for 400,000 with a loan of 300,000. If the price of the home falls 20% and no principal is repaid, the loan-to-value ratio becomes *closest* to:
+* 93.8%
+- 75.0%
+- 95.0%
+> 300 000/320 000. Чем ближе LTV к 100%, тем слабее стимул платить.
+#= 300000/320000*100 ~ 93.8
+? Mortgage rates rise sharply after an investor buys a pass-through security at par. The investor will *most likely* face:
+* slower prepayments and a longer average life.
+- faster prepayments and a shorter average life.
+- no change, because payments are scheduled.
+> Extension risk: никто не рефинансирует дешёвую ипотеку, деньги возвращаются медленнее как раз тогда, когда их выгодно вложить.

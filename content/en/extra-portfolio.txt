@@ -1,0 +1,16 @@
+wdc6k|> The weight of the risky portfolio is 8/20 = 40%. 3% + 0.4 × (11% − 3%).
+yeipb|> Only return matters to this investor. Upward-sloping curves belong to someone who dislikes risk.
+h5c4q|> At ρ = −1 the weight is σ₂/(σ₁ + σ₂) = 20/40.
+81lyy|> 0.3 × 1.4 + 0.5 × 0.9 + 0.2 × 0. The risk-free asset has a beta of zero.
+chu3r|> β²σ_m² = 0.0324 out of 0.0900. The other 64% can be diversified away.
+h07q4|> There are no other assets, so total risk matters, not only systematic risk.
+att2j|> 23/25 − 1. The base is NAV, not the price.
+xglae|> Accidents and fires cannot be predicted, and the money may be needed at once.
+a3yrs|> 75/115 = 65.2%, beyond the 65% limit. Rebalancing sells what has risen.
+wum9n|> Use the lower of ability and willingness. A loss would not have time to recover in a year and a half.
+y8j3i|> A constraint sets the limits within which returns are sought.
+bjhbr|> What is easy to recall seems likely.
+jeyso|> The anchor is the old price. Value depends on future cash flows, not on a past high.
+jta8n|> It is a cognitive error, a fault in processing data. Emotional biases are accommodated in the portfolio rather than corrected.
+zrv2g|> 200 × 5%. VaR does not say how much larger than 600,000 those losses will be.
+sugex|> Shifting uses derivatives, transfer uses insurance, avoidance means not doing the activity at all.

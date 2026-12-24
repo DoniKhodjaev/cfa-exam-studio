@@ -1,0 +1,91 @@
+@@ AL1
+== quiz
+? An investor commits 10 million to a private equity fund that charges 2% a year on committed capital. So far 6 million has been called. The annual management fee is *closest* to:
+* 200,000
+- 120,000
+- 80,000
+> База — committed capital, а не вызванные деньги.
+#= 10000000*0.02 ~ 200000
+? Compared with investing only through a fund, a co-investment *most likely* offers:
+* lower fees on the invested amount.
+- greater diversification.
+- less need for due diligence.
+> Комиссии ниже или их нет, зато сделка одна и решать нужно быстро.
+
+@@ AL2
+== quiz
+? A private equity fund calls capital in years 1–3 and sells its first company in year 5. Its early reported returns are *most likely* negative because:
+* fees and set-up costs come before exits.
+- appraisals overstate early gains.
+- the hurdle rate is deducted at the start.
+> Это J-curve: сначала расходы, потом прибыль от продаж.
+? A fund uses 100 of its own capital and borrows 60 at 5%. Its assets return 9%. The return on the fund's own capital is *closest* to:
+* 11.4%
+- 14.4%
+- 9.0%
+> 9% + 0,6 × (9% − 5%). 14,4% забывает проценты по долгу.
+#= 9+0.6*(9-5) ~ 11.4
+
+@@ AL3
+== quiz
+? A private equity investment doubles in value over five years with no cash flows in between. Its IRR is *closest* to:
+* 14.9%
+- 20.0%
+- 40.0%
+> 2^(1/5) − 1. MOIC 2,0 говорит, сколько заработали, но не как быстро.
+#= (2**(1/5)-1)*100 ~ 14.9
+? A lender provides a new business with a loan plus warrants to buy its shares. This is *best* described as:
+* venture debt.
+- direct lending to a mature firm.
+- distressed debt.
+> У стартапа нет прибыли и залога, поэтому кредитор берёт ещё и долю в росте.
+
+@@ AL4
+== quiz
+? A property has net operating income of 2.4 million, and similar properties sell at a capitalization rate of 6%. Its value is *closest* to:
+* 40.0 million
+- 14.4 million
+- 25.0 million
+> 2,4/0,06. Рост cap rate до 7% уронил бы оценку до 34,3 млн.
+#= 2.4/0.06 ~ 40.0
+? Compared with greenfield projects, brownfield infrastructure investments *most likely* have:
+* more predictable cash flows.
+- higher expected growth.
+- greater construction risk.
+> Объект уже построен и работает, история доходов известна.
+
+@@ AL5
+== quiz
+? A commodity futures position earns a spot return of 6%, a roll yield of 2%, and a collateral return of 3%. The market is *most likely* in:
+* backwardation, with a total return of 11%.
+- contango, with a total return of 11%.
+- backwardation, with a total return of 8%.
+> Положительный roll yield бывает при backwardation. Складываем все три: 6 + 2 + 3.
+#= 6+2+3 ~ 11
+? Farmland is *most likely* attractive to a pension fund because it offers:
+* a partial hedge against inflation.
+- daily liquidity at low cost.
+- returns that match technology stocks.
+> Цены на продовольствие растут вместе с инфляцией. Ликвидность у земли низкая.
+
+@@ AL6
+== quiz
+? A hedge fund buys a takeover target at 47 after a cash offer of 50. If the deal closes, the return before costs is *closest* to:
+* 6.4%
+- 6.0%
+- 3.0%
+> 3/47. Премия мала, потому что при срыве сделки цена упадёт гораздо сильнее.
+#= 3/47*100 ~ 6.4
+? A new fund adds its past good results to a hedge fund index when it joins. This *most likely* creates:
+* backfill bias.
+- survivorship bias.
+- look-ahead bias.
+> Историю показывают только удачные фонды, поэтому доходность индекса завышена. Survivorship — исчезли неудачники.
+
+@@ AL7
+== quiz
+? Compared with holding bitcoin directly, investing through an exchange-traded product *most likely* allows the investor to:
+* trade through an ordinary brokerage account.
+- control the private keys of the coins.
+- avoid paying any management fee.
+> Удобно и не нужно хранить ключи, но есть комиссия и посредник.

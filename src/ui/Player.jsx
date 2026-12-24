@@ -50,14 +50,15 @@ export function Cover({ v, m, big }) {
 // Экран с роликом. seek — секунда, с которой открыть (из закладки)
 export function Player({ m, v, seek }) {
   const s = useStore();
-  const [st, setSt] = useState(seek !== undefined ? "load" : "idle"); // idle, load, on, plain, fail
+  const [st, setSt] = useState(seek !== undefined ? "load" : "idle"); // idle, load, on, plain
+  const [code, setCode] = useState(0); // ответ YouTube, если ролик не пошёл
   const box = useRef(null);
   const yt = useRef(null);
   const saved = s.videos[v.id];
   const title = titleOf(v, m);
 
   useEffect(() => {
-    if (st === "idle" || st === "fail") return;
+    if (st === "idle") return;
     let dead = false;
     let timer = 0;
     const el = document.createElement("div");
@@ -69,6 +70,17 @@ export function Player({ m, v, seek }) {
       const t = p.getCurrentTime() || 0;
       const d = p.getDuration() || 0;
       if (t > 0) saveVideo(v.id, m, t, d, d > 0 && t / d > 0.93);
+    };
+    // обычная вставка: место просмотра не запоминает, зато не зависит от скрипта YouTube
+    const plain = (host) => {
+      const f = document.createElement("iframe");
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.title = title;
+      f.src = `https://www.${host}/embed/${v.id}?autoplay=1&playsinline=1&rel=0&start=${start}&hl=${LANG}`;
+      box.current?.replaceChildren(f);
+      setSt("plain");
     };
     loadApi()
       .then((YT) => {
@@ -91,18 +103,17 @@ export function Player({ m, v, seek }) {
               else if (e.data === 2) tick();
               else if (e.data === 0) saveVideo(v.id, m, v.sec || saved?.d || 0, v.sec || saved?.d || 0, true);
             },
-            onError: () => !dead && setSt("fail"),
+            onError: (e) => {
+              if (dead) return;
+              clearInterval(timer);
+              yt.current = null;
+              setCode(e.data);
+              plain("youtube.com");
+            },
           },
         });
       })
-      .catch(() => {
-        // скрипт YouTube не загрузился: показываем обычную вставку без запоминания места
-        if (dead) return;
-        const f = document.createElement("iframe");
-        Object.assign(f, { src: `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0&start=${start}&hl=${LANG}`, title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", allowFullscreen: true, referrerPolicy: "strict-origin-when-cross-origin" });
-        box.current?.replaceChildren(f);
-        setSt("plain");
-      });
+      .catch(() => !dead && plain("youtube-nocookie.com"));
     return () => {
       dead = true;
       clearInterval(timer);
@@ -110,7 +121,7 @@ export function Player({ m, v, seek }) {
       yt.current?.destroy?.();
       yt.current = null;
     };
-  }, [st === "idle" || st === "fail", v.id, seek]);
+  }, [st === "idle", v.id, seek]);
 
   const bookmark = () => addMark(v.id, m, yt.current?.getCurrentTime?.() || get().videos[v.id]?.t || 0);
 
@@ -127,15 +138,12 @@ export function Player({ m, v, seek }) {
             {saved?.t > 10 && !saved.done && <span className="screen-from">Продолжить с {mmss(saved.t)}</span>}
           </button>
         )}
-        {st === "fail" && (
-          <div className="screen-msg">
-            <p>YouTube не дал показать этот ролик здесь.</p>
-            <a className="btn main" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noreferrer">
-              Открыть на YouTube
-            </a>
-          </div>
-        )}
       </div>
+      {code > 0 && (
+        <p className="muted">
+          Если ролик не запускается, <a href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noreferrer">открой его на YouTube</a>. Код ответа: {code}.
+        </p>
+      )}
       <div className="player-row">
         <div>
           <b>{title}</b>
@@ -146,7 +154,7 @@ export function Player({ m, v, seek }) {
           </small>
         </div>
         <div className="player-btns">
-          {st !== "idle" && st !== "fail" && st !== "plain" && (
+          {st !== "idle" && st !== "plain" && (
             <button type="button" className="btn small" onClick={bookmark}>
               <Bookmark size={16} /> Закладка
             </button>

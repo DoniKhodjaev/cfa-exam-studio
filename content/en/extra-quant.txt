@@ -1,0 +1,31 @@
+iqwcm|> 1.075/1.023 − 1. The simple difference of 5.20% is an approximation; the exam expects the exact figure.
+zpoxm|> Term and currency are the same, so maturity and inflation premiums are equal. What differs is default risk and how easily the loan can be sold.
+bvwca|> Compare securities that differ only in liquidity: 7.3 − 6.6. The 0.8 gap between the two Treasuries is the maturity premium.
+h2k5e|> Equal amounts each month call for the harmonic mean: 3/(1/10 + 1/8 + 1/12.5). More shares are bought at the low price, so the average is below the arithmetic mean.
+ho82j|> Log returns add up to 2.8%. Convert back to a holding period return: e^0.028 − 1.
+noeyz|> Winsorized: extreme values are replaced and the number of observations stays the same. Trimmed: extreme values are removed.
+ya1hr|> Two sub-periods: 120/100 and 63/60. Multiply: 1.20 × 1.05. The client's withdrawal does not affect the TWR.
+4724z|> The index was 180/3 = 60. After the split prices sum to 30 + 60 + 30 = 120, and the index must not change: 120/60.
+7paws|> A small company gets the same weight as a giant. It is cap weighting that drifts toward recent winners.
+h0jdz|> `8` `N` `6` `I/Y` `5000 +/-` `PMT` `CPT` `FV`. 52,457 assumes deposits at the start of the year; 31,049 is the present value.
+p2lqm|> 100/0.995^5. With a negative yield the price is above par.
+jqeum|> The monthly rate is 0.4% and there are 240 payments. 1,000 covers principal only; 1,960 is principal plus the first month's interest.
+7xy2p|> The position is 12 × 0.75 = 9. The ninth value in order is 9%.
+n7ruo|> The mean is 5%. Absolute deviations are 1, 3, 7, 5 and average 4. The choices 5.3 and 4.6 are the sample and population standard deviations.
+e4a7v|> Both variables are tied to a third one. There is correlation but no causal link.
+tsycw|> Bayes: 0.05 × 0.80 = 0.040; false alarms 0.95 × 0.10 = 0.095. 0.040/(0.040 + 0.095). Defaults are rare, so most flags are false.
+y4jcu|> The expected value is 4.95. The variance is 0.2 × 0.95² + 0.5 × 0.05² + 0.3 × 0.55² = 0.2725 and its root is 0.52. The choice 0.27 is the variance.
+sr6t1|> z = (−4 − 8)/12 = −1. Outside one standard deviation lies 32%, and half of it is in the left tail.
+xjojb|> The standard error is 0.80/√100 = 0.08. Add and subtract 1.96 × 0.08 = 0.157. The wide choice forgets to divide by √n.
+w0tmq|> Zero lies inside the interval, so it is consistent with the data. A 95% interval and a 5% test give the same decision.
+rbzno|> t = r√(n − 2)/√(1 − r²) = 0.35 × 6/√0.8775.
+7aukr|> 0.36 × 0.04 + 0.16 × 0.01 + 2 × 0.6 × 0.4 × 0.006 = 0.01888, and the root is 13.7%. 16% is the weighted average; 12.6% leaves out the covariance.
+08e51|> n(n − 1)/2 = 20 × 19/2. Cov(A, B) and Cov(B, A) are the same number.
+5lhyn|> The condition is ρ < portfolio σ/asset σ = 12/24. An asset that is risky on its own can still lower portfolio risk.
+2i22o|> 100 × e^(−0.12). Written this way, the price can never become negative.
+gm6yx|> 5% of 500 is the 25th worst day. The average of the 25 worst days is CVaR.
+5qg0f|> t = 2.5/0.8 = 3.125 exceeds 2.02. Reject the hypothesis of a zero slope.
+5uejk|> |r| = √R² = 0.80, and the sign follows the slope.
+yrjn3|> In a log-lin model the slope is the relative change in Y per unit of X.
+5c1qx|> The model is too simple and misses the pattern even in the training data. An overfitted model has a low training error.
+v50gu|> The model never learned from the test sample, so the error there is an honest one.

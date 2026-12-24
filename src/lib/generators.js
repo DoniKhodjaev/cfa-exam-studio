@@ -502,6 +502,202 @@ G("PC2", "beta", (r) => {
     a, [si / sm, (p * sm) / si, p * si * 10], N(2), `β = ρ × σᵢ/σₘ = ${e(p)} × ${e(si * 100, 0)}/${e(sm * 100, 0)} = ${e(a)}.`);
 });
 
+const An = (n) => (n === 8 || n === 11 || n === 18 ? "An" : "A");
+
+// ---------- Добавлено позже: новые задачи только в конец, номер хранится в прогрессе ----------
+G("QM4", "fv-annuity", (r) => {
+  const c = r.n(1000, 9000, 500), n = r.n(5, 15), i = r.n(0.03, 0.09, 0.005), k = ((1 + i) ** n - 1) / i;
+  return Q(`An investor deposits ${num(c, 0)} at the end of each year for ${n} years and earns ${num(i * 100, 1)}% a year. The value at the end of year ${n} is *closest* to:`,
+    c * k, [c * k * (1 + i), (c * k) / (1 + i) ** n, c * n * (1 + i)], N(0),
+    `N = ${n}, I/Y = ${e(i * 100, 1)}, PMT = −${e(c, 0)}, PV = 0 → FV = ${e(c * k, 0)}. Взносы в начале года дали бы в (1 + r) раз больше.`);
+});
+G("QM4", "loan-payment", (r) => {
+  const L = r.n(50000, 400000, 10000), y = r.pick([5, 10, 15, 20]), i = r.n(0.036, 0.12, 0.006), m = i / 12, n = y * 12, a = (L * m) / (1 - (1 + m) ** -n);
+  return Q(`A loan of ${num(L, 0)} is repaid in equal monthly payments over ${y} years. The stated annual rate is ${num(i * 100, 1)}%, compounded monthly. The monthly payment is *closest* to:`,
+    a, [L / n, L / n + L * m, (L * i) / (1 - (1 + i) ** -y) / 12], N(0),
+    `N = ${n}, I/Y = ${e(m * 100, 2)}, PV = ${e(L, 0)}, FV = 0 → PMT = ${e(a, 0)}. Ставку делим на 12, срок умножаем на 12.`);
+});
+G("QM2", "harmonic", (r) => {
+  const p = [r.n(8, 14, 0.5), r.n(15, 22, 0.5), r.n(10, 25, 0.5)], h = 3 / (1 / p[0] + 1 / p[1] + 1 / p[2]), a = (p[0] + p[1] + p[2]) / 3;
+  if (a - h < 0.2) return null;
+  return Q(`An investor spends the same amount on a stock each month and pays ${p.map((x) => num(x)).join(", ")} per share. The average cost per share is *closest* to:`,
+    h, [a, (p[0] * p[1] * p[2]) ** (1 / 3), 2 * a - h], N(2),
+    `Harmonic mean: 3/(1/${e(p[0])} + 1/${e(p[1])} + 1/${e(p[2])}) = ${e(h)}. Арифметическое среднее ${e(a)} завышает: дешёвых акций куплено больше.`);
+});
+G("QM2", "log-return", (r) => {
+  const a = r.n(40, 120, 2), b = +(a * r.n(0.82, 1.3, 0.01)).toFixed(1);
+  if (Math.abs(b / a - 1) < 0.05) return null;
+  return Q(`A stock price moves from ${num(a, 0)} to ${num(b, 1)} with no dividend. The continuously compounded return is *closest* to:`,
+    Math.log(b / a), [b / a - 1, 1 - a / b, Math.exp(b / a - 1) - 1], P(2),
+    `ln(${e(b, 1)}/${e(a, 0)}) = ${pc(Math.log(b / a))}. Обычная доходность ${pc(b / a - 1)} всегда выше.`);
+});
+G("QM3", "split-divisor", (r) => {
+  const p = [r.n(60, 150, 10), r.n(30, 90, 10), r.n(20, 60, 10)], k = r.pick([2, 4, 5]), old = p[0] + p[1] + p[2], nw = old - p[0] + p[0] / k, a = (3 * nw) / old;
+  return Q(`A price-weighted index holds three stocks priced at ${p.join(", ")} and has a divisor of 3. The first stock splits ${k}-for-1. The new divisor is *closest* to:`,
+    a, [3, 3 / k, (3 * old) / nw], N(2),
+    `Индекс ${e(old, 0)}/3 = ${e(old / 3)} не должен измениться. Новая сумма цен ${e(nw, 1)}, делитель ${e(nw, 1)}/${e(old / 3)} = ${e(a)}.`);
+});
+G("QM6", "bayes", (r) => {
+  const d = r.n(0.02, 0.12, 0.01), t = r.n(0.6, 0.95, 0.05), f = r.n(0.05, 0.25, 0.05), p = d * t + (1 - d) * f, a = (d * t) / p;
+  return Q(`Of a bank's borrowers, ${num(d * 100, 0)}% default. A model flags ${num(t * 100, 0)}% of borrowers who default and ${num(f * 100, 0)}% of those who do not. The probability that a flagged borrower defaults is *closest* to:`,
+    a, [t, d * t, (d * t) / ((1 - d) * f)], P(1),
+    `Верные сигналы: ${e(d)} × ${e(t)} = ${e(d * t, 4)}. Ложные: ${e(1 - d)} × ${e(f)} = ${e((1 - d) * f, 4)}. Доля верных среди всех: ${pc(a, 1)}.`);
+});
+G("QM6", "scenario-sd", (r) => {
+  const x = [r.n(1, 2.5, 0.5), r.n(3, 4.5, 0.5), r.n(5, 7, 0.5)], w = r.pick([[0.2, 0.5, 0.3], [0.25, 0.5, 0.25], [0.3, 0.4, 0.3], [0.1, 0.6, 0.3]]);
+  const m = x.reduce((s, v, i) => s + v * w[i], 0), v = x.reduce((s, y, i) => s + w[i] * (y - m) ** 2, 0), u = (x[0] + x[1] + x[2]) / 3;
+  return Q(`An analyst expects EPS of ${x.map((v, i) => `${num(v)} with probability ${num(w[i] * 100, 0)}%`).join(", ")}. The standard deviation of EPS is *closest* to:`,
+    Math.sqrt(v), [v, Math.sqrt(x.reduce((s, y) => s + (y - u) ** 2, 0) / 2), Math.sqrt(v) * 1.35], N(2),
+    `E(EPS) = ${e(m)}. Дисперсия — средний квадрат отклонения с весами-вероятностями: ${e(v, 4)}. Корень ${e(Math.sqrt(v))}.`);
+});
+G("QM7", "ci", (r) => {
+  const m = r.n(4, 12, 0.5), s = r.n(12, 28, 1), n = r.pick([25, 36, 49, 64, 100]), t = r.pick([1.96, 2.0]), se = s / Math.sqrt(n), k = r.pick([1, -1]);
+  return Q(`A sample of ${n} annual returns has a mean of ${num(m, 1)}% and a standard deviation of ${num(s, 0)}%. With a reliability factor of ${num(t)}, the ${k > 0 ? "upper" : "lower"} limit of the 95% confidence interval for the mean is *closest* to:`,
+    (m + k * t * se) / 100, [(m + k * t * s) / 100, (m + k * se) / 100, (m - k * t * se) / 100], P(1),
+    `Стандартная ошибка ${e(s, 0)}/√${n} = ${e(se)}. Граница: ${e(m, 1)} ${k > 0 ? "+" : "−"} ${e(t)} × ${e(se)} = ${e(m + k * t * se, 1)}%.`);
+});
+G("EC1", "monopoly", (r) => {
+  const b = r.pick([1, 2, 4]), mc = r.n(10, 40, 5), a = mc + b * r.n(10, 40, 2) * 2, q = (a - mc) / (2 * b), p = a - b * q;
+  return Q(`A monopolist faces demand P = ${a} − ${b === 1 ? "" : b}Q and a constant marginal cost of ${mc}. The profit-maximizing price is *closest* to:`,
+    p, [mc, q, a - (mc * b) / 2], N(1),
+    `MR = ${a} − ${2 * b}Q = ${mc}, поэтому Q = ${e(q, 1)}. Цена с кривой спроса: ${e(p, 1)}.`);
+});
+G("EC8", "ccy-change", (r) => {
+  const a = r.n(1.05, 1.6, 0.01), b = +(a * r.pick([0.9, 0.93, 0.95, 1.06, 1.08, 1.1, 1.12])).toFixed(4);
+  return Q(`The USD/EUR rate moves from ${num(a, 4)} to ${num(b, 4)}. The percentage change in the value of the US dollar against the euro is *closest* to:`,
+    a / b - 1, [b / a - 1, 1 - a / b, -(b / a - 1)], P(1),
+    `Доллар стоит 1/(USD/EUR) евро: ${e(a, 4)}/${e(b, 4)} − 1 = ${pc(a / b - 1, 1)}. Евро изменился на ${pc(b / a - 1, 1)}: проценты не зеркальны.`);
+});
+G("CF5", "irr-two", (r) => {
+  const c = r.n(400, 1600, 100), k = r.n(0.55, 0.72, 0.01), f = Math.round(c * k), x = (f + Math.sqrt(f * f + 4 * c * f)) / (2 * c), a = x - 1;
+  return Q(`A project costs ${num(c, 0)} and returns ${num(f, 0)} at the end of each of the next two years. Its IRR is *closest* to:`,
+    a, [(2 * f) / c - 1, ((2 * f) / c - 1) / 2, f / c / 4], P(1),
+    `CF0 = −${e(c, 0)}, C01 = ${e(f, 0)}, F01 = 2 → IRR = ${pc(a, 1)}. Проверка: при этой ставке NPV равен нулю.`);
+});
+G("CF7", "breakeven", (r) => {
+  const p = r.n(20, 120, 5), v = +(p * r.n(0.4, 0.75, 0.05)).toFixed(1), q = r.n(2000, 12000, 500), F = Math.round((p - v) * q), t = r.n(20000, 90000, 10000);
+  return Q(`A product sells for ${num(p, 0)} and has variable costs of ${num(v, 1)} per unit. Fixed costs are ${num(F, 0)}. The number of units needed for an operating profit of ${num(t, 0)} is *closest* to:`,
+    (F + t) / (p - v), [F / (p - v), (F + t) / p, (F + t) / v], N(0),
+    `(Постоянные затраты + прибыль)/(P − V) = (${e(F, 0)} + ${e(t, 0)})/${e(p - v, 1)} = ${e((F + t) / (p - v), 0)}. Точка безубыточности — ${e(F / (p - v), 0)}.`);
+});
+G("EQ6", "sustainable-g", (r) => {
+  const eps = r.n(3, 9, 0.5), pay = r.n(0.2, 0.7, 0.05), d = +(eps * pay).toFixed(2), roe = r.n(0.08, 0.24, 0.01), b = 1 - d / eps;
+  if (Math.abs(b - 0.5) < 0.04) return null;
+  return Q(`A company has EPS of ${num(eps)}, a dividend of ${num(d)} per share, and an ROE of ${num(roe * 100, 0)}%. Its sustainable growth rate is *closest* to:`,
+    b * roe, [(1 - b) * roe, roe, b * roe * 1.4], P(1),
+    `Retention rate b = 1 − ${e(d)}/${e(eps)} = ${e(b)}. g = b × ROE = ${e(b)} × ${pc(roe, 0)} = ${pc(b * roe, 1)}.`);
+});
+G("EQ3", "rights-issue", (r) => {
+  const n = r.n(2, 8), p = r.n(12, 60, 2), s = +(p * r.n(0.6, 0.85, 0.05)).toFixed(1), a = (n * p + s) / (n + 1);
+  return Q(`A company offers one new share at ${num(s, 1)} for every ${n} shares held. The shares trade at ${num(p, 0)} before the offer. The theoretical ex-rights price is *closest* to:`,
+    a, [(p + s) / 2, p, p - (p - s) / n], N(2),
+    `(${n} × ${e(p, 0)} + ${e(s, 1)})/${n + 1} = ${e(a)}. Скидка распределяется на все акции, старые и новую.`);
+});
+G("EQ7", "ev-peer", (r) => {
+  const m = r.n(5, 12, 0.5), E = r.n(40, 200, 10), D = r.n(60, 300, 20), c = r.n(10, 60, 10), n = r.n(10, 60, 5), q = m * E - D + c;
+  if (q < 60) return null;
+  return Q(`Peers trade at an EV/EBITDA of ${num(m, 1)}. A company has EBITDA of ${E}, debt of ${D}, cash of ${c}, and ${n} million shares (amounts in millions). Its estimated value per share is *closest* to:`,
+    q / n, [(m * E) / n, (m * E - D) / n, (m * E + D - c) / n], N(2),
+    `EV = ${e(m, 1)} × ${E} = ${e(m * E, 0)}. Капитал = EV − долг + деньги = ${e(q, 0)}. На акцию ${e(q / n)}.`);
+});
+G("FI1", "current-yield", (r) => {
+  const c = r.n(2, 9, 0.5), p = r.n(82, 116, 0.5);
+  if (Math.abs(p - 100) < 4) return null;
+  return Q(`A bond with an annual coupon of ${num(c, 1)}% trades at ${num(p, 1)} per 100 of par. Its current yield is *closest* to:`,
+    c / p, [c / 100, (c + (100 - p) / 5) / p, (c / 100) * (p / 100)], P(2),
+    `${e(c, 1)}/${e(p, 1)} = ${pc(c / p)}. Current yield не учитывает движение цены к номиналу.`);
+});
+G("FI6", "semi-price", (r) => {
+  const y = r.n(2, 10), c = r.n(3, 8, 0.5), i = r.n(3, 9, 0.5), n = 2 * y;
+  if (Math.abs(c - i) < 0.6) return null;
+  const k = i / 200, pv = (h, m, q) => (q * (1 - (1 + h) ** -m)) / h + 100 / (1 + h) ** m, a = pv(k, n, c / 2);
+  return Q(`${An(y)} ${y}-year bond pays a coupon of ${num(c, 1)}% a year in two installments and has a yield-to-maturity of ${num(i, 1)}% on a semiannual basis. Its price per 100 of par is *closest* to:`,
+    a, [200 - a, pv(k, y, c / 2), pv(i / 100, n, c)], N(2),
+    `N = ${n}, I/Y = ${e(i / 2)}, PMT = ${e(c / 2)}, FV = 100 → PV = −${e(a)}. Срок удваиваем, ставку и купон делим пополам.`);
+});
+G("FI7", "g-spread", (r) => {
+  const y1 = r.n(2.5, 4.5, 0.1), y2 = +(y1 + r.n(0.4, 1.2, 0.1)).toFixed(1), t = r.n(6, 9), g = y1 + ((t - 5) / 5) * (y2 - y1), s = r.n(80, 260, 5), y = +(g + s / 100).toFixed(2), a = Math.round((y - g) * 100);
+  return Q(`${An(t)} ${t}-year corporate bond yields ${num(y)}%. The 5-year government yield is ${num(y1, 1)}% and the 10-year government yield is ${num(y2, 1)}%. The bond's G-spread, using linear interpolation, is *closest* to:`,
+    a, [(y - y1) * 100, (y - y2) * 100, (y - (y1 + y2) / 2) * 100 + 9], (x) => num(x, 0) + " bps",
+    `Госставка на ${t} лет: ${e(y1, 1)} + ${t - 5}/5 × ${e(y2 - y1, 1)} = ${e(g)}%. Спред: ${e(y)} − ${e(g)} = ${a} б. п.`);
+});
+G("FI8", "add-on", (r) => {
+  const p = r.n(96.8, 99.2, 0.1), d = r.pick([60, 90, 120, 180]), x = 100 - p, a = (x / p) * (360 / d);
+  return Q(`A ${d}-day money market instrument is priced at ${num(p, 1)} per 100 of face value. Its add-on rate for a 360-day year is *closest* to:`,
+    a, [(x / 100) * (360 / d), (x / p) * (365 / d), x / p], P(2),
+    `${e(x, 1)}/${e(p, 1)} × 360/${d} = ${pc(a)}. Делим на вложенные деньги. Discount rate делит на номинал.`);
+});
+G("FI9", "par-two", (r) => {
+  const s1 = r.n(0.015, 0.045, 0.0025), s2 = +(s1 + r.n(0.005, 0.015, 0.0025)).toFixed(4), d1 = 1 / (1 + s1), d2 = 1 / (1 + s2) ** 2, a = (1 - d2) / (d1 + d2);
+  return Q(`The 1-year spot rate is ${num(s1 * 100)}% and the 2-year spot rate is ${num(s2 * 100)}%. The 2-year par rate is *closest* to:`,
+    a, [(s1 + s2) / 2, (1 + s2) ** 2 / (1 + s1) - 1, s1], P(2),
+    `Коэффициенты дисконтирования ${e(d1, 4)} и ${e(d2, 4)}. (1 − ${e(d2, 4)})/(${e(d1, 4)} + ${e(d2, 4)}) = ${pc(a)}: чуть ниже двухлетнего спота.`);
+});
+G("FI11", "money-duration", (r) => {
+  const par = r.n(5, 60, 5), p = r.n(88, 112, 1), d = r.n(2.5, 9, 0.5), b = r.pick([5, 10, 20, 25]), a = par * 1e6 * (p / 100) * d * (b / 1e4);
+  if (p === 100) return null;
+  return Q(`An investor holds a par amount of ${par} million of a bond with a full price of ${p} and a modified duration of ${num(d, 1)}. If the yield rises by ${b} basis points, the loss is *closest* to:`,
+    a, [(a * 100) / p, a / 10, a * 10], N(0),
+    `Рыночная стоимость ${e(par * p / 100)} млн × ${e(d, 1)} × ${e(b / 1e4, 4)} = ${e(a, 0)}. Берём полную цену, а не номинал.`);
+});
+G("FI12", "portfolio-duration", (r) => {
+  const w = r.n(0.2, 0.7, 0.05), d1 = r.n(1.5, 4, 0.5), d2 = r.n(5, 11, 0.5), a = w * d1 + (1 - w) * d2, dy = r.pick([25, 50, 75, 100]);
+  return Q(`A bond portfolio has ${num(w * 100, 0)}% of its market value in a bond with a modified duration of ${num(d1, 1)} and the rest in a bond with a modified duration of ${num(d2, 1)}. Using duration only, a parallel yield increase of ${dy} basis points changes its value by *approximately*:`,
+    (-a * dy) / 1e4, [(-(d1 + d2) / 2 * dy) / 1e4, (-((1 - w) * d1 + w * d2) * dy) / 1e4, (a * dy) / 1e4], P(2),
+    `Дюрация портфеля: ${e(w)} × ${e(d1, 1)} + ${e(1 - w)} × ${e(d2, 1)} = ${e(a)}. −${e(a)} × ${e(dy / 100)}% = ${pc((-a * dy) / 1e4)}.`);
+});
+G("FI16", "net-leverage", (r) => {
+  const E = r.n(80, 400, 10), D = Math.round(E * r.n(1.8, 5.5, 0.1)), c = Math.round(D * r.n(0.08, 0.3, 0.02)), i = Math.round(D * 0.07), k = r.pick([0, 1]);
+  return Q(`A company has total debt of ${D}, cash of ${c}, EBITDA of ${E}, and interest expense of ${i}. Its ${k ? "net debt to EBITDA" : "EBITDA interest coverage"} is *closest* to:`,
+    k ? (D - c) / E : E / i, k ? [D / E, (D + c) / E, E / (D - c)] : [i / E * 10, D / E, (E - i) / i], N(1),
+    k ? `(${D} − ${c})/${E} = ${e((D - c) / E, 1)}. Валовой долг к EBITDA — ${e(D / E, 1)}.` : `EBITDA/проценты = ${E}/${i} = ${e(E / i, 1)}. Чем выше, тем легче обслуживать долг.`);
+});
+G("DE6", "futures-gain", (r) => {
+  const p = r.n(40, 160, 0.5), d = r.pick([-1, 1]) * r.n(0.4, 3, 0.2), n = r.n(2, 20), k = r.pick([100, 250, 1000]), L = r.pick([1, -1]), a = L * d * n * k;
+  return Q(`A trader is ${L > 0 ? "long" : "short"} ${n} futures contracts of ${num(k, 0)} units each. The settlement price moves from ${num(p, 1)} to ${num(p + d, 1)}. The change in the margin account that day is *closest* to:`,
+    a, [-a, a / n, a / k], N(0),
+    `(${e(p + d, 1)} − ${e(p, 1)}) × ${e(k, 0)} × ${n} = ${e(d * n * k, 0)}${L < 0 ? "; у короткой позиции знак обратный" : ""}. Расчёт каждый день.`);
+});
+G("DE8", "call-bound", (r) => {
+  const X = r.n(40, 90, 5), S = X + r.n(1, 12), i = r.n(0.02, 0.07, 0.005), t = r.pick([0.5, 1, 2]), a = S - X / (1 + i) ** t;
+  return Q(`A European call on a non-dividend-paying stock has an exercise price of ${X} and expires in ${t === 0.5 ? "6 months" : t === 1 ? "one year" : "two years"}. The stock trades at ${S} and the risk-free rate is ${num(i * 100, 1)}%. The lower bound of the call's value is *closest* to:`,
+    a, [S - X, S / (1 + i) ** t - X, a + (S - X)], N(2),
+    `S − X/(1 + r)^T = ${S} − ${e(X / (1 + i) ** t)} = ${e(a)}. Страйк платят позже, поэтому граница выше разницы ${S - X}.`);
+});
+G("DE10", "rn-probability", (r) => {
+  const u = r.n(1.1, 1.4, 0.05), d = r.n(0.7, 0.92, 0.02), i = r.n(0.01, 0.06, 0.005), p = (1 + i - d) / (u - d);
+  if (Math.abs(p - 0.5) < 0.03) return null;
+  return Q(`In a one-period binomial model the up factor is ${num(u)}, the down factor is ${num(d)}, and the risk-free rate is ${num(i * 100, 1)}%. The risk-neutral probability of an up move is *closest* to:`,
+    p, [1 - p, 0.5, (1 - d) / (u - d)], N(3),
+    `(1 + r − d)/(u − d) = (${e(1 + i, 3)} − ${e(d)})/(${e(u)} − ${e(d)}) = ${e(p, 3)}. Реальная вероятность роста здесь не нужна.`);
+});
+G("AL2", "irr-from-moic", (r) => {
+  const m = r.n(1.4, 3.5, 0.1), n = r.n(3, 8), a = m ** (1 / n) - 1;
+  return Q(`A private equity investment returns ${num(m, 1)} times the invested capital after ${n} years, with no cash flows in between. Its IRR is *closest* to:`,
+    a, [(m - 1) / n, m / n / 2, a / 1.6], P(1),
+    `${e(m, 1)}^(1/${n}) − 1 = ${pc(a, 1)}. Простое деление прибыли на годы даёт ${pc((m - 1) / n, 1)} и забывает о сложном проценте.`);
+});
+G("PC1", "target-risk", (r) => {
+  const rf = r.n(0.02, 0.05, 0.005), er = r.n(0.08, 0.14, 0.01), s = r.n(0.15, 0.25, 0.01), t = r.n(0.06, 0.14, 0.01), w = t / s;
+  if (w > 0.9) return null;
+  return Q(`The risk-free rate is ${num(rf * 100, 1)}%. The optimal risky portfolio has an expected return of ${num(er * 100, 0)}% and a standard deviation of ${num(s * 100, 0)}%. An investor who wants a standard deviation of ${num(t * 100, 0)}% should expect a return *closest* to:`,
+    rf + w * (er - rf), [w * er, rf + w * er, rf + (1 - w) * (er - rf)], P(1),
+    `Доля рискового портфеля ${e(t * 100, 0)}/${e(s * 100, 0)} = ${e(w)}. ${pc(rf, 1)} + ${e(w)} × ${pc(er - rf, 1)} = ${pc(rf + w * (er - rf), 1)}.`);
+});
+G("PC2", "systematic-share", (r) => {
+  const b = r.n(0.6, 1.6, 0.1), sm = r.n(0.12, 0.2, 0.01), s = r.n(0.25, 0.45, 0.01), a = (b * sm) ** 2 / s ** 2;
+  if (a > 0.85) return null;
+  return Q(`A stock has a beta of ${num(b, 1)} and a standard deviation of ${num(s * 100, 0)}%. The market's standard deviation is ${num(sm * 100, 0)}%. The share of the stock's variance that is systematic is *closest* to:`,
+    a, [(b * sm) / s, 1 - a, (b * sm * sm) / (s * s)], P(0),
+    `β²σ_m²/σ² = (${e(b, 1)} × ${e(sm * 100, 0)})²/${e(s * 100, 0)}² = ${pc(a, 0)}. Это R² рыночной модели.`);
+});
+G("PC3", "fund-discount", (r) => {
+  const A = r.n(300, 900, 20), L = r.n(20, 120, 10), n = r.n(10, 40, 2), nav = (A - L) / n, p = +(nav * r.pick([0.88, 0.9, 0.93, 0.95, 1.04, 1.06])).toFixed(2);
+  return Q(`A closed-end fund has assets of ${A} million, liabilities of ${L} million, and ${n} million shares. The shares trade at ${num(p)}. The premium or discount to net asset value is *closest* to:`,
+    p / nav - 1, [nav / p - 1, p / (A / n) - 1, 1 - p / nav], P(1),
+    `NAV = (${A} − ${L})/${n} = ${e(nav)}. ${e(p)}/${e(nav)} − 1 = ${pc(p / nav - 1, 1)}. Минус — дисконт.`);
+});
+
 export const GENERATORS = LIST;
 export const GEN_BY_MODULE = LIST.reduce((acc, g, i) => {
   (acc[g.m] ||= []).push(i);

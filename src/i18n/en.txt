@@ -1013,3 +1013,38 @@ yc2cz|Question
 3o7mx|Picture the case from the question and answer in order.
 bl5s9|, while 
 ovgtb|115 videos, 17 hours, arranged by 2027 module. It is a selection, not the whole curriculum. The most useful ones are already built into the lessons.
+0ccoo|If the video does not start, 
+g91cc|open it on YouTube
+8le4e|. Response code: 
+g6acu|Answer in basis points
+8szcz|N = ‹0›, I/Y = ‹1›, PMT = −‹2›, PV = 0 → FV = ‹3›. Deposits at the start of the year would give (1 + r) times more.
+gl5ic|N = ‹0›, I/Y = ‹1›, PV = ‹2›, FV = 0 → PMT = ‹3›. Divide the rate by 12 and multiply the term by 12.
+kgm2u|Harmonic mean: 3/(1/‹0› + 1/‹1› + 1/‹2›) = ‹3›. The arithmetic mean of ‹4› is too high: more of the cheap shares were bought.
+qzevf|ln(‹0›/‹1›) = ‹2›. The holding period return of ‹3› is always higher.
+r8hw4|The index of ‹0›/3 = ‹1› must not change. The new sum of prices is ‹2›, so the divisor is ‹3›/‹4› = ‹5›.
+89u7b|True flags: ‹0› × ‹1› = ‹2›. False flags: ‹3› × ‹4› = ‹5›. Share of true flags among all flags: ‹6›.
+bx9dd|E(EPS) = ‹0›. The variance is the probability-weighted average squared deviation: ‹1›. Its root is ‹2›.
+buih7|The standard error is ‹0›/√‹1› = ‹2›. The limit: ‹3› ‹4› ‹5› × ‹6› = ‹7›%.
+lol4u|MR = ‹0› − ‹1›Q = ‹2›, so Q = ‹3›. The price from the demand curve is ‹4›.
+oyk0x|A dollar is worth 1/(USD/EUR) euros: ‹0›/‹1› − 1 = ‹2›. The euro changed by ‹3›: the percentages are not mirror images.
+3klt6|CF0 = −‹0›, C01 = ‹1›, F01 = 2 → IRR = ‹2›. Check: at this rate the NPV is zero.
+moyd8|(Fixed costs + profit)/(P − V) = (‹0› + ‹1›)/‹2› = ‹3›. The breakeven point is ‹4›.
+i2e7h|(‹0› × ‹1› + ‹2›)/‹3› = ‹4›. The discount is spread over all shares, old and new.
+16jsu|EV = ‹0› × ‹1› = ‹2›. Equity = EV − debt + cash = ‹3›. Per share: ‹4›.
+umggn|‹0›/‹1› = ‹2›. The current yield ignores the price moving toward par.
+ofu9w|N = ‹0›, I/Y = ‹1›, PMT = ‹2›, FV = 100 → PV = −‹3›. Double the number of years and halve the yield and the coupon.
+y3js9|Government yield for ‹0› years: ‹1› + ‹2›/5 × ‹3› = ‹4›%. Spread: ‹5› − ‹6› = ‹7› bps.
+qc8pt|‹0›/‹1› × 360/‹2› = ‹3›. Divide by the money invested. A discount rate divides by face value.
+13cgf|Discount factors are ‹0› and ‹1›. (1 − ‹2›)/(‹3› + ‹4›) = ‹5›, slightly below the two-year spot rate.
+w3upw|Market value of ‹0› million × ‹1› × ‹2› = ‹3›. Use the full price, not par.
+4cihb|Portfolio duration: ‹0› × ‹1› + ‹2› × ‹3› = ‹4›. −‹5› × ‹6›% = ‹7›.
+o5zl0|(‹0› − ‹1›)/‹2› = ‹3›. Gross debt to EBITDA is ‹4›.
+6a5s0|EBITDA/interest = ‹0›/‹1› = ‹2›. The higher it is, the easier the debt is to service.
+hlzb5|(‹0› − ‹1›) × ‹2› × ‹3› = ‹4›‹5›. Settlement happens every day.
+q4fl0|; for a short position the sign is reversed
+lf0jg|S − X/(1 + r)^T = ‹0› − ‹1› = ‹2›. The strike is paid later, so the bound is above the difference of ‹3›.
+1um4u|(1 + r − d)/(u − d) = (‹0› − ‹1›)/(‹2› − ‹3›) = ‹4›. The actual probability of an up move is not needed.
+sookh|‹0›^(1/‹1›) − 1 = ‹2›. Dividing the gain by the number of years gives ‹3› and ignores compounding.
+8h9lo|Weight of the risky portfolio: ‹0›/‹1› = ‹2›. ‹3› + ‹4› × ‹5› = ‹6›.
+xrd51|β²σ_m²/σ² = (‹0› × ‹1›)²/‹2›² = ‹3›. This is the R² of the market model.
+0zbou|NAV = (‹0› − ‹1›)/‹2› = ‹3›. ‹4›/‹5› − 1 = ‹6›. A minus sign means a discount.

@@ -1,0 +1,31 @@
+lzg0s|> 1,000 × 7%/4.
+5b73y|> Affirmative covenants say what the issuer must do. Negative ones say what it may not do without the lenders' consent.
+v45qo|> The payment is 38,803 and first-year interest is 8,000. The rest is principal.
+or4ch|> The investor is protected against a downgrade, but the coupon adds cost for the issuer at a bad time.
+fmrac|> The risk of unsold bonds stays with the issuer. In an underwritten offering the bank takes it.
+40xyp|> New buyers must be found every 60 days. If the market shuts, there is nothing to repay the debt with.
+k4ai0|> The larger the cushion of collateral over the loan, the smaller the loss if its value falls.
+ibf6q|> In a single-price auction everyone pays the same cut-off price.
+7yc6k|> `6` `N` `2` `I/Y` `2.5` `PMT` `100` `FV` `CPT` `PV`. The coupon is above the yield, so the price is above par.
+q8jsh|> A high coupon returns money sooner, so duration is lower.
+2bgaq|> The current yield divides the coupon by a low price, and the YTM also adds the price pull to par.
+itkg6|> The G-spread is measured against the government curve: 6.10 − 4.35. Against swaps it is the I-spread, 150 bps.
+k5sdd|> (4.20% + 0.80%) × 90/360 × 1,000,000.
+qaani|> 1.25/98.75 × 4: divide by the money invested. The discount rate divides by face value and gives 5.00%.
+fqc6s|> Discount factors are 0.9804 and 0.9426: (1 − 0.9426)/(0.9804 + 0.9426). 4.01% is the 1y1y forward.
+ebl8d|> The duration gap of 7.8 − 10 is negative: the main risk is reinvesting coupons at a lower rate.
+0ctev|> The price followed its constant-yield path, so there is no capital gain or loss beyond it.
+i6zzf|> Market value of 51 million × 4.5 × 0.001. Use the full price, not par.
+84y8z|> At a lower yield distant payments weigh more. A higher coupon and the passage of time shorten duration.
+r0ony|> Duration is 6.0 and convexity is 58.8. −6.00% + 0.5 × 58.8 × 0.01² = −5.71%. The convexity adjustment is always positive.
+3e3ec|> Only one point of the curve moved: −3.2 × 0.5%. Effective duration is for a parallel shift.
+iuv68|> 5,000,000 × 3% × 45%. The 82,500 choice uses the recovery rate instead of the LGD.
+mnqa6|> Spreads react before the agencies. A rating is one input, not the answer.
+o1yc4|> A sovereign cannot be taken through bankruptcy, so willingness to pay matters as much as ability.
+us8ic|> (900 − 150)/250. Without subtracting cash the ratio is 3.6.
+fj7q8|> The secured lender takes 80 first, and the remaining 20 is shared across 60.
+dndws|> The party that made the loans bears the first losses, so it has no reason to put bad ones in the pool.
+3oega|> An auto loan is repaid on a schedule and secured by the car. A credit card pool revolves.
+jc2l0|> Part of the money raised waits in an account until suitable loans are found.
+6knfs|> 300,000/320,000. The closer the LTV gets to 100%, the weaker the incentive to pay.
+12isw|> Extension risk: nobody refinances a cheap mortgage, and money comes back more slowly just when it could be reinvested at better rates.

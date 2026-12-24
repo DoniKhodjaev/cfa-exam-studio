@@ -1,0 +1,13 @@
+anueo|> The base is committed capital, not the money called.
+k7e2f|> Fees are lower or absent, but it is a single deal and the decision must be quick.
+ox8iv|> This is the J-curve: costs first, gains from exits later.
+6wkzu|> 9% + 0.6 × (9% − 5%). The 14.4% choice forgets interest on the debt.
+945ng|> 2^(1/5) − 1. An MOIC of 2.0 shows how much was earned but not how fast.
+j82a4|> A start-up has no profit or collateral, so the lender also takes a share of the upside.
+wvh7z|> 2.4/0.06. A rise in the cap rate to 7% would cut the value to 34.3 million.
+1zz4a|> The asset is already built and operating, and its income history is known.
+s81ab|> A positive roll yield means backwardation. Add all three: 6 + 2 + 3.
+gzxic|> Food prices rise with inflation. The liquidity of land is low.
+83i4i|> 3/47. The gain is small because the price would fall much more if the deal failed.
+ax42g|> Only successful funds show their history, so index returns are overstated. Survivorship bias is about failures that disappeared.
+qajp7|> It is convenient and there are no keys to store, but there is a fee and an intermediary.

@@ -313,7 +313,7 @@ function NumAnswer({ q, i, cur }) {
   return (
     <form className="num-form" onSubmit={send}>
       <label className="field">
-        {right.includes("%") ? "Ответ в процентах" : "Ответ"}
+        {right.includes("%") ? "Ответ в процентах" : right.includes("bps") ? "Ответ в базисных пунктах" : "Ответ"}
         <input ref={box} inputMode="text" autoComplete="off" value={v} onChange={(e) => (setV(e.target.value), setMsg(""))} />
         <small>{d ? `Округли до ${d} ${plural(d, "знака", "знаков", "знаков")} после запятой` : "Округли до целого"}</small>
       </label>

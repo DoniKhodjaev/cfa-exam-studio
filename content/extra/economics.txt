@@ -1,0 +1,151 @@
+@@ EC1
+== quiz
+? A perfectly competitive firm faces a price of 20. At an output of 100 units its marginal cost is 20, its average variable cost is 14, and its average total cost is 23. In the short run the firm should *most likely*:
+* continue to produce at a loss.
+- shut down immediately.
+- raise its price above 20.
+> Цена выше AVC, поэтому часть постоянных затрат покрывается. Остановка обошлась бы дороже.
+? A monopolist faces demand P = 100 − 2Q and has a constant marginal cost of 20. Its profit-maximizing price is *closest* to:
+* 60
+- 20
+- 80
+> MR = 100 − 4Q = 20, откуда Q = 20. Цену берём с кривой спроса: 100 − 2 × 20.
+#= 100-2*((100-20)/4) ~ 60
+? Two competitors with market shares of 10% and 15% merge. With shares written as decimals, the HHI of the industry increases by:
+* 0.0300.
+- 0.0625.
+- 0.0325.
+> Было 0,10² + 0,15² = 0,0325, стало 0,25² = 0,0625. Прирост 2 × 0,10 × 0,15.
+#= 0.25**2-0.1**2-0.15**2 ~ 0.0300
+
+@@ EC2
+== quiz
+? Estimating current-quarter GDP growth from daily and weekly data before the official release is *best* described as:
+* nowcasting.
+- a lagging indicator.
+- trend extrapolation.
+> Nowcast обновляется с каждой новой цифрой и описывает настоящее, а не будущее.
+? Sales fall unexpectedly and the inventory–sales ratio of manufacturers jumps. Firms will *most likely* respond by:
+* producing less than they sell.
+- producing more than they sell.
+- hiring additional staff.
+> Сначала распродают накопленное. Поэтому выпуск в спаде падает сильнее продаж.
+? Which development *most likely* signals weakening demand in the housing sector?
+* Mortgage rates rising faster than incomes
+- An increase in the rate of household formation
+- A fall in mortgage rates with stable incomes
+> Доступность жилья зависит от платежа по ипотеке относительно дохода.
+
+@@ EC3
+== quiz
+? A government raises spending by 50 and taxes by 50 at the same time. With a marginal propensity to consume of 0.8, total output will *most likely*:
+* rise.
+- fall.
+- not change.
+> Balanced budget multiplier: расходы попадают в спрос целиком, а налог сокращает потребление только на 0,8 от суммы.
+? A country's real interest rate on debt is 5%, its real growth rate is 2%, and its primary budget is balanced. The debt-to-GDP ratio will *most likely*:
+* rise.
+- fall.
+- stay constant.
+> Долг растёт на 5% за счёт процентов, а экономика только на 2%. Чтобы удержать отношение, нужен первичный профицит.
+? Which of the following is an automatic stabilizer?
+* Unemployment benefits that increase in a recession
+- An infrastructure program approved by parliament
+- A one-off tax rebate announced by the government
+> Работает само, без нового решения властей. Остальные варианты — discretionary policy.
+
+@@ EC4
+== quiz
+? The money supply grows 5% a year, velocity is constant, and real output grows 2% a year. According to the quantity theory of money, inflation is *closest* to:
+* 3%
+- 7%
+- 5%
+> MV = PY: 5% + 0% = инфляция + 2%.
+#= 5-2 ~ 3
+? The *most likely* direct effect of large-scale central bank purchases of long-term government bonds is:
+* lower long-term yields.
+- a higher policy rate.
+- a smaller monetary base.
+> Quantitative easing: спрос на длинные бумаги поднимает их цену и опускает доходность. Денежная база растёт.
+? A central bank's credibility is *most* important because it:
+* anchors inflation expectations.
+- removes the need for a policy rate.
+- guarantees full employment.
+> Если рынок верит в цель, разовый скачок цен не переходит в зарплаты и новые цены.
+
+@@ EC5
+== quiz
+? A country that prevents foreign airlines from operating domestic routes *most likely* applies:
+* cabotage restrictions.
+- nationalization.
+- a financial sanction.
+> Cabotage — перевозки внутри страны иностранной компанией. Это экономический инструмент ограничения.
+? A regional power that sets rules and uses its influence over the trade and politics of its neighbours is *best* described as practising:
+* hegemony.
+- autarky.
+- multilateralism.
+> Autarky — закрытая самодостаточность. Multilateralism — участие в общих правилах, а не диктовка своих.
+? When ranking geopolitical risks for a portfolio, an investor should give the highest priority to risks that are:
+* likely and have a large portfolio impact.
+- unlikely and have a small portfolio impact.
+- widely known and already reflected in prices.
+> Оценивают вероятность, скорость и размер влияния. То, что уже в цене, вторично.
+
+@@ EC6
+== quiz
+? In one day, a worker in Country A makes 6 shirts or 3 chairs, and a worker in Country B makes 4 shirts or 4 chairs. Country A has a comparative advantage in:
+* shirts only.
+- chairs only.
+- both goods.
+> Рубашка в A стоит 0,5 стула, в B — 1 стул. Стулья относительно дешевле в B.
+? A small country imposes a tariff of 2 per unit, and its imports fall from 100 to 70 units. The government's tariff revenue is *closest* to:
+* 140
+- 200
+- 60
+> Пошлину платят только с того, что ввезли: 2 × 70.
+#= 2*70 ~ 140
+? A monetary union goes beyond an economic union because its members adopt:
+* a common currency.
+- free movement of labour.
+- a common external tariff.
+> Лестница: зона свободной торговли, таможенный союз, общий рынок, экономический союз, валютный союз.
+
+@@ EC7
+== quiz
+? The nominal exchange rate (domestic per foreign) rises 4%. Domestic inflation is 6% and foreign inflation is 2%. The real exchange rate changes by an amount *closest* to:
+* 0.1%
+- 8.1%
+- −1.9%
+> 1,04 × 1,02/1,06 − 1. Рост курса почти целиком съеден более высокой инфляцией дома.
+#= (1.04*1.02/1.06-1)*100 ~ 0.1
+? A country that adopts another country's currency as its legal tender *most likely* gives up:
+* independent monetary policy.
+- independent fiscal policy.
+- participation in foreign trade.
+> Dollarization: печатать деньги и задавать ставку больше нельзя. Бюджет остаётся своим.
+? A depreciation of the domestic currency is *most likely* to improve the trade balance when demand for traded goods is:
+* price-elastic.
+- price-inelastic.
+- unrelated to prices.
+> Marshall–Lerner: объёмы должны измениться сильнее, чем цена импорта.
+
+@@ EC8
+== quiz
+? The spot UZS/USD rate is 12,600. One-year interest rates are 14.0% in UZS and 4.5% in USD. The no-arbitrage one-year forward rate is *closest* to:
+* 13,745
+- 11,550
+- 13,797
+> 12 600 × 1,140/1,045. Ставка валюты цены — в числителе. 13 797 — приближение через разность ставок.
+#= 12600*1.14/1.045 ~ 13745
+? The USD/AUD rate moves from 0.6500 to 0.6760. Over this period the US dollar has:
+* depreciated by 3.8%.
+- depreciated by 4.0%.
+- appreciated by 4.0%.
+> Австралийский доллар вырос на 4,0%. Для доллара США переворачиваем курс: 0,6500/0,6760 − 1.
+#= (0.65/0.676-1)*100 ~ -3.8
+? The spot CHF/EUR rate is 0.9500 and the one-year forward rate is 0.9310. The euro is trading at a forward:
+* discount of 2.0%.
+- premium of 2.0%.
+- discount of 1.9%.
+> 0,9310/0,9500 − 1 = −2,0%. Значит, ставка по евро выше ставки по франку.
+#= (0.931/0.95-1)*100 ~ -2.0

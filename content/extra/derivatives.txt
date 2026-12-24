@@ -1,0 +1,131 @@
+@@ DE1
+== quiz
+? Which action will *most likely* reduce counterparty credit risk in an over-the-counter derivative?
+* Exchanging collateral every day
+- Increasing the notional amount
+- Extending the maturity date
+> Ежедневное обеспечение не даёт накопиться большому долгу одной стороны.
+? The underlying of a credit default swap is *best* described as the:
+* credit risk of a reference issuer.
+- level of short-term interest rates.
+- price of the issuer's common shares.
+> Продавец защиты получает премию и платит при credit event.
+
+@@ DE2
+== quiz
+? In an interest rate swap with a notional of 10 million, a company pays 4.0% fixed and receives a floating rate that was set at 4.6%. Using 90/360, the company's net receipt for the quarter is *closest* to:
+* 15,000
+- 60,000
+- 115,000
+> Обмениваются только разницей: 0,6% × 10 млн × 90/360. Номинал не платят.
+#= 10000000*(0.046-0.04)*90/360 ~ 15000
+? An investor writes a call with an exercise price of 50 for a premium of 4. At expiration the underlying is at 58. The writer's profit is *closest* to:
+* −4
+- −8
+- 4
+> Выплата покупателю 8, премия 4. Точка безубыточности — 54.
+#= 4-(58-50) ~ -4
+
+@@ DE3
+== quiz
+? A company in Uzbekistan must pay a supplier in US dollars in six months and wants to remove the currency risk. It should *most appropriately*:
+* buy US dollars forward.
+- sell US dollars forward.
+- sell a call on US dollars.
+> Доллары понадобятся, поэтому покупаем их сейчас по фиксированному курсу.
+? A company with fixed-rate debt enters a swap to receive fixed and pay floating. For accounting purposes this is *most likely* designated as a:
+* fair value hedge.
+- cash flow hedge.
+- net investment hedge.
+> Своп гасит изменение справедливой стоимости долга. Обратный случай, плавающий долг в фиксированный, — cash flow hedge.
+
+@@ DE4
+== quiz
+? The spot price of gold is 2,000 and the present value of storage costs for one year is 20. With a risk-free rate of 5%, the one-year forward price is *closest* to:
+* 2,121
+- 2,100
+- 2,079
+> (2 000 + 20) × 1,05. Издержки хранения прибавляют, доход вычитают.
+#= (2000+20)*1.05 ~ 2121
+? The no-arbitrage forward price does not depend on the expected future spot price because:
+* the position can be hedged without risk.
+- investors are always risk averse.
+- forward markets are illiquid.
+> Купить актив в долг и держать — то же самое, что форвард. Мнение о будущем не нужно.
+
+@@ DE5
+== quiz
+? A forward contract on a non-income stock was entered at 105. The stock now trades at 110 and 6 months remain. With an annual risk-free rate of 4%, the value of the long position is *closest* to:
+* 7.04
+- 5.00
+- 5.10
+> 110 − 105/1,04^0,5. Цену форварда дисконтируем, спот — нет.
+#= 110-105/1.04**0.5 ~ 7.04
+? The 6-month market reference rate is 3.0% and the 12-month rate is 4.0%, both simple annual rates. The implied 6-month rate six months from now, annualized, is *closest* to:
+* 4.93%
+- 5.00%
+- 3.50%
+> 1,04/1,015 − 1 = 2,46% за полгода, умножаем на 2.
+#= (1.04/1.015-1)*2*100 ~ 4.93
+
+@@ DE6
+== quiz
+? A trader is long 10 futures contracts of 100 units each. The settlement price falls from 82.40 to 81.10. The change in the margin account that day is *closest* to:
+* −1,300
+- −130
+- −13
+> (81,10 − 82,40) × 100 × 10. Убыток списывают в тот же день.
+#= (81.1-82.4)*100*10 ~ -1300
+
+@@ DE7
+== quiz
+? The discount factors for years 1, 2, and 3 are 0.970, 0.935, and 0.900. The 3-year par swap rate is *closest* to:
+* 3.57%
+- 3.33%
+- 3.70%
+> (1 − 0,900)/(0,970 + 0,935 + 0,900).
+#= (1-0.9)/(0.97+0.935+0.9)*100 ~ 3.57
+
+@@ DE8
+== quiz
+? A European call on a non-dividend-paying stock has an exercise price of 48 and expires in one year. The stock trades at 50 and the risk-free rate is 4%. The lower bound of the call's value is *closest* to:
+* 3.85
+- 2.00
+- 0.00
+> 50 − 48/1,04. Нижняя граница больше внутренней стоимости 2: страйк платят только через год.
+#= 50-48/1.04 ~ 3.85
+? A call with an exercise price of 60 costs 7 when the stock trades at 64. The time value of the call is:
+* 3.
+- 4.
+- 7.
+> 7 − (64 − 60).
+#= 7-(64-60) ~ 3
+
+@@ DE9
+== quiz
+? A one-year European call with an exercise price of 50 costs 5. The non-dividend-paying stock trades at 48 and the risk-free rate is 5%. The price of the put with the same terms is *closest* to:
+* 4.62
+- 7.00
+- 3.00
+> p = c + X/(1 + r) − S = 5 + 47,62 − 48.
+#= 5+50/1.05-48 ~ 4.62
+? Buying a call and selling a put with the same exercise price and expiration *most likely* replicates:
+* a long forward position.
+- a short forward position.
+- a protective put.
+> Выше страйка зарабатывает call, ниже теряет проданный put: прямая линия, как у форварда.
+
+@@ DE10
+== quiz
+? A stock at 50 will be worth either 60 or 42 in one period. The hedge ratio of a call with an exercise price of 52 is *closest* to:
+* 0.44
+- 0.56
+- 0.80
+> Выплаты 8 и 0: (8 − 0)/(60 − 42).
+#= 8/(60-42) ~ 0.44
+? In a one-period binomial model the up factor is 1.20, the down factor is 0.84, and the risk-free rate is 3%. The risk-neutral probability of an up move is *closest* to:
+* 0.53
+- 0.47
+- 0.50
+> (1,03 − 0,84)/(1,20 − 0,84). Это не прогноз, а вес, при котором актив приносит безрисковую ставку.
+#= (1.03-0.84)/(1.2-0.84) ~ 0.53

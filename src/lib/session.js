@@ -79,7 +79,7 @@ const plain = (s) => parseFloat(String(s).replace(/−/g, "-").replace(/[,%\u00a
 export const numPlaces = (q) => (rightNum(q).split(".")[1] || "").replace(/\D/g, "").length;
 // ok — верно, sign — перепутан только знак, null — не число
 export function checkNum(q, text) {
-  const t = text.trim().replace(/[\s\u00a0%]/g, "").replace(/−/g, "-");
+  const t = text.trim().replace(/[\s\u00a0%]/g, "").replace(/−/g, "-").replace(/(bps?|б\.?п\.?)$/i, "");
   // запятая бывает и десятичной, и разделителем тысяч: подходит любое прочтение
   const L = [parseFloat(t.replace(",", ".")), parseFloat(t.replace(/,/g, ""))].filter(Number.isFinite);
   if (!L.length || !/^-?[\d.,]+$/.test(t)) return null;

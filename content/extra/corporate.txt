@@ -1,0 +1,115 @@
+@@ CF1
+== quiz
+? Owners want limited liability for everyone and want profits taxed only once, at the owners' level. The *most appropriate* form of business is a:
+* limited liability company.
+- general partnership.
+- public corporation.
+> LLC совмещает защиту корпорации и налог партнёрства. В general partnership ответственность неограниченная.
+? A private university organized as a nonprofit corporation *most likely*:
+* reinvests its surpluses in its mission.
+- distributes its surpluses to founders.
+- pays tax at both company and owner level.
+> Прибыль может быть, но владельцам она не распределяется.
+
+@@ CF2
+== quiz
+? A company's lenders are *most likely* to object to:
+* a large dividend financed with new debt.
+- an issue of new common shares.
+- an increase in the cash balance.
+> Деньги уходят акционерам, а долг растёт: риск переложен на кредиторов.
+? A coastal factory is closed for two months after a flood that has become more frequent with climate change. The loss is an example of:
+* physical risk.
+- transition risk.
+- governance risk.
+> Transition risk — потери от новых правил и технологий, а не от самой погоды.
+? Which event would *most likely* transfer value from bondholders to shareholders?
+* The company replaces safe assets with very risky projects
+- The company sells shares to repay part of its debt
+- The company adds a covenant that limits new borrowing
+> Удачу забирают акционеры, а неудачу делят с кредиторами. Поэтому в договоре нужны ковенанты.
+
+@@ CF3
+== quiz
+? A controlling shareholder makes a listed company sell a warehouse to his private firm below its market price. The conflict is *best* described as being between:
+* controlling and minority shareholders.
+- managers and creditors.
+- the board and regulators.
+> Миноритарии теряют долю стоимости, а контролирующий акционер получает её через частную фирму. Нужны правила о связанных сторонах.
+? A "say on pay" vote *most likely* allows shareholders to:
+* express their view on executive pay.
+- set the salary of the CEO directly.
+- appoint the compensation committee.
+> Обычно голосование консультативное, но совет редко его игнорирует.
+
+@@ CF4
+== quiz
+? A company reports revenue of 900, cost of goods sold of 600, inventory of 90, receivables of 120, and payables of 75. Using a 365-day year and cost of goods sold for payables, the cash conversion cycle is *closest* to:
+* 57.8 days
+- 149.0 days
+- 51.7 days
+> DOH 54,8 + DSO 48,7 − DPO 45,6. Кредиторскую задолженность вычитаем.
+#= 365*90/600+365*120/900-365*75/600 ~ 57.8
+? Compared with an uncommitted line of credit, a revolving credit agreement is *most likely*:
+* more reliable and more expensive.
+- less reliable and less expensive.
+- available only against collateral.
+> За обязательство банка платят комиссию и соблюдают ковенанты, зато деньги есть и в плохой год.
+? A company sells its receivables to a bank at a discount without recourse. The *most likely* effect is that:
+* the bank takes the customers' credit risk.
+- the company must record a new bank loan.
+- the company's days sales outstanding increase.
+> Факторинг без регресса: если покупатель не заплатит, теряет банк. Дебиторка ушла с баланса, поэтому DSO падает.
+
+@@ CF5
+== quiz
+? A project costs 1,000 and returns 600 at the end of each of the next two years. Its IRR is *closest* to:
+* 13.1%
+- 20.0%
+- 10.0%
+> `CF0` −1 000, `C01` 600, `F01` 2, `IRR` `CPT`. 20% — это прибыль 200 на вложенную 1 000 без учёта времени.
+#= ((600+Math.sqrt(600**2+4*1000*600))/2000-1)*100 ~ 13.1
+? Growth in a company's invested capital creates value for shareholders only if:
+* ROIC exceeds the cost of capital.
+- earnings per share increase.
+- revenue grows faster than the industry.
+> Прибыль на акцию растёт и от вложений с доходностью ниже WACC, но стоимость при этом падает.
+? A company owns a copper licence and postpones development until the copper price becomes clearer. This flexibility is *best* described as:
+* a timing option.
+- an abandonment option.
+- a price-setting option.
+> Можно подождать и не вкладывать, если цена окажется низкой. Abandonment — выйти из уже начатого проекта.
+
+@@ CF6
+== quiz
+? A company targets 40% debt with a pre-tax cost of 7% and 60% equity with a cost of 13%. Its tax rate is 20%. The WACC is *closest* to:
+* 10.0%
+- 10.6%
+- 8.5%
+> 0,4 × 7% × 0,8 + 0,6 × 13% = 10,04%. 10,6% забывает налоговый щит.
+#= 0.4*7*0.8+0.6*13 ~ 10.0
+? With no taxes, an unlevered company has a cost of capital of 10%. It then borrows at 6% to reach a debt-to-equity ratio of 0.5. According to Modigliani–Miller, its cost of equity becomes *closest* to:
+* 12.0%
+- 14.0%
+- 8.0%
+> r_e = r_0 + (r_0 − r_d)(D/E) = 10% + 4% × 0,5. WACC остаётся 10%.
+#= 10+(10-6)*0.5 ~ 12.0
+? A company borrows in order to repurchase its own shares. This *most likely* signals that management:
+* regards the shares as undervalued.
+- expects cash flows to fall.
+- wants to preserve liquidity.
+> Обязательный процент берут, когда уверены в деньгах. Выпуск акций говорит об обратном.
+
+@@ CF7
+== quiz
+? A subscription service charges 20 a month and has variable costs of 12 a month per customer. Acquiring a customer costs 48. The number of months needed to recover the acquisition cost is *closest* to:
+* 6.0
+- 2.4
+- 4.0
+> Клиент приносит 20 − 12 = 8 в месяц: 48/8. 2,4 получится, если забыть о переменных затратах.
+#= 48/(20-12) ~ 6.0
+? An app is free to use, and about 4% of users pay for extra features. This pricing model is *best* described as:
+* freemium.
+- bundling.
+- dynamic pricing.
+> Бесплатная версия привлекает, платная зарабатывает. Bundling — набор товаров по одной цене.

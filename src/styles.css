@@ -184,8 +184,6 @@ kbd { display: inline-block; font: inherit; font-size: 0.82em; font-weight: 600;
 .screen-start:hover .screen-play { background: color-mix(in srgb, var(--acc-btn) 88%, black); }
 .screen-start:focus-visible { outline-offset: -4px; }
 .screen-from { position: absolute; left: 12px; bottom: 12px; background: rgba(20, 16, 12, 0.82); color: #fff; padding: 6px 10px; border-radius: 8px; font-size: 0.9rem; }
-.screen-msg { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; padding: 20px; text-align: center; color: #fff; }
-.screen-msg .btn { justify-self: center; }
 .player-row { display: flex; justify-content: space-between; align-items: center; gap: 12px 18px; flex-wrap: wrap; }
 .player-row > div:first-child { display: grid; line-height: 1.35; flex: 1 1 260px; min-width: 0; }
 .player-row b { font-weight: 600; }
