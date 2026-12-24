@@ -316,7 +316,7 @@ export function Courses() {
                   </li>
                 ))}
                 <li>
-                  <Out href={ffLink(t.code)}>FreeFellow, {BY_TOPIC[t.code].num} вопросов</Out>
+                  <Out href={ffLink(t.code)}>FreeFellow, {BY_TOPIC[t.code].num} {plural(BY_TOPIC[t.code].num, "вопрос", "вопроса", "вопросов")}</Out>
                 </li>
               </ul>
             </li>
