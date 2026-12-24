@@ -66,6 +66,16 @@ if (cmd === "ui") {
   const ui = [...uiStrings()].filter(([k]) => !d.has(k));
   let left = 0;
   const strict = process.argv.includes("--strict");
+  // Все словари на сайте складываются в один, поэтому ключ не должен совпасть у разных строк
+  const keys = new Map([...uiStrings()].map(([k, { s }]) => [k, s]));
+  for (const f of contentFiles()) for (const l of cyLines(f)) {
+    const k = hash(l);
+    if (keys.has(k) && keys.get(k) !== l) {
+      console.log(`Ключ ${k} совпал: «${keys.get(k)}» и «${l}». Измени одну из строк`);
+      if (strict) process.exit(1);
+    }
+    keys.set(k, l);
+  }
   for (const f of contentFiles()) {
     const e = dict(enFile(f));
     const n = cyLines(f).filter((l) => !e.has(hash(l))).length;

@@ -122,7 +122,7 @@ h8eys|> In a split the price halves with no change in value. In a price-weighted
 4bl64|> As soon as prices move, the weights are no longer equal. A market-cap index adjusts itself.
 3y67s|> Weights by earnings and revenue are higher for undervalued securities, and rebalancing sells what has become expensive.
 zhjoi|> Reconstitution changes the constituents, rebalancing only the weights.
-fjfm1|%% The foundation of the whole exam. If you practise this module on the calculator until it is automatic, half of Fixed Income and Equities becomes arithmetic.
+fjfm1|%% The foundation of the whole exam. If you practice this module on the calculator until it is automatic, half of Fixed Income and Equities becomes arithmetic.
 3c5sd|## The idea
 7416y|Money today is worth more than money tomorrow. The link is simple: $PV = \frac{FV}{(1+r)^t}$, with continuous compounding $PV = FV e^{-rt}$. If compounding is $m$ times a year: $PV = FV(1+r/m)^{-mt}$.
 zz2rm|## Bonds: the cash flows are known
@@ -351,7 +351,7 @@ lu4ux|> “Garbage in, garbage out”: a wrong distribution gives a beautiful bu
 l7tl4|> This is its main use. It will not fix a bad sample or create new values.
 bwd96|> Jackknife removes each observation in turn; nothing is random.
 wqfw7|> Past changes are applied as they are, without reshuffling and without a specified distribution.
-zneqq|%% Reading regression output: slope, R², standard error, ANOVA. Plus estimating a share's beta, the favourite application.
+zneqq|%% Reading regression output: slope, R², standard error, ANOVA. Plus estimating a share's beta, the favorite application.
 12vhj|## The model
 bxns8|$Y$ is the dependent and $X$ the independent variable. Ordinary least squares picks the line with the smallest sum of squared residuals:
 qv4tv|The line always passes through $(\bar X,\bar Y)$. **Slope**: how much $Y$ changes when $X$ rises by one unit. **Intercept**: the value of $Y$ when $X=0$, which does not always make sense.

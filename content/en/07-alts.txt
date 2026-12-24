@@ -1,0 +1,247 @@
+pz618|%% How alternatives differ, three ways to get in, and how managers are paid.
+1hthx|## What they are
+p1661|Private capital (private equity, private debt), **real assets** (real estate, infrastructure, natural resources), **hedge funds**, digital assets.
+qh3d0|**In common**: narrow specialization of managers, low **liquidity**, high fees, little data and transparency, a large minimum investment, special taxes and structures, **low correlation** with equities and bonds (partly because of appraisals, not reality).
+f6lj2|## Three ways to invest
+0wino|| Who chooses the assets | the manager | together with the fund | the investor |
+pkn9t|| Fees | full | reduced | none |
+n68pq|| Expertise needed | low | medium | high |
+i9v38|| Control | none | partial | full |
+vatj4|| Diversification | better | less | worse |
+nfkw0|| Drawback | expensive | **adverse selection**: not the best deals are offered | a team and capital are needed |
+z9ay5|## Fund structure
+tg8qb|**Limited partnership**: the **general partner (GP)** manages and has full liability, the **limited partners (LP)** provide money and risk only what they invest. Documents: the **limited partnership agreement**, a **side letter** (special terms for one LP). A **master limited partnership (MLP)** trades on an exchange.
+wf003|## Fees
+nsduf|- **Management fee** 1–2%: hedge funds charge it on **AUM**; private equity on **committed capital** (promised, not invested).
+5bumi|- **Performance fee (carried interest)**: usually 20% of profit.
+gpah0|- **Hurdle rate** (preferred return), for example 8%. **Hard hurdle**: 20% only on the excess. **Soft hurdle**: 20% on the whole profit once the threshold is passed.
+l6gfk|- **Catch-up**: after the hurdle the GP gets 100% until it catches up to its 20%.
+sw2ah|- **High-water mark**: a fee only for a new maximum. **Clawback**: the overpayment goes back to the LPs if later deals lose money.
+36m6x|**Waterfall**: **deal-by-deal (American)**, the GP is paid on each deal (good for the GP); **whole-of-fund (European)**, after all LP capital is returned (good for the LP).
+vhnut|!! In private equity the management fee is charged on **committed** capital: you also pay for money that has not been invested yet.
+k6a9f|General partner :: the fund's manager with full liability
+dr5a8|Limited partner :: an investor with limited liability
+n12tc|Carried interest :: the manager's share of profit
+uaamb|Hurdle rate :: the minimum return before a performance fee is paid
+bg3gu|High-water mark :: the previous maximum value from which the fee is counted
+x0i0b|Clawback :: the return of a fee paid earlier
+3dnb3|> Hedge funds charge on AUM.
+lqpi0|> But you need your own team.
+fh05v|> A soft hurdle means a fee on the whole profit.
+c1nx3|> First all the capital and the hurdle are returned.
+v50df|> It matters with deal-by-deal.
+fkq00|> They will keep the best for themselves.
+zl5a4|> That is what the premium is expected for.
+5hvp0|> The main terms are in the partnership agreement.
+9oxe5|%% Why IRR misleads and how to compute hedge fund fees. Fee calculation is the most common question of the topic.
+mjs9g|## Stages of an investment
+mum7j|**Capital commitment** → money is called (**drawdown**), the return is negative; **deployment** → investments; **distribution** → exits. The result is a **J-curve**.
+knhtu|| Measure | Pro | Con |
+5hzhk|| **IRR** | takes time into account | assumes reinvestment at the IRR, depends on when money is called |
+x7hyo|| **MOIC** = (Realized + Unrealized) / Paid-in | simple | **ignores time** |
+pnmx6|>> Invested 10, got back 18 after 4 years: MOIC 1.8×, IRR 15.8%. After 8 years the MOIC is the same and the IRR is 7.6%.
+nm5qf|>> Asset 6%, debt 4%, leverage 2 to 1 → 6 + 2×2 = 10%. If the asset earns −2% → −2 + 2×(−6) = −14%.
+uxhvv|## Fees: the order of steps
+l7j7x|1. Management fee: on what (beginning or **ending** AUM). 2. The hurdle and the high-water mark. 3. Performance fee: **independently** (without subtracting the management fee) or **after** it. 4. Net return = (ending value − all fees) / beginning value − 1.
+3eory|>> AUM 100, growth to 130. 2/20, management fee on ending value. Management 2.6. Independently: 20%×30 = 6; 8.6 in total, net 21.4%. After management: 20%×27.4 = 5.48; net 21.92%.
+djszd|With a **hard hurdle** of 5% (after management): 20%×(27.4 − 5) = 4.48; net 22.92%.
+p2its|**High-water mark**: the previous maximum after fees was 121, now 118 → no performance fee.
+bo5ck|**Fund of funds**: a double layer of fees, for example 1/10 on top of 2/20.
+npi5w|**Exit terms**: **lockup** (no withdrawal), **notice period**, **redemption fee**, **gate** (a limit on payouts). The first investors get **founders' shares** at a lower cost, or lower fees for a long lockup.
+myfpk|!! Read the terms twice: “fees calculated **independently**” and “**net of management fee**” give different answers, and both will be among the options.
+hx30o|## Data problems
+nffd8|**Appraisal valuation** smooths fluctuations → understates volatility and correlation, overstates Sharpe. **Survivorship bias** (closed funds disappeared) and **backfill bias** (funds enter the database with a good history) → overstate returns. **Fair value levels**: Level 1 is quotes, Level 2 is indirect data, Level 3 is a model.
+nyjyd|MOIC :: \frac{\text{Realized}+\text{Unrealized}}{\text{Paid-in capital}} :: ignores time
+x3exu|Leveraged return :: r_L=r+\frac{V_b}{V_c}(r-r_b) :: V_b is borrowed, V_c is own capital
+s43zh|J-curve :: first a loss because of investments and fees, then a profit
+sa31u|MOIC :: how many times the invested money came back
+l25j3|Survivorship bias :: only surviving funds remain in the database
+ah941|Backfill bias :: history is added after the fact, usually a good one
+htmo7|Lockup period :: a period without the right to withdraw money
+bd7l3|> Ending 230; management 4.6; performance 6. (30 − 10.6)/200 = 9.7%.
+vuy10|> The investor does not pay twice for the same growth.
+tawc2|> This is a property of IRR: the assumption about reinvestment.
+zqa7y|> An appraisal changes smoothly, the market does not.
+lng2c|> The left part of the J-curve.
+vhjg7|%% Stages of venture capital, LBO, exit routes and types of private debt.
+lgi3f|| Strategy | What it is |
+jwl28|| **Leveraged buyout (LBO)** | buying a mature company mostly with borrowed money; **MBO**: the current team buys it, **MBI**: a new team comes in |
+1u0qh|| **Venture capital** | young companies, a minority stake, high risk |
+ij4t6|| **Growth (minority) equity** | expansion of an established company |
+l7q2i|VC stages: **pre-seed (angel)** → **seed** → **early stage (Series A)** → **later stage (expansion)** → **mezzanine** (before an IPO).
+ifigj|A good LBO target has a **stable cash flow**, low debt, tangible assets and weak current efficiency. Value comes from operations, leverage and a higher multiple.
+iyue8|## Exits
+on2it|| | Pro | Con |
+0yccc|| **Trade sale** (to a strategic buyer) | synergies, speed, a premium | few buyers, information leaks to a competitor |
+a02h4|| **IPO** | a high price, prestige | expensive, long, volatile, lockup |
+xnv59|| **SPAC** | faster, the price is known in advance | dilution, regulation |
+iwmyo|| **Recapitalization** | a dividend paid with debt; **not a full** exit | debt grows |
+q9vv3|| **Secondary sale** | to another fund | the price |
+m2ve4|| **Write-off** | — | recognizing a loss |
+f4oyn|| Type | Feature |
+igzib|| **Direct lending** | a loan to a mid-sized company, senior, secured; **unitranche** blends senior and junior debt |
+z2kjd|| **Leveraged loans** | the fund borrows in order to lend: leverage |
+s67nz|| **Mezzanine** | junior, often with **warrants** |
+a0c68|| **Venture debt** | for a young company without profit, together with equity |
+sackf|| **Distressed debt** | debt on the edge of default, needs restructuring expertise |
+yg4ur|Risk and return in ascending order: infrastructure debt → senior direct lending → unitranche → mezzanine → distressed → private equity.
+6bwek|**Vintage year** is the year a fund started investing. Crisis years often give the best results: assets were bought cheaply. It is useful to spread across different years.
+uz9td|Private equity is in a portfolio for **return**, private debt for an illiquidity premium and protection.
+rgiuw|!! A recapitalization is not an exit but a way to take money out while staying an owner.
+7npbx|Leveraged buyout :: buying a company mostly with borrowed money
+hfllc|Mezzanine debt :: junior debt, often with a right to shares
+r98u4|Unitranche :: one loan instead of senior and junior ones
+dzops|Vintage year :: the year of a fund's first investments
+hkrcl|Trade sale :: a sale to a strategic buyer
+dhoaw|> The debt has to be serviced.
+1hbvn|> The buyer is a strategic one.
+awupp|> Do not confuse it with mezzanine debt.
+q49xa|> The profit comes from the outcome of the restructuring.
+pp3kx|> It remains an owner.
+ydxof|> One buyer and fewer formalities.
+phoi8|> A share in the growth instead of a place in the queue.
+u5685|> Entry prices depend on the cycle.
+6ki9g|%% Four quadrants, strategies by risk, brownfield against greenfield.
+86jsw|## Real estate
+x3i1j|Every property is unique, indivisible, expensive to trade and manage, and illiquid.
+bg8ki|| **Private** | a mortgage, a construction loan | direct ownership, partnerships, funds |
+41ppj|**REIT**: no corporate tax if it distributes almost all income (in the US ≥ 90%); liquid, but its correlation with equities is **higher** than for direct ownership.
+jrq7f|| Strategy | Risk and return |
+akldn|| **Core** | high-quality leased properties, stable rent |
+x8soc|| **Core-plus** | minor improvements |
+jroag|| **Value-add** | renovation, re-leasing, more debt |
+48jqq|| **Opportunistic** | development, distressed properties |
+1dlku|Return: rent + price growth. It hedges inflation if rents can be revised. Valuation: **income**, **cost**, **sales comparison**.
+vuwdg|>> NOI 1.2 million, cap rate 8% → 15 million. The cap rate rose to 10% → 12 million.
+6vhtn|**Risks**: interest rates, vacancy, leverage, management, environment, liquidity.
+3ihyt|## Infrastructure
+abvdw|Long-lived, capital-intensive assets important to society; a monopoly or a **concession**. **Economic** (transport, energy, communications) and **social** (schools, hospitals).
+sxxsp|| What | built and working | construction from scratch |
+ruu6d|| Cash flow | stable at once | later, uncertain |
+sym9p|| Risk and return | lower | higher |
+vaisy|| Investor | a pension fund, an insurer | a developer, who later sells |
+vvclv|**How income is earned**: **availability payment** (paid for being available), **usage-based** (a toll: demand risk), **take-or-pay**.
+9dz8j|Models: **BOT, DBFOT, PPP**. The lowest risk is **core brownfield with an availability payment**, the highest is greenfield without demand guarantees.
+kck86|Pros: a long cash flow, often indexed, low correlation. Risks: regulation, construction, politics, leverage, revenue.
+dbog3|!! Returns on direct real estate based on appraisals look calm. Part of this is **smoothing**, not truly low risk.
+bifcc|Direct capitalization :: V=\frac{NOI_1}{\text{Cap rate}} :: the cap rate rises, the price falls
+3zlwm|REIT :: a public real estate fund without corporate tax
+6kl6u|Core real estate :: high-quality leased properties with low risk
+7mbv3|Brownfield :: an investment in an existing facility
+dd7e5|Greenfield :: an investment in construction from scratch
+ed62d|Availability payment :: payment for the facility being available, not for its use
+yh6f5|Concession agreement :: the right to build and operate a facility
+eeq4o|> It is built, and payment does not depend on demand.
+b1sgj|> Core means changing nothing.
+ydq5a|> The exchange price reacts to the equity market.
+684ig|> It trades and pays interest.
+nnfya|> The cap rate is in the denominator.
+ts3p4|> Demand risk stays with the government.
+heged|> The cash flow is predictable and starts at once.
+uwesd|%% Land, timber, farmland, commodities. The return on commodity futures has three parts.
+lfurp|## Land
+5z06a|| | Income | Feature |
+p7yry|| **Raw land** | price growth only | no cash flow |
+l9j39|| **Farmland** | a harvest or rent | the harvest is gathered **at once**: there is no choice of timing |
+x897o|| **Timberland** | tree growth, timber price, land price | **biological growth** and **flexibility**: if prices are low, let it grow |
+pufy0|Farmland and timberland absorb carbon, which interests ESG investors. Risks: weather, price, liquidity, disease.
+mlx3c|A commodity itself brings no income and is expensive to store. So the usual way in is **futures**, ETPs, shares of producers (not a pure exposure), CTAs.
+tei7r|$$\text{Futures return}=\text{Spot return}+\text{Roll yield}+\text{Collateral return}$$
+lqrwr|- **Spot return**: the change in the commodity's price.
+v9n2e|- **Roll yield**: from moving into the next contract. **Backwardation** (F < S) → plus, **contango** (F > S) → minus.
+zqmtk|- **Collateral return**: interest on margin.
+vlejm|>> Spot +4%, the curve is in contango: each roll −3%, collateral +2% → 3% in total. Oil rose while the fund hardly did.
+n0s7n|!! An investor in a commodity ETF can lose money while spot rises if the market stays in contango for long.
+g0qfm|Why hold commodities: low correlation with equities and bonds, protection against **unexpected** inflation. But volatility is high, and they have no real income.
+7rgke|**Supply and demand**: supply changes slowly (a new mine takes years), demand moves with the cycle, so prices jump. Storage and inventories smooth them.
+frvyj|Commodity futures return :: Spot+Roll+Collateral :: roll > 0 in backwardation
+x3apm|Commodity forward price :: S_0(1+r)^T+\text{Storage}-\text{Conv. yield} :: costs raise it
+522d9|Roll yield :: the gain or loss from moving into the next contract
+hgwi4|Collateral return :: interest on cash collateral
+3mgmd|Timberland :: forest land with income from tree growth
+irj72|Contango :: futures cost more than spot, roll yield is negative
+3ts0g|> A grain harvest will not wait.
+xw4tw|> It sells the expensive near contract and buys the cheap distant one.
+ut4g9|> A commodity pays no dividends.
+mlzn1|> Raw materials are themselves part of inflation.
+ga2qn|> In a shortage, goods now are worth more than goods later.
+qblga|> Business risk and equity market risk.
+3yn1b|> A tree grows regardless of the market.
+gv49g|%% Four groups of strategies and forms of participation. You need to recognize a strategy from its description.
+qf9mh|## How they differ
+ucttl|Less regulation, short selling and leverage, derivatives, performance fees, restricted exit, qualified investors. The goal is an **absolute** or risk-adjusted return.
+2gx9p|Compared with private equity: investments are **more liquid**, the horizon is shorter, the fee is on AUM.
+p4t4g|## Strategies
+hyece|| Group | Strategy | How to recognize it |
+11w25|| **Equity hedge** | Fundamental L/S | long undervalued, short overvalued |
+pebwi|| | Fundamental growth / value | focus on one style |
+dm9w1|| | **Market neutral** | β ≈ 0, return only from selection |
+3mynb|| | **Short bias** | mostly short |
+z25mj|| **Event-driven** | **Merger arbitrage** | long the target, short the acquirer; the risk is that the deal fails |
+m7tof|| | **Distressed / restructuring** | debt near bankruptcy |
+mr64t|| | **Special situations, activist** | buybacks, spin-offs, pressure on the board |
+7kj8k|| **Relative value** | **Convertible arbitrage** | long the convertible, short the share |
+n6fyq|| | Fixed income (general, ABS, high yield), **multi-strategy** | differences in spreads |
+mn79c|| **Opportunistic** | **Global macro** | top-down: currencies, rates, indexes |
+lj5l3|| | **Managed futures (CTA)** | trends in futures; good in strong moves |
+nldx3|>> Company A is buying B at 40 a share, and B trades at 37. The fund buys B: +3 if the deal closes; if it fails, B goes back to 28: −9. The probability of closing must be above 75%.
+2yn00|## Forms of investment
+8nw8h|- **Commingled fund**: a common pool. **Separately managed account**: tailored to the client, more expensive to run but more transparent and with lower fees; the drawback is that the GP has less of its own money at stake.
+euloi|- **Fund of hedge funds**: diversification and access, but **double** fees.
+wsbd9|- **Master–feeder**: an onshore and an offshore fund invest in one master, for economy and tax reasons.
+gh4gz|## Risk and return
+1qcqa|Sources: **market beta**, **strategy beta** (systematic risk of the style), **alpha**. Most indexes are inflated: survivorship, backfill. Low correlation rises in a **crisis**, when everyone closes leverage at once.
+qs941|Leverage magnifies both gains and losses; a **margin call** and **redemptions** force sales at the bottom.
+l6irr|!! Market neutral ≠ without risk. Market risk is removed, but leverage, model and liquidity risk remain.
+ov4v1|Market neutral :: a strategy with a beta close to zero
+0rljt|Merger arbitrage :: a bet on the completion of an announced merger
+lfxmd|Convertible arbitrage :: long a convertible bond, short the share
+753v5|Global macro :: bets on macroeconomic movements
+jgkif|Master–feeder structure :: several funds invest in one common fund
+7z8fu|Strategy beta :: the systematic risk of a fund's style
+jlyxc|> Event-driven, and the risk is that the deal fails.
+btv35|> The return comes only from stock selection.
+ci0g6|> More diversification, but expensive.
+ehi05|> Top-down, based on macroeconomics.
+q8wvc|> Everyone reduces leverage at the same time.
+pu1of|> Traded securities and derivatives.
+wxuzp|%% Blockchain, consensus, tokens. An easy module for you: most of the terminology is familiar.
+25zhv|A shared database with copies held by participants; changes are agreed through a **consensus protocol**. Pros: accuracy, transparency, fast settlement, fewer intermediaries. Cons: scaling, energy, privacy, regulation.
+arhve|**Blockchain**: blocks are linked by a cryptographic **hash**, so changing the past is almost impossible.
+wzk2w|| Protocol | How | Risk |
+a9lyw|| **Proof of work (PoW)** | miners solve a problem | energy; an attack with 51% of the power |
+8sqw4|| **Proof of stake (PoS)** | validators post collateral | concentration with large holders |
+x93gm|**Permissionless** (Bitcoin, open to all) and **permissioned** (participants with different rights, faster).
+ey1f3|**Smart contracts** are code that executes when conditions are met.
+q7og8|## Types of assets
+elxff|| Type | What it is |
+oarnp|| **Cryptocurrencies** | Bitcoin (supply limited to 21 million), altcoins |
+0sdsz|| **Stablecoins** | linked to a currency or an asset; the risk is the quality of the reserve |
+cletm|| **Meme coins** | no purpose, speculation |
+r2t3q|| **CBDC** | a central bank digital currency |
+eht15|| **Tokens** | **NFT** (unique), **security token** (a share in an asset), **utility** (a service), **governance** (a vote) |
+76sfn|**Tokenization** puts the right to a real asset on a ledger: cheaper record keeping, fractional ownership.
+jgg85|## How they differ from traditional assets
+bkgot|| Value | no fundamental cash flows; demand and expectations | earnings, coupons |
+8rphb|| Record keeping | decentralized | a central register |
+rdypo|| As a means of payment | limited | accepted |
+u1nou|| Regulation | unclear, varies by country | established |
+5uavs|## How to invest
+djga0|**Direct**: a centralized exchange (exchange risk) or a decentralized one (**DEX**), your own wallet (lose the key and you lose the money). **Indirect**: trusts, futures, ETPs, shares of crypto companies, hedge funds.
+vlxm6|**DeFi** is financial services built on smart contracts.
+r7nov|**Risks**: huge volatility, fraud, hacking, liquidity (“whales”), regulation. Correlation with equities has historically been **low** but rose in periods of stress.
+64hdp|!! A stablecoin is not risk-free: without transparent liquid reserves the peg collapses.
+vev80|Distributed ledger technology :: a distributed register with agreed records
+vekz8|Proof of stake :: blocks are validated by participants who post collateral
+cny1y|Smart contract :: a program that executes conditions automatically
+356bl|Tokenization :: representing rights to an asset on a digital ledger
+152hh|Stablecoin :: a crypto asset pegged to a currency or an asset
+d8vfe|Permissioned network :: a network with restricted access and roles
+03zcd|> Solving problems is proof of work.
+j5tgp|> The process is simpler; the asset's risk remains.
+g0b2v|> There is nothing to value with a DCF.
+659nw|> Convenient for banks.
+g5edz|> Without liquid reserves the peg does not hold.
+a6zrw|> An indirect investment.
+20cxx|> Non-fungible.
+4ivlr|> The basis of DeFi.

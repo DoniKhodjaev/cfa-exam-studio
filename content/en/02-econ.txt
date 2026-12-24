@@ -58,7 +58,7 @@ u8v57|| **Contraction** | decline, layoffs, bankruptcies | falls with a lag |
 5joh3|Three views of the cycle: **classical** (level of GDP), **growth cycle** (deviation from trend), **growth rate cycle** (rate of growth).
 84nkc|## How firms behave
 9zijr|- **Labor**: first they cut overtime, then people. At the start of an upturn they first raise hours and hire later. So **unemployment** falls with a delay.
-b4tg9|- **Capital spending**: early in a decline orders for light equipment are cancelled; heavy projects react later. It grows when capacity utilization is high.
+b4tg9|- **Capital spending**: early in a decline orders for light equipment are canceled; heavy projects react later. It grows when capacity utilization is high.
 zsws4|- **Inventories**: the inventory-sales ratio **rises** at the start of a decline (sales fell, the warehouse is full) and **falls** at the start of an upturn.
 418xy|!! A high ratio of inventories to sales is a bad sign: production will be cut.
 6bsek|## The credit cycle

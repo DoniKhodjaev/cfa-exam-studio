@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import katex from "katex";
 import { parseContent, parseExtra, parseBank } from "../src/lib/parse.js";
 import { FIG_NAMES } from "../src/lib/fig-names.js";
+import { hash } from "../src/lib/t.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dir = path.join(root, "content");
@@ -53,7 +54,7 @@ function checkQ(q, qw) {
 function checkBlocks(blocks, w) {
   for (const b of blocks) {
     if (b.t === "fig") {
-      figs++;
+      if (!w.startsWith("en ")) figs++;
       if (!FIG_NAMES.includes(b.s)) errors.push(`${w}: нет графика «${b.s}»`);
     } else if (b.t === "math") tex(b.s, w);
     else if (b.t === "table") {
@@ -161,6 +162,43 @@ for (const [id, t] of simple) {
 if (new Set(simple.map((x) => x[0])).size !== 102) errors.push(`simple.txt: ${simple.length} текстов вместо 102`);
 if (seen.size !== 102) errors.push(`модулей ${seen.size}, ожидается 102`);
 
+// ---------- Английские тексты: переведено всё, структура та же, формулы собираются ----------
+const read = (f) => fs.readFileSync(path.join(dir, f), "utf8");
+const enName = (f) => path.join("en", f.replace(/[\\/]/g, "-"));
+const toEn = (f) => {
+  const d = new Map(read(enName(f)).split("\n").filter(Boolean).map((l) => [l.slice(0, l.indexOf("|")), l.slice(l.indexOf("|") + 1)]));
+  return read(f).split("\n").map((l) => d.get(hash(l.trimEnd())) ?? l).join("\n");
+};
+const CY = /[А-Яа-яЁё]/;
+const shape = (m) => JSON.stringify([m.blocks.map((b) => [b.t, b.rows?.length, b.li?.length]), m.formulas.length, m.terms.length, m.quiz.map((q) => [q.id, q.ok, q.opts.length])]);
+let nEn = 0;
+const textFiles = fs.readdirSync(dir).filter((x) => x.endsWith(".txt"));
+for (const f of [...textFiles, ...fs.readdirSync(extraDir).filter((x) => x.endsWith(".txt")).map((x) => "extra/" + x)].sort()) {
+  const parse = f.startsWith("extra/") ? parseExtra : parseContent;
+  const en = toEn(f);
+  en.split("\n").forEach((l, i) => {
+    if (CY.test(l) && !/^@@ (QM|EC|CF|FS|EQ|FI|DE|AL|PC|ET)\d+ \|/.test(l)) errors.push(`${f}:${i + 1}: нет перевода → ${l.slice(0, 60)}`);
+  });
+  const ru = parse(read(f));
+  parse(en).forEach((m, i) => {
+    const w = `en ${f}:${m.id}`;
+    nEn++;
+    if (shape(m) !== shape(ru[i])) errors.push(`${w}: структура отличается от русской`);
+    checkBlocks(m.blocks, w);
+    m.formulas.forEach((x) => (tex(x.tex, w), checkInline(x.note, w)));
+    m.terms.forEach((x) => checkInline(x.en + " " + x.ru, w));
+    m.quiz.forEach((q) => [q.q, q.exp, ...q.opts].forEach((s) => checkInline(s, w)));
+  });
+}
+for (const f of ["bank/cases.txt", "simple/simple.txt"]) toEn(f).split("\n").forEach((l, i) => CY.test(l) && errors.push(`${f}:${i + 1}: нет перевода → ${l.slice(0, 60)}`));
+parseBank(toEn("bank/cases.txt")).forEach((c, i) => {
+  if (c.steps.length !== bank[i].steps.length) errors.push(`en bank ${c.id}: число шагов`);
+  for (const st of c.steps) for (const it of st.items) {
+    if (it.blocks) checkBlocks(it.blocks, `en bank ${c.id}`);
+    else [it.q.q, it.q.exp, ...it.q.opts].forEach((s) => checkInline(s, `en bank ${c.id}`));
+  }
+});
+
 console.log(`Модулей ${seen.size}, графиков в уроках ${figs}, вопросов ${nq} (для пробных ${nm}), разборов ${bank.length} (вопросов ${nb}), проверенных расчётов ${nc}`);
 console.log(`Правильный ответ — самый длинный: ${((100 * longest.yes) / longest.all).toFixed(0)}% (случайно было бы около 33%)`);
 warns.forEach((x) => console.log("  предупреждение:", x));
@@ -169,4 +207,5 @@ if (errors.length) {
   errors.forEach((e) => console.error("  " + e));
   process.exit(1);
 }
+console.log(`Английских текстов проверено: ${nEn} и ${bank.length} разборов`);
 console.log("Ошибок нет");

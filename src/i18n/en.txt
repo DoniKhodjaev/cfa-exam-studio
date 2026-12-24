@@ -180,12 +180,12 @@ y4sn0|From topics you have already read
 q44g3|Start with the first topic: it helps the lesson stick
 brjsg|Answer
 8z0hl|Solve ‹0› problems without choices
-48bgj|You type the number, so you practise the calculator
+48bgj|You type the number, so you practice the calculator
 q9de7|Solve
 h2ui5|Exam topics
 xnqqn|Course map
 pknjs|Recent lessons
-sp0bp|Next in the programme
+sp0bp|Next in the program
 8q2iu|Whole topic
 goswv|Course progress
 50t5p|modules passed
@@ -399,7 +399,7 @@ i86tv|‹0› h
 zdjvr|What else needs doing
 c04k0|Check your international passport: it is the only ID accepted, and the name must match your registration letter for letter.
 tv1rm|Register by 20 January 2027: the early fee is USD 1,140 instead of USD 1,490.
-r1u4w|Choose the day and the Prometric centre right after paying.
+r1u4w|Choose the day and the Prometric center right after paying.
 2crkj|Complete one Practical Skills Module in your CFA Institute account: without it you will not get a result. June is a good time.
 v95do|Take the official CFA Institute mock exams in July: they are the closest to the real questions.
 p5apn|Courses and materials
@@ -547,7 +547,7 @@ ghlvq|Detailed lectures, questions, mock exams and a formula sheet. Plenty of ca
 nyx00|Short videos, notes and mock exams, with access to the level that does not expire. 14-day trial.
 xikuw|For work and your CV
 i9965|Not required for the exam. Take one at a time, once you have settled into the plan.
-o2x7v|6 hours: how to analyse a corporate borrower and arrive at a rating. A continuation of the deal cases.
+o2x7v|6 hours: how to analyze a corporate borrower and arrive at a rating. A continuation of the deal cases.
 1tb9b|2 weeks of 2 hours each. Beginner level, by the same author.
 s9wj0|subscription
 hg224|Excel models, valuation, bank credit. The FMVA certificate is here too. Discounts are frequent.
@@ -646,7 +646,7 @@ lvzie|Timed practice: 60 questions
 fz3h0|Official CFA Institute mock exams
 6lk3k|Last week before the exam
 t524x|Only errors, formulas and ethics
-uj5st|Passport, calculator, route to the centre
+uj5st|Passport, calculator, route to the center
 95k1f|No connection to the server. Check your internet and try again.
 7n3ul|The server returned error ‹0›.
 6zmd3|The app is still loading. Refresh the page and try again.

@@ -1,0 +1,247 @@
+eif4p|%% The risk of two assets, investor utility and the efficient frontier. Portfolio σ is needed in almost every exam.
+n2ybm|## What history shows
+1l8zf|Small companies > large > corporate bonds > government bonds > bills, both in return and in risk. The distributions of returns have **negative skewness** (rare large falls) and **excess kurtosis** (fat tails). So σ alone is not enough, and liquidity matters too.
+tl0pp|## Attitudes to risk
+wrops|**Risk averse** investors demand a return for risk, **risk neutral** ones look only at return, **risk seeking** ones like risk. Theory assumes the first.
+tt3ei|$A$ is risk aversion: the higher, the more cautious. Return and σ are **decimals**.
+s767f|>> E(R) = 10%, σ = 20%, A = 4: U = 0.10 − 0.5×4×0.04 = 0.02. The same as a guaranteed 2%.
+zku15|An **indifference curve** joins combinations with the same utility; it slopes upward, and the steeper it is, the greater the risk aversion.
+cp4la|## The risk of two assets
+lv932|>> 60% equities (σ 20%), 40% bonds (σ 8%), ρ = 0.2. Variance = 0.0144 + 0.001024 + 0.001536 = 0.01696; σ = 13.0%. The weighted average would be 15.2%.
+sq39e|| ρ | Effect |
+amyb3|| +1 | no diversification, σ = weighted average |
+uli32|| < 1 | σ is **below** the weighted average |
+oldxl|| −1 | a zero-risk portfolio can be built |
+28990|With many equal assets: $\sigma_p^2=\frac{\bar\sigma^2}{N}+\frac{N-1}{N}\overline{Cov}$ → only the **average covariance** remains.
+ah06m|!! Diversification does not lower **return**: it is always a weighted average. Only risk falls. That is the “free lunch”.
+i9g6j|## The efficient frontier
+ndr66|**Minimum-variance frontier**: the lowest risk for each return. **Global minimum-variance portfolio (GMV)**: the leftmost point. **Efficient frontier**: the part of the frontier **above** the GMV.
+6faq3|Add a risk-free asset → a straight line, the **capital allocation line (CAL)**:
+g8f7w|The slope is the **Sharpe ratio**. The best CAL touches the frontier: the **optimal risky portfolio**, one for everyone. After that each investor chooses the share of the risk-free asset (**two-fund separation**): the point where the CAL touches their own indifference curve.
+026ow|>> E(R) = 9%, Rf = 3%, σ = 15%, A = 4 → w* = 0.06/0.09 = 67% in the risky portfolio.
+6bkr8|Utility :: U=E(R)-\tfrac12A\sigma^2 :: decimals, not percentages
+tn93d|Risk of two assets :: \sigma_p^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2 :: do not forget the square root
+vgdhy|CAL :: E(R_p)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_p :: the slope is Sharpe
+r2oen|Optimal weight :: w^*=\frac{E(R_i)-R_f}{A\sigma_i^2} :: the share of the risky portfolio
+hzj29|Risk aversion :: a dislike of risk that demands a premium
+1a6ht|Efficient frontier :: the best portfolios at each level of risk
+8v7vz|Global minimum-variance portfolio :: the risky portfolio with the lowest risk
+ghayi|Capital allocation line :: combinations of the risk-free asset and a risky portfolio
+nnq9f|Two-fund separation :: everyone holds one risky portfolio and the risk-free asset
+stlqt|> √(0.0025 + 0.01) = 0.1118. 15% would be with ρ = 1, and 1.25% is the variance.
+f1qmo|> Extra return per unit of total risk.
+t6o7j|> Common risk cannot be diversified.
+5hvuc|> The risky part is the same for everyone.
+kjoez|> Below the GMV there is a portfolio with the same risk and a higher return.
+rr7xm|> Any correlation below one helps.
+43qa4|> Half in the risky one: 2 + 0.5 × 8.
+311m0|> It demands more return per unit of risk.
+iwr27|> Large falls happen more often than under a normal distribution.
+t8bm6|%% CML, SML, beta and four performance measures. It is important to remember which risk is in the denominator.
+8k9oj|If everyone agrees on the forecasts, the best risky portfolio is the **market**. The CAL with the market = **CML**:
+2hr6p|To the left of the market, part is in the risk-free asset (**lending**); to the right, money is borrowed (**borrowing**).
+f2xr2|>> Rf 3%, market 9%, σ_m 15%. Own 100 + a loan of 50: w = 1.5 → E(R) = 12%, σ = 22.5%.
+j0z50|## Two kinds of risk
+ddfmq|**Systematic (market, nondiversifiable)**: interest rates, recession. **Nonsystematic (specific)**: a strike, a lawsuit. The market pays **only** for the systematic one: the other can be removed for free.
+3g74i|About 30 different shares remove most of the specific risk.
+4cs5f|The market's β = 1, the risk-free asset's = 0. A portfolio's β is a weighted average.
+7ne0i|## CAPM and SML
+uxxiu|| X axis | σ (total risk) | **β** (systematic) |
+xdkcl|| What is on the line | only efficient portfolios | **any** fairly priced asset |
+t8mro|| Slope | the market's Sharpe ratio | the market premium |
+52367|A security **above** the SML → **undervalued** (alpha > 0) → buy. **Below** → overvalued.
+808fp|>> Rf 3%, premium 6%, β 1.2 → 10.2% is required. You expect 12% → alpha +1.8%, buy.
+evlvy|CAPM assumptions: investors are risk averse and rational, no costs or taxes, one period, the same expectations, assets are divisible, nobody influences prices.
+ttctd|## Performance evaluation
+wm8sc|| Measure | Formula | Risk | When |
+skrht|| **Sharpe** | $\frac{R_p-R_f}{\sigma_p}$ | total | all the capital is in this portfolio |
+9mfcb|| **Treynor** | $\frac{R_p-R_f}{\beta_p}$ | systematic | part of a larger portfolio |
+4kn7n|| **M²** | $(R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f$ | total | the same ranking as Sharpe, but in percentages |
+dh0z6|| **Jensen's alpha** | $R_p-[R_f+\beta_p(R_m-R_f)]$ | systematic | how much was earned above the CAPM |
+i97c7|!! Rankings by Sharpe and Treynor can differ if a portfolio has a lot of **nonsystematic** risk. An undiversified fund looks good by Treynor and bad by Sharpe.
+58exd|Building a portfolio: add securities with positive alpha; the weight is proportional to $\frac{\alpha_i}{\sigma^2_{\varepsilon i}}$. The **information ratio** = α/σ_ε.
+9fs6u|Beta :: \beta=\frac{Cov(R_i,R_m)}{\sigma_m^2}=\rho\frac{\sigma_i}{\sigma_m} :: the market = 1
+w7qay|CML :: E(R_p)=R_f+\frac{E(R_m)-R_f}{\sigma_m}\sigma_p :: total risk
+eityq|Sharpe :: \frac{R_p-R_f}{\sigma_p} :: an undiversified investor
+ss9bu|Treynor :: \frac{R_p-R_f}{\beta_p} :: a diversified one
+4z5lx|M-squared :: (R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f :: compare with Rm
+3eil0|Jensen's alpha :: R_p-[R_f+\beta_p(R_m-R_f)] :: positive above the SML
+rfot8|Systematic risk :: the risk of the market as a whole, cannot be removed
+1f9st|Nonsystematic risk :: the risk of a single company, can be removed
+hp4o7|Security market line :: the CAPM drawn with beta and return on the axes
+gkc67|Jensen's alpha :: return above the one required by the CAPM
+srmls|> It promises more than its beta requires.
+vrs4y|> Beta is on the SML.
+0jxmw|> All risk matters, not only the systematic part.
+7cqvi|> 10 × 15/25 + 3 = 9%. 1% worse than the market.
+3yr6i|> It can be removed for free.
+gargl|> 14.2% is required.
+ic1eb|> Treynor does not see it, Sharpe punishes it.
+fxti8|%% A qualitative module: the process, types of clients, kinds of funds. One evening of reading.
+33pxo|## Why a portfolio
+6sohs|**Diversification ratio** = σ of an equally weighted portfolio / average σ of the shares: the lower, the better the diversification. A portfolio lowers risk but does not save you from a general fall: in a crisis correlations rise.
+kk46n|## The process
+qhswy|1. **Planning**: understand the client, write the **IPS**. 2. **Execution**: **asset allocation** (the main source of differences in results), security analysis, portfolio construction, trading. 3. **Feedback**: monitoring, **rebalancing**, reporting results.
+4f8d3|## Clients
+kqa4p|| | Horizon | Risk tolerance | Income | Liquidity |
+w2af7|| **Individuals** | varies | varies | varies | varies |
+qds4s|| **DB pension** | long | high | higher for mature plans | low |
+mxwup|| **Endowments, foundations** | very long | high | for payouts (US foundations ≥ 5%) | low |
+t3vnh|| **Banks** | short | low | to pay interest | **high** |
+wiv10|| **Insurance — life** | long | low | — | high |
+m2yod|| **Insurance — P&C** | **short** | low | — | **high** |
+rtrcl|| **Investment companies** | varies | varies | varies | high (redemptions) |
+21brc|| **Sovereign wealth funds** | varies | varies | varies | varies |
+khe1o|**Defined benefit (DB)**: the employer promised a pension, and the investment risk is **the employer's**. **Defined contribution (DC)**: the employee chooses and bears the risk.
+xihz2|>> A company moves from DB to DC: market risk and longevity risk pass to the employees.
+2hiqx|## The industry
+y4oa9|**Active** (beat the index), **passive** (replicate it), **smart beta** (rules and factors). **Traditional** and **alternative** managers. The **buy side** manages money, the **sell side** sells services. Trends: growth of passive, big data, robo-advisers.
+q9z2b|| Product | How it works |
+x4v51|| **Open-end mutual fund** | shares are issued and redeemed at **NAV** at the end of the day; holds cash for redemptions |
+32ewo|| **Closed-end fund** | a fixed number of shares, trades on an exchange at a **premium or discount** to NAV |
+fqg0i|| **ETF** | on an exchange all day, close to NAV thanks to in-kind **creation/redemption**; more tax-efficient |
+2ybnt|| **SMA** | a separate account, the client owns the securities |
+s5arb|| **Hedge fund, PE** | for qualified investors |
+kwnem|A **load fund** charges for entry or exit, a **no-load** fund only for management. Money market funds are short-term and safe.
+jifab|!! A closed-end fund can trade **below** NAV for years; an ETF almost never does.
+akumx|Defined benefit plan :: a pension promised by the employer, who bears the risk
+qg81u|Defined contribution plan :: the employee bears the investment risk
+m2pco|Net asset value :: the value of a fund's assets per share
+4z0rm|Separately managed account :: an account whose securities belong to the client
+1o71a|Smart beta :: passively following factor rules
+bp165|> A contribution is promised, not a pension.
+20094|> Claims come unexpectedly and soon.
+ztibh|> The last one is an ETF.
+d5jqc|> Together with monitoring and reporting.
+8jdbl|> Redemption is paid in securities, not in cash.
+81zsz|> The horizon is practically infinite.
+tozox|> The portfolio's σ becomes smaller relative to the average.
+h10tu|> Depositors may need their money tomorrow.
+32sax|> A no-load fund charges only a management fee.
+9a5lv|> Minimal costs and tracking error.
+i4ckz|%% A written agreement with the client: goals, risk tolerance, constraints. A common question is a conflict between willingness and ability.
+ihxqd|An **investment policy statement** is written before investing starts. It protects both sides. Sections: a description of the client, purpose, duties of the parties, procedures, **objectives**, **constraints**, guidelines, evaluation and benchmark, appendices (**SAA** and **rebalancing policy**). It is reviewed regularly and when circumstances change.
+03ydf|## Objectives
+jav2w|**Risk objectives**: **absolute** (“lose no more than 5% in a year with 95% probability”) or **relative** (“tracking error ≤ 2% to the index”).
+4f9gg|**Return objectives**: absolute (“7% nominal”, “inflation + 3%”) or relative (“beat the index by 1%”). The return objective must be **consistent** with the risk.
+8ng6o|## Risk tolerance
+v9r41|| | **Ability** | **Willingness** |
+3f1u0|| Depends on | horizon, wealth, obligations, stability of income | psychology, experience, views |
+9dv5x|| How to find out | figures | a questionnaire, a conversation |
+tp7zf|| Ability | Willingness | What to do |
+hz50p|| Above | Below | take the **lower** one but explain the consequences to the client |
+td3dw|| Below | Above | take the **lower** one: ability is the limit |
+c2byb|>> A doctor, 35, with a large income, wealth and low expenses has high ability. “I can't sleep if the account falls” means low willingness. Result: below average + education.
+4zbej|!! The **lower** of the two decides. You may not talk a client into more risk than they are ready to accept.
+30r5s|## Constraints: TTLLU
+hv6ny|- **Time horizon**: the longer, the more risk is possible. - **Tax**: type of account, rate. - **Liquidity**: large expenses coming soon. - **Legal and regulatory**: trusts, insiders, limits. - **Unique**: religion, **ESG**, a concentrated position.
+pzsht|**ESG approaches**: negative screening (exclusion), positive / best-in-class, ESG integration, thematic, engagement/active ownership, impact investing. They can narrow the set of securities and change the benchmark.
+hpxrg|## Construction
+i990f|1. **Capital market expectations**: returns, σ, correlations. 2. **Asset classes**: correlation is high within a class and low between classes. 3. **Strategic asset allocation (SAA)**: long-term weights from the IPS and expectations. 4. **Risk budgeting**: how much risk and where. 5. **Tactical asset allocation (TAA)**: a temporary deviation. 6. **Security selection**.
+150el|**Rebalancing** brings the weights back, by calendar or when they leave a corridor.
+wiawl|**Core–satellite**: the core is passive and cheap, the satellites are active. Fewer fees and offsetting trades.
+gu2of|$$\text{Result}\approx\text{SAA (systematic risk)}+\text{TAA}+\text{Selection}$$
+j48x9|Investment policy statement :: a written document on the client's objectives and constraints
+fh25e|Ability to take risk :: the objective capacity to bear losses
+2rr00|Willingness to take risk :: the psychological readiness for losses
+r8fpn|Strategic asset allocation :: long-term allocation across classes
+1mdam|Tactical asset allocation :: a temporary deviation based on a forecast
+fksx2|Core–satellite :: a passive core and active additions
+xsp06|> The lower of the two + education.
+jueua|> It compares with a benchmark.
+61lbf|> The others are about willingness.
+fmc2j|> Rebalancing, on the contrary, returns to the policy.
+bbfhb|> A known outflow of money.
+ahccs|> Then allocation between them gives diversification.
+vtrmp|> Best-in-class picks the best within an industry.
+e9wsn|> For example, an inheritance, a divorce, retirement.
+1v6en|> Most of it is a cheap index.
+lu8xv|> The rules of the trust are binding.
+7ix3l|> No comparison with a benchmark.
+a0gpd|%% Fifteen errors and one question: “what does the example describe?”. Learn them by key words.
+41yad|## Two groups
+tbgne|**Cognitive errors** are failures of logic and statistics; they are **treated** with information and calculation. **Emotional biases** are feelings; usually you **adapt** to them because they are hard to correct.
+65545|| Error | Sign |
+apu0k|| **Conservatism** | updates a forecast too slowly when new data come |
+xv5m5|| **Confirmation** | looks only for what confirms the opinion |
+bc3n7|| **Representativeness** | judges by a stereotype: **base-rate neglect**, **sample-size neglect** |
+4g7pn|| **Illusion of control** | believes they influence chance; trades too often |
+zd31j|| **Hindsight** | “I knew it all along” |
+fdkas|| **Anchoring and adjustment** | tied to the first number (the purchase price) |
+1ys44|| **Mental accounting** | money in separate “envelopes”, the portfolio is not seen |
+4hic0|| **Framing** | the answer depends on the wording: “lose” or “earn” |
+kwl8f|| **Availability** | judges by what is easily recalled (advertising, news) |
+1bkre|| **Loss aversion** | a loss hurts more than a gain pleases; **disposition effect**: sells winners, keeps losers |
+cnezn|| **Overconfidence** | overrates their knowledge, diversifies little; **self-attribution**: successes are mine, failures are the market's |
+n5to1|| **Self-control** | spends now, does not save |
+kwhre|| **Status quo** | changes nothing |
+3bfdm|| **Endowment** | what is mine seems more valuable |
+ef65g|| **Regret aversion** | afraid of a mistake: too cautious or follows the crowd (**herding**) |
+vca2e|>> “I won't sell my father's shares, although they are 70% of my portfolio” is **endowment**. “I'll sell when it gets back to 100, what I paid” is **anchoring** plus **loss aversion**.
+r1yd7|!! Status quo: simply does not change. Endowment: does not change because **what is mine** is worth more. Regret: does not change out of fear of being **wrong**. Look for the reason in the text.
+kb64y|Conservatism underweights new information, representativeness overweights it.
+sfpxp|## Market anomalies
+evl5e|**Momentum**: herding and availability. **Bubbles**: overconfidence, confirmation, regret. **Value**: the **halo effect**, a good company's share is overrated too; **home bias**, people buy what is familiar.
+uc2t3|The cure: an IPS, rebalancing rules, a checklist, a written record of the reasons for a decision, a view of the whole portfolio.
+n8w58|Representativeness bias :: judging by a stereotype and a small sample
+nifwd|Anchoring bias :: being tied to an initial number
+6y90y|Disposition effect :: selling winners early and holding losers for long
+p1oxx|Mental accounting :: keeping money in separate “envelopes”
+hg0lq|Endowment bias :: what is mine seems worth more than what is not
+covbc|Regret-aversion bias :: doing nothing for fear of a mistake
+zc6z9|> Emotions are hard to correct, so you adapt to them.
+x8wkm|> Holding on to the previous opinion.
+e1vug|> Correlations between the “envelopes” are forgotten.
+hdawm|> The reason is ownership.
+wyrgh|> Part of overconfidence.
+2t8zi|> What is easily recalled seems frequent.
+281dt|> Base-rate and sample-size neglect.
+qtpyu|> Simple inertia, without attachment.
+apu1y|> Being wrong together with everyone hurts less.
+rawpp|> The wording changes, not the content.
+ew0jg|%% Not avoiding risk but choosing it consciously. Terms, governance and four ways to modify risk.
+8xuin|## The essence
+pmyq3|**Risk management** is the process in which an organization decides **how much** risk it wants, measures how much it has, and brings the two together. The goal is not minimum risk but **maximum value** at an acceptable level of it.
+r39iz|**Risk exposure** is how open an organization is to risk.
+926om|## Framework
+2pog5|**Governance** → identification and measurement → infrastructure → policies and processes → monitoring, mitigation, management → communication → strategic analysis.
+0nnkl|- **Risk governance**: top-down, from the board of directors. It sets the **risk tolerance**. A **CRO** and a risk management committee help. **Enterprise risk management** looks at the whole organization rather than at departments.
+0metr|- **Risk tolerance**: how much you are ready to lose and where you are not ready at all. Decided **before** a crisis.
+ubynp|- **Risk budgeting**: allocate the acceptable risk across assets and strategies by their characteristics (VaR, beta, duration). Even a simple budget forces you to weigh trade-offs.
+92ops|>> The board decided: annual VaR ≤ 5% of capital. The budget: 60% of risk to equities, 25% to credit, 15% to currency. The equity manager has used it all → a new trade only in place of an old one.
+1tx6l|## Sources of risk
+cn22b|| Financial | Nonfinancial |
+iw6q1|| **Market**: rates, prices, exchange rates | **Settlement**, **legal**, **compliance** |
+a4ju5|| **Credit**: a counterparty does not pay | **Model**: an error in a model, **tail risk**: underestimated tails |
+zh6kc|| **Liquidity**: cannot sell without a discount | **Operational**: people, systems, fraud, cyber |
+5wdka|| | **Solvency**: the money ran out |
+y7t15|For an individual: **mortality** (dying early) and **longevity** (the money ran out first).
+oomxe|Risks **interact**: a market loss → a margin call → liquidity → default. Together they are worse than their sum.
+gu1o4|**Wrong-way risk**: the counterparty's probability of default rises together with what it owes you.
+d8g1t|## How to measure
+h843q|σ, **beta**, **duration**, **delta / gamma / vega / rho**, **VaR**, **CVaR** (the average loss beyond VaR), **stress testing**, scenarios.
+3h41s|**VaR** has three parts: an amount, a probability, a period. “A 1-day 5% VaR of 3 million” means that on 5% of days the loss is **at least** 3 million.
+387u6|!! VaR is the **minimum** loss in the worst cases, not the maximum. The most common trap of the section.
+spjnw|## How to modify it
+h8lal|| Method | Example |
+valn4|| **Avoid / prevent** | stay out of the market |
+lo5ib|| **Accept** | **self-insurance**: a reserve; diversification |
+4epuf|| **Transfer** | **insurance**, a surety bond |
+emr18|| **Shift** | **derivatives** change the distribution of outcomes |
+62fvz|The choice depends on costs and benefits.
+ngi4c|Risk governance :: a system of decisions on risk that starts with the board
+rv1zm|Risk tolerance :: the acceptable level of losses
+2f6xt|Risk budgeting :: allocating acceptable risk across activities
+9wv2b|Value at risk :: the minimum loss over a period with a given probability
+by3vm|Wrong-way risk :: counterparty risk rises together with what it owes
+9ddt2|Self-insurance :: consciously accepting a risk with a reserve
+egy0e|> Without risk there is no return.
+aipza|> The minimum loss in the worst 5%.
+y0nwp|> Shifting means derivatives.
+qjtor|> Top-down.
+stjf9|> People, processes, systems.
+vcoio|> A budget, only in units of risk.
+zxijg|> Mortality is dying too early.
+jnmtt|> The risk is accepted consciously.
+6b440|> Together they are worse than separately.
+f2p41|> Otherwise offsets and concentration are not visible.

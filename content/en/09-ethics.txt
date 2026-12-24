@@ -1,0 +1,355 @@
+avaqr|%% A short introduction: how ethical differs from legal and why good people make mistakes.
+1qpak|## Ethics
+er3xs|**Ethics** is principles and rules about which behavior is acceptable. A **code of ethics** states a group's values, **standards of conduct** are minimum rules of behavior.
+nhhx7|A **profession** differs from an ordinary job: specialized knowledge, service to **others**, a common code, oversight, continuing education, public trust.
+vndna|A **fiduciary** acts in the client's interests and puts them above their own.
+68cyq|## Why trust matters especially here
+afnjm|The product is intangible, its quality shows after years, and the client knows less (**information asymmetry**). Without trust people do not invest → capital costs more → the economy grows more slowly.
+8n3pa|## Why people go wrong
+h75sw|- **Overconfidence**: “I am an honest person, it won't happen to me.”
+6omi6|- **Situational influences**: pressure from a boss, money, prestige, loyalty to a group. Usually **stronger** than character.
+9cnom|- **A short view**: tomorrow's bonus matters more than the consequences.
+icvii|- Rules that are too detailed: “it wasn't forbidden, so it is allowed”.
+bcwcw|!! In the exam the cause of unethical behavior is usually **outside pressure**, not a “bad character”.
+nccqj|## Legal ≠ ethical
+ltppj|| | Ethical | Unethical |
+6529b|| Legal | ordinary work | pushing an expensive but permitted product |
+ha0gg|| Illegal | disclosing a violation despite a ban (whistleblowing) | fraud |
+tz7ro|The law usually **lags** behind practice and differs between countries. Ethics demands more.
+3g4mc|1. **Identify**: facts, whom you owe and what, conflicts, principles. 2. **Consider**: pressure, advice, options. 3. **Decide and act**. 4. **Reflect**: did it turn out as intended, and why.
+gjg4c|>> A boss asks you to “round up” a result in a presentation. Identify: the client relies on the truth, and my duty is to the client. Consider: fear of losing the job, advice from compliance. Decide: refuse and offer the correct figure.
+8ein8|Ethical principles :: beliefs about right and wrong behavior
+mjy0x|Situational influences :: outside circumstances that affect a decision
+ijqq2|Fiduciary duty :: the duty to put the client's interests above one's own
+ai18i|Information asymmetry :: one side knows more than the other
+hh9cn|> The setting is usually stronger than character.
+nxjrj|> The law is a minimum, and it lags.
+0pvcc|> Plus knowledge, a code and oversight.
+ubrdq|> To decide better next time.
+m4dbe|> Investors will demand more or leave.
+04ohe|> The standards make it specific.
+w3sq0|> The person does not see the problem.
+56hcg|> The goal is a balanced decision, not a guaranteed result.
+vmnk4|> The client's interest gave way to one's own.
+13x1c|> Rules cannot foresee everything.
+76j4k|%% A structure you must know by heart: six parts of the Code, seven standards, the review procedure.
+kj7f0|## Who enforces it
+bax7u|**Board of Governors** → **Disciplinary Review Committee (DRC)** → **Professional Conduct Program**. An investigation starts because of information in the annual statement, a complaint, a media report, an exam proctor's report, or analysis of exam materials and social media after the exam.
+x1s6k|Outcomes: **no violation**, a **cautionary letter**, a **sanction** (censure, suspension, loss of the CFA designation, a ban from the exam). You can accept it or refer the matter to a panel.
+z21kb|A member must **cooperate** with the investigation and disclose information.
+2un6i|## The Code: six parts
+xed5c|1. Act with integrity, competence, diligence and respect. 2. Place the integrity of the profession and clients' interests **above** your own. 3. Use care and independent judgment. 4. Practice ethically and encourage others to do so. 5. Promote the integrity and viability of capital markets for the benefit of society. 6. Maintain and improve competence, your own and your colleagues'.
+2cg6j|## The seven standards
+adluz|| | Standard | Parts |
+qaxxf|**Remember the order**: me → the market → the client → the employer → analysis → conflicts → CFA.
+0qhn0|## How to solve ethics questions
+pmz4t|1. Find **who** acts and **what** exactly they did. 2. Name the standard. 3. Check whether they disclosed, got consent, and what is **stricter**. 4. Do not invent facts.
+rcy4g|!! “He violated…” and “*most likely* did **not** violate…”: read the negation carefully. It costs more marks than lack of knowledge.
+4v8wa|The Code is binding on **members and candidates**. A firm may adopt it voluntarily.
+t632i|Disciplinary Review Committee :: the committee that enforces the Code and Standards
+uuirb|Cautionary letter :: a warning without a sanction
+79n5s|Professional Conduct Program :: the unit that conducts investigations
+uinoj|Members and candidates :: everyone to whom the Code applies
+cgi65|> Standard II.
+ko660|> There are several sources, including the media and exam reports.
+4ecab|> And the integrity of the profession too.
+mcxdg|> The matter is reviewed by a panel.
+u6wy1|> There are no fines.
+9rg2w|> Candidates too, from the moment of registration.
+3o0f4|> The sixth part; the separate standard is I(E).
+oowxa|> The powers are disciplinary, not judicial.
+g5toi|%% Law, independence, truthfulness, conduct, competence. The largest standard by number of parts.
+dmdfh|Know and follow laws and rules. In a conflict follow **the strictest** of the law, the rules and the Code.
+hogj0|| Situation | What to follow |
+vggg5|| Local law is stricter than the Code | local law |
+x76o1|| The Code is stricter than the law | **the Code** |
+b4byj|| You live in one country and work in another | whichever is stricter |
+jil05|You learned of a violation → **dissociate**: tell your supervisor or compliance, refuse to take part, remove your name, leave if necessary. Doing nothing = taking part. The Code **does not require** reporting to the authorities unless the law does, but it allows it.
+0lyv9|Do not offer or accept gifts that **could** influence judgment. A small souvenir or an ordinary dinner is fine.
+ichi3|| | Is it allowed |
+qkszx|| A gift from a **client** (a bonus for the result) | yes, if **disclosed** to the employer |
+rkcga|| A luxury trip paid by a company you analyze | no |
+uqs3h|| A flight to a remote mine paid by the issuer | if modest and there is no commercial flight; better to pay yourself |
+q0fst|| Pressure from investment banking to raise a rating | refuse; firewall |
+muu0r|| A paid report (issuer-paid) | a **flat** fee independent of the conclusion, disclosed |
+stm6a|No false or **misleading** statements: guaranteeing the return of a risky asset, exaggerated qualifications, plagiarism (others' ideas, models, tables without attribution), leaving out something important, choosing a convenient benchmark.
+r9d5z|Standard data from recognized agencies may be used without attribution. The firm may use work done for it after the author leaves, but not sign it with someone else's name.
+40nvg|>> “US Treasury bonds guarantee repayment of principal” is allowed, it is a fact. “Our fund guarantees 8%” is a violation.
+k3otq|Dishonesty, fraud, deceit, or anything that harms your **professional** reputation: drinking at lunch during work, falsifying invoices. Personal bankruptcy or a protest by itself is **not** a violation if there is no deceit.
+orbi4|Act competently and **maintain** the skills needed for your role. A wrong forecast or a failure does not prove incompetence. If you take on something new, learn it or bring in an expert.
+we1a5|!! Key words: “**could reasonably be expected** to compromise”. It does not matter whether the gift really had an influence; what matters is whether it **could** have.
+a8zrh|Dissociate :: stop taking part in a violation
+5pz65|Plagiarism :: using someone else's work without naming the source
+c4rgw|Issuer-paid research :: a report paid for by the company being analyzed
+hwxl6|Firewall :: a barrier between departments with a conflict of interest
+egm4j|> Always the stricter one.
+98nzi|> Inaction counts as taking part.
+3pyb1|> From a client it is allowed, but the employer must know and agree under its rules.
+5081x|> A specific author and work are needed.
+8d4w3|> The return on a risky asset cannot be guaranteed.
+9skpq|> Deceit casts doubt on a professional's honesty.
+bn07h|> The fee must not depend on the conclusion.
+9mpmg|> Independence of judgment; the firm may put the security on a restricted list.
+4s8dr|> A wrong forecast is not a violation.
+xse42|> Whatever is created at work belongs to the firm.
+21x12|> No deceit, no violation.
+bm3as|> The skill must match the role.
+3goza|> Modest transport without an alternative is acceptable.
+zk5m0|> A half-truth is misleading.
+jpk69|%% Inside information and manipulation. Every case is solved with two questions: is the information material, and is it public.
+a169i|**Material**: disclosure would probably affect the price, **or** a reasonable investor would want to know it before deciding. **Nonpublic**: not spread to the market as a whole. A meeting with a group of analysts does **not** make information public.
+99fsn|If you have it, you may **neither trade nor cause** others to trade.
+6d2tq|| The more material | Examples |
+f51z1|| | mergers, earnings, a default, a new product, a change of management, a major contract, an influential analyst's report before release |
+86yoa|The source matters: the closer to the company, the more material. A rumor usually is not.
+yn2cs|**Mosaic theory**: public information + **nonmaterial** nonpublic information → your own conclusion. This is **allowed**, even if the conclusion is material. Keep records.
+jltse|>> An analyst counts trucks at a plant, reads reports, talks to suppliers and concludes that earnings will fall. She may recommend selling: a mosaic. If the CFO said the same on the phone, she may not.
+ealiz|Received it by accident → tell **compliance**, do not trade, try to get it disclosed publicly.
+bvtvv|**How to prevent it**: a **firewall** between departments, a **restricted list** and a **watch list**, a ban on proprietary trading, monitoring employees' trades. Simply stopping all trading is sometimes worse: it is a signal to the market. A market maker may stay **passive**.
+yt75i|You may not pay experts for material nonpublic information.
+n06d0|Actions that **distort prices** or **artificially inflate volume** with the intent to **mislead**.
+xqb07|- **Information-based**: false rumors, **pump and dump**. - **Transaction-based**: trades between related parties, creating the appearance of demand, cornering a market (a **corner**) for the sake of futures.
+ztp7x|!! The key is **intent to deceive**. A large trade that moved the price, or a lawful strategy that exploits an inefficiency, is not manipulation. Nor is an exchange that **disclosed** that it is boosting the liquidity of a new contract.
+x592q|Material information :: may affect the price or an investor's decision
+q1ap4|Nonpublic information :: not available to the market as a whole
+4vnrc|Mosaic theory :: a conclusion from public and nonmaterial data
+ufwde|Restricted list :: securities the firm may not trade
+yubkd|Pump and dump :: push the price up with rumors and sell
+7zh1c|> Selective disclosure is not public.
+ot3tb|> There is no intent to deceive.
+3stck|> You may neither trade nor cause others to trade.
+bt59k|> Or if disclosing it would move the price.
+lg31j|> A duty to a client does not justify inside information.
+ffi6v|> The price was distorted by the trades.
+emhtq|> Its release moves the price. Employees may not trade earlier.
+6cf55|> Without deceit there is no violation.
+mucr2|> The data themselves are material and nonpublic.
+w8qku|> A sudden stop would send the market a signal.
+c0obo|> Anyone can make this observation.
+ffvwv|%% The most frequently tested standard. Who the client is, what suits them, whether the trade was split fairly.
+f7eax|Act in the client's interest, reasonably and prudently. **Who is the client?** For a pension fund it is the **participants (beneficiaries)**, not the company that hired you. For an investment fund it is its mandate.
+l3nmt|**Soft dollars (client brokerage)**: commissions are the **client's** money. They may pay for research that helps the **client**, but not for rent, furniture or travel. Seek **best execution**. **Directed brokerage**: the client chose the broker; allowed, but say that execution may be worse.
+dddk8|**Proxy voting**: a vote has value; vote in the client's interest and disclose the policy. You do not have to vote on every issue if the cost exceeds the benefit.
+dfj7u|Report to the client at least quarterly; keep clients' assets separate from your own.
+px3an|**Fairly**, but not necessarily **equally**. Different levels of service are allowed if they are **disclosed**, offered to all, and harm no one.
+kzqad|- Recommendations and **changes** to them go to all clients they suit at about the same time.
+igl3d|- **Oversubscribed IPO**: allocate **pro rata**; take nothing for yourself and your family (unless they are ordinary paying clients).
+t043n|- **Block trades**: one average price, allocated in proportion.
+t68t6|!! A family account that pays commissions like everyone else is an ordinary client. Short-changing it is **also** a violation.
+q1yzp|Before recommending: learn the client's experience, goals, risk and constraints → an **IPS**, updated at least once a year. Whether a security is suitable is judged in the context of the **whole portfolio**.
+ylqm7|If you manage a fund with a mandate, look at the **mandate**, not at individual investors.
+e2eib|**Unsolicited trade** (the client asks for something unsuitable): a small one, discuss and execute; a large one, update the IPS, open a separate account or end the relationship.
+ys2b7|>> A retired client with low risk tolerance. Options that **lower** portfolio risk (a protective put) may be suitable, although the instrument itself is risky.
+evkyg|Fair, accurate, complete. Do not present past results as a promise, include **closed** accounts, do not pick the best one, state gross or net, call **simulated** results simulated. Compliance with **GIPS** is not mandatory, but it is the best way.
+44ysc|The secrets of **former, current and prospective** clients. Exceptions: the client's **illegal activity**, a **legal** requirement, the client's **permission**. If the law requires silence even about a suspicion, listen to a lawyer.
+kyx8x|A request from CFA Institute's Professional Conduct Program: you may cooperate.
+glpyo|Soft dollars :: paying for services with the client's brokerage commissions
+la3sc|Best execution :: the best overall result of a trade for the client
+b43kb|Pro rata allocation :: distribution in proportion to orders
+17gm2|Directed brokerage :: the client chose the broker
+9j5fx|Unsolicited trade :: a trade initiated by the client
+23cjf|> You may buy only if it benefits the participants.
+sasrr|> It does not help the client's investment decisions.
+0lkuo|> Fair ≠ equal, but there must be no secret.
+pj3uj|> Any preference is unfair.
+4rszs|> If the effect is small, it may be executed after a discussion.
+kaulf|> Confidentiality continues after the client leaves.
+8a9z6|> Survivorship bias: the result is overstated.
+kkve7|> Calls come after the simultaneous release.
+46ucb|> An ordinary client has the same rights.
+avv0q|> A risky instrument can lower total risk.
+j21gf|> Whether the fund is suitable is a question for the retiree's own adviser.
+1s62a|> Former clients are protected in the same way.
+b6bkz|> It is the client's right, but they must understand the cost.
+umbqy|> The client thinks it really happened.
+xsg3v|> III(C), a recommended practice.
+smsyc|> Illegal activity is an exception to confidentiality.
+xx08l|%% Leaving a firm, side work, a supervisor's responsibility.
+a2hz7|Act in the employer's interest: do not deprive it of your skills, disclose its secrets or cause it harm. But **clients and the integrity of the market come before** the employer.
+v64zp|| Leaving a firm | |
+eeq6b|| **Before** leaving you may | look for a job, register your own firm, rent an office, in **your own** time |
+x84w3|| **Before** leaving you may not | invite clients and colleagues, take lists, models or files, work for a competitor |
+moq8l|| **After** leaving you may | call former clients using **public** data if there is no non-compete; use your **experience and knowledge** |
+4l17w|| **After** leaving you may not | use the former employer's documents and lists |
+bcwjh|>> An analyst rebuilt a model at a new employer from public data and personal knowledge: allowed. Copied a file from the old job, even one they created themselves: not allowed.
+wz6by|**Whistleblowing**: you may break an employer's confidence if the aim is to protect clients or the market, not to gain.
+3zadt|**Independent practice**: side work that competes with the employer needs **consent**: describe the services, period and pay. Side work without a conflict (teaching in the evening) usually needs no consent.
+xaq91|**Social media**: contacts collected for work belong to the firm if its policy says so.
+w6ljb|Pay or a benefit from third parties that **creates a conflict** with the employer's interest may not be accepted without the **written consent of all parties**.
+w6q17|>> A client promises a bonus if the portfolio beats its benchmark. Accept it after the employer's written consent: otherwise there is a temptation to give this client the best trades.
+1xuyt|!! A gift from a client: I(B), disclose. An agreement on a **future** reward for results: IV(B), **written consent**.
+f452x|A supervisor must make **reasonable efforts** so that subordinates follow the law and the Code: prevent and **detect**.
+ecyyz|- If the compliance system is weak, **decline** supervision in writing until it is fixed.
+ucgwy|- Learned of a violation → investigate at once and restrict the employee; “had a talk and gave a warning” is not enough.
+u986i|- You may delegate, but the responsibility remains yours.
+7jf9z|- There are good procedures, but the employee deceived you → the supervisor did **not** violate.
+jr705|Keep the code of conduct separate from detailed procedures, train regularly, and make sure incentives do not reward violations.
+7mlk1|Non-compete agreement :: a contract that forbids working for a competitor
+rdfx0|Whistleblowing :: disclosing violations to protect clients or the market
+nlfsu|Independent practice :: your own services outside your main job
+tv3ej|Reasonable efforts :: a supervisor's reasonable measures to ensure compliance
+1tkfd|> Preparing is allowed, soliciting is not.
+w4dcd|> The file belongs to the firm, the knowledge to the person.
+racyr|> IV(B): written consent of all parties.
+mtvc6|> You cannot be responsible without the tools.
+pmbsf|> A function can be delegated, responsibility cannot.
+2tv41|> No competition and no harm. It is worth checking the firm's policy.
+jbmre|> Words are not enough.
+7dzlt|> Reasonable efforts were made.
+wajea|> The data are public and there is no contract.
+der6w|> It competes with the employer.
+n0o7g|> Clients and the market come before the employer.
+tf2i7|> Solicitation before leaving.
+0iroo|> Clear, accessible, with a responsible person.
+3if7a|> Experience stays with the person.
+e970o|%% A reasonable basis, honest communication, records. Everything about your analytical work.
+w5h63|Be diligent, independent and thorough; every conclusion needs a **reasonable and adequate** basis.
+rmgeb|- **Someone else's research** (from your firm or third parties) may be used if you checked its assumptions, depth, date and independence.
+w8w13|- **Quantitative models**: understand assumptions and limits, test in different scenarios, do not trust a backtest alone. You need not be the author, but you must understand it.
+bvx0y|- **External managers**: check the process, compliance and results, not only the return.
+5d06v|- **The group disagrees with you**: if the common conclusion has a reasonable basis, you may keep your name on it; record your disagreement.
+xq5le|>> “Everyone praises it, let's buy” is a violation. “I read the statements, compared with peers, ran scenarios” is a basis, even if the forecast did not come true.
+pttvu|1. Disclose the **nature of services and costs**. 2. The general principles and format of the investment **process** and **significant changes** to it. 3. **Significant limitations and risks**. 4. What matters for the decision. 5. **Separate facts from opinions**.
+zwh36|Any format: a letter, a conversation, a video. A brief recommendation is acceptable if details are available on request.
+su4li|| Violation | Why |
+w1npe|| “Earnings will grow by 20%” | an opinion presented as a fact |
+ugssp|| Changed the selection model and did not say so | a change in the process |
+pnavj|| Did not mention that the fund uses leverage | a significant risk |
+yjffn|| A new portfolio manager | tell clients: part of the process |
+iw6mp|!! “EPS **will be** 5” is a violation. “We **expect** EPS of 5” is fine. One word decides the question.
+nq5be|Keep records that **support** your analysis, recommendations and client communication, on paper or in files. The records belong to the **firm**: do not take them without permission when you leave. If the law and the firm set no period, CFA Institute recommends **at least 7 years**.
+ltytr|Moved to a new firm → the basis for earlier recommendations must be **built again**.
+iyklc|Records in messengers and social media are records too.
+8xxx7|Reasonable basis :: adequate support for a conclusion
+q7i7m|Secondary research :: research by another unit of your own firm
+agmvy|Third-party research :: research bought from an outside organization
+49k6g|Record retention :: keeping materials that support the analysis
+g4m3o|> There was no independent check.
+8d0mj|> A forecast is presented as a fact.
+16zkc|> CFA Institute's recommendation.
+sa3ly|> There is a basis. The disagreement is worth recording.
+dly9s|> V(C) and IV(A).
+ok00r|> You need not create it, but you must understand it.
+luoos|> The process, the team, compliance and fit with the strategy all matter.
+un3k5|> A brief form is acceptable.
+5hij2|> Leverage is a significant risk.
+a0f33|> The basis must exist at the new firm.
+djkq6|> The process is judged, not the result.
+8fr7b|> The means of communication does not matter.
+xvurp|> Without doubts you may rely on it; with doubts you must check.
+ygpux|%% Disclose, let the client go first, and tell them about pay for a referral.
+grbh0|It is better to **avoid** it; if you cannot, disclose it **fully, fairly and prominently**, in plain words, to clients and the employer.
+mt5n9|| What to disclose | To whom |
+ydcpa|| owning shares of the company you analyze, yourself or your family | clients and the employer |
+fk8yh|| a seat on the board of directors | the same |
+fjx76|| the firm's investment banking and market making in the security | clients |
+get96|| pay that depends on selling the product | clients |
+3nfkm|| a bonus tied to short-term results if it conflicts with the client's goal | clients |
+lk4h5|!! Small print on the last page is not disclosure. It must be “**prominent**” and in “plain language”.
+phnuo|>> An analyst writes about a company whose shares his wife holds. Avoid it: pass the coverage to a colleague. If that fails, disclose it in the report.
+tdqkg|The order: **clients → employer → personal trades**.
+cxki6|**Front-running** is not allowed: buying for yourself ahead of a client's order or before a recommendation is released. After the recommendation wait so that clients have time to act.
+6lbeo|Personal trades are not forbidden if the client is **not disadvantaged**, the employee does not benefit from the client's trades, and the rules are followed.
+z3oka|**Recommended procedures**: limit participation in **IPOs** and private placements, **blackout periods**, pre-clearance of trades, duplicate confirmations from the broker, disclosure of holdings.
+6ycfa|**Family accounts** of which you are a beneficiary are personal. Family accounts of ordinary clients are treated like all clients.
+5vw13|Before starting work, disclose to the **employer and clients**: who pays, how much, in what form (cash, soft dollars, services). The client will decide how impartial the recommendation is and work out the full cost.
+splx5|Disclose **before** the agreement is signed, and update the employer regularly (for example, quarterly).
+novr7|| Standard | What to ask |
+2rlrj|| VI(A) | could anything have influenced the judgment? |
+uy77i|| VI(B) | who bought first? |
+dnvll|| VI(C) | who was paid for bringing the client? |
+mlue9|Front-running :: trading for yourself ahead of a known client order
+rkxan|Blackout period :: a time when employees may not trade a security
+fm4y9|Referral fee :: a reward for sending a client
+lirxb|Beneficial owner :: the person who actually benefits from an account
+denel|> Personal trades always come last.
+ft0ui|> Avoiding is better, disclosing is mandatory.
+va1xy|> The client must judge impartiality and price.
+4l8co|> The client must understand it.
+p1mw9|> Plus blackout periods and duplicate confirmations.
+5vtvp|> A conflict of duty: to the board and to clients.
+3xqr2|> Even a suitable product requires disclosure.
+40q4n|> Depriving them of advantages is also a violation.
+cmdaf|> Any benefit is a referral fee.
+6l5ld|> Scarce securities go to clients.
+k0t7p|> Clients went first and the rules were followed.
+8bneq|> A firewall does not cancel disclosure.
+xs1lb|> The name of the standard: Avoid **or** Disclose.
+nh07v|%% It concerns you directly from the moment you register. Two rules: do not discuss the exam, and write about CFA correctly in your CV.
+8zxuo|You may not undermine the reputation and security of the programs:
+d8w24|- cheat, help others, break the test center's rules; - **disclose exam content**: formulas that came up, topics that were or were **not** there; - use membership for personal gain; - misstate information in the statement.
+8dnk2|**Allowed**: to say that the exam is hard, to **discuss the official curriculum**, to criticize CFA Institute's policies.
+lytva|>> “The exam is tough, I studied a lot” is allowed. “There was not a single question on swaps” is a **violation**.
+djf7h|| Correct | Incorrect |
+c86qj|| “Passed Level I of the CFA Program in 2027” | “CFA Level I” after your name, “CFA (candidate)” |
+0tk9e|| “Candidate in the CFA Program” (if registered) | “CFA, expected 2029” |
+idlsw|| “Jane Doe, CFA” | “Jane Doe, C.F.A.”, “cfa” larger than the name |
+byk41|| “CFA charterholder” | “a CFA”, “CFAs” as a noun |
+dcetr|| “Passed all three exams at the first attempt” (if true) | “so my results are better than others'” |
+lo1br|| “Passed all three levels” | “Fellow”, a pseudonym with CFA |
+z5i1m|A **candidate** is registered for an exam or waiting for a result. If you passed Level I and are not registered for Level II → you are **no longer** a candidate, but you may write “passed Level I”.
+sissh|There is **no** partial designation.
+nch2a|**The right to use CFA** requires membership, dues and an **annual statement** (Professional Conduct Statement). If you do not pay → you may **not** use the designation until you are reinstated.
+2nsfi|!! The fact of a passed exam is allowed. A promise that CFA means **better results** is not.
+p7uyz|>> In your CV after registration: “CFA Program, Level I candidate (exam: August 2027)”. Before registration: “Preparing for CFA Level I”, without the word candidate.
+blt3t|CFA charterholder :: an active holder of the CFA designation
+hcfi9|Candidate :: someone registered for an exam or waiting for a result
+js0kf|Professional Conduct Statement :: an annual statement on conduct
+7xngj|> Topics that were not there are also exam content.
+3eiea|> A fact, with no partial designation.
+bv2nv|> Dues and the statement are required.
+pczvu|> Opinions are free, exam content is not.
+qv1s0|> A candidate only after registration.
+6xumd|> You may not promise results because of the designation.
+rzyt9|> CFA is an adjective, without periods.
+zf3k5|> A general impression without content.
+8f47w|> The center's rules are mandatory.
+u4y6o|> A fact is allowed, boasting of skill is not.
+qfgu7|> Two annual conditions.
+57wbu|> Disclosed something confidential.
+5leqx|> Describes the program truthfully.
+503c9|%% Practice on situations with several standards at once. Decide first, then read the analysis.
+5l9q3|## The algorithm
+0cz3k|1. What the person did: the **action**, not the intention. 2. Whom it concerns: the market, a client, the employer, a conflict. 3. Was there **disclosure** and **consent**, and in time. 4. What is **stricter**: the law, the Code, the firm's policy. 5. What should have been done.
+64y54|## Case 1. The trip
+egxpl|An analyst goes to an issuer's presentation: a business-class flight, a resort, concert tickets, all paid by the issuer. Then he writes “Buy”.
+v5gkc|**Analysis**: I(B), the gifts could have influenced him. The opinion may be right, but there is already a violation. What to do: have the firm pay, accept only modest items.
+ucnhm|## Case 2. The call
+8ba6v|A manager learned that a share's rating will be cut in the morning. In the evening she calls her three best clients, and in the morning sends it to everyone.
+e12pb|**Analysis**: III(B) Fair Dealing and probably II(A): an influential analyst's unpublished report is material.
+4cwa3|## Case 3. Leaving
+siir1|A manager resigns on Friday, saved the client list to a personal drive on Thursday, and calls the clients on Monday.
+grnup|**Analysis**: IV(A), he took data; III(E), clients' confidentiality. If he had found the numbers in public sources and there were no ban, he could call.
+tlvcu|## Case 4. The model
+tj1dx|A consultant shows “10 years of returns”: in fact 8 years of backtest and 2 years of real money, without explanation.
+dvsft|**Analysis**: III(D) and I(C). The two must be separated and labeled.
+ina6u|## Case 5. Family
+933qm|A manager's sister has an ordinary paying account. He executes her orders last “to avoid questions”.
+4x0q7|**Analysis**: III(B): she is a client and has equal rights. VI(B) is about accounts where **he** is the beneficiary.
+7nlv8|## Case 6. The banker
+7vpqe|Investment banking asks an analyst to cover a company “positively”, or the deal will be lost. The analyst agrees and discloses the relationship.
+wkkwo|**Analysis**: disclosure does **not save** I(B): the opinion is not free. Plus V(A): there is no independent basis.
+dgyte|!! Disclosure cures a **conflict** (VI) but does not cure a **lie** (I(C)), **inside information** (II(A)) or a **loss of independence** (I(B)).
+iyf5k|## Quick distinctions
+p5huu|| Similar | The difference |
+2h46j|| I(B) gift / IV(B) agreement | past: disclose / future: written consent |
+0nv60|| III(A) soft dollars / VI(C) referral | services for commissions / money for a client |
+1jyuv|| III(B) / VI(B) | client against client / client against me |
+hhtbw|| V(A) / V(B) | how you thought / how you told it |
+5v0r9|| I(C) / III(D) | any misstatement / misstated performance |
+55qcf|Case application :: judging actions under several standards at once
+xfamn|Prominent disclosure :: a visible disclosure that the client will see and understand
+i0p0h|> The point is that the gift **could** have influenced.
+aked5|> Trades must be allocated before execution and in proportion.
+td3s0|> Disclosure does not cure inside information.
+2kmte|> The standard way out of a conflict.
+235pp|> Goals and constraints were not considered.
+3mmm3|> The commissions are the clients' money and the benefit is hers.
+xonum|> If you sign, you answer for the basis.
+tpsbz|> A benefit to the family is a conflict.
+acr0q|> Artificial volume with the aim of deceiving.
+lz26o|> The role must be stated and permission obtained.
+6i4fb|> Significant risks must be disclosed.
+ywjwo|> The Code applies to candidates, and the source does not matter.
+wgj3u|> Mosaic theory and simultaneous distribution.
+k8f8t|> Investigation, correction and monitoring are needed.
