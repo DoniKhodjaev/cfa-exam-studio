@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { T } from "../lib/inline.jsx";
-import { MODULES, topicOf } from "../lib/content.js";
+import { MODULES, topicOf, CASE } from "../lib/content.js";
 import { getAiKey, get } from "../lib/store.js";
 import { explain } from "../lib/ai.js";
 
@@ -22,7 +22,7 @@ export function Options({ q, order, picked, reveal, onPick }) {
   );
 }
 
-export function Explain({ q, picked }) {
+export function Explain({ q, picked, inCase }) {
   const m = MODULES[q.m];
   const [ai, setAi] = useState({ state: "idle", text: "" });
   const ask = async () => {
@@ -40,6 +40,7 @@ export function Explain({ q, picked }) {
         <a href={`#/m/${q.m}`}>
           Урок: {m.ru}, {topicOf(q.m).ru.toLowerCase()}
         </a>
+        {q.bank && !inCase && <a href={`#/bank/${q.bank}`}>Разбор: {CASE[q.bank].title}</a>}
         {getAiKey() && ai.state !== "load" && (
           <button type="button" className="link" onClick={ask}>
             Объяснить иначе

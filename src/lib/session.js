@@ -10,9 +10,14 @@ function startRun(run) {
   location.hash = "#/run";
 }
 
+// Тест урока: до 8 текстовых вопросов, сначала те, что ещё не встречались, и до двух расчётных задач
+const TEST_TEXT = 8;
+export const testSize = (m) => Math.min(TEST_TEXT, testQs(m).length) + Math.min(2, gensOf(m).length);
 export function startModuleTest(m) {
+  const { seen } = get();
   const gens = shuffle(gensOf(m)).slice(0, 2).map((i) => genId(i, newSeed()));
-  startRun({ kind: "module", m, title: `Тест: ${MODULES[m].ru}`, ids: [...shuffle(testQs(m)), ...gens], fb: "now", back: `#/m/${m}` });
+  const text = shuffle(testQs(m)).sort((a, b) => (seen[a] || 0) - (seen[b] || 0)).slice(0, TEST_TEXT);
+  startRun({ kind: "module", m, title: `Тест: ${MODULES[m].ru}`, ids: [...shuffle(text), ...gens], fb: "now", back: `#/m/${m}` });
 }
 
 // Поровну по модулям темы: сначала те, что реже встречались

@@ -1,0 +1,659 @@
+@@ B1 | DSCR: хватит ли потока на долг | 20 | Молочный завод просит кредит на линию
+%% Kelmo Foods, молочный завод. Просит 100 млрд сум на 5 лет на новую линию розлива. Первый вопрос комитета всегда один: из чего будут платить.
+## Три ответа на один вопрос
+**DSCR** (debt service coverage ratio) = поток, доступный для долга ÷ (тело + проценты за год). Со знаменателем всё ясно, а числитель каждый банк и каждый договор определяют по-своему. Поэтому сначала спроси, **какой поток** имеется в виду.
+| Kelmo Foods, млрд сум | Год |
+| EBITDA | 48,0 |
+| Амортизация | 14,0 |
+| Проценты | 10,0 |
+| Налог 15% с прибыли | 3,6 |
+| Поддерживающий capex | 6,0 |
+| Рост оборотного капитала | 8,0 |
+| Погашение тела, 100 ÷ 5 лет | 20,0 |
+Прибыль до налога: 48 − 14 − 10 = 24, налог 3,6.
+#= (48-14-10)*0.15 ~ 3.6
+? [FI16] Using EBITDA as the measure of cash flow, Kelmo's debt service coverage ratio is *closest* to:
+* 1.6.
+- 2.4.
+- 4.8.
+> 48 / (20 + 10) = 1,6. Если взять только тело, выйдет 2,4, если только проценты — 4,8. Второе — это interest coverage по EBITDA, другой показатель.
+#= 48/30 ~ 1.6
+## От EBITDA к деньгам
+EBITDA — ещё не деньги для банка. Из неё уходят налог, ремонт оборудования и рост запасов с дебиторкой. То, что осталось, называют **CFADS** — cash flow available for debt service.
+$$CFADS=EBITDA-\text{Tax}-\text{Maintenance capex}-\Delta NWC$$
+? [FS5] After taxes, maintenance capital expenditures, and the increase in working capital, Kelmo's debt service coverage ratio is *closest* to:
+* 1.01.
+- 1.21.
+- 1.60.
+> CFADS = 48 − 3,6 − 6 − 8 = 30,4. DSCR = 30,4 / 30 = 1,01. Запаса нет. 1,21 выходит, если забыть про capex.
+#= (48-3.6-6-8)/30 ~ 1.01
+!! По EBITDA заявка выглядит уверенно (1,6), по деньгам она на грани (1,01). Обе цифры верны, просто отвечают на разные вопросы.
+## Срок меняет картину
+Клиент просит растянуть кредит с 5 до 8 лет. Тело в год: 100 ÷ 8 = 12,5. Проценты первого года прежние, 10.
+? [FI16] With an eight-year term and equal annual principal payments, the first-year coverage ratio based on cash flow available for debt service is *closest* to:
+* 1.35.
+- 1.01.
+- 2.43.
+> 30,4 / (12,5 + 10) = 1,35. 2,43 — ошибка: проценты забыли.
+#= 30.4/22.5 ~ 1.35
+? [FI16] Compared with the five-year loan, the eight-year loan *most likely*:
+* improves annual coverage but leaves the lender exposed for longer.
+- lowers the total interest paid over the life of the loan.
+- reduces the probability of default in every year of the loan.
+> Платёж в год меньше, покрытие лучше. Но проценты платят дольше, и банк три лишних года зависит от рынка, менеджмента и состояния линии.
+## Стресс
+Базовый сценарий показывает, что всё хорошо, если всё хорошо. Проверим падение EBITDA на 15% при восьмилетнем графике. Capex и рост оборотки не меняем, налог пересчитываем.
+? [FS12] EBITDA falls by 15%. Capital expenditures and working capital investment are unchanged, and tax is 15% of pretax income. The coverage ratio under the eight-year schedule is *closest* to:
+* 1.08.
+- 1.15.
+- 0.81.
+> EBITDA 40,8. Прибыль до налога 16,8, налог 2,52. CFADS = 40,8 − 2,52 − 6 − 8 = 24,28. DSCR = 24,28 / 22,5 = 1,08.
+#= 48*0.85-0.15*(48*0.85-14-10)-14 ~ 24.28
+#= 24.28/22.5 ~ 1.08
+Обрати внимание: EBITDA упала на 15%, а DSCR — на 20%. Capex и оборотка не сжимаются вместе с прибылью, поэтому просто умножить 1,35 на 0,85 нельзя: получится 1,15 и лишнее спокойствие.
+## Сколько долга выдержит объект
+Обратная задача: известны поток и требуемый DSCR, найди допустимый платёж. Так считают кредиты под коммерческую недвижимость.
+? [FI19] A lender requires a minimum debt service coverage ratio of 1.30. A property generates net operating income of 26 million a year. The maximum annual debt service is *closest* to:
+* 20.0 million.
+- 18.2 million.
+- 33.8 million.
+> 26 / 1,30 = 20. Умножать на 1,30 нельзя, вычитать 30% (18,2) тоже: 26 / 18,2 = 1,43.
+#= 26/1.3 ~ 20
+## На работе
+- Проверь в методике, **какой числитель**: EBITDA, CFO или CFADS. На созвоне с клиентом назови формулу вслух.
+- Смотри DSCR **по годам**, а не средний. Важен самый слабый год, обычно первый после льготного периода.
+- Убери из EBITDA разовые доходы и добавь платежи по аренде и по другим банкам.
+- В стрессе пересчитывай поток целиком, а не умножай итоговый коэффициент.
+
+@@ B2 | Ковенанты: где проходит черта | 25 | Ткацкая фабрика близко к лимиту Debt/EBITDA
+%% Norvat Textile, ткацкая фабрика с кредитом 210 млрд сум. В договоре два финансовых ковенанта. Квартал закрыт, пора считать.
+## Какие бывают
+| Вид | Что делает | Пример |
+| **Affirmative** | обязывает | сдать аудированную отчётность за 120 дней |
+| **Negative** | запрещает | не платить дивиденды при Debt/EBITDA выше 3,0 |
+| **Maintenance** | держать показатель **всегда**, проверка каждый квартал | DSCR не ниже 1,2 |
+| **Incurrence** | проверка **только при действии**: новый долг, дивиденды, покупка | новый долг, если после него Debt/EBITDA ≤ 3,5 |
+В банковских кредитах чаще встречается maintenance, в высокодоходных облигациях — incurrence. Разница огромная: maintenance срабатывает, когда бизнес просел сам по себе, incurrence — только когда компания что-то сделала.
+? [FI1] A loan agreement requires the borrower to deliver audited financial statements within 120 days of year-end. This is *best described* as:
+* an affirmative covenant.
+- a negative covenant.
+- an incurrence test.
+> Обязанность что-то сделать — affirmative. Бизнес она почти не ограничивает, но её нарушение часто первый тревожный знак.
+? [FI1] A bond indenture prohibits additional borrowing if the ratio of debt to EBITDA would exceed 3.5 after the new debt is issued. EBITDA then declines and the ratio rises to 4.0 with no new borrowing. The issuer has *most likely*:
+* not breached the covenant.
+- breached the covenant and is in default.
+- breached the covenant but may cure it by reducing dividends.
+> Это incurrence test: он проверяется в момент выпуска нового долга. Показатель вырос сам, нарушения нет, но занять ещё компания уже не может.
+## Считаем показатели
+| Norvat Textile, млрд сум | За 12 месяцев |
+| Долг | 210 |
+| Деньги | 20 |
+| EBITDA | 56 |
+| EBIT | 40 |
+| Проценты | 15 |
+Ковенанты: **Debt/EBITDA ≤ 3,5**, **EBITDA/Interest ≥ 3,0**. Проверка каждый квартал.
+? [FS11] Norvat's ratio of total debt to EBITDA is *closest* to:
+* 3.75.
+- 3.39.
+- 5.25.
+> 210 / 56 = 3,75 — выше 3,5, нарушение. 3,39 — это net debt / EBITDA: с ним ковенант был бы соблюдён. Поэтому слово «чистый» в определении долга стоит дорого.
+#= 210/56 ~ 3.75
+#= 190/56 ~ 3.39
+? [FI16] With debt unchanged, the minimum increase in EBITDA that would bring Norvat back into compliance is *closest* to:
+* 7.1%.
+- 6.7%.
+- 25.0%.
+> Нужна EBITDA 210 / 3,5 = 60. Рост 60 / 56 − 1 = 7,1%. 6,7% — это недостача 4, поделённая на 60 вместо 56.
+#= 100*(210/3.5/56-1) ~ 7.1
+## Клиент приносит «исправленную» EBITDA
+Финансовый директор предлагает прибавить к EBITDA 6 млрд «разовых» расходов на простой цеха. Тогда EBITDA 62, показатель 3,39, всё в порядке. Ты смотришь прошлые годы: такая же строка была и в позапрошлом, и в прошлом.
+#= 210/62 ~ 3.39
+? [FS10] Similar "non-recurring" charges have appeared in each of the past three years. When calculating the ratio, an analyst should *most appropriately*:
+* treat the charges as recurring and leave EBITDA unadjusted.
+- add the charges back because management classifies them as unusual.
+- add back the average of the three annual charges.
+> Расход, который повторяется каждый год, не разовый. Прибавлять нельзя ни целиком, ни в среднем.
+## Что происходит после нарушения
+Нарушение ковенанта — это **technical default**: платежи идут вовремя, но кредитор получает права. Обычно события идут так: период на исправление (**cure period**), затем **waiver** (разовое согласие не считать нарушением) или **reset** (новый уровень), часто за комиссию, повышенную маржу или дополнительный залог. Крайний случай — **acceleration**, требование вернуть всё сразу.
+? [FI1] Norvat's covenant breach is declared an event of default. A second lender, whose own covenants are met, is now entitled to demand repayment. This right *most likely* results from:
+* a cross-default clause.
+- a negative pledge clause.
+- a pari passu clause.
+> Cross-default: дефолт по одному долгу считается дефолтом по другому. Поэтому один нарушенный ковенант может поднять весь долг компании.
+? [CF3] A covenant that limits dividends when leverage is high *primarily* addresses the conflict of interest between:
+* shareholders and creditors.
+- shareholders and managers.
+- controlling and minority shareholders.
+> Дивиденд уносит из компании деньги, которые обеспечивали долг. Акционеру выгодно, кредитору нет.
+## На работе
+- Читай **определения**, а не название коэффициента: долг чистый или общий, входят ли аренда и гарантии, что разрешено прибавлять к EBITDA.
+- Считай **запас до черты** в процентах EBITDA, а не «соблюдён / не соблюдён». У Norvat запаса нет: EBITDA на 6,7% ниже нужной.
+- Проверь, к чему привяжет cross-default в других договорах.
+- Нарушение — повод поговорить с клиентом рано. Waiver без условий почти всегда хуже, чем waiver с планом.
+
+@@ B3 | Факторинг: цена, регресс и отчётность | 25 | Поставщик супермаркетов продаёт дебиторку
+%% Virelo поставляет бакалею в сети супермаркетов. Отсрочка 60 дней, зарплаты и сырьё нужны сейчас. Клиент спрашивает: кредитная линия или факторинг?
+## Что продаётся
+**Factoring** — продажа дебиторки. Фактор платит часть сразу (**advance**), остаток (**reserve**) — после оплаты покупателем, минус проценты и комиссия.
+| | Без регресса (non-recourse) | С регрессом (with recourse) |
+| Покупатель не заплатил | потеря фактора | поставщик возвращает деньги |
+| Чей кредитный риск | покупателя | поставщика |
+| По сути | продажа актива | кредит под залог дебиторки |
+| На балансе поставщика | дебиторка обычно уходит | дебиторка обычно остаётся, появляется долг |
+? [CF4] Factoring of accounts receivable is *best described* as:
+* a sale of receivables to a third party, usually at a discount.
+- a bank loan for which receivables remain with the borrower as collateral.
+- a discount offered to customers in exchange for early payment.
+> Второй вариант — кредит под залог дебиторки (assignment). Третий — скидка за раннюю оплату, trade discount.
+## Сколько это стоит
+Счёт на 1 000 млн сум, оплата через 60 дней. Advance 90%, ставка 26% годовых на выданную сумму, комиссия 0,8% от счёта. Проценты и комиссию фактор удерживает сразу.
+? [CF4] The total cost of factoring this invoice is *closest* to:
+* 46.5 million.
+- 38.5 million.
+- 50.7 million.
+> Проценты: 900 × 26% × 60 / 365 = 38,5. Комиссия: 1 000 × 0,8% = 8. Вместе 46,5. 50,7 выходит, если проценты считать со всего счёта, а не с advance.
+#= 900*0.26*60/365+8 ~ 46.5
+? [CF4] The seller receives the advance net of the total cost at the start. The effective annual cost of the funds received is *closest* to:
+* 38.1%.
+- 33.1%.
+- 26.0%.
+> На руки 900 − 46,5 = 853,5. За 60 дней: 46,5 / 853,5 = 5,44%. В год: 1,0544^(365/60) − 1 = 38,1%. 33,1% — то же без сложного процента, 26% — ставка из тарифа.
+#= 100*((1+46.4658/853.5342)**(365/60)-1) ~ 38.1
+Для сравнения: линия под 28% годовых с выплатой процентов каждые 60 дней стоит 31,5% эффективных. Факторинг дороже, но в цену входят проверка покупателей, сбор денег и, если он без регресса, защита от неплатежа.
+#= 100*((1+0.28*60/365)**(365/60)-1) ~ 31.5
+## Что увидит аналитик
+| Virelo, млрд сум | До | После продажи 120 |
+| Выручка за год | 1 825 | 1 825 |
+| Дебиторка | 300 | 180 |
+| Долг | 200 | 200 |
+| EBITDA | 80 | 80 |
+? [FS11] Based on year-end receivables, the sale of receivables changes Virelo's days sales outstanding from 60 days to a level *closest* to:
+* 36 days.
+- 24 days.
+- 40 days.
+> 180 / 1 825 × 365 = 36. Покупатели не стали платить быстрее, просто часть долга теперь не на балансе.
+#= 180/1825*365 ~ 36
+? [FS10] The receivables were sold with full recourse, yet Virelo removed them from its balance sheet. To compare Virelo with peers, an analyst should *most appropriately* add 120 to:
+* both receivables and debt.
+- receivables only.
+- both receivables and equity.
+> Риск неплатежа остался у Virelo, значит, по сути это заём под дебиторку. Возвращаем актив и признаём долг.
+? [FS11] After this adjustment, Virelo's ratio of debt to EBITDA is *closest* to:
+* 4.0.
+- 2.5.
+- 1.0.
+> (200 + 120) / 80 = 4,0 вместо 2,5. Для ковенанта 3,5 разница решающая.
+#= (200+120)/80 ~ 4
+!! Рост CFO после продажи дебиторки — **разовый**: деньги следующего квартала пришли раньше. Повторить можно, только продавая всё больше.
+## Чей риск берёт фактор
+? [FI14] In a non-recourse factoring agreement, the factor's credit risk depends *primarily* on the:
+* creditworthiness of the seller's customers.
+- profitability of the seller.
+- value of the seller's inventory.
+> Платят покупатели, поэтому анализируют их. Поставщик важен по-другому: подлинность счетов, возвраты, споры о качестве.
+## На работе
+- Сначала выясни: с регрессом или без. От этого зависит, **чей лимит** занимать.
+- Посмотри на концентрацию: если 70% дебиторки — одна сеть, это заявка на риск этой сети.
+- Спроси про возвраты, бонусы и ретробонусы сетей: сумма счёта и сумма оплаты могут сильно отличаться.
+- Переводи тариф в **эффективную ставку** на полученные деньги, иначе клиент сравнивает несравнимое.
+
+@@ B4 | Оборотный капитал: какой нужен лимит | 25 | Дистрибьютор растёт и просит больше денег
+%% Dresco, дистрибьютор бытовой техники. Продажи растут, деньги заканчиваются. Собственник не понимает почему: прибыль ведь есть.
+## Сколько дней деньги в пути
+| Dresco, млрд сум | |
+| Выручка | 730 |
+| COGS | 584 |
+| Запасы | 96 |
+| Дебиторка | 80 |
+| Кредиторка | 64 |
+| Деньги | 10 |
+| Краткосрочный кредит | 60 |
+? [CF4] Using year-end balances, Dresco's cash conversion cycle is *closest* to:
+* 60 days.
+- 20 days.
+- 140 days.
+> DOH = 96/584 × 365 = 60. DSO = 80/730 × 365 = 40. DPO = 64/584 × 365 = 40. CCC = 60 + 40 − 40 = 60. 140 — если кредиторку прибавить.
+#= 96/584*365+80/730*365-64/584*365 ~ 60
+## Рост съедает деньги
+Оборотный капитал в работе: 96 + 80 − 64 = 112. Если дни не меняются, он растёт вместе с продажами.
+? [FS12] Sales and cost of goods sold are forecast to grow 25% while days of inventory, receivables, and payables stay constant. The additional investment in working capital is *closest* to:
+* 28.
+- 16.
+- 44.
+> 112 × 25% = 28. 44 получится, если забыть, что поставщики тоже дадут больше отсрочки. Прибыль эти 28 может и не покрыть, отсюда вопрос собственника.
+#= (96+80-64)*0.25 ~ 28
+## Ликвидность: на чём сидит компания
+Краткосрочные обязательства: 64 + 60 = 124.
+? [CF4] Dresco's quick ratio is *closest* to:
+* 0.73.
+- 1.50.
+- 0.08.
+> (10 + 80) / 124 = 0,73. Current ratio = 186/124 = 1,5. Большой разрыв между ними говорит: ликвидность держится на складе. 0,08 — это cash ratio.
+#= (10+80)/124 ~ 0.73
+#= 186/124 ~ 1.5
+? [CF4] The bank unexpectedly reduces Dresco's committed credit line. This is *best described* as:
+* a pull on liquidity.
+- a drag on liquidity.
+- a secondary source of liquidity.
+> Pull — деньги уходят раньше или их стало меньше. Drag — деньги приходят позже: просроченная дебиторка, неликвид на складе.
+## Скидка поставщика или кредит
+Поставщик предлагает **2/10 net 40**. Линия банка стоит Dresco 24% эффективных в год.
+? [CF4] Dresco should *most appropriately*:
+* borrow from the bank to pay on day 10, because forgoing the discount costs about 27.9%.
+- pay on day 40, because forgoing the discount costs about 20.2%.
+- pay on day 40, because trade credit has no explicit interest cost.
+> Дополнительные дни: 40 − 10 = 30. (1 + 0,02/0,98)^(365/30) − 1 = 27,9%, это дороже 24%. 20,2% — ошибка: взяли 40 дней вместо 30.
+#= 100*((1+0.02/0.98)**(365/30)-1) ~ 27.9
+#= 100*((1+0.02/0.98)**(365/40)-1) ~ 20.2
+## Чем финансировать
+Часть оборотки сезонная: завезли технику к лету, продали, погасили. Но минимальный склад и дебиторка есть всегда — это **permanent** working capital.
+? [CF4] Dresco finances its permanent working capital with a one-year credit line. This approach is *best described* as:
+* aggressive, with exposure to rollover risk.
+- conservative, with a higher cost of funds.
+- moderate, with maturities matched to asset lives.
+> Постоянную потребность закрыли коротким долгом: дешевле, но каждый год зависишь от продления. Moderate — это когда постоянная часть на длинных деньгах, а сезонная на коротких.
+## На работе
+- Лимит считай от **цикла и плана продаж**, а не от оборота по счёту.
+- Если линия ни разу за год не опускалась близко к нулю, она финансирует постоянную потребность. Предложи часть перевести в срочный кредит.
+- Разложи дебиторку и склад по возрасту: 60 дней в среднем могут скрывать полгода по каждому пятому товару.
+
+@@ B5 | Банковская гарантия: долг, которого не видно | 25 | Подрядчик просит гарантии под контракт
+%% Parvon Construction выиграла контракт на 200 млрд сум. Заказчик требует гарантию исполнения 10% и гарантию возврата аванса 30%. Денег банк пока не выдаёт, но риск берёт сразу.
+## Что это такое
+| Гарантия | Сумма | Когда заплатит банк |
+| **Performance** (исполнения) | 20 | подрядчик сорвал работы |
+| **Advance payment** (возврата аванса) | 60 | аванс получен, а работы не сделаны |
+Для подрядчика это **условное обязательство** (contingent liability): в балансе долга нет, но в примечаниях он обязан раскрыть. Для банка — внебалансовый риск, который за один день может стать кредитом.
+? [FI1] A bond issuer's payments are backed by an unconditional guarantee from a bank. The guarantee is *best described* as:
+* an external credit enhancement.
+- an internal credit enhancement.
+- an affirmative covenant.
+> Поддержка третьей стороны — внешняя: гарантия банка, surety bond, аккредитив. Внутренняя — это субординация, избыточное обеспечение, резервный счёт.
+? [DE2] A bank that issues a guarantee in return for a fee has a position *most similar* to that of a:
+* credit protection seller in a credit default swap.
+- credit protection buyer in a credit default swap.
+- buyer of a put option on the guaranteed party's bonds.
+> Получает небольшую комиссию, платит при кредитном событии. Прибыль ограничена, убыток — почти вся сумма.
+## Сколько должна стоить гарантия
+Обе гарантии вместе — 80. Банк оценивает вероятность требования в 5% в год, потери после взыскания — 45%.
+? [FI14] The bank's expected annual loss on the guarantees is *closest* to:
+* 1.8 billion.
+- 2.2 billion.
+- 4.0 billion.
+> 80 × 5% × 45% = 1,8. 4,0 — забыли про взыскание, 2,2 — взяли recovery 55% вместо LGD.
+#= 80*0.05*0.45 ~ 1.8
+? [FI14] The minimum annual fee, as a percentage of the guaranteed amount, that covers expected loss is *closest* to:
+* 2.25%.
+- 2.75%.
+- 5.00%.
+> PD × LGD = 5% × 45% = 2,25%. При комиссии 2% банк берёт 1,6 против ожидаемых потерь 1,8 и ещё не заработал на капитал и расходы.
+#= 100*0.05*0.45 ~ 2.25
+## Добавляем в анализ
+У Parvon долг 150, EBITDA 60. Аванс 60 уже получен и потрачен на технику.
+? [FS11] An analyst treats the advance payment guarantee as debt because the advance has already been spent. The adjusted ratio of debt to EBITDA is *closest* to:
+* 3.5.
+- 2.5.
+- 3.8.
+> (150 + 60) / 60 = 3,5 против 2,5 по балансу. 3,8 — если добавить и гарантию исполнения, но под неё пока ничего не потрачено.
+#= (150+60)/60 ~ 3.5
+#= (150+80)/60 ~ 3.83
+? [FS2] Parvon recognizes revenue over time based on costs incurred. The contract price is 200, total expected costs are 160, and costs incurred to date are 48. The gross profit recognized to date is *closest* to:
+* 12.
+- 8.
+- 40.
+> Готовность 48/160 = 30%. Выручка 60, прибыль 60 − 48 = 12. Если ожидаемые затраты занизить, готовность и прибыль вырастут на бумаге, поэтому смету проверяют отдельно.
+#= 48/160*200-48 ~ 12
+## На работе
+- Прочитай **текст гарантии**: безусловная или нужны доказательства, как уменьшается сумма по мере работ, когда истекает.
+- Спроси, куда пойдёт аванс. Целевой счёт с контролем платежей снижает риск сильнее, чем ещё один залог.
+- Сложи **все** гарантии клиента во всех банках и сравни с капиталом: подрядчики любят брать контракты быстрее, чем растёт команда.
+
+@@ B6 | Инвестпроект: IRR выше ставки кредита | 25 | Собственник уверен, что проект окупится
+%% Zelkon, производитель упаковки, хочет новую линию за 100 млрд сум. Собственник говорит: «Доходность проекта 21%, кредит после налога стоит меньше 20%, значит, выгодно». Проверим.
+## Цена капитала
+Половина денег — кредит под 23%, половина — собственные. Собственник хочет 30% на свой капитал. Налог на прибыль 15%.
+? [CF6] Zelkon's weighted average cost of capital for the project is *closest* to:
+* 24.8%.
+- 22.5%.
+- 26.5%.
+> 0,5 × 23% × (1 − 0,15) + 0,5 × 30% = 9,8% + 15% = 24,8%. 26,5% — без налога, 22,5% — налоговую поправку применили и к капиталу.
+#= 100*(0.5*0.23*0.85+0.5*0.3) ~ 24.8
+## Считаем проект
+| Год | 0 | 1 | 2 | 3 | 4 |
+| Поток, млрд сум | −100 | 40 | 45 | 40 | 30 |
+KK `CF` −100, 40, 45, 40, 30; `NPV` I = 24.8, `CPT`; затем `IRR` `CPT`.
+? [CF5] At a discount rate of 24.8%, the project's net present value is *closest* to:
+* −6.1.
+- 2.2.
+- 55.0.
+> 32,1 + 28,9 + 20,6 + 12,4 − 100 = −6,1. 55 — сумма без дисконтирования, 2,2 — если взять 20%.
+#= 40/1.248+45/1.248**2+40/1.248**3+30/1.248**4-100 ~ -6.1
+#= 40/1.2+45/1.2**2+40/1.2**3+30/1.2**4-100 ~ 2.2
+? [CF5] The project's internal rate of return is 21.2%, which exceeds the 19.6% after-tax cost of debt. The *most appropriate* conclusion is to:
+* reject the project because its IRR is below the cost of capital.
+- accept the project because its IRR exceeds the cost of borrowing.
+- accept the project because its undiscounted cash flows exceed the investment.
+> Проект должен окупить **все** деньги, а не только дешёвую половину. 21,2% < 24,8%, и NPV говорит то же.
+#= 100*0.23*0.85 ~ 19.6
+#= 40/1.21204+45/1.21204**2+40/1.21204**3+30/1.21204**4 ~ 100
+!! Сравнивать IRR со ставкой кредита — частая ошибка в бизнес-планах. Кредит кажется дешёвым, потому что риск на себя взял капитал.
+## Что включать в поток
+? [CF5] Zelkon spent 3 billion last year on a feasibility study for the line. In the net present value calculation, this amount should be:
+* excluded, because it has already been incurred.
+- included, because it relates directly to the project.
+- included, but only on an after-tax basis.
+> Sunk cost: деньги уже потрачены и не вернутся при любом решении. Включают только то, что изменится из-за проекта, в том числе упущенные возможности и влияние на другие продукты.
+? [CF5] Commissioning is delayed, so each operating cash inflow arrives one year later than planned. At 24.8%, the net present value is *closest* to:
+* −24.8.
+- −6.1.
+- −7.6.
+> Приведённые притоки 93,9 делим ещё раз на 1,248 = 75,2. Минус 100 = −24,8. Год задержки добавил к минусу ещё 18,7. −7,6 — ошибка: на 1,248 умножили сам NPV.
+#= (40/1.248+45/1.248**2+40/1.248**3+30/1.248**4)/1.248-100 ~ -24.8
+## А кредит вернут?
+? [FI16] Which statement about the lender's position is *most accurate*?
+* The loan may be repaid in full even though the project's net present value is negative.
+- A negative net present value means the project's cash flows cannot cover debt service.
+- The lender's return increases if the project's net present value exceeds expectations.
+> Суммарный поток 155 против кредита 50 с процентами: на долг хватает. Недобор ляжет на собственника, его доходность будет ниже 30%. Банк при этом в росте не участвует, только в провале.
+## На работе
+- Попроси модель, а не слайд с IRR, и проверь ставку дисконтирования.
+- Первым делом сдвинь запуск на полгода и год. Задержка опаснее, чем цена сырья на пару процентов выше.
+- Отрицательный NPV не запрещает кредит, но говорит, что собственник разрушает стоимость: на следующий проект денег у него будет меньше.
+
+@@ B7 | Залог: почему 125% покрытия мало | 20 | Мебельная фабрика и цех в залоге
+%% Lumeri, мебельная фабрика, кредит 80 млрд сум. В залоге цех с рыночной оценкой 100. Покрытие 125%, вроде бы всё закрыто. Посчитаем, что останется при продаже.
+## От оценки к деньгам
+| Шаг | Млрд сум |
+| Рыночная оценка | 100 |
+| Скидка при срочной продаже 35% | −35 |
+| Расходы на взыскание и продажу | −5 |
+| Останется банку | 60 |
+? [FI14] Ignoring the time needed to sell the property, the loss given default on the 80 billion loan is *closest* to:
+* 25.0%.
+- 0.0%.
+- 18.8%.
+> Вернём 60 из 80, recovery 75%, LGD 25%. 0% — если верить оценке, 18,8% — если забыть про расходы.
+#= 100*(1-60/80) ~ 25
+#= 100*(1-65/80) ~ 18.75
+## Время тоже стоит денег
+Суд, торги, повторные торги: деньги придут через два года. Ставка дисконтирования 20%.
+? [QM4] The present value of 60 billion received in two years, discounted at 20% compounded annually, is *closest* to:
+* 41.7 billion.
+- 42.9 billion.
+- 50.0 billion.
+> 60 / 1,2² = 41,7. 42,9 — простые проценты, 50 — один год вместо двух.
+#= 60/1.2**2 ~ 41.7
+Значит, честная LGD = 1 − 41,7/80 = 47,9%, почти вдвое больше.
+#= 100*(1-60/1.44/80) ~ 47.9
+? [FI14] The annual probability of default is 4% and exposure at default is 80 billion. Using a loss given default of 47.9%, the expected annual loss is *closest* to:
+* 1.5 billion.
+- 0.8 billion.
+- 3.2 billion.
+> 80 × 4% × 47,9% = 1,5. С «бумажной» LGD 25% вышло бы 0,8.
+#= 80*0.04*0.479 ~ 1.5
+## Кто ещё стоит в очереди
+Выясняется, что цех уже заложен другому банку по кредиту 30, и тот первый в очереди.
+? [FI16] Another bank holds a first lien on the property securing a 30 billion loan. If the property yields 60 billion after costs, the second-lien lender owed 80 billion will receive from the property an amount *closest* to:
+* 30 billion.
+- 44 billion.
+- 60 billion.
+> Сначала первый банк: 30. Второму остаётся 60 − 30 = 30. 44 — если делить пропорционально, но у первой очереди приоритет, а не доля.
+#= 60-30 ~ 30
+#= 60*80/110 ~ 43.6
+? [FI14] Holding the borrower's operating performance constant, adding high-quality collateral to a loan *most likely*:
+* lowers the loss given default.
+- lowers the borrower's operating cash flow volatility.
+- raises the recovery rate and the probability of default equally.
+> Залог работает **после** дефолта. Поток, из которого платят, от него не улучшается, хотя стимул платить у собственника появляется.
+## На работе
+- Считай залог по цепочке: оценка, скидка, расходы, **время**, очередь.
+- Проверь обременения в реестре до комитета, а не перед подписанием.
+- Специальное оборудование и цех в промзоне продаются дольше, чем квартира. Скидка должна это отражать.
+- Хороший залог не исправляет слабый поток: он уменьшает убыток, а не вероятность его получить.
+
+@@ B8 | Валютный кредит при выручке в сумах | 25 | Импортёр выбирает между 9% и 23%
+%% Tessaro импортирует стройматериалы и продаёт их внутри страны за сумы. Банк предлагает 5 млн долларов под 9% или сумовый кредит под 23%. Клиент уверен, что 9% дешевле.
+## Что уже сидит в разнице ставок
+Курс 12 000 сум за доллар. Если рынки свободны, форвард определяет **covered interest parity**: более высокая ставка в сумах означает более дорогой доллар в будущем.
+? [EC8] The spot rate is 12,000 UZS/USD. One-year interest rates are 23% in UZS and 9% in USD. The one-year no-arbitrage forward rate is *closest* to:
+* 13,541 UZS/USD.
+- 10,634 UZS/USD.
+- 13,680 UZS/USD.
+> 12 000 × 1,23 / 1,09 = 13 541. Ставка валюты цены (UZS) идёт в числитель. 13 680 — просто прибавили разницу 14%.
+#= 12000*1.23/1.09 ~ 13541
+? [EC8] The depreciation of the UZS against the USD, measured as the percentage increase in UZS/USD, at which the two loans cost the same over one year is *closest* to:
+* 12.8%.
+- 11.4%.
+- 14.0%.
+> 1,23 / 1,09 − 1 = 12,8%. Если доллар подорожает сильнее, дешёвый кредит станет дорогим. 11,4% — то же движение, посчитанное с другой стороны, 14% — простая разность.
+#= 100*(1.23/1.09-1) ~ 12.8
+#= 100*(1-1.09/1.23) ~ 11.4
+## Если доллар подорожает на 15%
+? [EC7] The UZS/USD rate rises 15% during the year. The effective cost of the USD loan in UZS terms is *closest* to:
+* 25.4%.
+- 24.0%.
+- 10.4%.
+> 1,09 × 1,15 − 1 = 25,4%: дороже сумового кредита. 24% — сложили 9 и 15, но дорожают и проценты тоже.
+#= 100*(1.09*1.15-1) ~ 25.4
+EBITDA Tessaro — 24 млрд сум. Долг 5 млн долларов по старому курсу — 60 млрд.
+? [FS11] After the 15% increase in UZS/USD, with EBITDA unchanged, the ratio of debt to EBITDA is *closest* to:
+* 2.9.
+- 2.5.
+- 3.3.
+> Долг 69, показатель 69/24 = 2,9 вместо 2,5. Компания не заняла ни доллара, а ковенант мог нарушиться.
+#= 5*13.8/24 ~ 2.9
+## Как закрыть риск
+? [DE2] To hedge its obligation to repay USD in one year, Tessaro should *most appropriately* take:
+* a long position in a USD forward contract.
+- a short position in a USD forward contract.
+- a long position in a put option on USD.
+> Доллары понадобятся, значит, их покупают вперёд. Put на доллар защищает того, у кого доллары есть.
+? [DE3] Tessaro's competitor earns most of its revenue in USD and also borrows in USD. The competitor's approach is *best described* as:
+* a natural hedge that offsets currency exposure.
+- a speculative position in USD.
+- a hedge that requires daily settlement of gains and losses.
+> Выручка и долг в одной валюте гасят друг друга без деривативов. Поэтому валюту кредита подбирают под валюту **выручки**, а не под ставку.
+## На работе
+- Первый вопрос по валютному кредиту — в чём выручка, а не какая ставка.
+- Формально импортёр может поднять цены вслед за курсом. Проверь на прошлых скачках, получалось ли и с какой задержкой.
+- Стресс по курсу прогоняй и через прибыль, и через ковенанты: долг пересчитывают сразу, а выручка догоняет месяцами.
+
+@@ B9 | Плавающая ставка и своп | 25 | Логистическая компания боится роста ставки
+%% Orlena Logistics заняла 100 млрд сум: базовая ставка плюс 5%, пересмотр каждый квартал. Сейчас база 14%. В договоре ковенант: EBIT/Interest не ниже 2,0.
+## Как считается платёж
+$$\text{Coupon rate}=MRR+\text{Quoted margin}$$
+Ставку на период фиксируют **в начале**, платят **в конце**.
+? [FI8] The reference rate resets from 14.0% to 15.5% at the start of the quarter. The quoted margin is 5% and the principal is 100 billion. The interest payment at the end of the quarter is *closest* to:
+* 5.125 billion.
+- 4.750 billion.
+- 3.875 billion.
+> (15,5% + 5%) / 4 × 100 = 5,125. 4,75 — по старой базе, 3,875 — забыли маржу.
+#= (0.155+0.05)/4*100 ~ 5.125
+## Где сработает ковенант
+EBIT Orlena — 40 млрд в год. При базе 14% проценты 19, покрытие 2,1.
+#= 40/19 ~ 2.1
+? [FS11] Assuming EBIT stays at 40 billion, the highest reference rate at which Orlena still meets the covenant is *closest* to:
+* 15.0%.
+- 16.0%.
+- 20.0%.
+> Проценты не больше 40 / 2 = 20, то есть 20% от 100. Минус маржа 5% — база 15%. До нарушения один процентный пункт.
+#= 100*(40/2/100-0.05) ~ 15
+## Превращаем плавающую в фиксированную
+Банк предлагает своп: Orlena платит **фиксированные 15%** и получает **базовую ставку** на номинал 100.
+? [DE7] After entering the swap, Orlena's effective annual borrowing rate is *closest* to:
+* 20%.
+- 19%.
+- 15%.
+> По кредиту база + 5%, по свопу + 15% − база. База сокращается: 5% + 15% = 20%, что бы ни происходило на рынке.
+#= 5+15 ~ 20
+? [DE7] The reference rate falls to 12% for a full year. On the swap alone, Orlena:
+* pays a net amount of 3 billion.
+- receives a net amount of 3 billion.
+- pays a net amount of 8 billion.
+> Платит 15, получает 12, нетто −3. Кредит при этом подешевел до 17. Вместе те же 20: это цена определённости, а не ошибка.
+#= 100*(0.15-0.12) ~ 3
+? [DE7] After the swap is entered, market interest rates rise across all maturities. The value of the swap to Orlena *most likely*:
+* becomes positive.
+- becomes negative.
+- remains zero until the first settlement date.
+> Он платит старые, теперь низкие 15%, а получает растущую базу. Нулевая стоимость бывает только на старте.
+## Кому досталась ставка
+? [FI8] Compared with a fixed-rate loan to the same borrower, a floating-rate loan *most likely* exposes the lender to:
+* less interest rate risk but potentially more credit risk.
+- more interest rate risk and less credit risk.
+- the same interest rate risk and the same credit risk.
+> Процентный риск ушёл к заёмщику. Но когда ставка растёт, растёт и его платёж, и слабый заёмщик перестаёт справляться. Риск не исчез, он сменил название.
+## На работе
+- В стресс-тест плавающего кредита ставь рост базы, а не только падение выручки.
+- Ищи ставку, при которой нарушается ковенант: одна цифра объясняет риск лучше таблицы.
+- Своп — это тоже кредитный риск на клиента: если ставка упадёт, должен будет он. Под него нужен лимит.
+
+@@ B10 | Качество прибыли: рост без денег | 25 | Сеть электроники показывает рекордный год
+%% Kolvar, сеть магазинов электроники. Прибыль растёт третий год, собственник просит увеличить лимит. Посмотри на три строки ниже прибыли.
+## Прибыль есть, денег нет
+| Kolvar, млрд сум | Год 1 | Год 2 | Год 3 |
+| Выручка | 500 | 560 | 650 |
+| Чистая прибыль | 30 | 36 | 45 |
+| CFO | 28 | 15 | −6 |
+| Дебиторка | 60 | 85 | 130 |
+| Запасы | 70 | 88 | 120 |
+? [FS11] Using year-end receivables, days sales outstanding in Year 3 is *closest* to:
+* 73 days.
+- 44 days.
+- 60 days.
+> 130 / 650 × 365 = 73. В первом году было 44. 60 — если взять среднюю дебиторку; в вопросе сказано year-end.
+#= 130/650*365 ~ 73
+#= 60/500*365 ~ 43.8
+? [FS10] The combination of trends in Kolvar's net income, operating cash flow, and receivables *most likely* indicates:
+* aggressive revenue recognition.
+- conservative provisioning for bad debts.
+- an improvement in collection efficiency.
+> Выручка выросла на 30%, дебиторка на 117%, а CFO ушёл в минус. Либо продают тем, кто не платит, либо признают выручку раньше времени.
+#= 100*(130/60-1) ~ 116.7
+#= 100*(650/500-1) ~ 30
+## Как рисуют выручку
+Аудитор находит в декабре крупную отгрузку: счёт выставлен, товар лежит на складе Kolvar, покупатель «заберёт весной».
+? [FS10] This transaction is *best described* as:
+* a bill-and-hold arrangement.
+- channel stuffing.
+- a barter transaction.
+> Bill-and-hold: выручку признали, товар остался у продавца. Channel stuffing — товар отгрузили, но больше, чем дистрибьютору нужно.
+## Склад
+Среди запасов телефоны прошлого поколения: себестоимость 20, продать можно за 9, расходы на продажу 1.
+? [FS6] The write-down required for these phones is *closest* to:
+* 12.
+- 11.
+- 10.
+> NRV = 9 − 1 = 8. Списание 20 − 8 = 12. 11 — забыли расходы на продажу.
+#= 20-(9-1) ~ 12
+## Чистим EBITDA
+Отчётная EBITDA — 80, долг — 240. Внутри EBITDA прибыль от продажи магазина 9 и страховая выплата 4.
+? [FS10] Excluding the non-recurring items, Kolvar's ratio of debt to EBITDA is *closest* to:
+* 3.6.
+- 3.0.
+- 2.6.
+> EBITDA без разового: 80 − 9 − 4 = 67. 240 / 67 = 3,6 против отчётных 3,0. 2,6 — если разовое прибавить.
+#= 240/(80-9-4) ~ 3.6
+#= 240/93 ~ 2.6
+## Что скажет аудитор
+? [FS1] The auditor concludes that the statements are fairly presented except for the valuation of inventory, which is misstated but not pervasive. The auditor will *most likely* issue:
+* a qualified opinion.
+- an adverse opinion.
+- a disclaimer of opinion.
+> Qualified — «за исключением». Adverse — отчётность искажена в целом. Disclaimer — аудитор не смог собрать доказательства.
+## На работе
+- Поставь рядом чистую прибыль и CFO за три года. Расхождение в одну сторону — первый вопрос клиенту.
+- Дебиторка растёт быстрее выручки: проси расшифровку по срокам и по покупателям, отдельно связанные стороны.
+- Декабрьскую выручку сверь с январскими возвратами.
+- Читай абзац после заключения аудитора: там часто больше, чем в самом заключении.
+
+@@ B11 | Группа компаний: кому ты на самом деле даёшь | 20 | Заёмщик — холдинг, а деньги в «дочке»
+%% Arveto Group. Кредит просит холдинг: у него известное имя и красивая консолидированная отчётность. Завод, выручка и деньги — в дочерней компании.
+## Где лежит актив
+| | Холдинг | «Дочка» |
+| Активы | доля в «дочке» | завод и оборотка, 300 |
+| Долг и кредиторы | 100, твой кредит | 220 |
+Допустим, дело дошло до продажи. Активы «дочки» дают 250. Её кредиторы стоят первыми, холдингу достаётся остаток как акционеру.
+? [FI16] The subsidiary's assets are liquidated for 250, and its creditors are owed 220. The recovery rate on the holding company's 100 of debt is *closest* to:
+* 30%.
+- 78%.
+- 100%.
+> 250 − 220 = 30 уходит холдингу, 30 из 100 — 30%. 78% вышло бы, если бы все кредиторы стояли в одной очереди: 250/320.
+#= 100*(250-220)/100 ~ 30
+? [FI16] The lender's position in this case is *best described* as:
+* structurally subordinated to the subsidiary's creditors.
+- contractually subordinated to the subsidiary's creditors.
+- pari passu with the subsidiary's creditors.
+> В договоре нет ни слова о субординации, её создаёт структура группы. Это и делает её опасной: в документах её не видно.
+## Гарантия «дочки»
+Ты просишь **upstream guarantee**: «дочка» отвечает по кредиту холдинга. Теперь твоё требование стоит наравне с её необеспеченными кредиторами.
+? [FI16] With an enforceable guarantee from the subsidiary, all creditors rank equally. The recovery rate on the holding company's debt is *closest* to:
+* 78%.
+- 30%.
+- 45%.
+> 250 / (220 + 100) = 78%. Одна подпись подняла возврат с 30% до 78%. Проверь, что закон и устав «дочки» такую гарантию допускают.
+#= 100*250/320 ~ 78
+? [FI1] The subsidiary's lenders want to prevent it from giving future creditors security over the plant. They would *most likely* require:
+* a negative pledge clause.
+- a cross-default clause.
+- a pari passu clause.
+> Negative pledge запрещает закладывать активы другим. Pari passu только держит равную очередь среди необеспеченных.
+## Деньги внутри группы
+«Дочка» выдала беспроцентный заём другой фирме того же собственника. В холдинге об этом сказали между делом.
+? [CF3] An interest-free loan from the subsidiary to another company owned by the controlling shareholder is *most likely* an example of:
+* self-dealing through a related-party transaction.
+- empire building by management.
+- excessive risk aversion by management.
+> Деньги, из которых должны платить кредиторам и миноритариям, ушли собственнику. Такие займы ищут в примечании о связанных сторонах.
+## На работе
+- Нарисуй схему группы: кто заёмщик, где активы, где деньги, где уже есть чужой долг.
+- Консолидированная отчётность показывает группу так, будто она одна компания. Твой должник — **одно юрлицо**, проси и его отдельный баланс.
+- Поручительства и гарантии бери от тех, у кого поток, а не от тех, у кого громкое имя.
+
+@@ B12 | Синдицированный кредит | 25 | Большая сделка на несколько банков
+%% Solenta Energy берёт 300 млн долларов у группы банков. Твой банк входит с долей 60 млн. Посчитаем, сколько он заработает и что за риск берёт.
+## Кто есть кто
+**Lead arranger** собирает банки и документы, **agent** принимает и делит платежи, следит за ковенантами, **participants** дают деньги. Договор один, доля и риск у каждого свои: если один банк не выдал деньги, другие за него не обязаны.
+? [FI4] A syndicated loan is *best described* as a loan:
+* made by a group of lenders to a single borrower.
+- made by a single lender to a group of related borrowers.
+- converted into securities and sold to public investors.
+> Много кредиторов, один заёмщик. Третье — секьюритизация.
+? [PC6] By selling part of the loan to other banks, the lead arranger *most likely*:
+* reduces its exposure to a single borrower.
+- eliminates the borrower's probability of default.
+- increases the loan's expected recovery rate.
+> Часть риска передана. Сам заёмщик не стал ни надёжнее, ни слабее.
+## Из чего складывается доход
+| Условие | Значение |
+| Ставка | 9% годовых (база 5% + маржа 4%), пусть не меняется |
+| Upfront fee | 1% от доли, при подписании |
+| Commitment fee | 0,5% годовых на **невыбранную** часть |
+| Выбрано в первый год | 60% |
+? [FI4] The bank's share of the facility is 60 million, of which 60% is drawn for the whole first year. Its total first-year income from interest and fees is *closest* to:
+* 3.96 million.
+- 3.84 million.
+- 6.00 million.
+> Проценты 36 × 9% = 3,24. Commitment fee 24 × 0,5% = 0,12. Upfront 0,6. Вместе 3,96. 3,84 — забыли commitment fee, 6,00 — посчитали проценты со всей доли.
+#= 36*0.09+24*0.005+0.6 ~ 3.96
+## Доходность с учётом комиссии
+Пусть кредит выдан целиком, проценты раз в год, тело — в конце пятого года. Комиссия 1% удержана сразу, то есть банк отдал 99, а вернут ему 100.
+KK `N` 5, `PV` −99, `PMT` 9, `FV` 100, `CPT` `I/Y`.
+? [FI6] A lender advances 99 per 100 of principal on a five-year bullet loan that pays 9% annual interest. The lender's yield to maturity is *closest* to:
+* 9.26%.
+- 9.09%.
+- 10.00%.
+> N = 5, PV = −99, PMT = 9, FV = 100 → 9,26%. 9,09% — current yield, 10% — просто прибавили комиссию, хотя она одна на пять лет.
+#= 9/1.0925882+9/1.0925882**2+9/1.0925882**3+9/1.0925882**4+109/1.0925882**5 ~ 99.00
+## Как долго деньги в работе
+На деле Solenta просит погашать равными частями в конце 3-го, 4-го и 5-го года.
+? [FI2] The loan principal is repaid in three equal installments at the end of Years 3, 4, and 5. The weighted average life of the loan is *closest* to:
+* 4.0 years.
+- 3.0 years.
+- 5.0 years.
+> (3 + 4 + 5) / 3 = 4. Раз тело возвращают раньше, комиссию банк зарабатывает за меньший срок, и доходность чуть выше 9,26%.
+#= (3+4+5)/3 ~ 4
+## На работе
+- Разберись, какие решения принимает большинство банков, а какие только все вместе: снижение ставки и перенос сроков обычно требуют единогласия.
+- Сравнивай сделки по **доходности с комиссиями** на средний срок, а не по марже.
+- Невыбранная часть тоже занимает капитал и ликвидность. Commitment fee — плата именно за это.

@@ -6,6 +6,7 @@ import { solveTVM, npv, irr } from "../lib/finance.js";
 import { MODELS } from "../lib/ai.js";
 import { T, Tex } from "../lib/inline.jsx";
 import { Head, ruDate, plural } from "../ui/bits.jsx";
+import { Reminder } from "../ui/Reminder.jsx";
 
 // ---------- Формулы и словарь ----------
 export function Formulas() {
@@ -376,6 +377,7 @@ export function Settings() {
           <input type="date" value={st.start} max={st.exam} onChange={date("start")} />
         </label>
       </section>
+      <Reminder />
       <section>
         <h2>Вид и карточки</h2>
         <label className="field">
@@ -470,12 +472,13 @@ export function Settings() {
 
 export function More() {
   const L = [
+    ["#/bank", "Разборы сделок", "DSCR, ковенанты, факторинг и другое из банка"],
     ["#/formulas", "Формулы и термины", "Поиск по всем 10 темам"],
     ["#/figures", "Графики", "Все интерактивные графики из уроков"],
     ["#/calc", "Калькулятор BA II Plus", "Проверка ответов и нужные клавиши"],
     ["#/plan", "План до экзамена", "Недели, модули и дедлайны"],
     ["#/courses", "Курсы и материалы", "Бесплатные видео и платные курсы"],
-    ["#/settings", "Настройки", "Даты, перенос прогресса, оформление"],
+    ["#/settings", "Настройки", "Даты, напоминание, перенос прогресса"],
   ];
   return (
     <div className="page narrow">

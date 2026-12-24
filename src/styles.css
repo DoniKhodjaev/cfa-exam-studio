@@ -64,6 +64,7 @@ hr { border: 0; border-top: 1px solid var(--line); width: 100%; margin: 10px 0; 
 .muted { color: var(--soft); }
 sub { font-size: 0.72em; line-height: 0; }
 .nowrap { white-space: nowrap; }
+.right { text-align: right; }
 .tnum { font-variant-numeric: tabular-nums; }
 .warn { color: var(--no); }
 .okmsg { color: var(--ok); }
@@ -82,7 +83,7 @@ sub { font-size: 0.72em; line-height: 0; }
 .tabs { display: none; }
 main { min-width: 0; padding: 32px clamp(16px, 4vw, 56px) 80px; }
 .page { max-width: 1040px; margin: 0 auto; display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); }
-.page > section, .cols > section { display: grid; gap: 14px; align-content: start; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.page > section, .cols > section, .col-stack > section { display: grid; gap: 14px; align-content: start; min-width: 0; grid-template-columns: minmax(0, 1fr); }
 .page.narrow { max-width: 620px; }
 .page.quiz, .page.exam { max-width: 740px; gap: 20px; }
 .head { display: grid; gap: 8px; }
@@ -262,6 +263,14 @@ article .why { font-size: 1.12rem; line-height: 1.5; color: var(--soft); }
 .quiz-nav { padding-top: 6px; }
 .reviewed { display: grid; gap: 12px; padding: 22px 0; border-top: 1px solid var(--line); }
 details summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+.col-stack { display: grid; gap: 34px; align-content: start; min-width: 0; }
+
+/* Банковские разборы */
+.ask { display: grid; gap: 14px; margin-top: 10px; padding-top: 20px; border-top: 1px solid var(--line); }
+.ask + p, .ask + .trap, .ask + .math-row { margin-top: 12px; }
+.ctx { border: 1px solid var(--line); border-radius: 6px; padding: 0 16px; background: var(--panel); }
+.ctx[open] { padding-bottom: 14px; }
+.ctx > :not(summary) + * { margin-top: 12px; }
 .exam-clock { background: var(--lcd); color: var(--lcd-ink); border: 5px solid #23282d; border-radius: 6px; padding: 5px 9px; }
 .exam-clock.low { background: var(--yellow); }
 .navgrid { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }

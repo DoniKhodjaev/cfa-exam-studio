@@ -1,4 +1,5 @@
-import { parseContent } from "./parse.js";
+import { parseContent, parseExtra, parseBank } from "./parse.js";
+import bankText from "../../content/bank/cases.txt?raw";
 import simpleText from "../../content/simple/simple.txt?raw";
 import { GENERATORS, GEN_BY_MODULE, generate, rng } from "./generators.js";
 
@@ -6,6 +7,10 @@ const files = import.meta.glob("../../content/*.txt", { query: "?raw", import: "
 
 export const MODULES = {};
 for (const text of Object.values(files)) for (const m of parseContent(text)) MODULES[m.id] = m;
+
+// дополнительные вопросы: только для тестов уроков и тренажёра
+const extra = import.meta.glob("../../content/extra/*.txt", { query: "?raw", import: "default", eager: true });
+for (const text of Object.values(extra)) for (const m of parseExtra(text)) MODULES[m.id].quiz.push(...m.quiz);
 
 for (const l of simpleText.trim().split("\n")) {
   const k = l.indexOf(" | ");
@@ -34,12 +39,41 @@ export const weight = (t) => (t.w[0] + t.w[1]) / 2;
 const QMAP = {};
 for (const m of Object.values(MODULES)) for (const q of m.quiz) QMAP[q.id] = q;
 
+// ---------- Банковские разборы ----------
+export const BANK = parseBank(bankText);
+export const CASE = Object.fromEntries(BANK.map((c) => [c.id, c]));
+const BQ = {};
+const byModule = {};
+for (const c of BANK) {
+  c.qs = c.steps.flatMap((s) => s.items.filter((x) => x.q).map((x) => x.q));
+  for (const q of c.qs) {
+    BQ[q.id] = q;
+    const l = (byModule[q.m] ||= []);
+    if (!l.includes(c)) l.push(c);
+  }
+}
+export const casesOf = (m) => byModule[m] || [];
+// Условие к вопросу разбора, когда он встречается отдельно: таблицы прошлых шагов и текст текущего
+export function caseContext(q) {
+  const out = [];
+  for (const st of CASE[q.bank].steps) {
+    const k = st.items.findIndex((x) => x.q === q);
+    if (k < 0) {
+      out.push(...st.items.flatMap((x) => (x.blocks || []).filter((b) => b.t === "table")));
+      continue;
+    }
+    out.push(...st.items.slice(0, k).flatMap((x) => (x.blocks || []).filter((b) => b.t === "table" || /\d/.test(b.s || ""))));
+    break;
+  }
+  return out;
+}
+
 export function getQ(id) {
   if (id.startsWith("g:")) {
     const [, i, s] = id.split(":");
     return generate(+i, +s);
   }
-  return QMAP[id] || null;
+  return QMAP[id] || BQ[id] || null;
 }
 
 export const testQs = (m) => MODULES[m].quiz.filter((q) => !q.mock).map((q) => q.id);
@@ -53,6 +87,7 @@ export const COUNTS = {
   modules: Object.keys(MODULES).length,
   questions: Object.keys(QMAP).length,
   gens: GENERATORS.length,
+  bank: Object.keys(BQ).length,
 };
 
 function hash(s) {
@@ -60,7 +95,7 @@ function hash(s) {
   for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
   return h >>> 0;
 }
-const isNum = (s) => /^[−-]?[\d.,\s]+(%|×| bps| years| days| million)?\.?$/.test(s);
+const isNum = (s) => /^[−-]?[\d.,\s]+(%|×| bps| years| days| million| billion| UZS\/USD)?\.?$/.test(s);
 const val = (s) => parseFloat(s.replace("−", "-").replace(/[^\d.-]/g, ""));
 
 // Порядок вариантов: числа по возрастанию, как на экзамене; остальное перемешано.

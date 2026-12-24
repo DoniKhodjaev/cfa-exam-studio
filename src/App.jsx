@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { MODULES, TOPIC } from "./lib/content.js";
+import { MODULES, TOPIC, CASE } from "./lib/content.js";
 import { useStore, dueErrors, saveFailed } from "./lib/store.js";
 import { dueCards } from "./lib/cards.js";
 import Home from "./pages/Home.jsx";
@@ -8,6 +8,7 @@ import { Lesson } from "./pages/Lesson.jsx";
 import { Practice, Run, ExamNew } from "./pages/Practice.jsx";
 import { Exam, Result } from "./pages/Exam.jsx";
 import { Review, Cards } from "./pages/Review.jsx";
+import { Bank, Case } from "./pages/Bank.jsx";
 import Figures from "./pages/Figures.jsx";
 import { Formulas, Calc, Plan, Courses, Settings, More } from "./pages/Reference.jsx";
 
@@ -18,6 +19,7 @@ const NAV = [
   ["#/review", "Повторение"],
 ];
 const REF = [
+  ["#/bank", "Разборы сделок"],
   ["#/formulas", "Формулы"],
   ["#/figures", "Графики"],
   ["#/calc", "Калькулятор"],
@@ -44,6 +46,7 @@ function page([a, b, c]) {
   if (a === "learn") return TOPIC[b] ? <Topic key={b} code={b} /> : <Learn />;
   if (a === "m" && MODULES[b]) return <Lesson key={b} id={b} at={c} />;
   if (a === "practice") return <Practice />;
+  if (a === "bank") return CASE[b] ? <Case key={b} id={b} at={c} /> : <Bank />;
   if (a === "run") return <Run />;
   if (a === "exam") return <Exam />;
   if (a === "exam-new") return <ExamNew form={b} />;
@@ -74,7 +77,7 @@ export default function App() {
   const r = useRoute();
   const at = "#/" + (PARENT[r[0]] || r[0]);
   const due = dueErrors(s).length + dueCards(s).length;
-  const stepping = r[0] === "m" && r[2] !== "all" && !(r[2] === undefined && s.settings.view === "all");
+  const stepping = (r[0] === "bank" && !!CASE[r[1]]) || (r[0] === "m" && r[2] !== "all" && !(r[2] === undefined && s.settings.view === "all"));
   const inExam = r[0] === "exam" && s.exam?.phase === "run";
 
   useEffect(() => {

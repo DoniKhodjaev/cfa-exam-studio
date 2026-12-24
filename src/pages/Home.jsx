@@ -5,6 +5,7 @@ import { buildPlan, currentWeek } from "../lib/plan.js";
 import { startErrorReview, startTraining } from "../lib/session.js";
 import { stepsOf } from "../lib/steps.js";
 import { dueCards } from "../lib/cards.js";
+import { usePush, support, nextLesson } from "../lib/push.js";
 import { Seg, Keypad, PadLegend, Bar, pct, plural, ruDate } from "../ui/bits.jsx";
 
 const GOAL = 10; // вопросов в день в тренировке
@@ -20,7 +21,8 @@ export default function Home() {
 
   // урок: сначала начатый, потом первый несданный по порядку
   const started = ORDER.filter((id) => s.lessons[id]?.step && !s.lessons[id].passed).at(-1);
-  const next = started || ORDER.find((id) => !s.lessons[id]?.passed);
+  const next = nextLesson(s);
+  const push = usePush();
   const lesson = next && s.lessons[next];
   const lessonToday = ORDER.filter((id) => s.lessons[id]?.passed && dayKey(new Date(s.lessons[id].passed)) === today).at(-1);
 
@@ -132,7 +134,7 @@ export default function Home() {
             <li className={doneN >= GOAL ? "done" : ""}>
               <div>
                 <h3>Решить {GOAL} вопросов</h3>
-                <p>{read.length ? (doneN ? `Сегодня уже ${doneN}` : "Из тем, которые уже прочитал") : "Откроется после первого урока"}</p>
+                <p>{doneN ? `Сегодня уже ${doneN}` : read.length ? "Из тем, которые уже прочитал" : "Откроется после первого урока"}</p>
               </div>
               {read.length > 0 && (
                 <button className="btn" onClick={() => startTraining({ codes: read, n: GOAL, timed: false, filter: "all" })}>
@@ -157,6 +159,12 @@ export default function Home() {
             Ответов на вопросы в день. {cw < 0 ? `По плану старт ${ruDate(plan[0].from + "T12:00")}, но начать можно сегодня.` : `Неделя ${week.n} из ${plan.length}: ${week.title.toLowerCase()}.`}
             {late > 0 && ` Отстаёшь от плана на ${late} ${plural(late, "урок", "урока", "уроков")}.`} <a href="#/plan">Весь план</a>
           </p>
+          {(push || support() !== "no") && (
+            <p className="muted">
+              {push ? `Напомню в ${push.hour}:00, если за день не позанимаешься. ` : "Телефон может напомнить, если за день не занимался. "}
+              <a href="#/settings">{push ? "Изменить" : "Включить"}</a>
+            </p>
+          )}
           {week.items && cw >= 0 && (
             <ul className="todo">
               {week.items.map((x) => (

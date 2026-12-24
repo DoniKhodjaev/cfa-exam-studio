@@ -35,6 +35,7 @@ export function grade(id, g) {
   const x = s.cards[id];
   const b = g === 0 ? 0 : g === 1 ? Math.max(1, x?.b || 1) : Math.min(STEPS.length - 1, (x?.b || 0) + (x ? 1 : 2));
   set({
+    active: today,
     cards: { ...s.cards, [id]: { b, due: addDays(today, STEPS[b]) } },
     cardLog: x ? s.cardLog : { [today]: (s.cardLog[today] || 0) + 1 },
   });

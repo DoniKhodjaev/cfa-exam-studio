@@ -1,0 +1,402 @@
+@@ FS1
+== quiz
+? An analyst looking for management's own explanation of known trends, liquidity, and uncertainties should *most appropriately* read the:
+* management commentary.
+- independent auditor's report.
+- statement of changes in equity.
+> Management commentary (в США MD&A): причины изменений, ликвидность, риски. Раздел обычно не аудируется, поэтому сверяй его с цифрами.
+? Interim financial statements of a listed company are *most likely*:
+* condensed and not audited.
+- as detailed as the annual statements.
+- audited by a second independent firm.
+> Промежуточная отчётность сжатая, полного аудита в ней нет, максимум обзорная проверка.
+? A company begins the year with equity of 400. During the year it reports net income of 45, other comprehensive income of −12, declares dividends of 15, and issues shares for 20. Ending equity is *closest* to:
+* 438.
+- 450.
+- 462.
+> 400 + 45 − 12 − 15 + 20 = 438. 450 — забыли OCI, 462 — OCI взяли с плюсом.
+#= 400+45-12-15+20 ~ 438
+? In the first phase of the financial statement analysis framework, an analyst should *primarily*:
+* define the purpose and context of the analysis.
+- calculate ratios and common-size statements.
+- collect the company's financial statements.
+> Сначала вопрос: кредит, покупка акций или сделка? От цели зависит, какие данные собирать и какие коэффициенты считать.
+? An auditor adds a paragraph stating that there is substantial doubt about the company's ability to continue as a going concern. For a lender, this paragraph indicates that:
+* the company may be unable to meet its obligations.
+- the company's financial statements are fraudulent.
+- the auditor refuses to express an opinion.
+> Мнение при этом может быть без оговорок: отчётность верна, но компания может не дожить до следующей.
+
+@@ FS2
+== quiz
+? A company has net income of 900, preferred dividends of 100, and 200 shares outstanding on 1 January. On 1 July it completes a 2-for-1 stock split. Basic earnings per share are *closest* to:
+* 2.00.
+- 2.67.
+- 4.00.
+> Сплит применяют **с начала года**: 400 акций. (900 − 100) / 400 = 2,00. 2,67 — если взвесить сплит по времени, как новый выпуск.
+#= (900-100)/400 ~ 2.00
+? A company has net income of 600, 200 common shares, and convertible preferred stock that pays total dividends of 100 and converts into 25 common shares. Diluted earnings per share are *closest* to:
+* 2.50.
+- 2.67.
+- 2.22.
+> Basic = (600 − 100) / 200 = 2,50. При конвертации 600 / 225 = 2,67 — больше, значит бумага **antidilutive** и в расчёт не входит.
+#= (600-100)/200 ~ 2.50
+#= 600/225 ~ 2.67
+? A software company sells a licence bundled with two years of support for 240. Sold separately, the licence costs 200 and the support 100. Revenue allocated to the licence is *closest* to:
+* 160.
+- 200.
+- 140.
+> Цену контракта делят пропорционально отдельным ценам: 240 × 200/300 = 160. Остальные 80 признают в течение двух лет.
+#= 240*200/300 ~ 160
+? A company has EBIT of 90 and interest expense of 20. During the year it also capitalized interest of 10. Including capitalized interest, the interest coverage ratio is *closest* to:
+* 3.0.
+- 4.5.
+- 9.0.
+> Платить надо все проценты: 90 / (20 + 10) = 3,0. Капитализация прячет часть долга в стоимость объекта, поэтому кредитор её возвращает.
+#= 90/(20+10) ~ 3.0
+? Compared with expensing development costs, capitalizing them will *most likely* result in:
+* higher operating cash flow and lower investing cash flow.
+- lower operating cash flow and higher investing cash flow.
+- higher total cash flow in the year of the expenditure.
+> Деньги ушли те же, но капитализированные затраты показаны в CFI. CFO выглядит лучше, общая сумма не меняется (без учёта налогов).
+? A company voluntarily changes its inventory accounting method. The change is *most likely* reported:
+* retrospectively, by restating prior periods.
+- prospectively, in the current and future periods.
+- as an extraordinary item in the current period.
+> Смена **политики** — ретроспективно, смена **оценки** (срок службы) — перспективно. Extraordinary items больше нет ни в IFRS, ни в US GAAP.
+
+@@ FS3
+== quiz
+? Under IFRS, a company spends 40 on research and then 60 on development after all capitalization criteria are met. The intangible asset recognized is *closest* to:
+* 60.
+- 100.
+- 0.
+> Research — всегда расход. Development можно капитализировать только после выполнения условий. По US GAAP в общем случае было бы 0.
+#= 60 ~ 60
+? A company buys a bond with a par value of 1,000 for 950 and classifies it at amortized cost. The annual coupon is 5% and the yield at purchase is 6.2%. After the first coupon, the carrying amount is *closest* to:
+* 958.90.
+- 950.00.
+- 960.00.
+> Процентный доход 950 × 6,2% = 58,9, получен купон 50, разница 8,9 увеличивает стоимость. Рыночная цена на неё не влияет.
+#= 950*1.062-50 ~ 958.90
+? A company has current assets of 300 and current liabilities of 200. A long-term loan of 50 becomes due within one year. After reclassification, the current ratio is *closest* to:
+* 1.20.
+- 1.50.
+- 1.75.
+> 300 / 250 = 1,20. Долг не вырос, но текущую часть обязаны показать в краткосрочных. Это один из первых пересчётов в кредитном анализе.
+#= 300/(200+50) ~ 1.20
+? A company buys back its own shares for 50 in cash. As a result, total equity:
+* decreases by 50.
+- is unchanged, because treasury shares are an asset.
+- decreases by the par value of the shares only.
+> Treasury stock — вычет из капитала, а не актив. Прибыль или убыток на своих акциях не признают.
+? The portion of a subsidiary's equity that is not owned by the parent is reported in the consolidated balance sheet as:
+* a component of equity.
+- a long-term liability.
+- a reduction of goodwill.
+> Noncontrolling interest — часть капитала группы, но не акционеров материнской компании.
+
+@@ FS4
+== quiz
+? Wage expense for the year is 85, and wages payable increased by 5. Cash paid to employees is *closest* to:
+* 80.
+- 85.
+- 90.
+> Обязательство выросло, значит, часть ещё не заплатили: 85 − 5 = 80.
+#= 85-5 ~ 80
+? Income tax expense is 30. During the year, taxes payable increased by 4 and the deferred tax liability increased by 6. Cash paid for taxes is *closest* to:
+* 20.
+- 26.
+- 40.
+> 30 − 4 − 6 = 20. Рост любого налогового обязательства — это отложенная оплата. 26 — забыли DTL.
+#= 30-4-6 ~ 20
+? Gross equipment was 500 at the start of the year and 560 at the end. Equipment that originally cost 40 was sold. Cash spent on new equipment is *closest* to:
+* 100.
+- 60.
+- 20.
+> 500 + X − 40 = 560, X = 100. Просто разница остатков (60) не видит проданного.
+#= 560-500+40 ~ 100
+? Long-term debt was 300 at the start of the year and 340 at the end. New borrowing during the year was 90. Cash used to repay debt is *closest* to:
+* 50.
+- 40.
+- 130.
+> 300 + 90 − X = 340, X = 50.
+#= 300+90-340 ~ 50
+? Net income is 80, retained earnings increased by 50, and dividends payable increased by 5. Dividends paid in cash are *closest* to:
+* 25.
+- 30.
+- 35.
+> Объявлено 80 − 50 = 30. Из них 5 ещё не выплачено, поэтому деньгами 25.
+#= 80-50-5 ~ 25
+
+@@ FS5
+== quiz
+? Net income is 100, noncash charges are 40, interest expense is 20, the tax rate is 25%, fixed capital investment is 60, and working capital investment is 10. Free cash flow to the firm is *closest* to:
+* 85.
+- 70.
+- 90.
+> 100 + 40 + 20 × 0,75 − 60 − 10 = 85. 90 — забыли налоговый щит по процентам, 70 — забыли проценты вовсе.
+#= 100+40+20*0.75-60-10 ~ 85
+? Cash flow from operations is 130, capital expenditures are 60, and net borrowing is 25. Free cash flow to equity is *closest* to:
+* 95.
+- 70.
+- 45.
+> FCFE = CFO − FCInv + net borrowing = 130 − 60 + 25 = 95. Проценты уже вычтены в CFO, корректировать их не надо.
+#= 130-60+25 ~ 95
+? Cash flow from operations is 90 and total debt is 360. The debt coverage ratio is *closest* to:
+* 0.25.
+- 0.40.
+- 4.00.
+> CFO / Total debt = 0,25: долг можно погасить примерно за четыре года операционного потока. 4,0 — перевёрнутая дробь.
+#= 90/360 ~ 0.25
+? Cash flow from operations is 90, average total assets are 750, and average equity is 300. The cash return on assets is *closest* to:
+* 12%.
+- 30%.
+- 40%.
+> 90 / 750 = 12%. 30% — cash return on equity, 40% — это equity к активам.
+#= 100*90/750 ~ 12
+? A growing company reports positive net income, negative cash flow from operations, and large inflows from borrowing. A lender should *most appropriately* conclude that:
+* operations are being financed by debt, which cannot continue indefinitely.
+- the company is unprofitable, because operating cash flow is negative.
+- the company's earnings quality is high, because lenders are willing to provide funds.
+> Для быстрорастущей компании это бывает нормально, но временно. Смотри, что съело деньги: склад, дебиторка или бумажная прибыль.
+
+@@ FS6
+== quiz
+? A company buys 10 units at 20, then 20 units at 23, then 10 units at 26. It sells 25 units. Using the periodic weighted average cost method, ending inventory is *closest* to:
+* 345.
+- 306.
+- 375.
+> Средняя (200 + 460 + 260) / 40 = 23, осталось 15 × 23 = 345. 375 — это FIFO: 10 × 26 + 5 × 23.
+#= (200+460+260)/40*15 ~ 345
+#= 10*26+5*23 ~ 375
+? A company using LIFO reports that its LIFO reserve rose by 30 during the year. The tax rate is 25%. Under FIFO, net income for the year would be *closest* to:
+* 22.5 higher.
+- 22.5 lower.
+- 30.0 higher.
+> Рост резерва — на столько LIFO COGS больше FIFO COGS. Прибыль до налога выше на 30, после налога на 22,5.
+#= 30*(1-0.25) ~ 22.5
+? Under US GAAP, inventory that was written down to net realizable value later recovers in value. The write-down:
+* cannot be reversed.
+- can be reversed up to the original cost.
+- can be reversed up to the current market price.
+> По IFRS можно, но не выше первоначальной стоимости. По US GAAP — нельзя.
+? Goods cost 50 to date. They can be sold for 52 after spending 3 to complete them and 2 to sell them. The inventory write-down is *closest* to:
+* 3.
+- 1.
+- 0.
+> NRV = 52 − 3 − 2 = 47, списание 50 − 47 = 3. 0 — если сравнить себестоимость с ценой продажи и успокоиться.
+#= 50-(52-3-2) ~ 3
+? Ending inventory is overstated by mistake. In the current year, this error causes:
+* cost of goods sold to be understated and net income to be overstated.
+- cost of goods sold to be overstated and net income to be understated.
+- both cost of goods sold and net income to be overstated.
+> COGS = начальные запасы + закупки − конечные. Завышенный склад занижает COGS. Поэтому склад в залоге пересчитывают руками.
+
+@@ FS7
+== quiz
+? A machine cost 90,000, has a salvage value of 10,000, and is expected to produce 40,000 units. In its first year it produces 6,000 units. Depreciation under the units-of-production method is *closest* to:
+* 12,000.
+- 13,500.
+- 16,000.
+> (90 000 − 10 000) / 40 000 × 6 000 = 12 000. 13 500 — забыли ликвидационную стоимость.
+#= (90000-10000)/40000*6000 ~ 12000
+? Under US GAAP, an asset held for use has a carrying amount of 120, undiscounted future cash flows of 125, and a fair value of 100. The impairment loss is *closest* to:
+* 0.
+- 20.
+- 25.
+> Сначала тест на возмещаемость: 125 > 120, обесценения **нет**, хотя fair value ниже. По IFRS результат мог быть другим.
+#= max(0,120-125) ~ 0
+? Under the IFRS revaluation model, equipment was previously written down by 10 through profit or loss. Its fair value now rises by 14. The company reports:
+* a gain of 10 in profit or loss and 4 in other comprehensive income.
+- a gain of 14 in other comprehensive income only.
+- a gain of 14 in profit or loss only.
+> Сначала восстанавливают то, что раньше прошло через прибыль (10), остаток 4 идёт в revaluation surplus.
+#= 14-10 ~ 4
+? Compared with straight-line depreciation, an accelerated method will, in the early years of an asset's life, *most likely* result in:
+* a higher fixed asset turnover ratio.
+- a higher operating profit margin.
+- a higher carrying amount of the asset.
+> Амортизация больше, балансовая стоимость ниже, поэтому выручка / активы выше. Маржа и прибыль при этом ниже.
+? A machine with an original cost of 100 and accumulated depreciation of 70 is sold for 42. The income statement shows a gain *closest* to:
+* 12.
+- 42.
+- −58.
+> Балансовая стоимость 30, прибыль 42 − 30 = 12. В CFI при этом попадут все 42, а из CFO эту прибыль вычтут.
+#= 42-(100-70) ~ 12
+
+@@ FS8
+== quiz
+? A finance lease begins with a liability of 100 at an interest rate of 8%. The first annual payment, made at year-end, is 30. The lease liability at the end of the first year is *closest* to:
+* 78.
+- 70.
+- 108.
+> 100 × 1,08 − 30 = 78. Из платежа 8 — проценты, 22 — тело. 70 — если всё считать телом.
+#= 100*1.08-30 ~ 78
+? A retailer reporting under IFRS leases its stores. Compared with a similar US GAAP retailer that classifies its leases as operating, the IFRS retailer will *most likely* report higher:
+* EBITDA.
+- operating expenses before depreciation.
+- principal payments within operating cash flow.
+> По IFRS вместо арендного расхода появляются амортизация и проценты, оба ниже EBITDA. Поэтому Debt/EBITDA двух компаний без поправок не сравнить.
+? A company has debt of 400, EBITDA of 200, and a defined benefit plan with assets 60 below its obligation. Treating the deficit as debt, the ratio of debt to EBITDA is *closest* to:
+* 2.3.
+- 2.0.
+- 1.7.
+> (400 + 60) / 200 = 2,3. Дефицит плана — обязательство перед сотрудниками, для кредитора это долг.
+#= (400+60)/200 ~ 2.3
+? Stock options with a total grant-date fair value of 600 vest over three years. In each of these years, the company will *most likely* report:
+* an expense of 200 and no cash outflow.
+- an expense of 600 only in the first year.
+- an expense of 200 and a cash outflow of 200.
+> Расход распределяют на vesting period. Денег не уходит, но акционеров разводняют, поэтому «неденежный» не значит «бесплатный».
+#= 600/3 ~ 200
+? At the start of a finance lease, the lessor will *most likely*:
+* remove the asset and record a lease receivable.
+- keep the asset and depreciate it over its useful life.
+- keep the asset and record a lease liability.
+> Finance lease у арендодателя похож на продажу в кредит. При operating lease актив остаётся и амортизируется.
+
+@@ FS9
+== quiz
+? Pretax income is 120, taxes payable for the year are 24, and the deferred tax liability increases by 3. The effective tax rate is *closest* to:
+* 22.5%.
+- 20.0%.
+- 17.5%.
+> Tax expense = 24 + 3 = 27. 27 / 120 = 22,5%. 20% — если взять только налог к уплате.
+#= 100*(24+3)/120 ~ 22.5
+? A company has a deferred tax liability of 60 measured at a tax rate of 30%. The enacted rate is cut to 20%. In the period of the change, income tax expense will *most likely*:
+* decrease by 20.
+- increase by 20.
+- decrease by 40.
+> Временная разница 60 / 0,3 = 200. По новой ставке DTL = 40, обязательство упало на 20, расход тоже.
+#= 60-60/0.3*0.2 ~ 20
+? A company receives 50 in advance for services. The amount is taxed on receipt but recognized as revenue next year. At a tax rate of 20%, the company records:
+* a deferred tax asset of 10.
+- a deferred tax liability of 10.
+- no deferred tax, because the difference is permanent.
+> Налог заплатили раньше, чем показали выручку, поэтому актив: 50 × 20% = 10. Разница исчезнет в следующем году, значит, временная.
+#= 50*0.2 ~ 10
+? A company has a tax loss carryforward of 80 and expects sufficient future taxable income. At a tax rate of 15%, the carryforward creates:
+* a deferred tax asset of 12.
+- a deferred tax liability of 12.
+- a tax refund receivable of 80.
+> 80 × 15% = 12 будущей экономии. Если прибыли не ждут, актив не признают (IFRS) или уменьшают резервом (US GAAP).
+#= 80*0.15 ~ 12
+? A company earns a large amount of tax-exempt interest income. All else equal, its effective tax rate will *most likely* be:
+* below the statutory rate.
+- above the statutory rate.
+- equal to the statutory rate.
+> Это постоянная разница: в прибыли доход есть, в налоговой базе нет. Отложенного налога она не создаёт.
+? A company has reported losses for three years but shows a large deferred tax asset without a valuation allowance. An analyst should be *most* concerned that:
+* assets and equity are overstated.
+- assets and equity are understated.
+- future tax payments are overstated.
+> Такой актив стоит чего-то, только если будет прибыль. При постоянных убытках его убирают из активов и капитала.
+
+@@ FS10
+== quiz
+? On the spectrum of financial reporting quality, the lowest position is occupied by:
+* fictitious transactions.
+- aggressive but permitted accounting choices.
+- compliant reporting of unsustainable earnings.
+> От лучшего к худшему: GAAP и устойчивая прибыль, GAAP и неустойчивая, предвзятый выбор, отступление от GAAP, выдуманные операции.
+? A company builds up large reserves in good years and releases them in weak years. This practice is *best described* as:
+* earnings smoothing.
+- channel stuffing.
+- conservative reporting.
+> Резервы как «банка с печеньем»: прибыль выглядит ровнее, чем бизнес. Консерватизм в хорошие годы здесь лишь средство.
+? A company's loan covenants are based on reported earnings, and it is close to a breach. Management's *most likely* motivation is to:
+* overstate current-period earnings.
+- understate current-period earnings.
+- increase the allowance for bad debts.
+> Ковенант — внешнее ограничение и одновременно повод приукрасить. Чем ближе черта, тем внимательнее читай корректировки.
+? A non-seasonal company earns more than half of its annual revenue in the fourth quarter. An analyst should *most appropriately*:
+* examine the timing of revenue recognition near year-end.
+- conclude that the company has strong growth prospects.
+- average the quarterly revenue and take no further action.
+> Без сезонности всплеск в конце года — красный флаг: досрочная отгрузка, bill-and-hold, особые условия возврата.
+? A company capitalizes costs that its peers treat as operating expenses. Compared with its peers, the company's cash flow statement will *most likely* show:
+* higher operating cash flow.
+- higher investing cash flow.
+- lower total cash outflows.
+> Отток переехал в CFI: CFO лучше, CFI хуже, итог тот же. Поэтому сравнивают не CFO, а CFO минус capex.
+? A company depreciates its trucks over 12 years, while its competitors use 7 years for similar trucks. The company's choice *most likely*:
+* increases its current reported income relative to peers.
+- decreases its current reported income relative to peers.
+- decreases the reported carrying amount of the trucks.
+> Дольше срок — меньше амортизация — выше прибыль и активы. Пересчитай по 7 годам и посмотри, что останется.
+
+@@ FS11
+== quiz
+? Net income is 36, revenue is 600, average total assets are 400, and average equity is 160. The financial leverage component of the three-part DuPont decomposition is *closest* to:
+* 2.5.
+- 1.5.
+- 3.8.
+> Assets / Equity = 400 / 160 = 2,5. Маржа 6%, оборот 1,5, ROE = 22,5%. 3,8 — это revenue / equity.
+#= 400/160 ~ 2.5
+#= 100*36/600*600/400*400/160 ~ 22.5
+? Cost of goods sold is 500, inventory increased by 20 during the year, and average trade payables are 52. Payables turnover is *closest* to:
+* 10.0.
+- 9.6.
+- 9.2.
+> Закупки = COGS + рост запасов = 520. 520 / 52 = 10. 9,6 — если взять COGS, 9,2 — если рост запасов вычесть.
+#= (500+20)/52 ~ 10.0
+? EBIT is 90, the tax rate is 20%, average debt is 250, and average equity is 350. Return on invested capital is *closest* to:
+* 12.0%.
+- 15.0%.
+- 20.6%.
+> 90 × 0,8 / 600 = 12%. 15% — без налога. 20,6% — налог учли, но поделили только на капитал акционеров.
+#= 100*90*0.8/(250+350) ~ 12.0
+#= 100*72/350 ~ 20.6
+? A company's current ratio has risen over three years while its quick ratio has fallen. The *most likely* explanation is:
+* a buildup of inventory.
+- faster collection of receivables.
+- repayment of long-term debt.
+> Разница между ними — запасы. Растёт current, падает quick: ликвидность всё больше лежит на складе.
+? Total debt is 300 and total equity is 500. The debt-to-capital ratio is *closest* to:
+* 37.5%.
+- 60.0%.
+- 62.5%.
+> 300 / (300 + 500) = 37,5%. 60% — debt-to-equity. В ковенантах эти два показателя легко перепутать.
+#= 100*300/800 ~ 37.5
+? An analyst compares a diversified group with a company that operates in a single industry. The *most appropriate* approach is to:
+* use the group's segment data for the matching business.
+- compare the consolidated ratios of the two companies.
+- adjust the single-industry company for the group's size.
+> Консолидированные коэффициенты смешивают разные бизнесы. Сегментная отчётность даёт выручку, прибыль и активы по каждому.
+
+@@ FS12
+== quiz
+? Revenue is 1,000, variable costs are 50% of revenue, and fixed operating costs are 300. If revenue grows 10%, operating income will grow by an amount *closest* to:
+* 25%.
+- 10%.
+- 20%.
+> Было 1 000 − 500 − 300 = 200, станет 1 100 − 550 − 300 = 250. Это операционный рычаг. В обратную сторону он работает так же.
+#= 100*((1100*0.5-300)/(1000*0.5-300)-1) ~ 25
+? A company raises prices by 5% and expects unit sales to fall by 2%. Revenue is expected to change by an amount *closest* to:
+* +2.9%.
+- +3.0%.
+- +7.1%.
+> 1,05 × 0,98 − 1 = 2,9%. Простая разность 3,0% близка, но при больших процентах ошибка растёт.
+#= 100*(1.05*0.98-1) ~ 2.9
+? A new product is expected to generate revenue of 100, but 30% of it will replace sales of the company's existing products. Incremental revenue is *closest* to:
+* 70.
+- 100.
+- 130.
+> Каннибализация: 30 забрали у себя же. В прогноз идёт 100 − 30 = 70.
+#= 100*(1-0.3) ~ 70
+? Forecasting a retailer's revenue from the planned number of stores and sales per store is an example of:
+* a bottom-up approach.
+- a top-down approach.
+- a hybrid approach.
+> Начинаем с единицы бизнеса и складываем. Top-down идёт от экономики и рынка, hybrid сочетает оба.
+? An analyst builds his forecast from meetings with management and ignores data that contradicts its view. This is *most likely* an example of:
+* confirmation bias.
+- conservatism bias.
+- representativeness bias.
+> Ищет подтверждение и отбрасывает остальное. Лекарство: специально собрать аргументы против и поговорить с конкурентами и поставщиками.
+? A company has hedged the price of its main raw material for the next 12 months. A sudden rise in the market price will *most likely* affect its gross margin:
+* with a delay, when the hedges expire.
+- immediately, in the current quarter.
+- not at all, in any future period.
+> Хедж сдвигает удар, а не отменяет. В модели удорожание ставят на второй год, если компания не сможет поднять цены.

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS } from "../lib/content.js";
+import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS, BANK, caseContext } from "../lib/content.js";
+import { Block } from "./Lesson.jsx";
 import { useStore, setTag, TAGS, errKey, set, PASS } from "../lib/store.js";
 import { startTraining, startExam, pick, goTo, finishRun, startModuleTest } from "../lib/session.js";
 import { Options, Explain } from "../ui/Question.jsx";
@@ -70,7 +71,30 @@ export function Practice() {
             Начать тренировку
           </button>
         </section>
-        <Mocks s={s} />
+        <div className="col-stack">
+          <Mocks s={s} />
+          <section>
+            <h2>Этика и отчётность</h2>
+            <p>Вместе это 21–29% экзамена. По 20 вопросов с разбором, сначала те, что ты ещё не решал.</p>
+            <div className="btns">
+              <button className="btn" onClick={() => startTraining({ codes: ["ET"], n: 20, timed: false, filter: "all" })}>
+                20 по этике
+              </button>
+              <button className="btn" onClick={() => startTraining({ codes: ["FS"], n: 20, timed: false, filter: "all" })}>
+                20 по отчётности
+              </button>
+            </div>
+          </section>
+          <section>
+            <h2>Разборы сделок</h2>
+            <p>
+              {BANK.length} сделок: DSCR, ковенанты, факторинг, гарантии, залог, валютный риск. Решено {BANK.filter((c) => c.qs.every((q) => s.bank[c.id]?.picks?.[q.id])).length}.
+            </p>
+            <a className="btn" href="#/bank">
+              Открыть разборы
+            </a>
+          </section>
+        </div>
       </div>
     </div>
   );
@@ -212,6 +236,7 @@ export function Run() {
           <i key={i} className={i === run.i ? "cur" : run.picks[i] ? (now ? (run.picks[i].ok ? "ok" : "no") : "did") : ""} />
         ))}
       </span>
+      {q.bank && <Context key={q.id} q={q} open />}
       <T as="p" className="q" s={q.q} />
       <Options q={q} order={order} picked={cur?.p} reveal={now && !!cur} onPick={choose} />
       {now && cur && (
@@ -241,6 +266,16 @@ export function Run() {
     </div>
   );
 }
+
+// Вопрос из банковского разбора вне разбора: показываем условие
+const Context = ({ q, open }) => (
+  <details className="ctx" open={open}>
+    <summary>Условие</summary>
+    {caseContext(q).map((b, i) => (
+      <Block key={i} b={b} />
+    ))}
+  </details>
+);
 
 export function Tags({ id, s }) {
   const cur = s.err[errKey(id)]?.tag;
@@ -318,6 +353,7 @@ export function Reviewed({ q, n, picked, seed, s }) {
         Вопрос {n}, {topicOf(q.m).ru.toLowerCase()}
         {picked === undefined && ", без ответа"}
       </p>
+      {q.bank && <Context q={q} />}
       <T as="p" className="q" s={q.q} />
       <Options q={q} order={optionOrder(q, seed)} picked={picked} reveal onPick={() => {}} />
       <Explain q={q} picked={picked} />

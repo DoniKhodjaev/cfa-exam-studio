@@ -138,3 +138,72 @@ export function parseContent(text) {
   });
   return modules;
 }
+
+// Дополнительные вопросы (content/extra): свои номера, чтобы не сдвигать номера в уроках.
+export function parseExtra(text) {
+  const out = parseContent(text);
+  for (const m of out) m.quiz.forEach((q, i) => (q.id = `${m.id}.x${i + 1}`));
+  return out;
+}
+
+// Банковские разборы (content/bank): шаги, внутри текст и вопросы вперемешку.
+// @@ B1 | Название | минуты | кратко, затем %% вступление, ## шаг, «? [FI16] вопрос».
+export function parseBank(text) {
+  const cases = [];
+  let c = null;
+  let step = null;
+  let buf = [];
+  let mode = "text"; // text | q | exp
+  const wrap = (body) => parseContent("@@ X | x | x | 1\n" + body)[0];
+  const flush = () => {
+    if (buf.length) {
+      if (mode === "text") {
+        const m = wrap(buf.join("\n"));
+        c.checks.push(...m.checks);
+        if (m.blocks.length) step.items.push({ blocks: m.blocks });
+      } else {
+        const m = wrap("== quiz\n" + buf.join("\n"));
+        c.checks.push(...m.checks);
+        c.bad.push(...(m.bad || []));
+        const q = m.quiz[0];
+        const tag = q.q.match(/^\[([A-Z]{2}\d+)\]\s*/);
+        q.m = tag?.[1];
+        q.q = q.q.slice(tag?.[0].length || 0);
+        q.id = `${c.id}.${++c.n}`;
+        q.bank = c.id;
+        step.items.push({ q });
+      }
+    }
+    buf = [];
+  };
+  for (const raw of text.split("\n")) {
+    const line = raw.trimEnd();
+    if (!line) continue;
+    if (line.startsWith("@@ ")) {
+      if (c) flush();
+      const [id, title, min, sum] = line.slice(3).split("|").map((x) => x.trim());
+      c = { id, title, min: +min, sum, why: "", steps: [], checks: [], bad: [], n: 0 };
+      cases.push(c);
+      mode = "text";
+    } else if (line.startsWith("%% ")) c.why += (c.why ? " " : "") + line.slice(3);
+    else if (line.startsWith("## ")) {
+      flush();
+      mode = "text";
+      step = { title: line.slice(3).trim(), items: [] };
+      c.steps.push(step);
+    } else if (line.startsWith("? ")) {
+      flush();
+      mode = "q";
+      buf.push(line);
+    } else if (mode === "exp" && !/^(> |#= )/.test(line)) {
+      flush();
+      mode = "text";
+      buf.push(line);
+    } else {
+      if (mode === "q" && line.startsWith("> ")) mode = "exp";
+      buf.push(line);
+    }
+  }
+  if (c) flush();
+  return cases;
+}

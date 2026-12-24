@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
-import { MODULES, ORDER, topicOf, testQs, gensOf, genId, newSeed, getQ, optionOrder, videoLinks } from "../lib/content.js";
-import { useStore, set, get, setSettings } from "../lib/store.js";
-import { startModuleTest } from "../lib/session.js";
+import { MODULES, ORDER, topicOf, gensOf, genId, newSeed, getQ, optionOrder, videoLinks, casesOf } from "../lib/content.js";
+import { useStore, set, get, setSettings, dayKey } from "../lib/store.js";
+import { startModuleTest, testSize } from "../lib/session.js";
 import { stepsOf, recallOptions } from "../lib/steps.js";
 import { T, Tex } from "../lib/inline.jsx";
 import { Options } from "../ui/Question.jsx";
@@ -37,14 +37,15 @@ export function Block({ b }) {
       </L>
     );
   }
-  if (b.t === "table")
+  if (b.t === "table") {
+    const num = b.rows[0].map((_, j) => j > 0 && b.rows.slice(1).every((r) => /^[−-]?\d[\d\s.,]*%?$/.test(r[j])));
     return (
       <div className="scroll">
         <table className="tbl">
           <thead>
             <tr>
               {b.rows[0].map((c, k) => (
-                <T key={k} as="th" s={c} />
+                <T key={k} as="th" s={c} className={num[k] ? "num" : undefined} />
               ))}
             </tr>
           </thead>
@@ -52,7 +53,7 @@ export function Block({ b }) {
             {b.rows.slice(1).map((r, k) => (
               <tr key={k}>
                 {r.map((c, j) => (
-                  <T key={j} as="td" s={c} />
+                  <T key={j} as="td" s={c} className={num[j] ? "num" : undefined} />
                 ))}
               </tr>
             ))}
@@ -60,6 +61,7 @@ export function Block({ b }) {
         </table>
       </div>
     );
+  }
   if (b.t === "ex")
     return (
       <div className="ex">
@@ -187,8 +189,25 @@ const Videos = ({ id }) => (
   </ul>
 );
 
+function Cases({ id }) {
+  const L = casesOf(id);
+  if (!L.length) return null;
+  return (
+    <>
+      <h2>То же на сделке из банка</h2>
+      <ul>
+        {L.map((c) => (
+          <li key={c.id}>
+            <a href={`#/bank/${c.id}`}>{c.title}</a>
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
 function TestCall({ id, l }) {
-  const n = testQs(id).length + Math.min(2, gensOf(id).length);
+  const n = testSize(id);
   return (
     <>
       <p>
@@ -222,7 +241,7 @@ function Steps({ id, at }) {
   useEffect(() => {
     set((x) => {
       const o = x.lessons[id] || { open: Date.now() };
-      return { lessons: { ...x.lessons, [id]: { ...o, step: i, max: Math.max(o.max || 0, i), read: o.read || (i === last ? Date.now() : 0) } } };
+      return { ...(i > 0 && { active: dayKey() }), lessons: { ...x.lessons, [id]: { ...o, step: i, max: Math.max(o.max || 0, i), read: o.read || (i === last ? Date.now() : 0) } } };
     });
     top.current?.focus({ preventScroll: true });
   }, [id, i]);
@@ -298,6 +317,7 @@ function Steps({ id, at }) {
         {st.kind === "test" && (
           <>
             <TestCall id={id} l={l} />
+            <Cases id={id} />
             <h2>Послушать то же на английском</h2>
             <Videos id={id} />
           </>
@@ -343,7 +363,7 @@ function Whole({ id }) {
   useEffect(() => {
     if (!get().lessons[id]) set((x) => ({ lessons: { ...x.lessons, [id]: { open: Date.now() } } }));
   }, [id]);
-  const markRead = () => set((x) => ({ lessons: { ...x.lessons, [id]: { ...x.lessons[id], read: Date.now() } } }));
+  const markRead = () => set((x) => ({ active: dayKey(), lessons: { ...x.lessons, [id]: { ...x.lessons[id], read: Date.now() } } }));
   const jump = (h) => document.getElementById(h)?.scrollIntoView({ block: "start" });
 
   return (
@@ -368,6 +388,7 @@ function Whole({ id }) {
           )}
           <h2 id="formulas">{m.formulas.length ? "Формулы и термины" : "Термины"}</h2>
           <Formulas m={m} />
+          <Cases id={id} />
           <h2>Послушать на английском</h2>
           <Videos id={id} />
           <section className="callout" id="test">

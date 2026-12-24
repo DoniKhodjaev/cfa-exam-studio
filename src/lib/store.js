@@ -16,6 +16,9 @@ const initial = {
   exam: null, // текущий пробный
   exams: [], // завершённые пробные
   topicTests: {}, // QM: { best, ts }
+  bank: {}, // разбор: { best, ts }
+  active: "", // последний день занятий
+  pid: "", // общий номер прогресса: по нему напоминание узнаёт о занятии на другом устройстве
 };
 
 function load() {
@@ -61,7 +64,8 @@ export function set(patch) {
   subs.forEach((f) => f());
   if (!timer) timer = setTimeout(flush, 250);
 }
-export const useStore = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), get);
+export const subscribe = (f) => (subs.add(f), () => subs.delete(f));
+export const useStore = () => useSyncExternalStore(subscribe, get);
 export const setSettings = (p) => set((s) => ({ settings: { ...s.settings, ...p } }));
 
 // Даты по местному времени
@@ -103,7 +107,7 @@ export function record(list, review = false) {
         else err[k] = { ...err[k], step, due: addDays(today, ERR_STEPS[step]) };
       }
     }
-    return { hist: hist.slice(-4000), seen, err };
+    return { hist: hist.slice(-4000), seen, err, active: today };
   });
 }
 export const setTag = (id, tag) =>
@@ -136,7 +140,14 @@ export const moduleState = (s, id) => {
 };
 
 // ---------- Перенос данных ----------
-export const exportData = () => JSON.stringify({ app: "cfa-exam-studio", saved: new Date().toISOString(), state });
+export const ensurePid = () => {
+  if (!state.pid) set({ pid: crypto.randomUUID() });
+  return state.pid;
+};
+export function exportData() {
+  ensurePid();
+  return JSON.stringify({ app: "cfa-exam-studio", saved: new Date().toISOString(), state });
+}
 export function importData(text) {
   const x = JSON.parse(text);
   if (x?.app !== "cfa-exam-studio" || x.state?.v !== 1) throw new Error("Это не файл CFA Level I Studio");

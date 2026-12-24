@@ -46,3 +46,32 @@ self.addEventListener("fetch", (e) => {
     )
   );
 });
+
+// Напоминание, если за день не занимался
+self.addEventListener("push", (e) => {
+  let d = {};
+  try {
+    d = e.data ? e.data.json() : {};
+  } catch {
+    /* пустое сообщение тоже нужно показать */
+  }
+  e.waitUntil(
+    self.registration.showNotification(d.title || "Сегодня ещё не занимался", {
+      body: d.body || "Хватит и 15 минут.",
+      icon: "icon-192.png",
+      badge: "badge-96.png",
+      tag: "cfa-remind",
+      renotify: true,
+    })
+  );
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const home = self.registration.scope;
+  e.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+      const c = list.find((x) => x.url.startsWith(home));
+      return c ? c.focus() : self.clients.openWindow(home);
+    })
+  );
+});
