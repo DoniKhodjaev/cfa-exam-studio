@@ -1,0 +1,432 @@
+f7qty|%% What the required return is made of and why a rate always consists of layers. This is the base for bonds, equities and the CAPM.
+5cwfe|## Three roles of an interest rate
+9gjof|The same rate $r$ can be read in three ways, and the exam checks that you see all of them:
+uhiui|- **Required rate of return**: the minimum return for which an investor agrees to give up money today.
+gguqu|- **Discount rate**: the rate at which future money is converted into today's money.
+l311o|- **Opportunity cost**: what you lose by choosing consumption or another project.
+opwhy|## Layers of a rate
+nndzx|A nominal rate is built like a stack of premiums:
+u180r|| Layer | What it pays for |
+n8vwy|| Real risk-free rate | giving up consumption today, without inflation or risk |
+4hx94|| Inflation premium | the expected loss of purchasing power |
+uk497|| Default risk premium | the risk that the borrower will not pay |
+jnuzk|| Liquidity premium | an asset that is hard to sell quickly without a discount |
+etg4j|| Maturity premium | the sensitivity of long-term prices to rates |
+5rzaw|The first two layers together are the **nominal risk-free rate**; its market approximation is the yield on short-term government securities.
+noyqy|The exact link is multiplicative: $1+r_{nom} = (1+r_{real})(1+\pi)$. Adding is only an approximation that works well at low rates.
+d06em|>> The real risk-free rate is 2% and inflation is 5%. Exactly: $1.02\times1.05-1 = 7.10\%$. Approximately: 7%. If a corporate bond yields 10.5%, the total risk premium is ≈ 3.4%.
+h5xxp|## How to compare two securities
+tpuwe|The exam likes a table of 4–5 instruments with maturity, liquidity, default risk and yield. There is one technique: find a pair in which **only one** feature differs and subtract the yields. The difference is the premium for that feature.
+scw5r|>> Security A: 2 years, high liquidity, yield 2.0%. Security B: 2 years, low liquidity, 2.5%. All else is equal. The liquidity premium = 0.5%.
+5sb5z|!! The maturity premium and the default premium often change at the same time (longer maturity and weaker rating). You cannot subtract such a pair: you would get the sum of two premiums.
+pc04n|## Real return after tax
+1m9xc|Tax is charged on the nominal return, so the order is strict: tax first, then inflation.
+nh8oo|!! A common mistake is to remove inflation first and tax second. The tax office gives no discount for inflation.
+mlkp3|Nominal rate (exact) :: 1+r_{nom}=(1+r_{real})(1+\pi) :: approximately $r_{real}+\pi$
+5x8hr|Layers of a rate :: r = r_{f,real} + \pi^e + DRP + LP + MP :: default, liquidity, maturity
+oo1c4|Real after-tax return :: r_{real,AT}=\frac{1+r_{nom}(1-t)}{1+\pi}-1 :: tax first, then inflation
+o7mlv|Required rate of return :: the minimum return for which an investor is ready to invest
+cw9xw|Opportunity cost :: the return you give up by choosing something else
+i4njt|Real risk-free rate :: the risk-free rate without inflation
+n518b|Liquidity premium :: compensation for difficulty in selling quickly without losing on price
+tqlyr|Maturity premium :: compensation for the higher rate sensitivity of long-term securities
+kbs21|> The nominal risk-free rate includes compensation only for time (real) and for expected inflation. Default and liquidity are already risks of a particular security.
+wji9f|> Only tradability differs, so the whole difference is a liquidity premium.
+k8bgf|> Tax first: 8% × 0.75 = 6%. Then inflation: 1.06/1.03 − 1 = 2.91%. 3.64% comes from the reverse order: (1.08/1.03 − 1) × 0.75.
+4ckpu|> By spending the money he gives up 6%, which is the opportunity cost of consumption.
+ze6l5|> The inflation premium is one of the layers of a nominal rate. When a layer grows, the whole rate grows.
+gcib9|> 1.015 × 1.04 − 1 = 5.56%. The simple sum of 5.50% is an approximation.
+3tbno|> The longer the maturity, the more the price reacts to rates. The maturity premium pays for that.
+401vy|> Two features differ at once: rating and maturity. The yield difference mixes both premiums, and neither can be isolated.
+9u7fl|%% The most computational module at the start of the course. You need to see at once which return is asked for and to compute it on the calculator.
+3yk8h|The return for a holding period of any length: the change in price plus income, divided by the amount invested.
+1dngc|Over several periods returns are **multiplied**, not added: $R = (1+R_1)(1+R_2)\dots-1$.
+yieb3|>> Annual returns of +20%, −10%, +5%. HPR for 3 years: $1.2\times0.9\times1.05-1=13.4\%$.
+1r649|## Three averages
+o2naz|| Mean | When to use it |
+43kji|| Arithmetic | expected return for **one** coming period |
+3liio|| Geometric | actual growth rate of capital over **several** past periods |
+cjblj|| Harmonic | average purchase price when investing equal amounts (cost averaging) |
+jzs48|It is always true that **AM ≥ GM ≥ HM**, with equality only if all numbers are the same. The higher the volatility, the larger the gap: $GM \approx AM - \sigma^2/2$.
+246c4|>> The same +20%, −10%, +5%: AM = 5.0%, GM = $1.134^{1/3}-1 = 4.28\%$.
+7k0tw|>> Every month you buy shares for 1 000 at prices of 10, 12.5 and 8. The average price is harmonic: $3/(1/10+1/12.5+1/8)=9.84$, not 10.17.
+ahhp3|If the data contain outliers, use a **trimmed mean** (drop the extreme x%) or a **winsorized mean** (replace extreme values with boundary values).
+p078y|## Annualizing
+hl050|Annualized return: $(1+R)^{c}-1$, where $c$ is the number of such periods in a year. A week: $c=52$. 18 months: $c = 12/18$.
+czgyc|>> A return of 0.2% in a week: $1.002^{52}-1 = 10.95\%$. A return of 20% in 15 months: $1.2^{12/15}-1=15.7\%$.
+0x7m9|!! Annualizing assumes that the result can be repeated. A gain of 5% in a week does not mean a real 1 164% a year.
+m0xst|## Continuous compounding
+ts941|$r_{cc}=\ln(P_1/P_0)=\ln(1+R)$. The convenience is that such returns **add up** over time. A continuously compounded return is always below the HPR (except at zero).
+yxobx|KK $\ln$ on the BA II Plus: `1.10` `LN` → 0.0953. Back: `0.0953` `2ND` `LN` ($e^x$) → 1.10.
+y970s|- **Gross return**: after trading costs but before the management fee. It is used to judge a manager's skill.
+h35qf|- **Net return**: after all fees. This is what the investor received.
+18h73|- **Pre-tax / after-tax**: before and after tax. The type of income and the holding period matter.
+bpyu9|- **Real return**: free of inflation, makes it possible to compare countries and years.
+bdju0|- **Leveraged return**: the return with borrowed money:
+e3qai|>> Own capital of 10 million, borrowed 5 million at 4%, the portfolio earned 9%. $R_L = 9\% + 0.5\times(9\%-4\%) = 11.5\%$.
+8k8nz|!! Leverage works both ways: if $R_P < r_D$, the result is worse than without debt.
+isj6p|HPR :: R=\frac{P_1-P_0+I_1}{P_0} :: for any period
+732op|Geometric mean :: \bar R_G=\left[\prod(1+R_t)\right]^{1/T}-1 :: growth rate over several periods
+hfwnk|Harmonic mean :: \bar X_H=\frac{n}{\sum 1/X_i} :: average price with equal amounts
+x4hip|Annualizing :: R_{ann}=(1+R)^{c}-1 :: c is the number of periods in a year
+w6zls|Continuously compounded return :: r_{cc}=\ln\frac{P_1}{P_0} :: adds up over time
+uuaef|Leveraged return :: R_L=R_P+\frac{V_B}{V_E}(R_P-r_D) :: V_B is debt, V_E is own capital
+4yiuv|Holding period return :: the return for the whole period of ownership
+xnbiz|Geometric mean return :: the average growth rate of capital with compounding
+9muzi|Harmonic mean :: the average price when buying for equal amounts
+bo8a5|Winsorized mean :: a mean in which extreme values are replaced with boundary values
+z1lk3|Gross return :: the return before the management fee
+p3mzy|Leveraged return :: the return on own capital taking debt into account
+85hev|> (1.15 × 0.95 × 1.10)^(1/3) − 1 = 6.32%. 6.67% is the arithmetic mean, 20.18% is the cumulative three-year return.
+x0hr4|> The actual growth rate over several periods is the geometric mean. The arithmetic mean overstates it.
+0hea8|> With equal amounts you buy more of the cheap shares, and the average shifts down. That is the harmonic mean.
+5axgu|> ln(56/50) = 11.33%. The continuously compounded return is below the HPR of 12%.
+nxfab|> The fee and the client's taxes do not reflect skill. Skill shows in the gross return (after trading costs, before the management fee).
+657o0|> AM ≥ GM ≥ HM, with equality only when the numbers are identical.
+e434z|> 1.045^(365/100) − 1 = 17.43%. Simply multiplying 4.5% × 3.65 = 16.43% ignores compounding.
+5jktn|%% Two big topics: whom to credit or blame for the result, the manager or the client, and how the weighting method changes an index return.
+s00c8|This is the **IRR** of all the investor's cash flows: contributions are negative, withdrawals and the ending value are positive. It takes into account how much money was invested at each moment, so it depends on the client's decisions.
+k7t5f|The growth rate of one invested dollar. It is computed in three steps:
+zknvx|1. Value the portfolio **before** each external cash flow.
+ctibh|2. Compute the HPR of each subperiod.
+das71|3. Multiply the $(1+HPR)$ terms and, if the period is longer than a year, take the geometric mean.
+pbw36|>> t=0: bought 1 share for 200. t=1: bought a second for 225 and received a dividend of 5. t=2: received 2×5 and sold both at 235.
+1f94a|>> MWR: cash flows −200; −220; +480 → IRR = 9.39%. Below the TWR: more money was at work in the weak second year.
+bxkyf|| Situation | What to use |
+wv5k6|| The manager does **not** control the cash flows (an equity fund) | TWR |
+f8b10|| The manager decides when to call the money (private equity) | MWR |
+r78e4|!! The client added money just before a rise → MWR > TWR. Added before a fall → MWR < TWR. This is a ready-made exam question.
+llb6m|KK IRR: `CF` `2ND` `CE/C`, then `200 +/-` `ENTER` `↓`, `220 +/-` `ENTER` `↓↓`, `480` `ENTER`, `IRR` `CPT`.
+6snbx|## Indexes: how to weight
+12kxr|| Method | How it is computed | Bias |
+fkb7q|| Price-weighted | sum of prices / divisor | an expensive share weighs more; splits require a new divisor |
+0c7uf|| Equal-weighted | the same weights | toward small companies; frequent rebalancing |
+rkv9g|| Market-cap (float-adjusted) | weight = price × shares available | toward large companies and past winners; rebalances itself |
+zcze6|| Fundamental | weights by revenue, earnings, dividends | toward value; contrarian effect |
+8c8bm|**Price return** is prices only. **Total return** is prices plus reinvested dividends. They are equal on the first day; afterward total return ≥ price return.
+g36kj|>> Shares A: 10 → 12, 1 000 shares; B: 50 → 45, 100 shares. Price-weighted: (57/60 − 1) = −5%. Equal: (20% − 10%)/2 = +5%. Cap: (16 500/15 000 − 1) = +10%. The same shares, three different “markets”.
+9j4wi|**Rebalancing** brings weights back to target. **Reconstitution** replaces the securities in the index.
+3el2j|!! When a stock in a price-weighted index splits, the **divisor** is changed so that the index value stays the same. A market-cap index does not react to a split.
+qnbl5|MWR (IRR) :: \sum_{t=0}^{T}\frac{CF_t}{(1+MWR)^t}=0 :: reflects the size and timing of cash flows
+uf2qy|TWR (annual) :: TWR=\left[\prod(1+HPR_t)\right]^{1/T}-1 :: cash flows have no effect
+nm4vb|Price-weighted :: I=\frac{\sum P_i}{D} :: D is the divisor, adjusted for splits
+hw27s|Index return :: R_I=\sum w_i R_i :: weights at the start of the period
+qxmyx|Money-weighted return :: the internal rate of return on all of the investor's cash flows
+85p84|Time-weighted return :: the growth rate of one unit invested, independent of cash flows
+13zqx|Free float :: shares actually available to investors
+f308d|Reconstitution :: a change in the set of securities in an index
+0ab7c|Divisor :: the index divisor, which keeps values comparable after splits
+gxa4r|> TWR removes the effect of external cash flows that the manager does not control.
+kiodm|> More money was at work in the bad period, and the IRR reflects it: MWR < TWR.
+h8eys|> In a split the price halves with no change in value. In a price-weighted index this would distort the sum of prices, so the divisor is changed.
+4bl64|> As soon as prices move, the weights are no longer equal. A market-cap index adjusts itself.
+3y67s|> Weights by earnings and revenue are higher for undervalued securities, and rebalancing sells what has become expensive.
+zhjoi|> Reconstitution changes the constituents, rebalancing only the weights.
+fjfm1|%% The foundation of the whole exam. If you practise this module on the calculator until it is automatic, half of Fixed Income and Equities becomes arithmetic.
+3c5sd|## The idea
+7416y|Money today is worth more than money tomorrow. The link is simple: $PV = \frac{FV}{(1+r)^t}$, with continuous compounding $PV = FV e^{-rt}$. If compounding is $m$ times a year: $PV = FV(1+r/m)^{-mt}$.
+zz2rm|## Bonds: the cash flows are known
+v5xwb|- **Discount (zero-coupon) bond**: one payment at the end, $PV=FV/(1+r)^t$.
+p7maa|- **Coupon bond**: coupons (an annuity) plus the face value.
+4o30c|- **Amortizing loan** (a mortgage): equal payments in which the share of interest falls and the share of principal grows:
+agh5w|>> A bond: face value 100, coupon 6% a year, 5 years, yield 8%. PV = 92.01.
+ojs4z|KK `2ND` `CLR TVM`; `5` `N`; `8` `I/Y`; `6` `PMT`; `100` `FV`; `CPT` `PV` → −92.01. The minus sign means “to pay”.
+hfpiv|!! Before every problem press `2ND` `CLR TVM`. Check that P/Y = 1 (`2ND` `I/Y`). Half of the mistakes in the exam come from old values in memory.
+5revs|## Equities: the cash flows grow
+b1lvk|- A constant dividend (preferred share): $PV = D/r$.
+m3bk5|- **Gordon growth**: $PV = \frac{D_1}{r-g} = \frac{D_0(1+g)}{r-g}$, which needs $r>g$.
+zop5b|- Two stages: discount the dividends of the fast stage one by one and add the terminal value at its end.
+xw0cb|>> $D_0=2$, growth 4%, $r=9\%$: $PV=2.08/0.05=41.60$.
+pgb70|## The reverse problem: getting the rate or the growth from the price
+v6cjs|- A coupon bond: this is the YTM, found on the calculator (`CPT` `I/Y`).
+5gpjf|- A share: $r = \frac{D_1}{P}+g$, $g = r-\frac{D_1}{P}$.
+8v815|- Through P/E: $\frac{P_0}{E_1} = \frac{D_1/E_1}{r-g}$. Forward P/E rises with the payout ratio and growth and falls with the required return.
+j2z4a|## Cash flow additivity and no arbitrage
+vooqq|The rule: the present value of a sum of cash flows equals the sum of their present values. So two sets of identical cash flows must cost the same. Three things follow at once:
+g5se5|- **Forward rate**: investing for 2 years at once = investing for one year and rolling over. $(1+r_2)^2=(1+r_1)(1+f_{1,1})$.
+o9ehv|- **Forward FX**: buying the currency now and depositing it at its rate = keeping your own currency and buying forward. $F = S\cdot e^{(r_f - r_d)T}$, where the quote is units of foreign currency per unit of domestic.
+jxotn|- **Option value**: a portfolio of a share and an option that is worth the same in both outcomes must earn the risk-free rate.
+mb700|!! If the spot curve slopes upward, the forward rate is always **above** both spot rates. A quick check of the answer.
+vwp3a|PV of a single cash flow :: PV=\frac{FV}{(1+r/m)^{mt}} :: continuously: FV·e^{-rt}
+m9hdk|Perpetuity :: PV=\frac{PMT}{r} :: the first payment is one period away
+9mmxv|Annuity payment :: A=\frac{r\,PV}{1-(1+r)^{-t}} :: mortgage, amortizing loan
+vy09j|Gordon growth model :: P_0=\frac{D_0(1+g)}{r-g} :: only when r > g
+41fdg|Implied return on a share :: r=\frac{D_1}{P_0}+g :: dividend yield + growth
+ssfcq|Forward rate :: (1+r_2)^2=(1+r_1)(1+f_{1,1}) :: from no arbitrage
+nedy4|Discount bond :: a zero-coupon bond; the income is the difference between price and face value
+mm2kr|Annuity :: equal payments at equal intervals
+03uqy|Terminal value :: the value of all cash flows after the forecast period
+0sfo0|Cash flow additivity :: the PV of a sum of cash flows equals the sum of their PVs
+o1z57|No-arbitrage :: identical cash flows must cost the same
+g5lmb|> N=4, I/Y=6, PMT=5, FV=100 → PV=96.53. The coupon is below the yield, so the price is below par. 103.55 comes from a yield of 4%.
+cexrr|> D₁ = 3.15; 3.15/0.06 = 52.50. 50.00 forgets to grow the dividend.
+m27vd|> 1.05²/1.04 − 1 = 6.01%. Check: the curve slopes upward, and the forward is above both spot rates.
+3njsn|> The payment is constant. The balance falls, so there is less interest and more principal.
+vlt7s|> P/E₁ = payout/(r − g). A larger numerator gives a higher P/E.
+hoxta|> If the prices differ, traders buy the cheap set and sell the expensive one until they are equal.
+mg3j2|%% The language of the whole portfolio section: average, spread, shape, relationship.
+ns7ce|## Center and position
+myr6a|The **mean** is sensitive to outliers, the **median** is not, and the **mode** is the most frequent value. **Quantiles**: quartile, quintile, decile, percentile. The position of percentile $y$: $L_y=(n+1)\frac{y}{100}$. **IQR** = Q3 − Q1.
+8hb48|>> 9 ordered numbers, 75th percentile: $L = 10\times0.75=7.5$ → halfway between the 7th and 8th numbers.
+pfbzu|## Dispersion
+gknac|- **Mean absolute deviation (MAD)**: the average of absolute deviations.
+do31z|- **Sample variance** $s^2=\frac{\sum(X_i-\bar X)^2}{n-1}$. Divide by $n-1$, otherwise the estimate is too low.
+nr74i|- **Coefficient of variation** $CV = s/\bar X$: risk per unit of return, lower is better. It lets you compare assets of different scale.
+fnov2|- **Target semideviation**: counts only deviations **below target B**: $s_{target}=\sqrt{\frac{\sum_{X_i\le B}(X_i-B)^2}{n-1}}$. Divide by $n-1$ for the **whole** sample, not by the number of bad observations.
+8krok|>> Returns of 4%, 9%, −2%, 7%, target 5%. Below target: 4 and −2. Sum of squares: 1 + 49 = 50. $\sqrt{50/3}=4.08\%$.
+e2nj2|KK Statistics: `2ND` `DATA`, enter X₀₁ `ENTER` `↓↓`…, then `2ND` `STAT`, `↓` to $\bar x$, $S_x$ (sample), $\sigma_x$ (population).
+gggin|## Shape of the distribution
+n0auv|| Skewness | Order | What it means for an investor |
+zf51a|| Positive (right tail) | mode < median < mean | frequent small losses, rare large gains |
+ulgb9|| Negative (left tail) | mean < median < mode | frequent small gains, rare large losses |
+ibc8n|**Kurtosis** of a normal distribution = 3. **Excess kurtosis** = kurtosis − 3.
+48mbp|- **Leptokurtic** (excess > 0): fat tails, extreme events more often than normal. Actual returns behave like this.
+xaugb|- **Platykurtic** (excess < 0): thin tails.
+ce9v5|!! If you measure risk with a normal distribution while returns are leptokurtic, the risk of large losses is **understated**.
+jlj74|## Relationship between two assets
+jq29r|Correlation runs from −1 to +1 and has no units. Three limits that are often asked: it measures only a **linear** relationship, it is sensitive to **outliers**, and it does not prove **causation**. A false relationship is **spurious correlation**: coincidence, a common third factor, or division by the same variable.
+9tpfp|Sample variance :: s^2=\frac{\sum(X_i-\bar X)^2}{n-1} :: n − 1 corrects for bias
+c5fqi|Coefficient of variation :: CV=\frac{s}{\bar X} :: risk per unit of return
+fb5op|Target semideviation :: s_T=\sqrt{\frac{\sum_{X_i\le B}(X_i-B)^2}{n-1}} :: n is the whole sample
+gvqsb|Correlation :: \rho_{XY}=\frac{Cov(X,Y)}{s_X s_Y} :: from −1 to +1
+es6lw|Percentile position :: L_y=(n+1)\frac{y}{100} :: the data are ordered
+4k2tl|Skewness :: asymmetry of a distribution
+rvn38|Leptokurtic :: a distribution with fat tails, excess kurtosis > 0
+vtg67|Coefficient of variation :: the standard deviation divided by the mean
+r5tfg|Downside deviation :: dispersion only below a target level
+tco2u|Spurious correlation :: a false correlation with no real relationship
+eclly|> Mean < median < mode: the mean is pulled by the left tail. Negative skewness.
+pfvgd|> Excess > 0 means fat tails, leptokurtic.
+3289i|> CV: A = 1.50; B = 1.33. Lower is better.
+agd13|> Correlation captures only a linear relationship. A parabola can give ρ = 0 with strict dependence.
+v2ql2|> Below target: 2 and −4. Sum of squares: 1 + 49 = 50; √(50/3) = 4.08%. 5.00% divides by 2, 3.54% divides by 4.
+2w76o|> Negative skewness is a long left tail, and high kurtosis makes it even fatter.
+0bf4w|> Dividing by n systematically understates the population variance.
+4gjez|%% Probabilities, conditional expectations, Bayes' formula, normal and lognormal distributions.
+5ko75|## Expectation and variance by scenario
+e6mug|$E(X)=\sum P_i X_i$, $\sigma^2=\sum P_i (X_i-E(X))^2$. Here you do **not** divide by $n-1$: the probabilities are given, it is not a sample.
+seyg7|>> Scenarios: 25% → +20%, 50% → +8%, 25% → −8%. E = 7%. Variance: 0.25×169 + 0.5×1 + 0.25×225 = 99, σ = 9.95%.
+50yvp|## Conditional expectations and a probability tree
+hev7k|**Total probability rule**: $E(X)=\sum E(X|S_j)P(S_j)$. Walk through the tree: multiply along a branch, add across branches.
+9dawn|>> Economic growth 60%: EPS 5 (70%) or 4 (30%). Recession 40%: EPS 3 (50%) or 2 (50%). E(EPS|growth)=4.7; E(EPS|recession)=2.5; E(EPS)=3.82.
+reddn|## Bayes: updating a probability
+bfutf|In words: new probability = (probability of the information given the event ÷ unconditional probability of the information) × prior probability.
+l21pp|>> 10% of companies default. A model catches 80% of defaulters but wrongly flags 5% of healthy ones. The model raised a flag. P(flag) = 0.1×0.8 + 0.9×0.05 = 0.125. P(default|flag) = 0.08/0.125 = 64%.
+tytuv|!! Intuition suggests 80%. The easiest way is to take 1 000 companies and count: 80 true flags out of 125.
+7nhjt|## Normal distribution
+qno2q|Fully described by its mean and variance. Skewness = 0, kurtosis = 3. A linear combination of normal variables is also normal, which is why all of portfolio theory rests on it.
+nt99i|| Interval | Probability |
+j8a4j|Standardizing: $Z=\frac{X-\mu}{\sigma}$. A diversified portfolio needs $n$ means, $n$ variances and $n(n-1)/2$ covariances.
+eauni|**Shortfall risk** is the probability of falling below a threshold. **Safety-first ratio**: $SFR=\frac{E(R_P)-R_L}{\sigma_P}$, choose the portfolio with the **highest** one. If the threshold equals the risk-free rate, it is the Sharpe ratio.
+ufhr5|## Lognormal
+b75x9|If continuously compounded returns are normal, the price is **lognormally** distributed: it cannot be negative and is skewed to the right. Returns are modeled as normal, **prices** as lognormal.
+rv0em|## Three more distributions
+r23mz|- **Student's t**: symmetric, with fatter tails than the normal and one parameter, degrees of freedom. The higher the df, the closer to normal.
+srwb9|- **Chi-square** and **F**: not symmetric, bounded below by zero. χ² tests one variance, F compares two.
+wncxq|Expectation by scenario :: E(X)=\sum P_iX_i :: variance: ΣP(X−E)², without n − 1
+d8mx1|Bayes :: P(A|B)=\frac{P(B|A)}{P(B)}P(A) :: updating a probability
+11dlc|Standardizing :: Z=\frac{X-\mu}{\sigma} :: how many σ from the mean
+6ieax|Safety-first ratio :: SFR=\frac{E(R_P)-R_L}{\sigma_P} :: choose the maximum
+n7ywk|Number of covariances :: \frac{n(n-1)}{2} :: for n assets
+tkakb|Total probability rule :: the unconditional expectation as a scenario-weighted sum of conditional ones
+8rep9|Prior probability :: a probability before new information
+28bhi|Posterior probability :: a probability after new information
+jymtm|Shortfall risk :: the probability that a return will fall below a threshold
+0ztr1|Lognormal distribution :: a distribution for prices: nonnegative, skewed to the right
+62cru|> A price cannot become negative, and the lognormal distribution guarantees that.
+bchbe|> 9% ± 1.96 × 12%. The second option is 68%, the third is 90%.
+01jif|> SFR: X = 7/14 = 0.50; Y = 5/9 = 0.56. Take the larger one.
+v81hl|> More observations mean less uncertainty about σ, and the tails shrink toward normal.
+9dkya|> χ² is bounded by zero on the left and skewed to the right.
+23ol4|%% The most statistical module. The exam tests the logic: which hypotheses, which test, what it means to reject.
+3unl5|## Sampling
+ifgrt|- **Simple random**: everyone has the same chance. **Stratified random**: split into groups and take from each in proportion (this is how bond indexes are replicated). **Cluster**: whole groups are picked at random, cheaper but less precise.
+8o7e5|- Nonrandom: **convenience** (whatever is at hand) and **judgmental** (at an expert's discretion).
+uvfrr|With a large $n$ (usually ≥ 30) the distribution of the **sample mean** approaches normal, whatever the original distribution. Its mean is μ, and the standard error is:
+32m6b|To halve the error you need **4 times** as many observations.
+07v4o|## Confidence interval
+cwdqz|$\bar X \pm z_{\alpha/2}\,\frac{\sigma}{\sqrt n}$. If σ is unknown, use $t$ with $n-1$ degrees of freedom. The interval is wider when confidence is higher, σ is larger, n is smaller, or t is used instead of z.
+eq3ge|>> Mean 8%, s = 20%, n = 100. 95%: 8% ± 1.96×2% = from 4.1% to 11.9%.
+9zr94|## Hypothesis testing: six steps
+5zln8|1. State $H_0$ (it always contains the equality sign) and $H_a$ (what you want to prove).
+0vj89|2. Choose the statistic. 3. Set the significance level α. 4. Write the decision rule. 5. Compute the statistic. 6. Make the decision.
+askxd|| | $H_0$ is true | $H_0$ is false |
+5gi69|| Rejected $H_0$ | **Type I error** (α) | correct (power = 1 − β) |
+v2hfh|| Did not reject $H_0$ | correct | **Type II error** (β) |
+371kv|Lower α and β rises. Both can be reduced at once only by increasing $n$.
+wixf7|The **p-value** is the smallest significance level at which $H_0$ is rejected. $p<\alpha$ → reject.
+5u0j4|!! We never “accept” $H_0$; we only “fail to reject” it. An answer with the word “accept” is almost always wrong.
+pn2u2|!! Statistical significance ≠ economic significance. A result can be significant and still not cover costs, taxes and risk.
+85ec8|## Which test to choose
+0kjbu|| What is tested | Test |
+65a3u|| One mean | t (n − 1) or z |
+x321m|| Difference in means, independent samples | t with pooled variance, $n_1+n_2-2$ |
+60wox|| Difference in means, dependent samples | paired comparisons t, $n-1$ |
+z15wf|| One variance | chi-square $\frac{(n-1)s^2}{\sigma_0^2}$ |
+gl0gl|| Two variances | F = $s_1^2/s_2^2$ |
+7ltsk|| Correlation | t = $\frac{r\sqrt{n-2}}{\sqrt{1-r^2}}$, $n-2$ |
+qglxg|| Association of categories (contingency table) | chi-square, $(r-1)(c-1)$ |
+jvwhg|**Nonparametric** tests (rank tests, Spearman) are used when the data are ranks, there are outliers, the distribution is far from normal in a small sample, or the question is not about a parameter.
+vjaz3|Standard error of the mean :: s_{\bar X}=\frac{s}{\sqrt n} :: n × 4 → error ÷ 2
+dt8f0|Confidence interval :: \bar X\pm z_{\alpha/2}\frac{\sigma}{\sqrt n} :: 90% 1.645; 95% 1.96; 99% 2.58
+4xq9w|t-statistic :: t=\frac{\bar X-\mu_0}{s/\sqrt n} :: df = n − 1
+sylf9|Test of correlation :: t=\frac{r\sqrt{n-2}}{\sqrt{1-r^2}} :: df = n − 2
+ieh3j|Power of a test :: Power=1-\beta :: the probability of rejecting a false H₀
+agzkz|Type I error :: rejecting a true null hypothesis
+hiiym|Type II error :: failing to reject a false null hypothesis
+cpjzh|p-value :: the smallest α at which H₀ is rejected
+p28sh|Stratified random sampling :: random selection within groups defined in advance
+nem71|Nonparametric test :: a test with no distribution assumptions or based on ranks
+hk7h0|> A true H₀ was rejected: a Type I error, with probability α.
+zevy2|> p < 0.05, but p > 0.01.
+po8ir|> The error is proportional to 1/√n.
+zzcxt|> The same funds mean dependent samples, so use a paired test of differences.
+7hyo6|> Rejecting less often means missing a false H₀ more often. β rises and power falls.
+ampe8|> One variance is χ², a ratio of two is F.
+dsy20|> This is the strength of the theorem: the shape of the original distribution does not matter if n is large enough.
+c9yet|%% In 2027 this module was extended to include portfolio optimization. It comes back later in Portfolio Construction.
+s5sdr|## Portfolio return and risk
+j8fdd|The return is simply a weighted average: $E(R_P)=\sum w_iE(R_i)$. Risk is **not**, because assets partly offset each other:
+ywrhg|>> 60% equities (σ=20%), 40% bonds (σ=8%), ρ=0.2. Variance: 0.0144 + 0.001024 + 2×0.6×0.4×0.2×0.2×0.08 = 0.01696. σ = 13.02%. The weighted average σ would be 15.2%.
+lbp08|| ρ | What happens |
+bpuvd|| +1 | no diversification, σ is the weighted average |
+0wzom|| < +1 | portfolio σ is **below** the weighted average |
+oldxl|| −1 | a zero-risk portfolio can be built |
+5qi6l|## Covariance by scenario
+hzzj9|$Cov(R_i,R_j)=\sum P_s (R_{i,s}-E_i)(R_{j,s}-E_j)$. If the assets are **independent**, $E(XY)=E(X)E(Y)$ and the covariance is zero. The reverse is not true.
+v772w|For two assets, the weight of the first in the minimum-risk portfolio is:
+nzxal|>> σ₁=20%, σ₂=10%, ρ=0. $w_1=0.01/(0.04+0.01)=20\%$. Even a risky asset belongs in the safest portfolio.
+4jdz9|## The efficient frontier
+vsvtb|- **Minimum-variance frontier**: the lowest-risk portfolio for each level of return.
+s2t0j|- **Global minimum-variance portfolio**: its leftmost point.
+4gwxg|- **Efficient frontier**: the part of the frontier **above** that point, the highest return for each level of risk.
+etwa7|## Choosing a portfolio
+2scky|Investor utility: $U=E(R)-\frac12A\sigma^2$, where $A$ is risk aversion. A higher $A$ means steeper indifference curves and a more cautious portfolio. $A=0$ is risk-neutral, $A<0$ is risk-seeking.
+epjq2|Add a risk-free asset and you get a straight line, the **capital allocation line (CAL)**:
+8stkg|The best risky portfolio is the one with the steepest CAL (the tangency portfolio). If all investors agree on the forecasts, this is the **market** portfolio, and the line is called the **capital market line (CML)**. An investor picks a point on the line: a cautious one is closer to $R_f$, an aggressive one borrows and goes to the right of M.
+0u3qw|!! The composition of the risky part is the same for everyone; only the share of the risk-free asset changes. This is **two-fund separation**.
+77sqj|Portfolio return :: E(R_P)=\sum w_iE(R_i) :: weighted average
+w7ll9|Variance of two assets :: \sigma_P^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2 :: Cov = ρσ₁σ₂
+6go5t|Minimum-variance weight :: w_1^*=\frac{\sigma_2^2-\rho\sigma_1\sigma_2}{\sigma_1^2+\sigma_2^2-2\rho\sigma_1\sigma_2} :: two assets
+sewuz|Utility :: U=E(R)-\tfrac12A\sigma^2 :: returns as decimals, not percentages
+hpt5t|CAL :: E(R_P)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_P :: the slope is the Sharpe ratio
+995vv|Efficient frontier :: portfolios with the highest return at each level of risk
+ggkkc|Global minimum-variance portfolio :: the portfolio with the lowest risk of all
+m5f0c|Capital allocation line :: combinations of a risk-free asset and a risky portfolio
+h6nvt|Capital market line :: the CAL whose risky portfolio is the market
+5m5ay|Two-fund separation :: everyone holds the same risky basket plus the risk-free asset
+055d3|> With ρ = 1 the risk is the weighted average, 20%. With ρ = 0 it would be 15.8%, with ρ = −1 it would be 10%.
+p3wti|> There is a higher point at the same σ. Only the upper part of the frontier is efficient.
+xli1h|> The composition of the risky part is the same; the share of the risk-free asset changes.
+5bfer|> 0.12 − 0.5 × 4 × 0.04 = 0.04. Do not plug in percentages.
+0ftfu|> Slope = (E(R) − Rf)/σ.
+2eejp|> Correlation enters only the risk formula.
+adxbe|%% Three ways to generate a “possible future”. There are almost no formulas; the questions are about differences and limitations.
+rzmsy|We take actual past returns and apply them to today's portfolio. **Pros**: no distribution has to be assumed, correlations and fat tails are already “inside” the data. **Cons**: it sees only what has already happened, the result depends on the window, and it cannot answer “what if”.
+0u1i2|From one original sample we draw observations at random many times **with replacement** and compute the statistic each time. This gives the distribution of the estimate and its standard error without formulas. The difference from the similar **jackknife** method: there one observation is left out each time, and the result is deterministic.
+xlqfq|!! Bootstrap does not create new information. If the original sample does not resemble the population, a thousand resamples will not fix it.
+n1txs|Random numbers are drawn from **specified distributions**. The steps:
+qsdp5|1. Define what you are estimating (for example, an option price) and the starting conditions.
+656z3|2. Set the time grid and the model of the process.
+m7wqv|3. Choose distributions and parameters for the risk factors.
+q4n6g|4. Generate random values, build a path, compute the result.
+bbm7r|5. Repeat thousands of times and average (for a price, with discounting).
+cuu5k|**Where it is used**: complex securities (path-dependent options), VaR, pension plans, “what if” stress tests.
+dzi4d|**Limitations**: it gives a **statistical estimate**, not an exact answer; the result is no better than the assumptions; unlike analytical formulas, it does not explain cause and effect.
+9b75w|## Comparison
+n5vvp|| Source of numbers | the past as it was | the past reshuffled with replacement | a specified distribution |
+pzzbm|| Distribution assumptions needed | no | no | yes |
+gc56o|| Scenarios that never happened | no | combinations of past ones | yes |
+uxip0|>> You need to value a barrier option whose payoff depends on the whole price path. There is no formula → Monte Carlo. You need the standard error of a median return → bootstrap.
+7t46j|Bootstrap :: repeated sampling with replacement from the original data
+991un|Monte Carlo simulation :: generating outcomes from specified distributions
+74yx6|Historical simulation :: applying past changes to the current portfolio
+g7kzr|Path-dependent :: the payoff depends on the path of the price, not only on its end
+1a26v|Jackknife :: resampling that leaves out one observation at a time
+lfyf1|> With replacement, so the same observation can appear in a new sample several times.
+7elvo|> Monte Carlo is not limited to the past. But distributions must be specified, and the answer remains an estimate.
+rumsa|> Correlations are already in the data, and no distribution is needed. The weak point is dependence on the past.
+0al7e|> Generate many paths, compute the payoffs, average them and discount.
+lu4ux|> “Garbage in, garbage out”: a wrong distribution gives a beautiful but wrong answer.
+l7tl4|> This is its main use. It will not fix a bad sample or create new values.
+bwd96|> Jackknife removes each observation in turn; nothing is random.
+wqfw7|> Past changes are applied as they are, without reshuffling and without a specified distribution.
+zneqq|%% Reading regression output: slope, R², standard error, ANOVA. Plus estimating a share's beta, the favourite application.
+12vhj|## The model
+bxns8|$Y$ is the dependent and $X$ the independent variable. Ordinary least squares picks the line with the smallest sum of squared residuals:
+qv4tv|The line always passes through $(\bar X,\bar Y)$. **Slope**: how much $Y$ changes when $X$ rises by one unit. **Intercept**: the value of $Y$ when $X=0$, which does not always make sense.
+fc17i|>> Cov = 0.024, Var(X) = 0.016, means X = 5%, Y = 9%. $b_1=1.5$; $b_0=9\%-1.5\times5\%=1.5\%$.
+wyo7c|## Four assumptions and how a violation looks
+662do|| Assumption | What the residual plot shows when it fails |
+ryl73|| **Linearity** | residuals bend in an arc |
+l4303|| **Homoskedasticity**: equal variance of errors | a “funnel”: dispersion grows with X (heteroskedasticity) |
+ay4y3|| **Independence**: errors are not related | a repeating pattern, waves (serial correlation) |
+rwj1n|| **Normality** of residuals | long tails; not critical in a large sample |
+s7eom|## Breaking down variation (ANOVA)
+unkfh|$SST=SSR+SSE$: total variation = explained + unexplained.
+vn3zo|| Source | df | Sum of squares | Mean square |
+g6mvh|- $R^2=SSR/SST$ is the share of variation explained. In simple regression $R^2=r^2$.
+w7rb5|- $F=MSR/MSE$ shows whether the regression as a whole is significant. In simple regression $F=t^2$ for the slope.
+vss0q|- $s_e=\sqrt{MSE}$ is the **standard error of estimate**, the typical size of an error. Lower is better.
+uldyw|## Testing a coefficient
+9389q|$t=\frac{\hat b_1-B_1}{s_{\hat b_1}}$, df = n − 2. It is tested against zero (is there a relationship), and beta is often tested against one.
+jsbnf|## Forecasting
+9f9o8|Plug $X$ into the equation: $\hat Y=\hat b_0+\hat b_1X_f$. **Prediction interval**: $\hat Y\pm t_{crit}\,s_f$. It is narrower when $s_e$ is smaller, $n$ is larger and $X_f$ is closer to the mean.
+fkqtx|## Functional forms
+t9oc4|| Model | Equation | How to read the slope |
+egopz|| Lin-lin | $Y=b_0+b_1X$ | one unit of X → $b_1$ units of Y |
+eylfx|| Log-lin | $\ln Y=b_0+b_1X$ | one unit of X → a relative change in Y of $b_1$ |
+3ucrh|| Lin-log | $Y=b_0+b_1\ln X$ | a relative change in X → an absolute change in Y |
+w9yua|| Log-log | $\ln Y=b_0+b_1\ln X$ | elasticity: 1% of X → $b_1$% of Y |
+ontic|## Estimating the CAPM
+e0g4f|Regress the share's excess return on the market's excess return: the slope is **beta**, the intercept is **alpha**, and R² is the share of systematic risk.
+e2zy0|!! A high R² does not mean a good investment or causation. It only says that the movement is explained by the market.
+l31wm|Slope :: \hat b_1=\frac{Cov(X,Y)}{Var(X)} :: also beta for a share and the market
+k3dp0|Intercept :: \hat b_0=\bar Y-\hat b_1\bar X :: the line passes through the means
+88668|R² :: R^2=\frac{SSR}{SST}=1-\frac{SSE}{SST} :: equals r² in simple regression
+vmg2n|Standard error of estimate :: s_e=\sqrt{\frac{SSE}{n-2}} :: the root of MSE
+lpve0|F-statistic :: F=\frac{SSR/1}{SSE/(n-2)} :: df: 1 and n − 2
+qhfvp|t for the slope :: t=\frac{\hat b_1-B_1}{s_{\hat b_1}} :: df = n − 2
+qgpf0|Homoskedasticity :: the same variance of errors at any X
+wuyi4|Coefficient of determination :: R², the share of variation explained
+cud8e|Standard error of estimate :: the typical size of a regression error
+esod4|Residual :: the actual value minus the predicted value
+15uhm|Indicator (dummy) variable :: a 0/1 variable for a yes/no feature
+hzc4j|> The variance of errors grows with X, which is heteroskedasticity.
+m5li9|> Logs on both sides mean elasticity.
+1taz4|> (1.40 − 1.0)/0.25 = 1.6. 5.6 would be the test against zero.
+plejc|> The further from the center of the data, the less reliable the forecast.
+th3ag|%% A new emphasis for 2027. Terminology and common sense: what solves what and where it breaks.
+5v697|## Big data: the four Vs
+pu0j9|**Volume** is size, **Velocity** is speed of arrival (real-time), **Variety** is diversity, **Veracity** is reliability. Data can be **structured** (tables), **semi-structured** (HTML, JSON) and **unstructured** (texts, photos, sound).
+cpk65|**Alternative data** come from three sources: **people** (social media, reviews, searches), **business processes** (receipts, cards, “corporate exhaust”), and **sensors** (satellites, geolocation, the internet of things).
+rxppd|!! Before using alternative data, check their origin and legality: personal data, rights to a website, material nonpublic information.
+mla4p|| Type | Are there labels | Examples |
+52tuw|| **Supervised** | yes, the right answer is known | default prediction (classification), price prediction (regression) |
+80dyp|| **Unsupervised** | no, we look for structure | clustering companies, dimension reduction |
+geqga|| **Deep learning** | both | neural networks for text and images |
+9myxy|| **Reinforcement** | learning from rewards | order execution algorithms |
+dtfp6|Data are split into **training** (to learn), **validation** (to tune) and **test** (to check honestly).
+zpomx|- **Overfitting**: the model learned the noise, excellent on training data and poor on new data. The sign is a large gap in quality.
+3vrph|- **Underfitting**: the model is too simple and poor everywhere.
+u7zrk|- **Black box**: the result is hard to explain to a client and a regulator.
+wg6r7|>> A model is 98% accurate on the training sample and 55% on the test sample. This is overfitting. The cure: more data, a simpler model, regularization.
+lpnsc|## Language models (NLP and LLM)
+lad32|**Natural language processing** turns text into data: the tone of reports, searching for topics in investor calls, checking correspondence for compliance. **Large language models** generate text and answer questions. The main risk is **hallucination**: a confident but invented answer. So the analyst answers for the conclusion, sources are checked, and a client's confidential data are not uploaded to someone else's service.
+vwjgn|## Where it is used
+0lg8i|Credit scoring, detecting fraud and AML, algorithmic trading, robo-advisers, analysis of alternative data, automated reporting.
+uywcy|**Processing chain**: capture → curation (cleaning) → storage → search → transfer. **Visualization**: heat map, tree map, word cloud, mind map for multidimensional and text data.
+nsdo5|Alternative data :: nontraditional data: receipts, satellites, social media
+k0389|Supervised learning :: learning from labeled data with a known answer
+6z06q|Overfitting :: a model memorized noise and works poorly on new data
+i5y9e|Natural language processing :: computer analysis of human language
+4x8i0|Hallucination :: a plausible but false answer from a language model
+30ys3|Veracity :: the reliability and quality of data
+xu1z4|> The model learned the noise of the training sample.
+tojv8|> There are no labels and the algorithm looks for structure by itself: clustering.
+l9i3p|> Satellites are sensors. Receipts would be a business process, reviews would be individuals.
+l6d24|> There are labels and categories: supervised classification.
+gq6rj|> A model can invent a fact. Responsibility for a reasonable basis stays with the analyst.
+3cb1j|> Velocity is speed, variety is formats.
+en054|> Free text does not fit into a table without processing.
+933rr|> Sentiment analysis of text is a classic NLP task.

@@ -32,8 +32,8 @@ const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) =
 export const contentFiles = () => globSync("content/**/*.txt").filter((f) => !f.startsWith("content/en/")).sort();
 
 // Числа перевода должны совпасть с числами оригинала
-const nums = (s) => s.replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2").match(/\d+(\.\d+)?/g)?.sort().join(" ") || "";
-const shape = (s) => (s.match(/^(@@|%%|##|>>|!!|KK|-|\d+\.|\||>|\?!?|\*)\s?/)?.[1] || "") + "#" + (s.startsWith("|") ? s.replace(/\$[^$]*\$/g, "").split("|").length : "") + "#" + (s.split(" :: ").length);
+const nums = (s) => (CY.test(s) ? s.replace(/(\d),(\d)/g, "$1.$2") : s).replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2").match(/\d+(\.\d+)?/g)?.sort().join(" ") || "";
+const shape = (s) => (s.match(/^(@@|%%|##|>>|!!|KK|-|\d+\.|\||>|\?!?|\*(?!\*))\s?/)?.[1] || "") + "#" + (s.startsWith("|") ? s.replace(/\$[^$]*\$/g, "").split("|").length : "") + "#" + (s.split(" :: ").length);
 
 const [cmd, a, b] = process.argv.slice(2);
 if (cmd === "ui") {

@@ -1,0 +1,584 @@
+wt57s|%% When a firm shuts down, how it sets its price, and why a monopolist keeps its profit for long while a competitive firm does not.
+ieqpd|## Profit: accounting and economic
+zpr8x|Economic profit = revenue − **all** costs, including opportunity costs (for example, the required return on capital). Normal profit is an economic profit of zero.
+m5uyo|The main rule for **any** market structure: profit is highest where **MR = MC** (marginal revenue equals marginal cost).
+dxv56|## Breakeven and shutdown
+b8k26|| Situation | Short run | Long run |
+9gsnq|| P ≥ ATC | operate at a profit | stay |
+n45vw|| AVC ≤ P < ATC | operate at a loss: part of fixed costs is covered | exit |
+4wx8c|| P < AVC | shut down | exit |
+yamwh|**Breakeven point**: P = minimum ATC. **Shutdown point**: P = minimum AVC. The same in totals: shut down if TR < TVC.
+06cjw|>> Price 9, AVC 7, ATC 11. Each unit contributes 2 toward fixed costs. Operate in the short run, exit in the long run.
+56id3|## Economies of scale
+41d1d|The long-run LRAC curve looks like the letter U. The falling part is **economies of scale** (specialization, volume discounts), the rising part is **diseconomies of scale** (bureaucracy, coordination). The bottom is the **minimum efficient scale**. In the long run under perfect competition firms operate exactly there.
+anf1j|## The four structures
+k23ef|| Sellers | many | many | few | one |
+db2dg|| Product | identical | differentiated | similar or different | no close substitutes |
+b9l5t|| Barriers to entry | none | low | high | very high |
+s7gx8|| Pricing power | none (price taker) | some | noticeable | large |
+soai9|| Long-run economic profit | zero | zero | possible | possible |
+qqfxa|| Nonprice competition | none | advertising, brand | yes | advertising |
+krgxg|Under perfect competition the firm's demand curve is horizontal and **P = MR = MC**. In all others demand slopes down, MR lies below price, and **P > MC**.
+sl6t0|**Monopolistic competition**: in the short run there is a profit, then competitors arrive and P = ATC. But output is below the minimum efficient scale, so there is excess capacity.
+t3i33|## Oligopoly models
+v7st4|- **Kinked demand**: competitors follow a price cut but not a price increase. So prices are “sticky”.
+fqbqt|- **Cournot**: firms choose **quantity** at the same time. The price is between monopoly and competition.
+0sik8|- **Nash equilibrium** (game theory): nobody wants to change strategy alone. Collusion pays for all, but each one gains by breaking it.
+hwnlb|- **Stackelberg**: the leader moves first and gets more.
+g5xc4|Collusion is more stable when there are few firms, the product is identical, orders are small and frequent, cost structures are similar, and the threat of retaliation is real.
+8djkv|## Market concentration
+zgdhx|- **N-firm concentration ratio**: the sum of the shares of the N largest. Simple, but it misses mergers inside the top group and ignores barriers to entry.
+kaqdo|- **HHI**: the sum of **squared** shares. Sensitive to mergers.
+rpi4t|>> Shares of 40, 30, 20, 10%. CR₂ = 70%. HHI = 0.16 + 0.09 + 0.04 + 0.01 = 0.30.
+hfb6n|!! Neither measure sees potential entry. In a market with two firms but no barriers, prices can be competitive.
+unugs|Profit maximum :: MR=MC :: for any market structure
+vge6q|Monopolist :: MR=P\left(1-\frac{1}{|\varepsilon_P|}\right) :: ε is the price elasticity of demand
+dcebp|Breakeven / shutdown :: P=\min ATC \;/\; P=\min AVC :: the breakeven and shutdown points
+ss7q7|HHI :: HHI=\sum s_i^2 :: the sum of squared shares
+a9n20|Shutdown point :: the price below which a firm stops producing in the short run
+d8p2x|Economies of scale :: average cost falls as output rises
+tery1|Price taker :: a firm that does not influence the price
+likop|Nash equilibrium :: nobody gains by changing strategy alone
+kzf5v|Herfindahl-Hirschman index :: a concentration measure, the sum of squared market shares
+s2ymy|> P > AVC: revenue covers variable costs and part of fixed costs. The firm cannot raise the price itself.
+f8lac|> New entrants eat up the profit, but because demand slopes down, output stays to the left of minimum ATC.
+wfeq6|> MR = MC works for everyone. P = MC holds only under perfect competition.
+atg9m|> 0.09 + 0.0625 + 0.04 + 0.0225 + 0.01 = 0.225. 0.75 is CR₃.
+l34uk|> Barriers to entry are visible in neither. HHI does notice mergers.
+ktjoh|> Raise the price and you lose customers; cut it and everyone follows. So prices are stable.
+idf9y|> To the right of minimum LRAC, growth makes each unit more expensive.
+8z8dl|> Few participants and an identical product make agreement and monitoring easier.
+7fb97|%% Which phase of the cycle we are in, what happens to inventories, employment and sectors, and which indicators run ahead of events.
+grc0n|## Phases
+05gkm|| Phase | Output and employment | Inflation |
+9mqco|| **Recovery** | growth from the bottom, negative output gap; layoffs slow, little hiring yet | moderate, may be falling |
+fohnd|| **Expansion** | growth above trend, hiring, capital spending | starts to accelerate |
+1tl24|| **Slowdown** | growth slows from the peak, the economy is still above potential | keeps rising |
+u8v57|| **Contraction** | decline, layoffs, bankruptcies | falls with a lag |
+5joh3|Three views of the cycle: **classical** (level of GDP), **growth cycle** (deviation from trend), **growth rate cycle** (rate of growth).
+84nkc|## How firms behave
+9zijr|- **Labor**: first they cut overtime, then people. At the start of an upturn they first raise hours and hire later. So **unemployment** falls with a delay.
+b4tg9|- **Capital spending**: early in a decline orders for light equipment are cancelled; heavy projects react later. It grows when capacity utilization is high.
+zsws4|- **Inventories**: the inventory-sales ratio **rises** at the start of a decline (sales fell, the warehouse is full) and **falls** at the start of an upturn.
+418xy|!! A high ratio of inventories to sales is a bad sign: production will be cut.
+6bsek|## The credit cycle
+tq8wc|Credit expands and contracts more strongly and for longer than the business cycle. Easy money inflates asset prices, especially real estate. Declines that coincide with a credit contraction are usually deeper and longer.
+gxje1|## Sectors by phase
+vlynb|An upturn favors **cyclical** sectors: industrials, materials, durable goods, financials. A decline favors **defensive** ones: utilities, health care, staples.
+7ue0a|Housing is sensitive to mortgage rates and is among the first to recover. Exports depend on growth abroad, imports on growth at home.
+1ktxp|## Indicators
+2ot2k|| Leading | Coincident | Lagging |
+23u6n|| new orders, weekly jobless claims, building permits, stock index, 10Y − policy rate spread, average workweek | industrial production, real income, nonfarm employment, sales | duration of unemployment, inventory-sales ratio, unit labor costs, prime rate, services CPI |
+4amkv|**Diffusion index**: the share of index components that are rising. It shows how broad the movement is.
+ym4t8|>> The spread of 10-year bonds over the policy rate narrowed and turned negative, jobless claims are rising, the stock index is falling. All three are leading: a decline is likely.
+njezp|!! The stock index is leading, employment is coincident, and the **duration** of unemployment is lagging. These three are confused most often.
+bho8q|Expansion :: the phase of growth above trend
+rpium|Contraction :: the phase of falling output
+tc6be|Leading indicator :: a measure that changes before the economy does
+tx6du|Lagging indicator :: a measure that confirms what has already happened
+2jxpr|Diffusion index :: the share of index components moving in one direction
+du2w1|Inventory-sales ratio :: the ratio of inventories to sales
+1hoby|> Sales fell while the warehouse is still full. Later production is cut and the ratio returns to normal.
+kzibz|> Production is coincident, the duration of unemployment is lagging.
+k7lga|> Until the upturn is confirmed, hiring and building are risky.
+gcn72|> Credit cycles are longer, deeper and sharper than business cycles.
+4pyk6|> A flat or inverted curve means an expected slowdown and lower rates.
+k7ttj|> Demand for electricity and water hardly depends on the phase of the cycle.
+x2o44|> Labor costs rise in the late phase and fall only after a decline has begun.
+0e0sj|> There is still growth, but its rate is falling while inflation keeps rising by inertia.
+wctfm|%% Government taxes and spending: the tools, the multiplier, the lags and the debate about public debt.
+jo0a4|## Who controls what
+7i4ex|**Fiscal policy** is government taxes and spending. **Monetary policy** is the quantity of money and the interest rate, set by the central bank. The goals are similar: stable growth and low inflation. Fiscal policy has one more, redistribution of income.
+81vki|- **Expansionary**: spending up or taxes down → the deficit grows → demand grows.
+ayop4|- **Contractionary**: the opposite.
+zjpyv|**Automatic stabilizers** work without decisions: in a recession taxes fall and benefits rise. **Discretionary** measures are separate government decisions.
+rpfoh|## Tools
+qbjsw|| Tool | Pros | Cons |
+yh9vj|| **Transfer payments** (benefits) | help for the poor | do not create GDP directly |
+vt1ni|| **Current spending** (wages, goods) | quick effect on demand | hard to cut |
+end5p|| **Capital spending** (roads, schools) | raises the economy's potential | very slow |
+gugqu|| **Indirect taxes** (VAT, excises) | can be introduced almost at once, influence behavior | regressive |
+y9123|| **Direct taxes** (on income) | progressive | slow to adopt, weaken incentives |
+8pngg|A good tax system has **simplicity, efficiency, fairness** (horizontal and vertical), and **revenue sufficiency**.
+ktali|$c$ is the marginal propensity to consume, $t$ is the tax rate. A larger $c$ means a larger multiplier, a larger $t$ a smaller one.
+bdmj5|>> c = 0.8, t = 0.25: 1/(1 − 0.6) = 2.5. Spending of +10 billion gives up to +25 billion of demand.
+gflzr|The **balanced budget multiplier** is positive: higher spending fully paid for by taxes still raises demand, because people would have saved part of the tax money anyway.
+6zzyn|**Ricardian equivalence**: if people understand that the debt will have to be repaid through taxes, they save the extra money and the stimulus does not work.
+qmrdi|## Is public debt dangerous
+6e6xq|**Yes**: a large debt leads to high taxes in the future, can undermine confidence and cause **crowding out**: the government borrows, rates rise, private investment falls.
+yw9sr|**No**: the debt is held by the country's own citizens, it finances infrastructure, and in a recession spare capacity stands idle anyway.
+vzy68|Debt to GDP falls when the economy grows **faster** than the real interest rate on the debt.
+dfmtf|## Three lags
+hwcz6|**Recognition** (notice the problem) → **action** (take a decision) → **impact** (wait for the effect). Because of them a stimulus may arrive when the recession is already over.
+lxdnt|!! Do not judge policy only by the size of the deficit: in a recession it grows by itself. Look at the **structural (cyclically adjusted) deficit**, the deficit at full employment.
+jshov|Fiscal multiplier :: \frac{1}{1-c(1-t)} :: c = MPC, t is the tax rate
+ptlo8|Automatic stabilizers :: taxes and benefits that smooth the cycle by themselves
+ap2c2|Crowding out :: government borrowing displaces private investment through higher rates
+kqlml|Ricardian equivalence :: people save a tax cut because they expect future taxes
+87ke7|Structural deficit :: the budget deficit that would exist at full employment
+v0lx1|Impact lag :: the time from a decision to its effect on the economy
+1erqx|> 1/(1 − 0.75 × 0.8) = 1/0.4 = 2.5. 4.00 forgets the tax.
+qy215|> Indirect taxes can be changed almost at once; capital projects take years.
+o6z6d|> The problem has already been seen and a decision is being taken: the action lag.
+aau0h|> People will save the extra money to pay future taxes.
+o7pi0|> Competition for savings raises rates.
+81tk1|> Nobody took a decision; built-in mechanisms worked.
+d49ho|> A larger leakage of income into taxes on every round means a weaker effect.
+qxkw4|> The actual deficit also changes with the cycle, the structural one only with policy.
+azmw3|%% How a central bank moves an economy with a single rate, what its goals are, and when the tool stops working.
+jj4ap|## Roles of a central bank
+7pfj8|Monopoly issuer of money, banker to the government, banker to the banks and **lender of last resort**, supervision and the payment system, managing reserves, monetary policy. The main goal almost everywhere is **price stability**.
+d2t6s|| Tool | Easing | Tightening |
+juph5|| **Policy rate** | cut | raise |
+1km6y|| **Open market operations** | **buy** bonds, more money | **sell** |
+q12kh|| **Reserve requirements** | cut | raise (rarely used) |
+guuee|Money multiplier = 1 / reserve requirement. At 10% every dollar of reserves can create up to 10 dollars of deposits.
+ztwey|## The transmission mechanism
+da2oy|Policy rate ↑ → market rates ↑, asset prices ↓, expectations worsen, the currency **appreciates** → domestic demand and net exports ↓ → inflation ↓.
+zdcd3|## A good central bank
+3rnj7|- **Independence**: operational (chooses the rate itself) and target (chooses the goal itself).
+ebp20|- **Credibility**: the market believes the target will be met. Then expectations themselves hold inflation down.
+m55d7|- **Transparency**: publishes forecasts and explains decisions.
+f694j|## What is targeted
+g8g3z|**Inflation targeting**: usually about 2%, not zero, a margin against deflation. **Exchange rate targeting**: a rate against an anchor currency; the country then “imports” the anchor's inflation and interest rate and loses its independence.
+7l4ve|## The neutral rate
+v94mt|**Neutral rate** = real trend growth + target inflation. A rate below neutral means policy is expansionary, above neutral it is contractionary.
+9fgct|>> Trend growth 2.5%, inflation target 2%. The neutral rate is 4.5%. With a rate of 6%, policy is contractionary.
+qwxd2|## When it does not work
+si0vn|- **Bond market vigilantes**: the market does not believe inflation is under control, and long rates rise against the central bank's wishes.
+ap4ap|- **Liquidity trap**: the rate is near zero, people hold cash, demand does not grow.
+94wzh|- **Deflation**: the rate cannot be pushed far below zero.
+pt2as|- Banks do not want to lend even with excess reserves.
+cu4ga|The answer is **quantitative easing (QE)**: large-scale purchases of bonds.
+p3b59|## Together with fiscal policy
+6ygzs|| Fiscal | Monetary | Result |
+t8qzg|| easy | easy | strong growth of demand |
+hcdp9|| tight | tight | falling demand, higher rates |
+qz5s4|| easy | tight | higher rates, the **public sector** share grows |
+b8d0g|| tight | easy | lower rates, the **private sector** share grows |
+mib7v|!! Other things equal, a higher rate makes the currency **appreciate**: capital comes in for the yield. That hurts exports.
+qa1b7|Neutral rate :: r_{neutral}=g_{trend}+\pi_{target} :: compare with the policy rate
+rir5b|Money multiplier :: \frac{1}{\text{reserve requirement}} :: the maximum creation of money
+3hl6o|Fisher equation :: R_{nom}=R_{real}+\pi^e :: money is neutral in the long run
+4idqe|Open market operations :: purchases and sales of securities by the central bank
+ia5va|Neutral rate :: a rate that neither speeds up nor slows down the economy
+1imw5|Liquidity trap :: demand for money is infinitely elastic and stimulus does not work
+youq7|Quantitative easing :: large-scale asset purchases when the rate is near zero
+fy928|Target independence :: the central bank sets the inflation target itself
+6g0r6|> Selling bonds takes money away from banks, and rates rise.
+wes81|> The neutral rate is 5% and the policy rate is lower, so policy is expansionary.
+jwgw5|> A higher yield attracts foreign capital.
+y3lza|> Rates are low and government spending is shrinking, so the private sector takes its place.
+zn6e2|> It chooses the tool itself; the government sets the target.
+3nbyj|> The extra money simply settles in accounts.
+07u83|> To hold the exchange rate the country has to follow the anchor's interest rate, and reserves are needed.
+2u46l|%% A module without formulas: vocabulary, institutions, and the logic of “likelihood, velocity, size of impact”.
+mb1pw|## Who acts
+wirnp|**State actors** are governments; **non-state actors** are companies, NGOs, influential people. States choose between **cooperation** and **non-cooperation** according to national interests: security, economy, culture. Motives for cooperation: resources, military security, standardization, soft power.
+rd9g3|## Globalization and nationalism
+eruaf|Four archetypes of a country:
+jg2ll|| | Does not cooperate | Cooperates |
+2myzt|| **Globalization** | Hegemony: influences others through its power | Multilateralism: common rules and mutual trade |
+rgw2t|| **Nationalism** | Autarky: self-reliance | Bilateralism: deals in pairs |
+q9b0g|**Regionalism** lies between bilateralism and multilateralism: a group of neighbors cooperates.
+gj0nl|Gains from globalization: more sales, lower costs, access to resources. Costs: inequality, weaker standards, interdependence. How business responds to risk: **reshoring** (bring production back), **nearshoring** (closer to home), several suppliers, doubling down on a key market.
+422p1|## International institutions
+gr2lh|| | Task |
+942aj|| **IMF** | stability of the currency system, short-term loans for balance of payments problems |
+8ap9a|| **World Bank** | fighting poverty: long-term development projects, soft loans and grants |
+tcadn|| **WTO** | trade rules and settlement of trade disputes |
+5mlpf|!! The IMF is an ambulance for the currency and the balance of payments. The World Bank is a construction site of roads and schools. The WTO does not lend money.
+32hwt|## Tools of geopolitics
+4qcoi|- **National security**: armed conflict, espionage, military alliances.
+lou7h|- **Economic**: sanctions, tariffs, nationalization, common markets and currencies.
+bbjkw|- **Financial**: currency restrictions, access to payment systems, bans on foreign investment.
+98ohh|**Cabotage** is the right to carry passengers and goods within a foreign country; banning it is also a tool.
+ararn|## Geopolitical risk for an investor
+cvhy7|- **Event risk**: the date is known (elections). **Exogenous risk**: sudden (a war, a coup). **Thematic risk**: develops over years (climate, cyber threats).
+m6l8u|- It is assessed along three axes: **likelihood** (probability), **velocity** (speed of impact), **size and nature of impact**.
+3ww41|- Velocity: **high** means volatility and a flight to quality; **medium** means costs for companies; **low** means long-term themes that change asset allocation.
+d4s7k|The required return rises with the risk. The analytical tools are scenarios and **signposts**, signals chosen in advance.
+xw23q|>> Sanctions on semiconductor exports are introduced: an economic tool, medium velocity, as companies rebuild supply chains and margins fall.
+voqv0|Autarky :: a country relying on itself with minimal trade
+5tx24|Multilateralism :: taking part in common rules and trade with many countries
+ajsnp|Exogenous risk :: a sudden risk that cannot be foreseen
+6kxn8|Velocity :: the speed at which a risk hits the portfolio
+w3hb0|Cabotage :: the right to provide transport within another country
+p55vu|> This is exactly the IMF's task. The World Bank finances long-term development.
+y1ime|> The date is known in advance: event risk.
+itq48|> Self-sufficiency plus a refusal to cooperate.
+785sr|> Financial tools are about currency and capital flows, security tools are about force.
+hkr6a|> Not home (reshoring) but closer to it.
+sza9p|> Probability is likelihood, scale is size of impact.
+send1|> A known risk that unfolds over decades.
+gk054|> The WTO is about rules and disputes, not loans.
+m819f|%% Who gains and who loses from trade, tariffs and quotas. You need to be able to read the welfare loss diagram.
+zox50|## Gains and costs
+cfiwr|**Gains**: specialization and economies of scale, more choice, lower prices, competition, exchange of technology. **Costs**: lost jobs in industries that compete with imports, growing inequality.
+bjz7v|**Absolute advantage** means producing at a lower cost. **Comparative advantage** means a lower **opportunity** cost. Trade pays when there is a comparative advantage, even if one country is better at everything.
+4h452|>> In an hour country A makes 10 shirts or 5 phones; B makes 6 shirts or 2 phones. A phone costs A 2 shirts and costs B 3 shirts. A specializes in phones and B in shirts, although A is stronger in both.
+itoib|## Trade restrictions
+d3d7c|Arguments in favor: protecting infant industries, national security, jobs, government revenue.
+m6jj4|| | Tariff | Quota | VER (voluntary export restraint) |
+lk9ei|| Domestic price | rises | rises | rises |
+9c60z|| Consumers | lose | lose | lose |
+kez80|| Domestic producers | gain | gain | gain |
+sk22o|| Who gets the difference | **the government** | holders of licenses (quota rent) | **the foreign exporter** |
+0tsdc|**Export subsidy**: producers gain, consumers and the government lose, the domestic price rises.
+9wdwq|**Deadweight loss** is society's net loss: inefficient domestic production plus lost consumption.
+79atx|## A small and a large country
+w69h8|A small country does not affect the world price, so it **always** loses from a tariff. A large one can push the world price down (improve its **terms of trade**) and in theory gain, but the world as a whole still loses, and partners may retaliate.
+krquw|!! With every restriction consumers lose and producers gain. The question is almost always about **who gets the money**.
+k8bfe|## Integration: each step includes the previous one
+j4cgp|| Step | What is added |
+2674q|| **Free trade area** | no barriers between members |
+yni38|| **Customs union** | + a common external tariff |
+wln45|| **Common market** | + free movement of labor and capital |
+n1slb|| **Economic union** | + common institutions and economic policy |
+t1oos|| **Monetary union** | + a single currency |
+ocqqx|**Trade creation**: a cheap partner replaces expensive home production (good). **Trade diversion**: a more expensive partner in the bloc displaces a cheap outside supplier (bad).
+aqirh|Comparative advantage :: a lower opportunity cost of production
+cuh14|Deadweight loss :: a net loss of welfare
+hmbrs|Quota rent :: income of those who received the right to import under a quota
+itfzd|Voluntary export restraint :: a voluntary limit on exports by the selling country
+otu4y|Trade diversion :: cheap outside imports displaced by imports from the bloc
+f9b75|> With a tariff the money goes to the government, with a VER to the exporter.
+blre7|> A small country does not affect the world price, so only the deadweight loss is left.
+nj9bj|> Labor and capital are the sign of a common market. There is no common policy yet.
+tq1s4|> Y has a lower opportunity cost of a car, so its comparative advantage is in cars; X has it in wheat.
+yctxy|> The supplier became more expensive, which is a loss of efficiency.
+c42mo|> Less competition and a higher price.
+7pb1o|> Producers find it more profitable to export, so the domestic market must pay more. The government loses.
+nzdyn|> Opportunity cost matters, not absolute cost.
+j09d3|%% Who trades currencies, what the real exchange rate is, and what a country pays for a fixed rate.
+x7fj7|## Quotes
+1ym35|The notation **A/B** (price/base) shows how many units of A **one** unit of B costs. USD/EUR = 1.10: one euro costs 1.10 dollars. The base currency is in the denominator.
+agqy1|A **direct quote** is the price of foreign currency in domestic currency. A rise in the A/B quote means that B **appreciated** and A depreciated.
+ghkor|## Percentage change in a currency
+c9n5z|Always compute it for the **base** currency: $\frac{S_1}{S_0}-1$. For the other currency, invert the quote.
+yyuzm|>> USD/EUR moves from 1.20 to 1.08. The euro: 1.08/1.20 − 1 = **−10%**. The dollar: 1.20/1.08 − 1 = **+11.1%**. Not symmetric!
+5suvc|## The real exchange rate
+ezi43|When the real rate rises, foreign goods become more expensive for us and ours become more competitive. It rises when the nominal rate $S_{d/f}$ or foreign prices rise, and falls when domestic prices rise.
+9c7lv|## The market
+7jse7|**Spot** (usually T+2) and **forward**. The largest volume is in **FX swaps**, used to roll forwards and for funding. The **sell side** is the large dealer banks. The **buy side** is companies, funds, hedge funds, central banks, retail.
+orxw9|## Exchange rate regimes
+edgou|| Regime | Essence |
+knrgg|| **No separate legal tender** | another country's currency (dollarization) or a union |
+j5quz|| **Currency board** | a hard fixed rate, the monetary base fully backed by reserves |
+gstkv|| **Fixed peg** | ±1% around an anchor or a basket |
+kwhnf|| **Target zone** | a wider band, about ±2% |
+z7qoe|| **Crawling peg** | the rate is regularly adjusted for the inflation difference |
+e1m5x|| **Managed float** | the central bank intervenes without an announced target |
+auguq|| **Independent float** | the market decides by itself |
+4ak5i|**Impossible trinity**: you cannot have a fixed exchange rate, free movement of capital and an independent monetary policy at the same time. One has to be given up.
+fncjg|## Trade balance and capital
+1ygjr|A trade deficit must equal a capital inflow. A devaluation improves the balance if demand for exports and imports is elastic enough (**Marshall–Lerner condition**: $\omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0$). At first the balance often worsens, the **J-curve**, because contracts have been signed for the old volumes.
+xzl9r|**Absorption approach**: a devaluation helps only if there is spare capacity or if domestic spending falls.
+7asln|## Capital controls
+nl6i8|Goals: lower volatility of asset prices, keep a fixed rate, keep interest rates low, protect strategic industries. The price is administrative costs and investors' distrust.
+2sa6e|Change in the base currency :: \frac{S_1}{S_0}-1 :: for an A/B quote the base is B
+mpqdx|Real exchange rate :: S_{d/f}\times\frac{CPI_f}{CPI_d} :: d is domestic, f is foreign
+1k80f|Trade balance :: X-M=(S-I)+(T-G) :: saving minus investment plus the budget
+b6sei|Marshall–Lerner :: \omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0 :: a devaluation improves the balance
+5bnhz|Base currency :: the currency whose unit is being priced in a quote
+09635|Currency board :: a fixed rate with the monetary base fully backed by reserves
+v9xob|Crawling peg :: a fixed rate that is regularly adjusted
+pghg0|J-curve :: after a devaluation the trade balance first worsens, then improves
+p1049|Impossible trinity :: a fixed rate, free capital and an independent policy are incompatible
+lidga|> The base currency is the euro: 0.95/1.00 − 1 = −5%. The franc rose by 5.26%.
+jqvl5|> The domestic CPI is in the denominator. Our goods become more expensive relative to foreign ones.
+y90xc|> The impossible trinity.
+y536t|> The rate “crawls” by rules that are clear in advance.
+so6cs|> Contract volumes are still the old ones, while imports already cost more.
+ax9hi|> Swaps are used to roll positions and for funding.
+j4x01|> Dealers make the market; everyone else comes to them as a client.
+5teps|%% Pure arithmetic: cross rates, forwards, points. It is easy to get full marks if you watch what is in the denominator.
+n9kjk|## Cross rate
+fhps2|Arrange the quotes so that the common currency **cancels out**, like a fraction:
+1gagi|>> USD/EUR = 1.10 and JPY/USD = 150. JPY/EUR = 150 × 1.10 = 165. If USD/EUR = 1.10 and USD/GBP = 1.32 are given, then EUR/GBP = 1.32/1.10 = 1.20.
+xh57g|## The forward rate from interest rates
+oaw94|Investing at home or abroad with a forward must give the same result. That is **covered interest rate parity**:
+5jdfd|The rate of the numerator currency goes in the numerator. With continuous compounding: $F=S e^{(r_A-r_B)T}$.
+ihmst|>> S(USD/EUR) = 1.1000; $r_{USD}$ = 5%, $r_{EUR}$ = 3%, 1 year. F = 1.10 × 1.05/1.03 = 1.1214.
+gsokk|A rule for checking: **the currency with the higher interest rate trades at a forward discount**. Here the dollar has the higher rate → in the forward market the euro costs more dollars.
+pd3tc|## Forward points
+83kqv|The difference F − S written in the last digits of the quote. For most pairs 1 point = 0.0001, for yen pairs = 0.01.
+yjcqz|>> S = 1.1000, points +214 → F = 1.1000 + 0.0214 = 1.1214. The points are positive, so the base currency is at a **premium**.
+fteuk|| | Base currency | Interest rates |
+wvy7s|## Arbitrage
+m421z|If the market forward differs from the computed one, money can be earned without risk:
+yusk8|1. The market F is **above** the computed one → the base currency is overpriced in the forward market.
+xw64x|2. Borrow in currency A, buy B spot, deposit at $r_B$.
+eh6c0|3. Sell B forward, repay the loan. What remains is the profit.
+ik2e3|>> S(USD/EUR) = 1.10, rates 5% and 3%, market F = 1.13. Borrowed 1.10 USD → 1 EUR → 1.03 EUR → ×1.13 = 1.1639 USD. Repaid 1.155. The profit is 0.0089 USD on every euro.
+itnuk|!! The forward rate is **not a forecast** of the future spot rate. It is simply the no-arbitrage condition at today's interest rates.
+sseo6|!! Rates in the problem are annual while the period is 90 days. Do not forget to multiply by 90/360.
+73sto|Cross rate :: \frac{A}{C}=\frac{A}{B}\times\frac{B}{C} :: the common currency cancels out
+z4w9k|Forward rate :: F_{A/B}=S_{A/B}\frac{1+r_A T/360}{1+r_B T/360} :: the numerator's rate goes in the numerator
+6s6xh|Forward points :: (F-S)\times 10{,}000 :: for the yen × 100
+jpxme|Continuous :: F=Se^{(r_A-r_B)T} :: A is the price currency, B is the base
+yqfj8|Cross rate :: the rate between two currencies derived from a third
+knadr|Forward points :: the difference between forward and spot, in points
+exkra|Forward premium :: the base currency costs more forward than spot
+jsy7z|Covered interest rate parity :: the forward is set by the spot rate and the interest rate difference
+ru4og|> 1.50/1.20 = 1.25 euros per pound.
+lahdp|> 18 × 1.10/1.04 = 19.04. The peso has the higher rate and is cheaper in the forward market.
+8dxmy|> The low interest rate is offset by the appreciation built into the forward.
+witnb|> The forward comes from arbitrage, not from forecasts.
+zk0hb|> (AUD/USD)/(AUD/NZD) = 1.5/0.9 = 1.6667 NZD per USD.
+zltmx|> Sell what is overpriced: the base currency B in the forward market, and buy it spot.
+mwh51|%% Who answers for the debts, who pays the tax, and how a public company differs from a private one.
+pis31|## Forms of business
+xxekz|| | Owner's liability | Tax | Capital |
+m8kmk|| **Sole proprietorship** | unlimited | personal income | own money only |
+5gtgs|| **General partnership** | unlimited for all | personal income | the partners |
+iu7hg|| **Limited partnership** | GP unlimited, LP up to the contribution | personal income | broader thanks to LPs |
+ed4mz|| **LLC** | limited | usually personal income | medium |
+rv0ws|| **Corporation** | limited | the company itself, then the shareholder's dividends | practically unlimited |
+bzek2|A corporation is a separate **legal entity**: it owns property, signs contracts, can sue and be sued. Ownership is separated from management.
+pab18|**Double taxation**: profit is taxed at the company and then again as a dividend at the shareholder.
+27xop|>> Pretax profit is 100, the corporate tax is 20%, everything is paid out as dividends, the dividend tax is 10%. The shareholder gets 100 × 0.8 × 0.9 = 72. The effective rate is 28%.
+hk6av|| Trading in shares | exchange, liquid | negotiated deals, restrictions |
+sccc7|| Disclosure | mandatory and regular | little |
+wkbco|| Investors | anyone | qualified |
+5kvow|| Price | visible every day | an appraisal |
+9plds|**Free float** is the share of stock actually available to the market, without large strategic owners.
+pcxiv|## How a company goes public
+43gab|- **IPO**: sells new shares, the **company** gets the money; there is an underwriter.
+1yhrq|- **Direct listing**: existing shares start trading, **no** new money, cheaper.
+hruih|- **SPAC**: an empty shell raises money on an exchange and then buys a private company.
+84wda|- **Acquisition** by a public company.
+t9ytj|The way back: an **LBO** (a buyout with debt) or an **MBO** (a buyout by management), usually at a premium to the market.
+mfgr3|The number of public companies in developed markets is falling: mergers, available private capital, disclosure costs.
+1zbuy|!! Public/private is about **trading in shares and disclosure**, not about the state. A state-owned company can be public.
+wj2cw|Limited liability :: liability only up to the money invested
+d6z1u|Double taxation :: tax on the company's profit and then on dividends
+xjq0u|Direct listing :: going to an exchange without new shares or an underwriter
+s9ybk|SPAC :: a public shell company for buying a private firm
+nrifz|Free float :: the share of stock in free circulation
+r7n7s|> The GP manages and answers with everything it owns, the LP only with its contribution.
+q6hgx|> Existing shares are simply admitted to trading.
+h6guo|> A corporation has a separate legal entity and hired management.
+7z3rx|> No exchange means fewer duties to disclose.
+l7sm7|> Management buys out the shares and the company leaves the exchange.
+h3f57|> Primary market: the money for new shares goes to the issuer.
+wbkrz|> First the money and the listing, then the search for a target.
+auh8f|%% Why a lender and a shareholder want different things from the same company.
+68a42|## Two types of claims
+150by|| Claim | contractual, priority | residual |
+k9hnj|| Income | fixed, capped at the interest | no upper limit |
+z8tsj|| Loss | up to the loan amount | up to the investment |
+73xzw|| Term | yes | no |
+4t0tb|| Vote | no, but there are covenants | yes |
+a2927|| Attitude to risk | want **less** risk and leverage | ready for **more** |
+j1x1x|A shareholder's equity is like a **call** on the company's assets: if assets exceed debt, all the rest is theirs; if not, they lose what they invested and no more.
+jgzup|>> Assets 100, debt 80. A risky project: 50% → assets of 140, 50% → 60. In the bad scenario the lender loses 20, and in the good one gets nothing above 80. The shareholder gets 60 or 0. The average value of assets did not change, but value moved to the shareholder.
+3v9n2|## The parties and their interests
+gr26j|- **Board**: protects shareholders, hires the CEO. **Managers**: salary, bonus, keeping the job.
+scgf4|- **Employees**: pay, safety, stability. **Customers**: quality, price, service.
+fwf88|- **Suppliers**: payment on time, long relationships; they give short-term credit. **Governments**: taxes, employment, compliance with the law.
+rxiid|**Shareholder theory**: value for shareholders comes first. **Stakeholder theory**: everyone's interests count.
+8n0jl|Investors take **environmental, social, governance** factors into account because the harm a company does to others (**negative externalities**) increasingly returns to it as fines, taxes and lost customers.
+0z8cq|- **Environmental**: physical risk (weather) and transition risk (new rules, technologies). **Stranded assets** are assets that lost their value ahead of time.
+cn07e|- **Social**: labor, product safety, customer data, local communities.
+cj4df|- **Governance**: board structure, compensation, shareholder rights. The easiest to measure and the longest used by analysts.
+28d0f|!! For creditors ESG matters mainly through the **downside**, for shareholders through both risk and opportunity. It matters more for long-term bonds than for short-term ones.
+26mjb|Residual claim :: the right to what is left after all obligations
+vr6zy|Stakeholder theory :: a company takes everyone's interests into account, not only shareholders'
+ocywh|Negative externality :: costs that a company shifts onto society
+yyz4y|Stranded assets :: assets that lost their value ahead of time, such as coal reserves
+r3rrx|Transition risk :: the risk of losses in the move to a low-carbon economy
+mcvx3|> Their income is capped while losses are real, so stability suits them better.
+jti1q|> Limited liability.
+ryc1f|> They cannot be used profitably until the end of their useful life.
+jot8v|> A payment deferral is short-term credit from the supplier.
+kiu2f|> Unlimited growth and a limited loss.
+u7013|> Environmental and social risks play out over years.
+sde1x|> Shareholders are only one of the parties.
+4x4m5|> A wider spread raises the value of the shareholders' “option” at the creditors' expense.
+h61e9|%% Conflicts of interest and the mechanisms that restrain them. In case questions look for who the agent is, who the principal is and what went wrong.
+2evd5|The owner (principal) hires a manager (agent) who knows more and has goals of his own. Forms of the conflict:
+32haj|- **Insufficient effort**: too little attention to the business.
+rf0zh|- **Inappropriate risk**: too cautious (a career tied to one firm) or too risky (a bonus in options has upside but no downside).
+6e9gu|- **Empire building**: growth for the sake of size. **Entrenchment**: copying competitors and avoiding change to keep the job.
+coqzj|- **Self-dealing**: personal spending at the company's expense.
+blq5m|Other pairs: **controlling vs minority shareholders** (especially with two classes of shares), **shareholders vs creditors** (risk and dividends), the board against shareholders.
+xx5cg|**Agency costs** are direct (audit, control) and indirect (missed decisions).
+8lquq|## Mechanisms
+2wqo7|| Mechanism | What it gives |
+dfxei|| **General meeting** | annual (AGM) and extraordinary; an **ordinary resolution** needs a simple majority, a **special resolution** a qualified one |
+5tr5g|| **Board** | independent directors, committees |
+uwmtw|| **Audit committee** | reporting, external and internal audit, controls |
+1brld|| **Nominating/governance** | board candidates, codes |
+av1gf|| **Compensation** | management salaries and bonuses |
+6a86w|| **Covenants, indenture, collateral** | protection for creditors |
+0xgwd|| **Activist shareholders, proxy fight, takeover** | outside pressure on weak management |
+ijr6s|| **Law and whistleblowers** | outside rules and signals from within |
+cirtb|**Cumulative voting** lets you give all your votes to one candidate and helps minority shareholders. A **staggered board** replaces directors in parts, so it is harder to seize control.
+alopm|>> 4 board seats, 100 shares. With statutory voting you have 100 votes for each seat. With cumulative voting 400 votes can go to one candidate.
+d8ve1|## Risks and benefits
+iwiu8|**Poor governance**: weak control, fraud, fines, reputation, expensive debt, default. **Good governance**: operating efficiency, lower costs, a narrower credit spread, a higher valuation.
+5avwr|!! One person as chair and CEO (CEO duality), a large package of options and few independent directors are red flags in questions.
+leluk|Principal–agent relationship :: one party hires another to act in its interest
+poqtq|Agency costs :: costs caused by the conflict between an agent and a principal
+09yp5|Cumulative voting :: the right to give all votes to one candidate
+rkxuu|Staggered board :: directors are elected in parts in different years
+4a7o1|Proxy fight :: a contest for shareholder votes to replace the board
+hya7g|> Growth for size and status. Entrenchment is acting to keep one's job.
+j6zvd|> Votes can be concentrated on one candidate.
+1g73q|> The auditor must not report to those being audited.
+vxlnz|> An option gains from a rise and loses almost nothing from a fall.
+ag3pf|> Control is out of proportion to the money invested.
+cccgx|> Only part of the directors change in a year.
+kjub5|> Lower agency risk means a narrower spread.
+571tm|> They restrict new debt, dividends and asset sales.
+84dlm|%% A topic you know from the bank. What matters here is the exact formulas and CFA terminology.
+nzokd|| Measure | Formula | Meaning |
+8iok0|| **DOH** (days of inventory on hand) | Inventory / COGS × 365 | how many days goods stay in stock |
+8f7hg|| **DSO** (days sales outstanding) | Receivables / Revenue × 365 | how long we wait for customers' money |
+xqyxi|| **DPO** (days payable outstanding) | Payables / COGS × 365 | how many days the supplier lends to us |
+oiooy|A shorter cycle needs less outside financing. To shorten it, sell inventory faster, collect faster, pay later. A negative CCC is possible (a retailer sells before it pays).
+lnz60|>> Inventory 40, COGS 365, receivables 60, revenue 730, payables 50. DOH = 40, DSO = 30, DPO = 50. CCC = 20 days.
+smiyh|## The cost of a supplier discount
+ngzuu|Terms of **2/10 net 30**: a 2% discount if you pay by day 10, otherwise the full amount on day 30.
+3kehp|$$EAR=\left(1+\frac{\%discount}{1-\%discount}\right)^{365/(\text{extra days})}-1$$
+4wrjr|>> 2/10 net 30: (1 + 0.02/0.98)^{365/20} − 1 = 44.6%. If a bank lends at 25%, it pays to take the discount.
+ox7xn|!! The extra days are 30 − 10 = 20, not 30.
+vullx|## Sources of liquidity
+cddkq|**Primary**: ordinary business, cash in accounts, short-term loans, cash flow from operations. **Secondary**: they change the company's position, such as selling assets, renegotiating debt, bankruptcy.
+6yzne|**Drags** delay receipts (overdue receivables, obsolete inventory). **Pulls** speed up payments (a supplier wants money sooner, a credit limit is cut).
+2hr2e|| Ratio | Formula |
+10rm1|The quick ratio excludes inventory and prepayments. If current is high and quick is low, the company is sitting on its stock.
+wj6l8|## Approaches to financing working capital
+basxt|| What finances current assets | long-term debt and equity | the permanent part with long-term, the seasonal part with short-term | short-term debt |
+0o5cj|| Pros | reliable, no refinancing | balance | cheaper, more flexible |
+lkahz|| Cons | more expensive, less flexible | — | the risk of not being renewed |
+h8mm5|Cash conversion cycle :: CCC=DOH+DSO-DPO :: lower is better
+fie4q|DOH, DPO :: \frac{Inventory}{COGS}\times365,\;\frac{Payables}{COGS}\times365 :: both relative to COGS
+i31ie|DSO :: \frac{Receivables}{Revenue}\times365 :: relative to revenue
+hl56n|Cost of forgoing a discount :: \left(1+\frac{d}{1-d}\right)^{365/n}-1 :: n is the number of extra days
+lv4xu|Quick ratio :: \frac{Cash+Securities+Receivables}{CL} :: without inventory
+ffh74|Drag on liquidity :: a delay in receipts
+x60xj|Pull on liquidity :: a speeding up of payments
+bwfds|Trade credit :: a payment deferral from a supplier
+b67pu|Net working capital :: current assets less current liabilities (excluding cash and debt)
+50qsw|> (1 + 0.01/0.99)^(365/30) − 1 = 13.0%. 9.6% uses 40 days, 12.2% is simple multiplication.
+cbnwd|> A drag is a delay in inflows. The other two are pulls.
+hg3ki|> Inventory is in the current ratio but not in the quick ratio.
+dacem|> Cheaper and more flexible, but with refinancing risk.
+xkbk7|> DPO rises, and it is subtracted.
+7ucuz|> The company's operating structure changes.
+lv9ou|%% NPV, IRR, ROIC and real options. A must-have skill on the calculator and a frequent interview topic.
+q137w|## Types of projects
+v3eas|**Going concern** (maintenance, replacement, cost savings), **regulatory compliance** (forced), **expansion** (growing the existing business), **new lines of business** (the riskiest).
+q4vks|The process: ideas → analysis → selection and plan → monitoring and post-audit.
+hn4u3|## Which cash flows to count
+jdwqd|1. Only **cash**, not accounting profit.
+7axk9|2. Only **incremental** ones: with the project minus without it.
+v3xn4|4. **Sunk costs**: leave out. **Opportunity costs**: include. **Externalities** (for example, **cannibalization**): include.
+1tlj2|5. **Do not subtract financing costs**: they are already in the discount rate.
+59j65|!! Loan interest in project cash flows is double counting. The most popular trap.
+a1tjo|## NPV and IRR
+u1dj3|NPV > 0 means accept: this is how much value the project adds. IRR > the required rate means accept.
+jjs3m|>> Invest 1 000, receive 400, 500, 400. At 10%: NPV = −1 000 + 363.6 + 413.2 + 300.5 = 77.4. IRR = 14.3%.
+pr1g0|**When they disagree.** For independent projects the answer is the same. For **mutually exclusive** ones the ranking can differ because of the size or timing of cash flows. Trust **NPV**: it measures money and assumes reinvestment at the cost of capital. IRR assumes reinvestment at the IRR itself.
+g4kj5|**Multiple IRR**: if the cash flows change sign more than once, there may be several solutions or none.
+azthw|ROIC > WACC means the company creates value. Plus: it can be computed from the statements, from outside. Minus: it is accounting-based, backward-looking and averaged.
+1vstf|## Typical mistakes
+8rnt8|- **Inertia**: a budget “like last year plus a little”.
+41xv9|- Management's pet projects; using EPS or ROE as a guide instead of NPV.
+yoid9|- Interest in the cash flows; forgotten inflation: nominal cash flows go with a nominal rate.
+mn6on|- Ignoring alternatives, and counting sunk costs.
+m2as1|A right, but not an obligation, to change the project. The value of the option is **added**: project NPV = NPV without the option − cost of the option + value of the option.
+g0401|| Option | Example |
+843db|| **Timing** | wait with the decision |
+v7yaf|| **Sizing** | expand or drop (**abandonment**) |
+qk3mg|| **Flexibility** | change the price, the volume or the raw material |
+e1vb6|| **Fundamental** | the project itself depends on the price of an underlying asset: a mine, a well |
+wn878|NPV :: NPV=\sum\frac{CF_t}{(1+r)^t} :: accept if NPV > 0
+lbqeh|IRR :: \sum\frac{CF_t}{(1+IRR)^t}=0 :: accept if IRR > r
+a7dux|ROIC :: \frac{NOPAT}{\text{Avg invested capital}} :: compare with WACC
+lc58z|Project with an option :: NPV-\text{Cost}_{opt}+\text{Value}_{opt} :: an option only adds value
+qdyhd|Sunk cost :: money already spent, irrelevant to the decision
+7llc2|Cannibalization :: a new product takes sales away from an old one
+qi5lz|Mutually exclusive projects :: only one can be chosen
+x7l4i|Hurdle rate :: the minimum return for accepting a project
+i611y|Abandonment option :: the right to stop a project
+fcibm|> The study is a sunk cost. The rent is an opportunity cost, the fall in sales is cannibalization.
+ggsgm|> In a conflict NPV wins: it shows the gain in value in money.
+g9o9k|> Otherwise the cost of financing is counted twice.
+hhue9|> The right to drop a project changes its size after the start.
+6ez3d|> The sign changes twice, so two IRRs are possible. Rely on NPV.
+beh9z|%% WACC, the Modigliani–Miller theorems, and three explanations of why companies choose the leverage they do.
+o093e|Interest is tax-deductible and dividends are not, so $(1-t)$ applies only to debt. Weights are at **market** value or target. Rates are **marginal** (what new capital costs today), not the historical coupon.
+s4xje|>> Debt 40%, pretax cost 7%, tax 20%, equity 60% at 13%. WACC = 0.4×5.6% + 0.6×13% = 10.04%.
+g20pi|## What determines the structure
+ylouz|- **Business risk**: stability of revenue, operating leverage. A predictable cash flow supports more debt.
+ler5l|- **Assets**: liquid and tangible ones make good collateral. **Life cycle**: a start-up uses equity; growth, a little debt; maturity, more debt and buybacks.
+qzolg|- **Market**: low rates and spreads push toward debt. **Tax rate**: the higher it is, the more valuable the shield.
+ws5h1|| | Without taxes | With taxes |
+xjjy3|| **Proposition I** | $V_L=V_U$: the structure does not matter | $V_L=V_U+tD$: debt adds a tax shield |
+yu40z|| WACC | constant | falls as debt grows |
+qaiqa|The meaning of Proposition II: debt is cheap, but equity becomes more expensive by exactly enough to keep WACC unchanged when there are no taxes.
+47ipr|>> $r_0$ = 10%, $r_d$ = 6%, D/E = 0.5, no taxes: $r_e$ = 10% + 4%×0.5 = 12%. WACC = 1/3×6% + 2/3×12% = 10%.
+075lx|The tax shield grows, but so do the costs of financial distress: direct (lawyers, bankruptcy) and indirect (customers and employees leave). The **optimal capital structure** is where WACC is lowest and value is highest.
+6jj4v|## Other explanations
+6fjc8|- **Pecking order**: because of information asymmetry companies first use **internal funds**, then **debt**, and **equity** last of all.
+k4192|- **Agency costs / free cash flow hypothesis**: debt disciplines managers and leaves no spare cash for silly projects.
+bad4f|- **Signaling**: the market reads a share issue as “the shares are overvalued”.
+ylf6g|The **target capital structure** differs from the optimal one: markets change, issuing securities costs money, and management waits for a convenient moment.
+p2un2|!! WACC problems often give both book and market weights. You need the market ones (or the target, if given).
+q7sm1|WACC :: w_dr_d(1-t)+w_pr_p+w_er_e :: market or target weights
+5q4nu|MM I with taxes :: V_L=V_U+tD :: shield = tax rate × debt
+f6irw|MM II without taxes :: r_e=r_0+(r_0-r_d)\frac{D}{E} :: r₀ is the cost of capital without debt
+ol9v3|MM II with taxes :: r_e=r_0+(r_0-r_d)(1-t)\frac{D}{E} :: rises more slowly
+fox6e|Trade-off :: V_L=V_U+tD-PV(CFD) :: CFD is the costs of financial distress
+vaoh4|Tax shield :: tax saved because of interest
+f6u9w|Costs of financial distress :: costs of a threatened default, direct and indirect
+gkd99|Pecking order theory :: own funds first, then debt, then equity
+xkll8|Target capital structure :: the structure management aims for
+bhnqz|> 0.3 × 6% × 0.75 + 0.7 × 12% = 9.75%. 10.20% ignores the tax shield.
+t09rd|> Cheap debt is exactly offset by more expensive equity.
+4jje1|> The less information a method reveals, the more it is preferred.
+yp0ol|> Beyond that point every new dollar of debt does more harm than good.
+8j0cs|> You need the price of new capital today, after tax.
+a3m8s|> A stable cash flow and tangible assets.
+w1wi6|> Managers know more and sell when the price is high.
+yuse9|%% How a company earns money: who the customer is, what they pay for and at what price. A vocabulary for case questions.
+tkvl1|## What a model is made of
+dfnc7|- **Customers**: who they are, B2B or B2C, geography, segments.
+te2dn|- **Offering**: what we sell and which customer problem we solve. The **value proposition** is why they will choose us.
+73lrm|- **Channels**: direct sales (own team), through intermediaries (a distributor, a retailer), **drop shipping**, **omnichannel**, an agency model.
+w4a24|- **Pricing**, the **value chain** (internal steps that create value) and the **supply chain** (all steps, including other companies').
+jqluj|- **Profitability and unit economics**: how much we earn per unit.
+dabbj|>> Price 50, variable costs 30, fixed costs 100 000. The contribution margin is 20 per unit, the breakeven point is 5 000 units.
+xdk6z|## Pricing
+m60wd|| Approach | Essence |
+wlo6s|| **Value-based** | by value to the customer |
+5q7mg|| **Cost-based** | cost + markup |
+rxjam|| **Price discrimination** | different prices for different groups: **tiered** (by volume), **dynamic** (by time), **auction** |
+7qnsr|| **Bundling** | a set is cheaper than its parts |
+ljq0s|| **Razors-and-blades** | a cheap base, expensive consumables |
+uq990|| **Penetration pricing** | a low price to gain market share |
+yk1b5|| **Freemium** | the basic version is free, the extended one is paid |
+se3ay|| **Hidden revenue** | the user does not pay, the advertiser does |
+9u30f|Instead of a sale: **subscription** (predictable revenue), **leasing**, **licensing**, **franchising**, **fractional ownership**.
+exox5|## Types of models
+iuz34|- **Private label / contract manufacturer**: produces under someone else's brand. **Value-added reseller**: adds installation and service to a product. **Licensing**: gives a brand or technology for a royalty.
+s6dxy|- **Network effects**: every new user makes the service more valuable to others. **One-sided** is a messenger, **two-sided** is a marketplace, where sellers need buyers and the other way round.
+giwrt|- A **platform** connects sides, unlike a **linear** business that creates value itself. **Crowdsourcing**: users create the content.
+3h5ki|## Models of financial organizations
+aszno|Banks earn the **spread** between loans and deposits, and fees. Asset managers earn a percentage of assets. Exchanges and payment systems earn on volume.
+2irvy|!! Network effects and economies of scale are different things. The first raises **value** for the customer, the second lowers **costs** for the company.
+bgvcb|Value proposition :: the reason why a customer chooses this particular product
+c86vi|Unit economics :: revenue and costs per unit of product or per customer
+gm855|Network effect :: value grows with the number of users
+4cmkq|Razors-and-blades pricing :: a low price for the base and a high margin on consumables
+ll1uz|Freemium :: a free basic version and paid features
+tmpm6|> The margin lives in the consumables.
+cew37|> The two groups make the platform more valuable to each other.
+k43l7|> The price depends on time and demand.
+cl5l6|> The user pays nothing, a third party pays. With freemium some users do pay.
+bblel|> The supply chain also covers other companies' links.
+o5q9l|> The brand belongs to the retailer.
+t763q|> The goal is scale; profit comes later.
