@@ -170,6 +170,10 @@ article .callout h2, .callout h2 { margin-top: 0; }
 .links li { display: grid; gap: 2px; }
 .links a { font-weight: 600; justify-self: start; }
 .links span { color: var(--soft); }
+.links em { font-style: normal; font-size: 0.94rem; font-weight: 600; }
+.bytopic { list-style: none; padding: 0; border-top: 1px solid var(--line); }
+.bytopic > li { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr); gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 640px) { .bytopic > li { grid-template-columns: minmax(0, 1fr); } }
 .forms { list-style: none; padding: 0; border-top: 1px solid var(--line); }
 .forms li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .forms li > span { display: grid; line-height: 1.35; }

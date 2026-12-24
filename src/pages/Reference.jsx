@@ -7,6 +7,7 @@ import { MODELS } from "../lib/ai.js";
 import { T, Tex } from "../lib/inline.jsx";
 import { Head, ruDate, plural } from "../ui/bits.jsx";
 import { Reminder } from "../ui/Reminder.jsx";
+import { GROUPS, BY_TOPIC, CHECKED, ffLink } from "../lib/courses.js";
 
 // ---------- Формулы и словарь ----------
 export function Formulas() {
@@ -288,51 +289,56 @@ export function Plan() {
 }
 
 // ---------- Курсы ----------
-const COURSES = [
-  {
-    h: "Бесплатно",
-    items: [
-      ["Официальный план тем 2027 года", "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf", "Все 102 модуля и цели обучения. По нему построены уроки здесь."],
-      ["Ryan O'Connell, CFA", "https://ryanoconnellfinance.com/cfa/exam-2027/level-1/quantitative-methods/?guide=2027", "Видео на английском, разложены по модулям 2027 года. Ссылка на нужное место есть в конце каждого урока."],
-      ["FinQuiz, полный курс", "https://www.finquiz.com/cfa-level-1-full-course-playlist/", "Плейлист лекций на YouTube по всем темам."],
-      ["IFT World", "https://ift.world", "Бесплатный доступ к части видео Level I, понятное объяснение для начинающих."],
-    ],
-  },
-  {
-    h: "Входит в регистрацию на экзамен",
-    items: [["CFA Institute Learning Ecosystem", "https://www.cfainstitute.org", "Учебники, банк официальных вопросов и mock-экзамены. Начинай с вопросов оттуда сразу после регистрации."]],
-  },
-  {
-    h: "Платно, если не хватит",
-    items: [
-      ["IFT, пакет Basic", "https://ift.world", "Около 299 USD. Самый дешёвый полный видеокурс."],
-      ["Mark Meldrum", "https://markmeldrum.com", "Около 440 USD. Подробные лекции и много расчётов."],
-      ["Salt Solutions, Complete", "https://saltsolutions.com", "Около 599 USD. Короткие видео, современный интерфейс, пробный период 14 дней."],
-      ["UWorld", "https://finance.uworld.com", "399–999 USD. Сильный банк вопросов, пробный период 7 дней."],
-      ["Kaplan Schweser, Essential", "https://www.schweser.com", "Около 799 USD. Классика: сжатые конспекты и пробные экзамены."],
-    ],
-  },
-];
+const Out = ({ href, children }) => (
+  <a href={href} target="_blank" rel="noreferrer">
+    {children}
+  </a>
+);
 export function Courses() {
   return (
     <div className="page">
       <Head title="Курсы и материалы" sub="Эта платформа закрывает теорию и тесты. Видео помогает привыкнуть к английскому, официальные вопросы — к стилю экзамена." />
-      {COURSES.map((g) => (
+      <section className="callout">
+        <h2>Если брать только три</h2>
+        <p>Видео Ryan O'Connell по ходу уроков, курс по теме, которая не идёт, и официальные вопросы CFA Institute после регистрации. Остальное — запас.</p>
+      </section>
+      <section>
+        <h2>По темам экзамена, бесплатно</h2>
+        <ul className="bytopic">
+          {TOPICS.map((t) => (
+            <li key={t.code}>
+              <b>{t.ru}</b>
+              <ul className="links">
+                {BY_TOPIC[t.code].items.map(([n, u, d]) => (
+                  <li key={u}>
+                    <Out href={u}>{n}</Out>
+                    <span>{d}</span>
+                  </li>
+                ))}
+                <li>
+                  <Out href={ffLink(t.code)}>FreeFellow, {BY_TOPIC[t.code].num} вопросов</Out>
+                </li>
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {GROUPS.map((g) => (
         <section key={g.h}>
           <h2>{g.h}</h2>
+          {g.note && <p>{g.note}</p>}
           <ul className="links">
-            {g.items.map(([n, u, d]) => (
+            {g.items.map(([n, u, price, d]) => (
               <li key={n}>
-                <a href={u} target="_blank" rel="noreferrer">
-                  {n}
-                </a>
+                <Out href={u}>{n}</Out>
+                {price && <em>{price}</em>}
                 <span>{d}</span>
               </li>
             ))}
           </ul>
         </section>
       ))}
-      <p className="muted">Цены на декабрь 2026 года, перед оплатой проверь на сайте. Покупать курс до марта не нужно: сначала посмотри, хватает ли уроков здесь и бесплатных видео.</p>
+      <p className="muted">Цены на {CHECKED}, перед оплатой проверь на сайте. Покупать курс до марта не нужно: сначала проверь, хватает ли уроков здесь и бесплатных видео. Исключение — группа с преподавателем: места и старт ограничены.</p>
     </div>
   );
 }
@@ -477,7 +483,7 @@ export function More() {
     ["#/figures", "Графики", "Все интерактивные графики из уроков"],
     ["#/calc", "Калькулятор BA II Plus", "Проверка ответов и нужные клавиши"],
     ["#/plan", "План до экзамена", "Недели, модули и дедлайны"],
-    ["#/courses", "Курсы и материалы", "Бесплатные видео и платные курсы"],
+    ["#/courses", "Курсы и материалы", "По темам, бесплатные, на русском и платные"],
     ["#/settings", "Настройки", "Даты, напоминание, перенос прогресса"],
   ];
   return (

@@ -1,4 +1,5 @@
 import { parseContent, parseExtra, parseBank } from "./parse.js";
+import { BY_TOPIC } from "./courses.js";
 import bankText from "../../content/bank/cases.txt?raw";
 import simpleText from "../../content/simple/simple.txt?raw";
 import { GENERATORS, GEN_BY_MODULE, generate, rng } from "./generators.js";
@@ -112,6 +113,7 @@ export function videoLinks(id) {
   const out = [];
   const skip = id === "QM3" || id === "EC6" || t.code === "ET";
   if (!skip) out.push({ label: "Видео и разбор: Ryan O'Connell, 2027", url: `https://ryanoconnellfinance.com/cfa/exam-2027/level-1/${t.slug}/?guide=2027#module-${n}` });
+  for (const [n, url] of BY_TOPIC[t.code].items) out.push({ label: `По теме: ${n}`, url });
   out.push({ label: "Найти уроки по теме на YouTube", url: "https://www.youtube.com/results?search_query=" + encodeURIComponent(`CFA Level 1 ${MODULES[id].en}`) });
   return out;
 }
