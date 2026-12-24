@@ -2,18 +2,19 @@
 // node scripts/i18n.mjs ui         — напечатать непереведённые строки интерфейса: ключ|строка
 // node scripts/i18n.mjs content F  — напечатать непереведённые строки файла content/F
 // node scripts/i18n.mjs add F T    — T: переводы строк content/F по порядку; дописать в content/en/
-import { readFileSync, writeFileSync, existsSync, globSync, appendFileSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, appendFileSync } from "node:fs";
 import { transformSync } from "@babel/core";
 import plugin from "./i18n-plugin.mjs";
 import { hash } from "../src/lib/t.js";
 
+const files = (dir, ext) => readdirSync(dir, { recursive: true }).map((f) => `${dir}/${f}`.replace(/\\/g, "/")).filter((f) => ext.test(f));
 const CY = /[А-Яа-яЁё]/;
 const dict = (f) => new Map(existsSync(f) ? readFileSync(f, "utf8").split("\n").filter(Boolean).map((l) => [l.slice(0, l.indexOf("|")), l.slice(l.indexOf("|") + 1)]) : []);
 export const enFile = (f) => "content/en/" + f.replace(/^content\//, "").replace(/\//g, "-");
 
 export function uiStrings() {
   const out = new Map();
-  for (const f of globSync("src/**/*.{js,jsx}")) {
+  for (const f of files("src", /\.jsx?$/)) {
     if (f.endsWith("lib/t.js")) continue;
     transformSync(readFileSync(f, "utf8"), {
       filename: f, babelrc: false, configFile: false, code: false,
@@ -29,7 +30,7 @@ export function uiStrings() {
 // Заголовок модуля «@@ QM1 | English | Русский | минуты» уже содержит оба языка
 const MODULE = /^@@ (QM|EC|CF|FS|EQ|FI|DE|AL|PC|ET)\d+ \|/;
 const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) => l.trimEnd()).filter((l) => CY.test(l) && !MODULE.test(l)))];
-export const contentFiles = () => globSync("content/**/*.txt").filter((f) => !f.startsWith("content/en/")).sort();
+export const contentFiles = () => files("content", /\.txt$/).filter((f) => !f.startsWith("content/en/")).sort();
 
 // Числа перевода должны совпасть с числами оригинала
 const nums = (s) => (CY.test(s) ? s.replace(/(\d),(\d)/g, "$1.$2") : s).replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2").match(/\d+(\.\d+)?/g)?.sort().join(" ") || "";
