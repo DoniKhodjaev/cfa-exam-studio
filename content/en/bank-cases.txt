@@ -1,0 +1,282 @@
+urpk8|@@ B1 | DSCR: is there enough cash flow for the debt | 20 | A dairy asks for a loan for a new line
+5qqf7|%% Kelmo Foods is a dairy. It asks for 100 billion soums for 5 years for a new bottling line. The committee's first question is always the same: what will the loan be repaid from.
+3qz0k|## Three answers to one question
+70dkg|**DSCR** (debt service coverage ratio) = cash flow available for debt ÷ (principal + interest for the year). The denominator is clear, but every bank and every contract defines the numerator in its own way. So first ask **which cash flow** is meant.
+vtz9k|| Kelmo Foods, UZS billion | Year |
+m3ihy|| Depreciation | 14.0 |
+d7qhc|| Interest | 10.0 |
+fyzt5|| Tax, 15% of profit | 3.6 |
+7iud8|| Maintenance capex | 6.0 |
+18m4j|| Increase in working capital | 8.0 |
+u2i2p|| Principal repayment, 100 ÷ 5 years | 20.0 |
+5c4dn|Pretax profit: 48 − 14 − 10 = 24, tax 3.6.
+c88l1|> 48 / (20 + 10) = 1.6. Principal alone gives 2.4, interest alone gives 4.8. The second is interest coverage based on EBITDA, a different ratio.
+7k2lf|## From EBITDA to cash
+dyrgn|EBITDA is not yet money for the bank. Tax, equipment repairs and growth in inventory and receivables all come out of it. What is left is called **CFADS**, cash flow available for debt service.
+4ez9q|> CFADS = 48 − 3.6 − 6 − 8 = 30.4. DSCR = 30.4 / 30 = 1.01. There is no cushion. 1.21 comes from forgetting capex.
+36v6r|!! On EBITDA the application looks confident (1.6); on cash it is on the edge (1.01). Both numbers are right, they just answer different questions.
+y6kho|## The term changes the picture
+ezhdi|The client asks to stretch the loan from 5 to 8 years. Principal per year: 100 ÷ 8 = 12.5. First-year interest is the same, 10.
+asxfa|> 30.4 / (12.5 + 10) = 1.35. 2.43 is a mistake: interest was forgotten.
+n26qx|> The yearly payment is lower and coverage is better. But interest is paid for longer, and the bank depends on the market, the management and the condition of the line for three extra years.
+9m3vz|## Stress
+8a5n3|The base case shows that all is well if all is well. Let us test a 15% fall in EBITDA with the eight-year schedule. Capex and working capital growth stay the same; tax is recalculated.
+jvtmz|> EBITDA 40.8. Pretax profit 16.8, tax 2.52. CFADS = 40.8 − 2.52 − 6 − 8 = 24.28. DSCR = 24.28 / 22.5 = 1.08.
+rhzkv|Notice that EBITDA fell by 15% and DSCR by 20%. Capex and working capital do not shrink along with profit, so you cannot simply multiply 1.35 by 0.85: that gives 1.15 and false comfort.
+cownn|## How much debt can the asset carry
+xl2wv|The reverse problem: you know the cash flow and the required DSCR, find the payment that can be allowed. Commercial real estate loans are sized this way.
+pxupx|> 26 / 1.30 = 20. Multiplying by 1.30 is wrong, and so is subtracting 30% (18.2): 26 / 18.2 = 1.43.
+5e84q|## At work
+9d1zh|- Check in your bank's methodology **which numerator** is used: EBITDA, CFO or CFADS. On a call with the client, say the formula out loud.
+wqv2o|- Look at DSCR **year by year**, not at the average. The weakest year matters, usually the first one after the grace period.
+fkkwf|- Remove one-off income from EBITDA and add payments on leases and loans from other banks.
+qg7oo|- In a stress test, recalculate the whole cash flow instead of multiplying the final ratio.
+o9ulm|@@ B2 | Covenants: where the line is drawn | 25 | A weaving mill close to its Debt/EBITDA limit
+uj8fw|%% Norvat Textile is a weaving mill with a loan of 210 billion soums. The contract has two financial covenants. The quarter is closed and it is time to calculate.
+afyxy|## What kinds there are
+6ro5b|| Type | What it does | Example |
+4hkks|| **Affirmative** | requires | deliver audited statements within 120 days |
+k4qib|| **Negative** | forbids | no dividends while Debt/EBITDA is above 3.0 |
+4ldls|| **Maintenance** | keep the ratio **at all times**, tested every quarter | DSCR of at least 1.2 |
+fprsz|| **Incurrence** | tested **only on an action**: new debt, dividends, an acquisition | new debt if Debt/EBITDA is ≤ 3.5 afterward |
+tuks3|Bank loans more often use maintenance covenants, high-yield bonds use incurrence covenants. The difference is huge: a maintenance covenant is triggered when the business weakens by itself, an incurrence covenant only when the company does something.
+qmh7k|> A duty to do something is affirmative. It hardly restricts the business, but a breach is often the first warning sign.
+bt6pk|> This is an incurrence test: it is checked when new debt is issued. The ratio rose by itself, so there is no breach, but the company can no longer borrow more.
+afxqi|## Calculating the ratios
+0k2fd|| Norvat Textile, UZS billion | Last 12 months |
+85evm|| Debt | 210 |
+wm62m|| Cash | 20 |
+qg8ej|| Interest | 15 |
+ynr5h|Covenants: **Debt/EBITDA ≤ 3.5**, **EBITDA/Interest ≥ 3.0**. Tested every quarter.
+l5tqp|> 210 / 56 = 3.75, above 3.5, a breach. 3.39 is net debt / EBITDA: on that basis the covenant would be met. That is why the word “net” in the definition of debt is worth a lot.
+u1a6m|> EBITDA of 210 / 3.5 = 60 is needed. The increase is 60 / 56 − 1 = 7.1%. 6.7% is the shortfall of 4 divided by 60 instead of 56.
+p3bcr|## The client brings an “adjusted” EBITDA
+6tu6f|The CFO suggests adding back 6 billion of “one-off” costs of a workshop standstill. Then EBITDA is 62, the ratio is 3.39 and everything is fine. You look at earlier years: the same line was there last year and the year before.
+dlgpp|> A cost that repeats every year is not one-off. It cannot be added back, in full or on average.
+2420a|## What happens after a breach
+tsxjf|Breaking a covenant is a **technical default**: payments are on time, but the lender gains rights. Events usually go like this: a period to fix it (**cure period**), then a **waiver** (a one-time agreement not to treat it as a breach) or a **reset** (a new level), often for a fee, a higher margin or extra collateral. The extreme case is **acceleration**, a demand to repay everything at once.
+zed48|> Cross-default: a default on one debt counts as a default on another. So one broken covenant can bring up all of a company's debt.
+o8s4h|> A dividend takes out of the company the money that supported the debt. Good for the shareholder, bad for the lender.
+8u6gr|- Read the **definitions**, not the name of the ratio: is debt gross or net, are leases and guarantees included, what may be added back to EBITDA.
+3s1ht|- Measure the **headroom to the line** as a percentage of EBITDA, not “met / not met”. Norvat has none: its EBITDA is 6.7% below what is needed.
+8ogj1|- Check what cross-default clauses in other contracts will link this to.
+8eblu|- A breach is a reason to talk to the client early. A waiver without conditions is almost always worse than a waiver with a plan.
+7mbpz|@@ B3 | Factoring: price, recourse and reporting | 25 | A supermarket supplier sells its receivables
+5ule8|%% Virelo supplies groceries to supermarket chains. Payment comes after 60 days, but wages and raw materials are needed now. The client asks: a credit line or factoring?
+aqupq|## What is being sold
+1j2hs|**Factoring** is a sale of receivables. The factor pays a part at once (the **advance**) and the rest (the **reserve**) after the buyer pays, less interest and a fee.
+nh0bf|| | Non-recourse | With recourse |
+lciu0|| The buyer did not pay | the factor's loss | the supplier returns the money |
+ui09a|| Whose credit risk | the buyer's | the supplier's |
+0kdgw|| In substance | a sale of an asset | a loan secured by receivables |
+w3w79|| On the supplier's balance sheet | receivables usually leave | receivables usually stay and debt appears |
+ilo44|> The second option is a loan secured by receivables (assignment). The third is a discount for early payment, a trade discount.
+0c68x|## What it costs
+ebeu9|An invoice of 1 000 million soums, payable in 60 days. The advance is 90%, the rate is 26% a year on the amount advanced, the fee is 0.8% of the invoice. The factor deducts interest and the fee up front.
+yzga3|> Interest: 900 × 26% × 60 / 365 = 38.5. Fee: 1 000 × 0.8% = 8. Together 46.5. 50.7 comes from charging interest on the whole invoice instead of the advance.
+on2v9|> Cash received: 900 − 46.5 = 853.5. For 60 days: 46.5 / 853.5 = 5.44%. Per year: 1.0544^(365/60) − 1 = 38.1%. 33.1% is the same without compounding, 26% is the quoted rate.
+5iura|For comparison: a credit line at 28% a year with interest paid every 60 days costs 31.5% effective. Factoring is more expensive, but the price includes checking the buyers, collecting the money and, without recourse, protection against nonpayment.
+2gao5|## What an analyst will see
+ui5ot|| Virelo, UZS billion | Before | After selling 120 |
+9rlyi|| Revenue for the year | 1 825 | 1 825 |
+ze4d1|| Receivables | 300 | 180 |
+usq4t|| Debt | 200 | 200 |
+aeyp9|> 180 / 1 825 × 365 = 36. Buyers did not start paying faster; part of what they owe is simply off the balance sheet now.
+sq42p|> The risk of nonpayment stayed with Virelo, so in substance this is borrowing against receivables. Put the asset back and recognize the debt.
+3rjtl|> (200 + 120) / 80 = 4.0 instead of 2.5. For a covenant of 3.5 the difference is decisive.
+vfh99|!! The rise in CFO after a sale of receivables is a **one-off**: next quarter's cash came earlier. It can be repeated only by selling more and more.
+u55ik|## Whose risk the factor takes
+w0hxa|> The buyers pay, so they are the ones to analyze. The supplier matters in another way: genuine invoices, returns, quality disputes.
+kdajm|- First find out whether it is with or without recourse. That decides **whose limit** is used.
+plk2z|- Look at concentration: if 70% of receivables come from one chain, this is an application for that chain's risk.
+i29i6|- Ask about returns, bonuses and retro-discounts of the chains: the invoice amount and the amount paid can differ a lot.
+mul88|- Convert the tariff into an **effective rate** on the cash received, otherwise the client compares things that are not comparable.
+e73g7|@@ B4 | Working capital: what limit is needed | 25 | A distributor is growing and asks for more money
+xvkik|%% Dresco distributes home appliances. Sales are growing and the money is running out. The owner does not see why: there is a profit, after all.
+mo39t|## How many days the money is on the road
+gqz88|| Dresco, UZS billion | |
+4udi4|| Revenue | 730 |
+ioe9s|| Inventory | 96 |
+c81vl|| Receivables | 80 |
+r0ttu|| Payables | 64 |
+blbmd|| Cash | 10 |
+omg8n|| Short-term loan | 60 |
+lbq6s|> DOH = 96/584 × 365 = 60. DSO = 80/730 × 365 = 40. DPO = 64/584 × 365 = 40. CCC = 60 + 40 − 40 = 60. 140 comes from adding payables.
+0yf4a|## Growth eats cash
+xyjsx|Working capital in use: 96 + 80 − 64 = 112. If the days do not change, it grows together with sales.
+ohft7|> 112 × 25% = 28. 44 comes from forgetting that suppliers will also extend more credit. Profit may not cover these 28, hence the owner's question.
+ht56v|## Liquidity: what the company is sitting on
+8f3an|Current liabilities: 64 + 60 = 124.
+7avia|> (10 + 80) / 124 = 0.73. Current ratio = 186/124 = 1.5. The wide gap between them says that liquidity sits in the warehouse. 0.08 is the cash ratio.
+dh6kk|> A pull means cash leaves earlier or there is less of it. A drag means cash arrives later: overdue receivables, slow stock in the warehouse.
+wy64x|## A supplier discount or a loan
+do4yp|The supplier offers **2/10 net 40**. The bank line costs Dresco an effective 24% a year.
+7y9cm|> Extra days: 40 − 10 = 30. (1 + 0.02/0.98)^(365/30) − 1 = 27.9%, more expensive than 24%. 20.2% is a mistake: 40 days instead of 30.
+and4o|## How to finance it
+eik8q|Some working capital is seasonal: stock arrives before summer, is sold, and the loan is repaid. But a minimum of inventory and receivables is always there. That is **permanent** working capital.
+pds3l|> A permanent need was covered with short-term debt: cheaper, but every year you depend on a renewal. A moderate approach puts the permanent part on long-term money and the seasonal part on short-term money.
+bsduv|- Size the limit from the **cycle and the sales plan**, not from the turnover on the account.
+t86ib|- If the line never came close to zero during the year, it is financing a permanent need. Suggest moving part of it to a term loan.
+2vio1|- Break receivables and inventory down by age: an average of 60 days can hide half a year for every fifth item.
+ef6uj|@@ B5 | Bank guarantee: debt you cannot see | 25 | A contractor asks for guarantees for a contract
+v0f82|%% Parvon Construction won a contract for 200 billion soums. The customer requires a performance guarantee of 10% and an advance payment guarantee of 30%. The bank pays out nothing yet but takes on risk at once.
+67svo|## What it is
+zb52g|| Guarantee | Amount | When the bank pays |
+5we32|| **Performance** | 20 | the contractor failed to do the work |
+kfq4i|| **Advance payment** | 60 | the advance was received but the work was not done |
+0uqxi|For the contractor this is a **contingent liability**: there is no debt on the balance sheet, but it must be disclosed in the notes. For the bank it is an off-balance-sheet risk that can turn into a loan in one day.
+40rly|> Support from a third party is external: a bank guarantee, a surety bond, a letter of credit. Internal support is subordination, overcollateralization, a reserve account.
+m6f1z|> It receives a small fee and pays when a credit event happens. The gain is limited; the loss is almost the whole amount.
+13607|## What a guarantee should cost
+uzlsz|The two guarantees together are 80. The bank estimates the probability of a claim at 5% a year and the loss after recovery at 45%.
+1wiuh|> 80 × 5% × 45% = 1.8. 4.0 forgets recovery, 2.2 uses the recovery of 55% instead of the LGD.
+144yl|> PD × LGD = 5% × 45% = 2.25%. With a fee of 2% the bank earns 1.6 against an expected loss of 1.8 and has not yet covered capital and costs.
+yhoeo|## Adding it to the analysis
+k1jn4|Parvon has debt of 150 and EBITDA of 60. The advance of 60 has already been received and spent on machinery.
+e87oj|> (150 + 60) / 60 = 3.5 against 2.5 on the balance sheet. 3.8 also adds the performance guarantee, but nothing has been spent under it so far.
+hgmq8|> The project is 48/160 = 30% complete. Revenue is 60, profit 60 − 48 = 12. Understating expected costs raises the percentage and the profit on paper, so the budget is checked separately.
+4q4is|- Read the **text of the guarantee**: is it unconditional or is evidence needed, how does the amount fall as work progresses, when does it expire.
+tba45|- Ask where the advance will go. A designated account with payment control lowers risk more than one more piece of collateral.
+akp2z|- Add up **all** of the client's guarantees in all banks and compare them with equity: contractors like to take contracts faster than their team grows.
+jy8id|@@ B6 | Investment project: IRR above the loan rate | 25 | The owner is sure the project will pay off
+1f4ix|%% Zelkon makes packaging and wants a new line for 100 billion soums. The owner says: “The project returns 21%, the loan costs less than 20% after tax, so it pays.” Let us check.
+ynis3|## The cost of capital
+o7fj8|Half of the money is a loan at 23%, half is the owner's. The owner wants 30% on his capital. The income tax rate is 15%.
+kwgie|> 0.5 × 23% × (1 − 0.15) + 0.5 × 30% = 9.8% + 15% = 24.8%. 26.5% ignores tax, 22.5% applies the tax adjustment to equity as well.
+ovbre|## Evaluating the project
+izl54|| Year | 0 | 1 | 2 | 3 | 4 |
+p5t1g|| Cash flow, UZS billion | −100 | 40 | 45 | 40 | 30 |
+paun2|KK `CF` −100, 40, 45, 40, 30; `NPV` I = 24.8, `CPT`; then `IRR` `CPT`.
+fhol8|> 32.1 + 28.9 + 20.6 + 12.4 − 100 = −6.1. 55 is the sum without discounting, 2.2 uses 20%.
+cvbpy|> A project must pay for **all** the money, not only for the cheap half. 21.2% < 24.8%, and NPV says the same.
+fyyrl|!! Comparing IRR with the loan rate is a common mistake in business plans. The loan looks cheap because equity took on the risk.
+ltjp1|## What to include in the cash flow
+30c3z|> A sunk cost: the money is already spent and will not come back whatever you decide. Include only what changes because of the project, including lost opportunities and effects on other products.
+3i82a|> Divide the discounted inflows of 93.9 by 1.248 once more = 75.2. Less 100 = −24.8. A year of delay added another 18.7 to the loss. −7.6 is a mistake: the NPV itself was multiplied by 1.248.
+cf06o|## Will the loan be repaid?
+cg15w|> Total cash flow is 155 against a loan of 50 plus interest: there is enough for the debt. The shortfall falls on the owner, whose return will be below 30%. The bank does not share in the upside, only in a failure.
+oq392|- Ask for the model, not a slide with an IRR, and check the discount rate.
+cii3s|- First of all move the launch by half a year and by a year. A delay is more dangerous than raw materials costing a couple of per cent more.
+e3xiw|- A negative NPV does not forbid the loan, but it says that the owner is destroying value: he will have less money for the next project.
+65d0b|@@ B7 | Collateral: why 125% coverage is not enough | 20 | A furniture factory and a pledged workshop
+y3iw4|%% Lumeri is a furniture factory with a loan of 80 billion soums. A workshop with a market value of 100 is pledged. Coverage is 125%, so everything seems covered. Let us work out what remains after a sale.
+ynt9u|## From an appraisal to cash
+i63iz|| Step | UZS billion |
+w88tp|| Market value | 100 |
+7hdaq|| Forced-sale discount of 35% | −35 |
+aj4rx|| Costs of enforcement and sale | −5 |
+5k68x|| Left for the bank | 60 |
+2i7eq|> We get back 60 of 80: recovery 75%, LGD 25%. 0% trusts the appraisal, 18.8% forgets the costs.
+w3cjn|## Time costs money too
+hlkoj|A court, an auction, a repeat auction: the money will arrive in two years. The discount rate is 20%.
+sfoww|> 60 / 1.2² = 41.7. 42.9 uses simple interest, 50 uses one year instead of two.
+puhcl|So an honest LGD = 1 − 41.7/80 = 47.9%, almost twice as much.
+ub4gi|> 80 × 4% × 47.9% = 1.5. The “paper” LGD of 25% would give 0.8.
+z0kke|## Who else is in the queue
+s1unf|It turns out that the workshop is already pledged to another bank for a loan of 30, and that bank is first in line.
+6oano|> The first bank comes first: 30. The second is left with 60 − 30 = 30. 44 would be a pro rata split, but the first lien has priority, not a share.
+c0buj|> Collateral works **after** a default. It does not improve the cash flow the loan is paid from, although it gives the owner a reason to pay.
+l8u9i|- Work through collateral step by step: appraisal, discount, costs, **time**, ranking.
+1c3t8|- Check encumbrances in the register before the committee, not before signing.
+70snf|- Special equipment and a workshop in an industrial zone take longer to sell than a flat. The discount should reflect that.
+tw0he|- Good collateral does not fix a weak cash flow: it reduces the loss, not the probability of having one.
+3xwq0|@@ B8 | A dollar loan with revenue in soums | 25 | An importer chooses between 9% and 23%
+wogza|%% Tessaro imports building materials and sells them at home for soums. A bank offers 5 million dollars at 9% or a soum loan at 23%. The client is sure that 9% is cheaper.
+xh6ol|## What is already inside the rate difference
+lohd3|The exchange rate is 12 000 soums per dollar. If markets are free, the forward is set by **covered interest parity**: a higher rate in soums means a more expensive dollar in the future.
+vfc08|> 12 000 × 1.23 / 1.09 = 13 541. The rate of the price currency (UZS) goes into the numerator. 13 680 simply adds the difference of 14%.
+78k5n|> 1.23 / 1.09 − 1 = 12.8%. If the dollar rises more than that, the cheap loan becomes the expensive one. 11.4% is the same move seen from the other side, 14% is the simple difference.
+o1xhc|## If the dollar rises by 15%
+35ee7|> 1.09 × 1.15 − 1 = 25.4%, more expensive than the soum loan. 24% adds 9 and 15, but the interest becomes more expensive too.
+i6882|Tessaro's EBITDA is 24 billion soums. A debt of 5 million dollars at the old rate is 60 billion.
+k67vn|> The debt is 69 and the ratio is 69/24 = 2.9 instead of 2.5. The company did not borrow a single dollar more, yet the covenant may have been broken.
+s3e46|## How to close the risk
+0jom4|> Dollars will be needed, so they are bought forward. A put on the dollar protects those who hold dollars.
+rr7cy|> Revenue and debt in the same currency offset each other without derivatives. That is why the loan currency is matched to the currency of **revenue**, not to the rate.
+v5rx5|- The first question about a foreign currency loan is what currency the revenue is in, not what the rate is.
+ii6kl|- In theory an importer can raise prices along with the exchange rate. Check on past jumps whether it worked and with what delay.
+ad71i|- Run the exchange rate stress through both profit and covenants: debt is revalued at once, while revenue takes months to catch up.
+m5m95|@@ B9 | A floating rate and a swap | 25 | A logistics company fears rising rates
+1nbb6|%% Orlena Logistics borrowed 100 billion soums: the base rate plus 5%, reset every quarter. The base rate is now 14%. The contract has a covenant: EBIT/Interest of at least 2.0.
+cp1l9|## How the payment is calculated
+q54d1|The rate for a period is fixed **at the start** and paid **at the end**.
+eglt0|> (15.5% + 5%) / 4 × 100 = 5.125. 4.75 uses the old base rate, 3.875 forgets the margin.
+2ji1v|## Where the covenant is triggered
+yfeb0|Orlena's EBIT is 40 billion a year. With a base rate of 14% interest is 19 and coverage is 2.1.
+hse3d|> Interest may be at most 40 / 2 = 20, that is, 20% of 100. Less the margin of 5%, the base rate is 15%. The breach is one percentage point away.
+qm8yr|## Turning floating into fixed
+fduvm|The bank offers a swap: Orlena pays a **fixed 15%** and receives the **base rate** on a notional of 100.
+sek1u|> On the loan, base + 5%; on the swap, + 15% − base. The base cancels out: 5% + 15% = 20%, whatever happens in the market.
+8nbvf|> It pays 15 and receives 12, a net −3. Meanwhile the loan became cheaper, 17. Together it is the same 20: this is the price of certainty, not a mistake.
+8l3ws|> It pays the old and now low 15% and receives the rising base rate. The value is zero only at the start.
+ouwy0|## Who ended up with the rate
+nbgcs|> The interest rate risk went to the borrower. But when the rate rises, so does the payment, and a weak borrower stops coping. The risk did not disappear, it changed its name.
+43e24|- In a stress test of a floating-rate loan, include a rise in the base rate, not only a fall in revenue.
+j2rc8|- Find the rate at which the covenant breaks: one number explains the risk better than a table.
+9wrdg|- A swap is also credit risk on the client: if the rate falls, the client will owe money. It needs a limit of its own.
+0uqpn|@@ B10 | Earnings quality: growth without cash | 25 | An electronics chain shows a record year
+dpy6t|%% Kolvar is a chain of electronics stores. Profit has grown for three years, and the owner asks for a higher limit. Look at three lines below the profit.
+xs833|## There is profit but no cash
+yoci8|| Kolvar, UZS billion | Year 1 | Year 2 | Year 3 |
+wu7av|| Revenue | 500 | 560 | 650 |
+g6dh1|| Net income | 30 | 36 | 45 |
+hnb22|| Receivables | 60 | 85 | 130 |
+l59zh|| Inventory | 70 | 88 | 120 |
+7i1z1|> 130 / 650 × 365 = 73. In year one it was 44. 60 uses average receivables; the question says year-end.
+rx02h|> Revenue rose by 30%, receivables by 117%, and CFO turned negative. Either they sell to those who do not pay, or they recognize revenue too early.
+rczmd|## How revenue is painted
+nwnyj|The auditor finds a large shipment in December: the invoice is issued, the goods are in Kolvar's warehouse, and the buyer “will collect in spring”.
+vp8hf|> Bill-and-hold: revenue is recognized while the goods stay with the seller. In channel stuffing the goods are shipped, but more than the distributor needs.
+po2eb|## The warehouse
+mzrh0|The inventory includes last-generation phones: cost 20, they can be sold for 9, selling costs are 1.
+at2f6|> NRV = 9 − 1 = 8. The write-down is 20 − 8 = 12. 11 forgets the selling costs.
+jmxa6|## Cleaning up EBITDA
+fltw4|Reported EBITDA is 80 and debt is 240. EBITDA includes a gain of 9 on the sale of a store and an insurance payment of 4.
+y8ey6|> EBITDA without one-offs: 80 − 9 − 4 = 67. 240 / 67 = 3.6 against the reported 3.0. 2.6 adds the one-offs instead.
+w668r|## What the auditor will say
+fe8nh|> Qualified means “except for”. Adverse means the statements as a whole are misstated. A disclaimer means the auditor could not gather enough evidence.
+htgrc|- Put net income and CFO for three years side by side. A gap in one direction is the first question for the client.
+9si6m|- If receivables grow faster than revenue, ask for a breakdown by age and by buyer, with related parties shown separately.
+xxc1h|- Check December revenue against January returns.
+1beos|- Read the paragraph after the auditor's opinion: there is often more in it than in the opinion itself.
+art0w|@@ B11 | A group of companies: who are you really lending to | 20 | The borrower is a holding, the money is in the subsidiary
+0w5e0|%% Arveto Group. The holding company asks for the loan: it has a well-known name and attractive consolidated statements. The plant, the revenue and the cash are in the subsidiary.
+g9qwz|## Where the asset is
+2lhz4|| | Holding | Subsidiary |
+zc89d|| Assets | a stake in the subsidiary | plant and working capital, 300 |
+4vmto|| Debt and creditors | 100, your loan | 220 |
+f19sl|Suppose it comes to a sale. The subsidiary's assets bring 250. Its creditors are first, and the holding gets what is left as a shareholder.
+1dd8k|> 250 − 220 = 30 goes to the holding, and 30 out of 100 is 30%. 78% would be right if all creditors stood in one queue: 250/320.
+xh3zs|> The contract does not mention subordination; the group structure creates it. That is what makes it dangerous: you will not see it in the documents.
+9zg5z|## The subsidiary's guarantee
+sg6hy|You ask for an **upstream guarantee**: the subsidiary answers for the holding's loan. Now your claim ranks equally with its unsecured creditors.
+ntjoz|> 250 / (220 + 100) = 78%. One signature raised recovery from 30% to 78%. Check that the law and the subsidiary's charter allow such a guarantee.
+qgz96|> A negative pledge forbids pledging assets to others. Pari passu only keeps an equal place among unsecured creditors.
+6ou3j|## Money inside the group
+ndvh7|The subsidiary gave an interest-free loan to another firm of the same owner. The holding mentioned it in passing.
+ei3cm|> The money that should pay creditors and minority shareholders went to the owner. Look for such loans in the note on related parties.
+0s3pd|- Draw the group: who is the borrower, where the assets are, where the cash is, where there is already someone else's debt.
+0wll0|- Consolidated statements show the group as if it were one company. Your debtor is **one legal entity**, so ask for its separate balance sheet too.
+3lhfo|- Take guarantees from those who have the cash flow, not from those who have a famous name.
+7wykl|@@ B12 | A syndicated loan | 25 | A large deal shared by several banks
+t7bbf|%% Solenta Energy borrows 300 million dollars from a group of banks. Your bank takes a share of 60 million. Let us work out how much it earns and what risk it takes.
+f76id|## Who is who
+j7w38|**Lead arranger** gathers the banks and the documents, the **agent** collects and splits payments and monitors covenants, and the **participants** provide the money. There is one contract, but each has its own share and its own risk: if one bank does not lend, the others do not have to do it instead.
+a9ciw|> Many lenders, one borrower. The third option is securitization.
+t4qy2|> Part of the risk was transferred. The borrower itself became neither stronger nor weaker.
+wrijk|## What the income is made of
+5vmr3|| Term | Value |
+rdss9|| Rate | 9% a year (base 5% + margin 4%), assume it does not change |
+rl2fh|| Upfront fee | 1% of the share, at signing |
+ms4ml|| Commitment fee | 0.5% a year on the **undrawn** part |
+fp39s|| Drawn in the first year | 60% |
+3dp7x|> Interest is 36 × 9% = 3.24. Commitment fee 24 × 0.5% = 0.12. Upfront 0.6. Together 3.96. 3.84 forgets the commitment fee, 6.00 charges interest on the whole share.
+npdjg|## The yield including the fee
+iqd4t|Suppose the loan is fully drawn, interest is paid once a year and the principal at the end of year five. The fee of 1% is deducted at once, so the bank gave 99 and will get back 100.
+b6tci|> N = 5, PV = −99, PMT = 9, FV = 100 → 9.26%. 9.09% is the current yield, 10% simply adds the fee, although it is paid once for five years.
+wq3b2|## How long the money is at work
+1ljld|In fact Solenta asks to repay in equal parts at the end of years 3, 4 and 5.
+8uqxe|> (3 + 4 + 5) / 3 = 4. As the principal comes back earlier, the bank earns the fee over a shorter time, and the yield is slightly above 9.26%.
+dk3vi|- Find out which decisions a majority of banks can take and which need everyone: a lower rate or later payments usually require unanimity.
+a4f94|- Compare deals by their **yield including fees** over the average life, not by the margin.
+hnlry|- The undrawn part also ties up capital and liquidity. The commitment fee is the payment for exactly that.

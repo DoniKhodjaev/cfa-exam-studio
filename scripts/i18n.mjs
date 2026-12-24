@@ -26,7 +26,9 @@ export function uiStrings() {
   }
   return out;
 }
-const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) => l.trimEnd()).filter((l) => CY.test(l)))];
+// Заголовок модуля «@@ QM1 | English | Русский | минуты» уже содержит оба языка
+const MODULE = /^@@ (QM|EC|CF|FS|EQ|FI|DE|AL|PC|ET)\d+ \|/;
+const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) => l.trimEnd()).filter((l) => CY.test(l) && !MODULE.test(l)))];
 export const contentFiles = () => globSync("content/**/*.txt").filter((f) => !f.startsWith("content/en/")).sort();
 
 // Числа перевода должны совпасть с числами оригинала
