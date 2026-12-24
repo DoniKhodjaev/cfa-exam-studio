@@ -7,7 +7,7 @@ const STEPS = [0, 1, 3, 7, 14, 30, 60];
 const ALL = {};
 for (const id of ORDER) {
   const m = MODULES[id];
-  m.formulas.forEach((f) => (ALL[`f:${id}:${f.name}`] = { id: `f:${id}:${f.name}`, kind: "f", m: id, front: f.name, back: f }));
+  m.formulas.forEach((f) => (ALL[`f:${id}:${f.key || f.name}`] = { id: `f:${id}:${f.key || f.name}`, kind: "f", m: id, front: f.name, back: f }));
   m.terms.forEach((t) => (ALL[`t:${id}:${t.en}`] = { id: `t:${id}:${t.en}`, kind: "t", m: id, front: t.en, back: t }));
 }
 const LIST = Object.values(ALL);

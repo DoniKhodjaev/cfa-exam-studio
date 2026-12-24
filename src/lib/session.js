@@ -1,7 +1,7 @@
 // Наборы вопросов: тест урока, тест темы, тренажёр, повторение, пробный экзамен.
-import { MODULES, TOPICS, TOPIC, testQs, mockQs, gensOf, genId, newSeed, getQ, optionOrder } from "./content.js";
+import { MODULES, TOPICS, TOPIC, ORDER, testQs, mockQs, gensOf, genId, newSeed, getQ, optionOrder } from "./content.js";
 import { rng } from "./generators.js";
-import { set, get, record, dueErrors, PASS, errKey } from "./store.js";
+import { set, get, record, dueErrors, accuracy, PASS, errKey } from "./store.js";
 
 const shuffle = (a, seed = newSeed()) => rng(seed).shuffle(a);
 
@@ -40,7 +40,7 @@ export function startTopicTest(code) {
   startRun({ kind: "topic", topic: code, title: `Тест темы: ${t.ru}`, ids: sample(t.ids, n), fb: "end", limit: n * 90, back: `#/learn/${code}` });
 }
 
-export function startTraining({ codes, n, timed, filter }) {
+export function startTraining({ codes, n, timed, filter, title }) {
   const mods = TOPICS.filter((t) => codes.includes(t.code)).flatMap((t) => t.ids);
   let ids;
   if (filter === "wrong") {
@@ -60,9 +60,55 @@ export function startTraining({ codes, n, timed, filter }) {
     ids = shuffle(parts.flatMap((p) => sample(p.t.ids, p.k, { filter })));
   }
   if (!ids.length) return false;
-  startRun({ kind: "train", title: "Тренировка", ids, fb: timed ? "end" : "now", limit: timed ? ids.length * 90 : 0, back: "#/practice" });
+  startRun({ kind: "train", title: title || "Тренировка", ids, fb: timed ? "end" : "now", limit: timed ? ids.length * 90 : 0, back: "#/practice" });
   return true;
 }
+
+// Расчёты без вариантов ответа: число вводится с клавиатуры
+export function startNumeric({ codes, n }) {
+  const mods = TOPICS.filter((t) => codes.includes(t.code)).flatMap((t) => t.ids);
+  let g = shuffle(mods.flatMap(gensOf));
+  if (!g.length) g = shuffle(ORDER.flatMap(gensOf));
+  const { seen } = get();
+  g.sort((a, b) => (seen[`g:${a}`] || 0) - (seen[`g:${b}`] || 0));
+  startRun({ kind: "num", title: "Расчёты без вариантов", ids: Array.from({ length: n }, (_, i) => genId(g[i % g.length], newSeed())), fb: "now", input: true, back: "#/practice" });
+}
+
+const rightNum = (q) => q.opts[q.ok];
+const plain = (s) => parseFloat(String(s).replace(/−/g, "-").replace(/[,%\u00a0 ]/g, ""));
+export const numPlaces = (q) => (rightNum(q).split(".")[1] || "").replace(/\D/g, "").length;
+// ok — верно, sign — перепутан только знак, null — не число
+export function checkNum(q, text) {
+  const t = text.trim().replace(/[\s\u00a0%]/g, "").replace(/−/g, "-");
+  // запятая бывает и десятичной, и разделителем тысяч: подходит любое прочтение
+  const L = [parseFloat(t.replace(",", ".")), parseFloat(t.replace(/,/g, ""))].filter(Number.isFinite);
+  if (!L.length || !/^-?[\d.,]+$/.test(t)) return null;
+  const v = plain(rightNum(q));
+  const tol = Math.max(1.05 * 10 ** -numPlaces(q), Math.abs(v) * 0.0015);
+  const near = (a) => Math.abs(a - v) <= tol;
+  const share = (x) => rightNum(q).includes("%") && Math.abs(x) < 1 && near(x * 100) && Math.abs(v) > 0.5;
+  if (L.some((x) => near(x) || share(x))) return "ok";
+  return L.some((x) => near(-x)) ? "sign" : "no";
+}
+export function answerNum(i, text) {
+  const { run } = get();
+  const q = getQ(run.ids[i]);
+  const r = checkNum(q, text);
+  if (r !== "ok" && r !== "no") return r;
+  set({ run: { ...run, picks: { ...run.picks, [i]: { x: text.trim(), ok: r === "ok" } } } });
+  record([{ id: q.id, m: q.m, ok: r === "ok" }], false, true);
+  return r;
+}
+
+// Мини-пробный: темы по весам экзамена, 90 секунд на вопрос, разбор в конце
+export const startMini = (n) => startTraining({ codes: TOPICS.map((t) => t.code), n, timed: true, filter: "all", title: "Мини-пробный" });
+
+// Три темы с самой низкой точностью; пока ответов мало — те, что решал реже всего
+export const weakTopics = (s) =>
+  TOPICS.map((t) => ({ t, ...accuracy(s, t.code) }))
+    .sort((a, b) => (a.n >= 5 ? a.p : 0.5 + a.n / 100) - (b.n >= 5 ? b.p : 0.5 + b.n / 100))
+    .slice(0, 3)
+    .map((x) => x.t);
 
 // расчётная ошибка повторяется с новыми числами
 const freshId = (k) => (k.startsWith("g:") ? `${k}:${newSeed()}` : k);

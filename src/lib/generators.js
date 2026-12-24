@@ -1,6 +1,8 @@
 // Генераторы расчётных задач: числа каждый раз новые, ответ считается кодом,
 // неправильные варианты построены на типичных ошибках.
 
+import { EN } from "./t.js";
+
 export function rng(seed) {
   let a = seed >>> 0;
   const next = () => {
@@ -38,8 +40,8 @@ export const num = (x, d = 2) => {
 };
 const N = (d) => (x) => num(x, d);
 const P = (d) => (x) => num(x * 100, d) + "%";
-// для русских объяснений
-const e = (x, d = 2) => num(x, d).replace(/,/g, "\u00a0").replace(".", ",");
+// для объяснений: в русских — запятая и неразрывный пробел
+const e = EN ? (x, d = 2) => num(x, d) : (x, d = 2) => num(x, d).replace(/,/g, "\u00a0").replace(".", ",");
 const pc = (x, d = 2) => e(x * 100, d) + "%";
 
 const LIST = [];

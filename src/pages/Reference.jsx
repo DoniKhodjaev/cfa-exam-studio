@@ -1,13 +1,14 @@
 import { useMemo, useState } from "react";
 import { MODULES, TOPICS, topicOf } from "../lib/content.js";
-import { useStore, setSettings, exportData, importData, resetAll, getAiKey, setAiKey, dayKey, moduleState } from "../lib/store.js";
+import { useStore, setSettings, setLang, exportData, importData, resetAll, getAiKey, setAiKey, dayKey, moduleState } from "../lib/store.js";
 import { buildPlan, currentWeek } from "../lib/plan.js";
 import { solveTVM, npv, irr } from "../lib/finance.js";
 import { MODELS } from "../lib/ai.js";
 import { T, Tex } from "../lib/inline.jsx";
-import { Head, ruDate, plural } from "../ui/bits.jsx";
+import { Head, ruDate, plural, dec } from "../ui/bits.jsx";
 import { Reminder } from "../ui/Reminder.jsx";
 import { GROUPS, BY_TOPIC, CHECKED, ffLink } from "../lib/courses.js";
+import { LOCALE, EN } from "../lib/t.js";
 
 // ---------- Формулы и словарь ----------
 export function Formulas() {
@@ -105,11 +106,12 @@ export function Formulas() {
 }
 
 // ---------- Калькулятор ----------
+const cm = (s) => (EN ? s : s.replace(",", "\u00a0").replace(".", ","));
 const parse = (s) => {
   const x = parseFloat(String(s).replace(/\s/g, "").replace(",", ".").replace("−", "-"));
   return Number.isFinite(x) ? x : null;
 };
-const show = (x, d = 4) => (x === null || !Number.isFinite(x) ? "" : x.toLocaleString("ru-RU", { maximumFractionDigits: d }).replace("-", "−"));
+const show = (x, d = 4) => (x === null || !Number.isFinite(x) ? "" : x.toLocaleString(LOCALE, { maximumFractionDigits: d }).replace("-", "−"));
 
 export function Calc() {
   const [v, setV] = useState({ n: "10", iy: "6", pv: "-1000", pmt: "50", fv: "1000" });
@@ -130,7 +132,7 @@ export function Calc() {
     if (miss.length) return setOut({ err: `Заполни ${miss.join(", ")}.` });
     const r = solveTVM(key, x, bgn);
     if (r === null || !Number.isFinite(r)) return setOut({ err: "Решения нет. Проверь знаки: вложенные деньги — с минусом, полученные — с плюсом." });
-    setV({ ...v, [key]: String(+r.toFixed(6)).replace(".", ",") });
+    setV({ ...v, [key]: EN ? String(+r.toFixed(6)) : String(+r.toFixed(6)).replace(".", ",") });
     setOut({ key, r });
   };
   const cf = flows.split(/[;,\s]+(?=-?−?\d)/).map(parse).filter((x) => x !== null);
@@ -140,7 +142,7 @@ export function Calc() {
     <div className="page">
       <Head title="Калькулятор BA II Plus" sub="На экзамен пускают только с BA II Plus или HP 12C. Решай на настоящем калькуляторе, а здесь проверяй ответ." />
       <div className="cols">
-        <section>
+        <section className="card">
           <h2>Стоимость денег во времени</h2>
           <p>Заполни четыре поля и нажми клавишу пятого. Одно из PV, PMT, FV должно быть со знаком минус.</p>
           <div className="tvm">
@@ -167,7 +169,7 @@ export function Calc() {
             </p>
           )}
         </section>
-        <section>
+        <section className="card">
           <h2>NPV и IRR</h2>
           <label className="field">
             Потоки через запятую, начиная с сегодняшнего
@@ -203,13 +205,13 @@ export function Calc() {
           </thead>
           <tbody>
             {[
-              ["Цена облигации: 10 лет, купон 6% дважды в год, доходность 5%", "`20` `N` `2.5` `I/Y` `3` `PMT` `100` `FV` `CPT` `PV`", "−107,79"],
-              ["YTM: 5 лет, купон 4 в год, цена 96", "`5` `N` `96 +/-` `PV` `4` `PMT` `100` `FV` `CPT` `I/Y`", "4,92%"],
-              ["Платёж по кредиту 100 000 на 30 лет под 6%, ежемесячно", "`360` `N` `0.5` `I/Y` `100000` `PV` `0` `FV` `CPT` `PMT`", "−599,55"],
-              ["Остаток того же кредита через 12 платежей", "`2ND` `AMORT` `1` `ENTER` `↓` `12` `ENTER` `↓`", "BAL 98 771,99"],
-              ["Эффективная ставка: 8% с ежеквартальным начислением", "`2ND` `ICONV` `8` `ENTER` `↓↓` `4` `ENTER` `↓↓` `CPT`", "8,24%"],
-              ["Степень: 1,08 в пятой", "`1.08` `yˣ` `5` `=`", "1,4693"],
-              ["Непрерывная доходность: ln(110/100)", "`1.1` `LN`", "0,0953"],
+              ["Цена облигации: 10 лет, купон 6% дважды в год, доходность 5%", "`20` `N` `2.5` `I/Y` `3` `PMT` `100` `FV` `CPT` `PV`", cm("−107.79")],
+              ["YTM: 5 лет, купон 4 в год, цена 96", "`5` `N` `96 +/-` `PV` `4` `PMT` `100` `FV` `CPT` `I/Y`", cm("4.92%")],
+              ["Платёж по кредиту 100 000 на 30 лет под 6%, ежемесячно", "`360` `N` `0.5` `I/Y` `100000` `PV` `0` `FV` `CPT` `PMT`", cm("−599.55")],
+              ["Остаток того же кредита через 12 платежей", "`2ND` `AMORT` `1` `ENTER` `↓` `12` `ENTER` `↓`", cm("BAL 98,771.99")],
+              ["Эффективная ставка: 8% с ежеквартальным начислением", "`2ND` `ICONV` `8` `ENTER` `↓↓` `4` `ENTER` `↓↓` `CPT`", cm("8.24%")],
+              ["Степень: 1,08 в пятой", "`1.08` `yˣ` `5` `=`", cm("1.4693")],
+              ["Непрерывная доходность: ln(110/100)", "`1.1` `LN`", cm("0.0953")],
               ["Запомнить и вызвать число", "`STO` `1`, затем `RCL` `1`", ""],
             ].map((r) => (
               <tr key={r[0]}>
@@ -255,7 +257,7 @@ export function Plan() {
               <td>
                 {w.title}
                 {w.ids.length > 0 && (
-                  <span className="pad-keys small">
+                  <span className="keys small">
                     {w.ids.map((id) => (
                       <a key={id} href={`#/m/${id}`} className={`key k-${moduleState(s, id)}`} title={MODULES[id].ru} aria-label={`${topicOf(id).ru}: ${MODULES[id].ru}`}>
                         {id}
@@ -271,7 +273,7 @@ export function Plan() {
                   </ul>
                 )}
               </td>
-              <td className="num nowrap">{w.min ? `${(w.min / 60).toFixed(1).replace(".", ",")} ч` : ""}</td>
+              <td className="num nowrap">{w.min ? `${dec(w.min / 60)} ч` : ""}</td>
             </tr>
           ))}
         </tbody>
@@ -298,9 +300,9 @@ export function Courses() {
   return (
     <div className="page">
       <Head title="Курсы и материалы" sub="Эта платформа закрывает теорию и тесты. Видео помогает привыкнуть к английскому, официальные вопросы — к стилю экзамена." />
-      <section className="callout">
+      <section className="card">
         <h2>Если брать только три</h2>
-        <p>Видео Ryan O'Connell по ходу уроков, курс по теме, которая не идёт, и официальные вопросы CFA Institute после регистрации. Остальное — запас.</p>
+        <p>Видео в уроках, курс по теме, которая не идёт, и официальные вопросы CFA Institute после регистрации. Остальное — запас.</p>
       </section>
       <section>
         <h2>По темам экзамена, бесплатно</h2>
@@ -371,7 +373,7 @@ export function Settings() {
   return (
     <div className="page narrow">
       <Head title="Настройки" />
-      <section>
+      <section className="card">
         <h2>Даты</h2>
         <label className="field">
           День экзамена
@@ -384,8 +386,16 @@ export function Settings() {
         </label>
       </section>
       <Reminder />
-      <section>
-        <h2>Вид и карточки</h2>
+      <section className="card">
+        <h2>Язык, вид и карточки</h2>
+        <label className="field">
+          Язык
+          <select value={st.lang} onChange={(e) => setLang(e.target.value)}>
+            <option value="ru">Русский</option>
+            <option value="en">English</option>
+          </select>
+          <small>Вопросы на английском в обеих версиях, как на экзамене.</small>
+        </label>
         <label className="field">
           Тема оформления
           <select
@@ -406,7 +416,7 @@ export function Settings() {
           </select>
         </label>
       </section>
-      <section>
+      <section className="card">
         <h2>Перенос на другое устройство</h2>
         <p>Прогресс хранится в этом браузере. Чтобы продолжить на телефоне, скачай файл здесь и загрузи его там. Делай копию раз в неделю.</p>
         <div className="btns">
@@ -424,7 +434,7 @@ export function Settings() {
           </p>
         )}
       </section>
-      <section>
+      <section className="card">
         <h2>Объяснения от Claude</h2>
         <p>Необязательно. Со своим ключом Anthropic API под разбором появится кнопка «Объяснить иначе». Ключ остаётся в этом браузере, в файл прогресса не попадает; запросы оплачиваются с твоего счёта Anthropic.</p>
         <label className="field">
@@ -451,7 +461,7 @@ export function Settings() {
           Сохранить ключ
         </button>
       </section>
-      <section>
+      <section className="card">
         <h2>Начать заново</h2>
         {sure ? (
           <>
@@ -478,6 +488,7 @@ export function Settings() {
 
 export function More() {
   const L = [
+    ["#/review", "Повторение", "Журнал ошибок и карточки"],
     ["#/bank", "Разборы сделок", "DSCR, ковенанты, факторинг и другое из банка"],
     ["#/formulas", "Формулы и термины", "Поиск по всем 10 темам"],
     ["#/figures", "Графики", "Все интерактивные графики из уроков"],
@@ -488,8 +499,8 @@ export function More() {
   ];
   return (
     <div className="page narrow">
-      <Head title="Справка" />
-      <ul className="links">
+      <Head title="Все разделы" />
+      <ul className="links card">
         {L.map(([h, n, d]) => (
           <li key={h}>
             <a href={h}>{n}</a>

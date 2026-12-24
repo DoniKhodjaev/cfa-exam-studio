@@ -12,13 +12,13 @@ export function Review() {
   const all = Object.values(s.err);
   const cards = dueCards(s).length;
   const learned = Object.keys(s.cards).length;
-  const tags = TAGS.map((t) => [t, all.filter((e) => e.tag === t).length]).filter(([, n]) => n);
+  const tags = TAGS.map(([t, name]) => [name, all.filter((e) => e.tag === t).length]).filter(([, n]) => n);
   const byTopic = TOPICS.map((t) => [t, all.filter((e) => e.m.startsWith(t.code)).length]).filter(([, n]) => n);
   return (
     <div className="page">
       <Head title="Повторение" sub="Ошибки и карточки возвращаются сами, с растущими паузами. 15–20 минут в день." />
       <div className="cols">
-        <section>
+        <section className="card">
           <h2>Журнал ошибок</h2>
           <p>
             Неверный ответ из любого теста попадает сюда и возвращается на следующий день, потом через 3, 7 и 21 день. После четырёх верных повторений подряд вопрос уходит. Расчётные задачи приходят с новыми числами.
@@ -49,7 +49,7 @@ export function Review() {
             </>
           )}
         </section>
-        <section>
+        <section className="card">
           <h2>Карточки</h2>
           <p>
             Формулы и термины из прочитанных уроков, до {s.settings.newCards} новых в день. Всего в курсе {CARD_COUNT}.
@@ -123,7 +123,7 @@ export function Cards() {
       <Head back={{ href: "#/review", label: "Повторение" }} title="Карточки">
         <span className="tnum muted">осталось {queue.length}</span>
       </Head>
-      <div className="card">
+      <div className="card flash">
         <p className="muted">
           {topicOf(c.m).ru}: {MODULES[c.m].ru}
         </p>

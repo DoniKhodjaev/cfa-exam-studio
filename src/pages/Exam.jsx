@@ -5,7 +5,7 @@ import { finishExam, SECTION_TIME } from "../lib/session.js";
 import { Options } from "../ui/Question.jsx";
 import { Reviewed } from "./Practice.jsx";
 import { T } from "../lib/inline.jsx";
-import { Head, Seg, Bar, pct, mmss, useKeys, ruDate, plural } from "../ui/bits.jsx";
+import { Head, Bar, pct, mmss, useKeys, ruDate, plural } from "../ui/bits.jsx";
 
 const upd = (p) => set((s) => (s.exam ? { exam: { ...s.exam, ...(typeof p === "function" ? p(s.exam) : p) } } : {}));
 
@@ -100,7 +100,7 @@ export function Exam() {
           Сессия {exam.sec}, вопрос {exam.i - base + 1} из 90
         </span>
         <span className={`exam-clock ${exam.left < 600 ? "low" : ""}`}>
-          <Seg value={mmss(exam.left)} size={26} label={`Осталось ${mmss(exam.left)}`} />
+          <span className="vh">Осталось</span> {mmss(exam.left)}
         </span>
       </div>
       <T as="p" className="q" s={q.q} />

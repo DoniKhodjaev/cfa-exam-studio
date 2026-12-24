@@ -1,11 +1,15 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
-import { MODULES, ORDER, topicOf, gensOf, genId, newSeed, getQ, optionOrder, videoLinks, casesOf } from "../lib/content.js";
+import { MODULES, ORDER, topicOf, gensOf, genId, newSeed, getQ, optionOrder, casesOf } from "../lib/content.js";
 import { useStore, set, get, setSettings, dayKey } from "../lib/store.js";
 import { startModuleTest, testSize } from "../lib/session.js";
 import { stepsOf, recallOptions } from "../lib/steps.js";
 import { T, Tex } from "../lib/inline.jsx";
 import { Options } from "../ui/Question.jsx";
-import { Head, pct, Chevron, plural, useKeys } from "../ui/bits.jsx";
+import { LessonVideo, VideoRows } from "../ui/Player.jsx";
+import { VIDEOS } from "../lib/videos.js";
+import { EN } from "../lib/t.js";
+import { Head, pct, Chevron, plural, useKeys, Sub } from "../ui/bits.jsx";
+import { Check } from "lucide-react";
 
 const Figure = lazy(() => import("../figs/index.jsx"));
 
@@ -108,7 +112,7 @@ function Recall({ id, term }) {
       </div>
       {p && p !== term.en && (
         <p role="status">
-          Это <b>{term.en}</b>. А «{p}» — {opts.find((o) => o.en === p).ru}.
+          Это <b>{term.en}</b>, а {p}: {opts.find((o) => o.en === p).ru}.
         </p>
       )}
       {p === term.en && <p role="status">Верно.</p>}
@@ -177,18 +181,6 @@ function Formulas({ m }) {
   );
 }
 
-const Videos = ({ id }) => (
-  <ul>
-    {videoLinks(id).map((v) => (
-      <li key={v.url}>
-        <a href={v.url} target="_blank" rel="noreferrer">
-          {v.label}
-        </a>
-      </li>
-    ))}
-  </ul>
-);
-
 function Cases({ id }) {
   const L = casesOf(id);
   if (!L.length) return null;
@@ -221,6 +213,9 @@ function TestCall({ id, l }) {
   );
 }
 
+// Пока перевод урока не готов, честно говорим об этом
+const Untranslated = ({ m }) => (EN && /[А-Яа-я]/.test(m.why + m.blocks.map((b) => b.s || "").join("")) ? <p className="note">This lesson has not been translated yet, so its text is still in Russian. The questions are in English.</p> : null);
+
 export function Lesson({ id, at }) {
   const s = useStore();
   if (at === "all" || (at === undefined && s.settings.view === "all")) return <Whole id={id} />;
@@ -241,7 +236,7 @@ function Steps({ id, at }) {
   useEffect(() => {
     set((x) => {
       const o = x.lessons[id] || { open: Date.now() };
-      return { ...(i > 0 && { active: dayKey() }), lessons: { ...x.lessons, [id]: { ...o, step: i, max: Math.max(o.max || 0, i), read: o.read || (i === last ? Date.now() : 0) } } };
+      return { ...(i > 0 && { active: dayKey() }), lessons: { ...x.lessons, [id]: { ...o, ts: Date.now(), step: i, max: Math.max(o.max || 0, i), read: o.read || (i === last ? Date.now() : 0) } } };
     });
     top.current?.focus({ preventScroll: true });
   }, [id, i]);
@@ -252,9 +247,11 @@ function Steps({ id, at }) {
     if (ev.key === "ArrowLeft" && i > 0) go(i - 1);
   });
   const next = ORDER[ORDER.indexOf(id) + 1];
+  const name = (x) => (x.kind === "intro" ? "О чём урок" : x.title.replace(/[*$`]/g, ""));
 
   return (
-    <div className="page stepper">
+    <div className="page lesson-cols">
+    <div className="stepper">
       <header className="step-head">
         <div className="step-top">
           <a className="back" href={`#/learn/${t.code}`}>
@@ -272,19 +269,21 @@ function Steps({ id, at }) {
         <h1 ref={top} tabIndex={-1}>
           {st.kind === "intro" ? m.ru : <T s={st.title} />}
         </h1>
-        {st.kind === "intro" && <p className="sub">{m.en}</p>}
+        {st.kind === "intro" && <Sub m={m} as="p" />}
+        <Untranslated m={m} />
       </header>
 
-      <article key={i}>
+      <article key={i} className="card">
         {st.kind === "intro" && (
           <>
             <p className="simple">{m.simple}</p>
+            <LessonVideo id={id} />
             <div className="intro-row">
               <div>
                 <h2>Зачем это нужно</h2>
                 <T as="p" s={m.why} />
                 <p className="muted">
-                  {steps.length} {plural(steps.length, "шаг", "шага", "шагов")}, около {m.min} минут. Можно прерваться: место запомнится.
+                  {steps.length} {plural(steps.length, "шаг", "шага", "шагов")}, около {m.min} минут без видео. Можно прерваться: место запомнится.
                 </p>
               </div>
               <ol className="outline">
@@ -318,8 +317,6 @@ function Steps({ id, at }) {
           <>
             <TestCall id={id} l={l} />
             <Cases id={id} />
-            <h2>Послушать то же на английском</h2>
-            <Videos id={id} />
           </>
         )}
       </article>
@@ -348,6 +345,35 @@ function Steps({ id, at }) {
         )}
       </nav>
     </div>
+      <aside className="rail" aria-label="Содержание урока">
+        <section className="card">
+          <h2>Шаги урока</h2>
+          <ol className="path">
+            {steps.map((x, k) => {
+              const did = k !== i && k <= (l?.max || 0);
+              return (
+                <li key={k} className={k === i ? "cur" : ""}>
+                  <a href={`#/m/${id}/${k}`}>
+                    <span className={`mark ${did ? "k-passed" : k === i ? "k-read" : "k-new"}`} aria-hidden="true">
+                      {did ? <Check size={14} strokeWidth={3} /> : k + 1}
+                    </span>
+                    <span>
+                      <b>{x.kind === "intro" ? name(x) : <T s={x.title} />}</b>
+                    </span>
+                  </a>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+        {i > 0 && (
+          <section className="card">
+            <h2>Видео к уроку</h2>
+            <VideoRows m={id} list={VIDEOS[id]} />
+          </section>
+        )}
+      </aside>
+    </div>
   );
 }
 
@@ -368,7 +394,7 @@ function Whole({ id }) {
 
   return (
     <div className="page lesson">
-      <Head back={{ href: `#/learn/${t.code}`, label: t.ru }} title={m.ru} sub={`Модуль ${id.slice(2)} из ${t.n}. ${m.en}. Около ${m.min} минут.`}>
+      <Head back={{ href: `#/learn/${t.code}`, label: t.ru }} title={m.ru} sub={`Модуль ${id.slice(2)} из ${t.n}. ${EN ? "" : m.en + ". "}Около ${m.min} минут.`}>
         <a href={`#/m/${id}/0`} className="nowrap" onClick={() => setSettings({ view: "steps" })}>
           По шагам
         </a>
@@ -376,6 +402,7 @@ function Whole({ id }) {
       <div className="lesson-grid">
         <article>
           <p className="simple">{m.simple}</p>
+          <LessonVideo id={id} />
           <T as="p" className="why" s={m.why} />
           {m.blocks.map((b, i) =>
             b.t === "h" ? (
@@ -389,9 +416,7 @@ function Whole({ id }) {
           <h2 id="formulas">{m.formulas.length ? "Формулы и термины" : "Термины"}</h2>
           <Formulas m={m} />
           <Cases id={id} />
-          <h2>Послушать на английском</h2>
-          <Videos id={id} />
-          <section className="callout" id="test">
+          <section className="card" id="test">
             <h2>Тест урока</h2>
             <TestCall id={id} l={l} />
             {!l?.read && (

@@ -1,19 +1,30 @@
 import { parseContent, parseExtra, parseBank } from "./parse.js";
-import { BY_TOPIC } from "./courses.js";
 import bankText from "../../content/bank/cases.txt?raw";
 import simpleText from "../../content/simple/simple.txt?raw";
+import { EN, trText } from "./t.js";
 import { GENERATORS, GEN_BY_MODULE, generate, rng } from "./generators.js";
 
 const files = import.meta.glob("../../content/*.txt", { query: "?raw", import: "default", eager: true });
 
 export const MODULES = {};
-for (const text of Object.values(files)) for (const m of parseContent(text)) MODULES[m.id] = m;
+for (const text of Object.values(files)) {
+  const ru = parseContent(text);
+  const list = EN ? parseContent(trText(text)) : ru;
+  list.forEach((m, i) => {
+    if (EN) {
+      m.ru = m.en;
+      // номер карточки не зависит от языка
+      m.formulas.forEach((f, j) => (f.key = ru[i].formulas[j].name));
+    }
+    MODULES[m.id] = m;
+  });
+}
 
 // дополнительные вопросы: только для тестов уроков и тренажёра
 const extra = import.meta.glob("../../content/extra/*.txt", { query: "?raw", import: "default", eager: true });
-for (const text of Object.values(extra)) for (const m of parseExtra(text)) MODULES[m.id].quiz.push(...m.quiz);
+for (const text of Object.values(extra)) for (const m of parseExtra(EN ? trText(text) : text)) MODULES[m.id].quiz.push(...m.quiz);
 
-for (const l of simpleText.trim().split("\n")) {
+for (const l of (EN ? trText(simpleText) : simpleText).trim().split("\n")) {
   const k = l.indexOf(" | ");
   if (MODULES[l.slice(0, k)]) MODULES[l.slice(0, k)].simple = l.slice(k + 3);
 }
@@ -41,7 +52,7 @@ const QMAP = {};
 for (const m of Object.values(MODULES)) for (const q of m.quiz) QMAP[q.id] = q;
 
 // ---------- Банковские разборы ----------
-export const BANK = parseBank(bankText);
+export const BANK = parseBank(EN ? trText(bankText) : bankText);
 export const CASE = Object.fromEntries(BANK.map((c) => [c.id, c]));
 const BQ = {};
 const byModule = {};
@@ -105,15 +116,4 @@ export function optionOrder(q, seed = 0) {
   const idx = q.opts.map((_, i) => i);
   if (q.opts.every(isNum)) return idx.sort((a, b) => val(q.opts[a]) - val(q.opts[b]));
   return rng(hash(q.id) + seed * 97).shuffle(idx);
-}
-
-export function videoLinks(id) {
-  const t = topicOf(id);
-  const n = +id.slice(2);
-  const out = [];
-  const skip = id === "QM3" || id === "EC6" || t.code === "ET";
-  if (!skip) out.push({ label: "Видео и разбор: Ryan O'Connell, 2027", url: `https://ryanoconnellfinance.com/cfa/exam-2027/level-1/${t.slug}/?guide=2027#module-${n}` });
-  for (const [n, url] of BY_TOPIC[t.code].items) out.push({ label: `По теме: ${n}`, url });
-  out.push({ label: "Найти уроки по теме на YouTube", url: "https://www.youtube.com/results?search_query=" + encodeURIComponent(`CFA Level 1 ${MODULES[id].en}`) });
-  return out;
 }

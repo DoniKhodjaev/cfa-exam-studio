@@ -1,10 +1,12 @@
 // Основа для интерактивных графиков: ЖК-экран, оси, ползунки.
 import { createContext, useContext, useLayoutEffect, useRef, useState, useId } from "react";
 
+import { EN } from "../lib/t.js";
+
 export const f = (x, d = 1) => {
   const s = Math.abs(x).toFixed(d);
   const [i, r] = s.split(".");
-  return (x < 0 && +s !== 0 ? "−" : "") + i.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + (r ? "," + r : "");
+  return (x < 0 && +s !== 0 ? "−" : "") + i.replace(/\B(?=(\d{3})+(?!\d))/g, EN ? "," : "\u00a0") + (r ? (EN ? "." : ",") + r : "");
 };
 export const p = (x, d = 1) => f(x * 100, d) + "%";
 

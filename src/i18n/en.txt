@@ -1,0 +1,1015 @@
+7dkd2|Today
+xkge2|Lessons
+nj1ke|Videos
+yy7d8|Practice
+gg70v|Review
+jwlx1|Deal cases
+z4xcm|Formulas
+vraxo|Charts
+j10tj|Calculator
+d0y0g|Plan
+5q3wy|Courses
+xs7fy|Settings
+pkbtb|There is no such page
+yfqdh|Back to the home page
+0qixo|Find a lesson, term, formula or video
+pa16b|Search
+odx0k|Nothing found. Try another word.
+xkz5a|For example, duration
+nep1q|Language
+5in67|Continue watching
+47lqr|Next in the course
+pmy5f|Continue
+49sih|Start
+13f5b|Sections
+w6s5n|All sections
+99lns|Light theme
+7ggz7|Dark theme
+rs176|Due for review today: ‹0›
+x5xge|The browser is not saving your progress: storage is full or private mode is on. Download a copy in Settings.
+lg6si|Review
+0djvh|Watched
+lzxdk|Watch: ‹0›
+ysryw|Resume at 
+5lvo4|YouTube did not allow this video to play here.
+rbys6|Open on YouTube
+lg0ub|, ‹0› curriculum
+15we9| Bookmark
+wdlei|Mark watched
+14m4u|Note for the bookmark at 
+iztxm|What is this moment about?
+i2fmz|Delete the bookmark at ‹0›
+91uku|Answer choices
+wlkkb|correct
+h3r0h|your answer
+m3d3w|Lesson: 
+0lw21|Case: 
+n9mc8|Explain it differently
+9basw|Claude is writing an explanation…
+e6s8z|Now set to ‹0›:00.
+lgfko|Reminder
+uyemb|A notification comes only if you have not answered a question, reviewed a card or opened a lesson step that day.
+3mjc8|On iPhone, notifications work in the app added to the Home Screen:
+25rut|Open this site in Safari, tap Share, then Add to Home Screen.
+gy1cg|Open CFA Studio from the Home Screen.
+x1k5u|There, open the menu, then Settings, and turn the reminder on.
+cu2th|The app stores progress separately from Safari. If you have already studied here, download the progress file below and load it in the app.
+1glut|This browser cannot show notifications. Use Chrome on Android or on a computer, or the Home Screen app on iPhone.
+4q8qo|Notifications are blocked for this site. Allow them in your phone or browser settings and come back here.
+1hkc5|What time
+h8gxf|The reminder is on for this device.
+uu1xs|The reminder is off for this device.
+2x147|Sent. The notification should appear within a minute.
+h7hmg|Send a test
+px1dh|The reminder is off.
+tvzes|Turn off
+ziyqy|Turned on. It will come at ‹0›:00 if you have not studied that day.
+xguh7|Turning on…
+cmk7h|Turn on
+10dtj|Do you also study on a computer? Load the progress file from this device there, so that study on the computer counts too. The server receives the notification address, the day you last studied, the title of the next lesson and the exam date.
+5fyz3|not started
+ry8ae|opened
+gigas|read
+xu3lf|test passed
+mv0ar|‹0›, module ‹1›: ‹2›, ‹3›
+9ifip| not started
+5n0ny| read
+t6w61| test passed
+zhkx9|‹0› min
+cl78z|‹0› of ‹1› correct
+ho3kc|‹0› of ‹1› answered
+rd7hp|‹0› corporate banking deals and ‹1› exam-style questions. Answers count towards topic accuracy and the error log. Companies and figures are invented.
+tunnf|Correct
+xwfq5|Incorrect. The question is now in your error log.
+m7cmy| Cases
+slcck|Case steps
+h29i7|Step ‹0›: ‹1›
+62pxv|‹0› of ‹1› correct
+xjg8f|‹0› of ‹1› ‹2› answered
+plh09|questions
+k2wcf|questions
+oz1e2|Lessons behind this case:
+m88p4|Start over
+mhu2d|Step navigation
+cw4cp|Back
+wdyoy| of 
+86pj9|Next
+1n4jz|Next case
+axqjo|All cases
+5wb6a|No mock exam in progress
+bx8kf|Choose a form on the 
+upsn8|Practice page
+c60un|Break
+wq5x3|The first session is submitted. On exam day you get an optional break of up to 30 minutes here.
+xtn78|The second session has 90 questions: equities, fixed income, derivatives, alternatives, portfolio. You can no longer return to the first session. You can close the site and continue later: your answers are saved.
+i0k8u|Start the second session
+luqxm|Submit the first session?
+zhv8e|Finish the exam?
+71j2d|Answered: 
+vgpcz| of 90
+x4p5k|, flagged: ‹0›
+187ew|. Time left: 
+gfbe7|. There is no penalty for a wrong answer, so do not leave blanks.
+lluag|Submit session
+pq6vm|Finish and see the result
+d0jw6|Back to the questions
+qqyb4|Session 
+mzm4l|, question 
+lalya|Time left
+nhxat|Finish exam
+pj222|Remove flag
+yxoqz|Flag
+h4mdg|All questions
+xwakv| of 90. Flagged: 
+cp45l|Question ‹0›‹1›‹2›
+xpoee|, flagged
+bhxsv|, answered
+go0fk|The clock stops when you leave this page.
+82sbp|Result not found
+j6mix|To the mock exams
+8pxiy|‹0›: ‹1› of ‹2›
+rg2p6|Random form
+2vdmv|Mock ‹0›
+xl9zu|Above 70%: a comfortable margin. 
+kzo8p|Below 70%: no margin yet. 
+8pwun|Weakest topics: 
+qwnj2|. CFA Institute does not publish the passing score, so 70% is a guide, not a cut-off.
+f1rgc|Topic
+9w9up|Share
+c0e0r|Review
+13z0q|Errors
+magzm|Flagged
+g36bv|All
+sq47n|question
+mb9vn|Every interactive chart from the lessons. A quick way to refresh a topic.
+m75pj|Done
+qq63i|‹0› ‹1› until the exam
+kuklv|day
+sqnzj|days
+h11ik|days
+or8pz|Exam day
+kgn53|, module 
+et3lo|Step ‹0› of ‹1›
+z349w|‹0› ‹1›, about ‹2› minutes
+6echu|step
+d6h2u|steps
+osi5u|steps
+eg8pe|Continue the lesson
+2or6g|Start the lesson
+fiacx|All 
+bkttf| lessons passed
+tzai8|Today's plan
+o4lnm|Full plan
+61c60|Review
+1e93m|error
+9b2ne|errors
+z8qiw|errors
+m977c|card
+ecdnk|cards
+pmrn1|cards
+32fmg|Everything is reviewed for today
+pti3r|Appears after your first lesson
+8ij8c|Go over errors
+f3imf|Open cards
+n8i2g|Lesson passed
+qww8u|Pass one lesson
+gds5z|One more
+veost|Answer ‹0› questions
+0122r|Done today: ‹0›
+y4sn0|From topics you have already read
+q44g3|Start with the first topic: it helps the lesson stick
+brjsg|Answer
+8z0hl|Solve ‹0› problems without choices
+48bgj|You type the number, so you practise the calculator
+q9de7|Solve
+h2ui5|Exam topics
+xnqqn|Course map
+pknjs|Recent lessons
+sp0bp|Next in the programme
+8q2iu|Whole topic
+goswv|Course progress
+50t5p|modules passed
+f8w3m|Week 
+m8xks| You are ‹0› ‹1› behind the plan.
+8zi12|lesson
+pmyv6|lessons
+fkmpa|lessons
+6qunh| You are on schedule.
+dta9v|The plan starts on 
+4edu2|, but you can begin today.
+hjtyr|next
+3wqr3|Your stats
+biu0q|Day streak
+gco8m|Accuracy
+yb40a|Answers
+gwno4|Hours of video
+2j84o|Answers per day over two weeks: ‹0›
+gastq|Answers per day over two weeks
+c1wtr|It will come at ‹0›:00 if you have not studied that day.
+wzx9y|Your phone can remind you if you have not studied that day.
+3bshs|Change
+e02t3|This week
+a3a9a|test ‹0›
+q92d8|Readiness by topic
+78ozt|Accuracy over your last 60 answers in the topic. The mark on the scale is 70%: a margin worth reaching before the exam. CFA Institute does not publish the passing score.
+vtxxv|Weight
+sso82|no answers
+14pth|‹0› modules of the 2027 curriculum, about ‹1› hours of reading. The order assumes you start from zero: each topic builds on the previous ones.
+pyeq5|, weight 
+9rpgp|All topics
+tggwy|‹0›Exam weight ‹1›–‹2›%, session ‹3›.
+4kgmq|Topic test
+2txuv| questions from all modules, 90 seconds each. Answers and explanations come at the end.
+m1t0v| You have passed ‹0› of ‹1› lessons so far; it is better to finish them first.
+4iov0| Best result: ‹0›.
+ljgkn| Topic accuracy: ‹0›.
+6exjv|Start the topic test
+22kc9|Topic practice
+yn4kw|An explanation follows each answer. Questions you have not seen come first.
+zssvb|20 questions
+2s3vj|10 calculations
+mly8z|Example
+w5k7v|Trap
+70s97|On the calculator
+8ra4s|Recall the term
+zyccw|That is 
+tntan|Correct.
+uwr30|The numbers are new every time. Take your calculator, solve it on paper, and only then choose.
+tel9c|Incorrect. Compare the solution:
+54sf2|Another problem
+o3v9p|One more
+33hso|The same idea in a bank deal
+mht74| in English, as on the exam. An explanation follows each answer. The lesson counts as passed from 70%.
+zui1d|Take the test again
+ewgb1|Take the test
+77olc|What this lesson covers
+cln9o|Whole lesson
+t326n|Lesson steps
+cefxk|Why it matters
+qbccw|, about 
+vk7bb| minutes without the video. You can stop at any time: your place is saved.
+f54n4|Cover the right-hand side and try to recall it. All of this is already in your cards.
+adfz6|Next lesson
+uhnt6|Lesson contents
+bdc4k|Videos for this lesson
+fsikt|Module ‹0› of ‹1›. ‹2›About ‹3› minutes.
+bbf3h|Step by step
+rli5x|Formulas and terms
+kffc0|Terms
+t4tx2|Lesson test
+9egip|Mark as read
+zgmvd|Neighbouring lessons
+ztso4|Choose at least one topic.
+7r5zi|There are no logged errors in these topics. Choose another set of questions.
+74ofv|There are no questions for this selection. Add a topic.
+yj2ih|Calculations without choices
+ss7i8|10 problems, you type the number
+n42as|Mixed set
+osmu4|20 questions from all topics
+auxlm|Weak topics
+fk0hu|20 questions: ‹0›
+itm34|Mini mock
+langa|30 questions in 45 minutes, weighted as on the exam
+v37bc|Ethics
+poxvd|20 scenario questions
+e8ibv|Financial reporting
+zswbg|20 questions on IFRS and US GAAP
+7h6ms|‹0› questions with explanations and ‹1› types of calculation problems with new numbers every time.
+vs2kk|Unfinished: 
+iqgcd|Quick start
+8gzql|Build your own set
+6kirh|Topics
+fdn66|Clear all
+ogj7v|Select all
+lhd48|Questions
+abrjn|Any
+d4uoc|Not seen yet
+gmee0|From the error log
+n7wda|Calculations only
+y84e7|How many
+zn0gk|Mode
+r9amv|Explanation after each answer
+0kdom|Timed, 90 seconds per question
+o02h0|Start practice
+qdgyd| deals: DSCR, covenants, factoring, guarantees, collateral, currency risk. Completed: 
+vitmd|Open the cases
+iazw5|Mock 1
+oc6t8|Mock 2
+ybsi7|Mock 3
+bh9zo|Mock exam
+l82p2|180 questions, two sessions of 135 minutes, topic weights as on the 2027 exam. Questions in forms 1–3 never appear in lessons or in each other; calculation problems get new numbers. The random form draws on the same pool, so its questions may repeat.
+afen1|In progress: 
+z6c3u|random form
+ybxuv|mock ‹0›
+5skya|, session 
+oopuq|, time left 
+jybos|not taken yet
+idmsk|Take it again
+cskfs|Start a new mock?
+8533k|The mock in progress will be deleted together with its answers (
+ey2sb| of 180). You will not be able to restore it.
+x8h5e|Delete and start a new one
+46bij|Continue the current one
+vllrh|No practice set in progress
+1y9v1|Choose topics and the number of questions on the 
+2vgn5|Show the result
+7dclj|Finish the test
+3gdkf|Next question
+0ywfl|Finish now
+uzy5d|Your answer
+pfgrr|Correct answer
+kv3u7|Enter a number.
+qhjrn|The number is right, check the sign.
+gamla|Answer in per cent
+ug7sa|Answer
+26am9|Round to ‹0› decimal ‹1›
+ny75t|place
+ruf2f|places
+312k9|Round to a whole number
+ht3eb|Check
+tpiyt|The facts
+nxzu3|Why did you miss it?
+bmm12|The lesson is passed and marked on the course map.
+ok4h9|You need 70% to pass. Read the explanations below, return to the lesson and try again: calculation problems will have new numbers.
+3rbaz|You can consider this topic closed. Your errors come back for review tomorrow.
+dg0jr|Below 70%. Start with the modules where you made the most errors and repeat the test in a week.
+4820o|Next lesson: 
+0zs5t|Take it again
+benz1|To the lesson
+ozk6x|To the topic
+0jmys|Done
+8pjhx|Watch it again
+10jas|Going over errors
+1ucd1|Correct answers: 
+3fh9l|Question 
+fzjjn|, not answered
+zlipf|Your answer: 
+o1c8h|There is no formula sheet on the exam: you need to remember everything.
+x1q9i|For example, covenant
+6n1rf|formula
+bhbli|formulas
+esb7d|formulas
+nfgy3|term
+we82p|terms
+haxnr|terms
+gresq|Nothing found. Try another word or another topic.
+2qsw7|periods
+wtvoj|% per period
+klk6u|today
+qn5hy|payment
+29moj|at the end
+miiti|Fill in ‹0›.
+vpudv|There is no solution. Check the signs: money you pay is negative, money you receive is positive.
+7zz1u|BA II Plus calculator
+djd6a|Only the BA II Plus and the HP 12C are allowed on the exam. Solve on the real calculator and check your answer here.
+l6xr8|Time value of money
+kivbr|Fill in four fields and press the key of the fifth. One of PV, PMT or FV must be negative.
+vpekw|Compute ‹0›
+nxgz8| Payments at the start of the period (BGN)
+6rmyw|NPV and IRR
+tro1z|Cash flows separated by commas, starting with today's
+fhg1h|Rate, %
+pjp8w|First-day setup
+42i31|One payment per year: `2ND` `P/Y` `1` `ENTER` `2ND` `QUIT`. Some calculators leave the factory set to 12, and then every answer is wrong.
+19bkc|Four decimal places: `2ND` `FORMAT` `4` `ENTER`.
+d0dhn|AOS order of operations: `2ND` `FORMAT`, arrow down to Chn, `2ND` `SET`. Then 2 + 3 × 4 = 14.
+p1r2v|Before each problem: `2ND` `CLR TVM`; for cash flows, `CF` `2ND` `CLR WORK`.
+xn1dh|Key sequences you need on the exam
+dfv89|Problem
+so9jg|Keys
+gx3h2|Bond price: 10 years, 6% semiannual coupon, 5% yield
+16qa9|YTM: 5 years, annual coupon of 4, price 96
+mgzd1|Monthly payment on a loan of 100,000 for 30 years at 6%
+2lto5|Balance of the same loan after 12 payments
+l9bt6|Effective rate: 8% compounded quarterly
+9a1kw|Power: 1.08 to the fifth
+ewkw8|Continuous return: ln(110/100)
+1xbi1|Store and recall a number
+8mlqu|`STO` `1`, then `RCL` `1`
+tx7gg|Plan to the exam
+xb8jl|‹0› ‹1›, about 10–12 hours a week: reading the lesson, the test, practice and review. Change the dates in Settings.
+sw33q|week
+2oja7|weeks
+iwher|weeks
+sl40m|Week
+e7emq|What to cover
+gc3m9|Reading
+1c3s4|, now
+i86tv|‹0› h
+zdjvr|What else needs doing
+c04k0|Check your international passport: it is the only ID accepted, and the name must match your registration letter for letter.
+tv1rm|Register by 20 January 2027: the early fee is USD 1,140 instead of USD 1,490.
+r1u4w|Choose the day and the Prometric centre right after paying.
+2crkj|Complete one Practical Skills Module in your CFA Institute account: without it you will not get a result. June is a good time.
+v95do|Take the official CFA Institute mock exams in July: they are the closest to the real questions.
+p5apn|Courses and materials
+gmcjm|This platform covers theory and tests. Videos help you get used to spoken English, and official questions to the style of the exam.
+fr72y|If you only take three
+2li73|The videos in the lessons, a course on the topic you struggle with, and the official CFA Institute questions after you register. The rest is a reserve.
+thn5r|By exam topic, free
+yoqe7|Prices as of 
+yg36z|; check the site before paying. There is no need to buy a course before March: first see whether the lessons here and the free videos are enough. The exception is a group with a teacher: places and start dates are limited.
+qiei3|Progress loaded.
+100wa|Could not load the file: ‹0›.
+zl09b|the file is damaged
+1o2jy|Dates
+pw5mf|August 2027 window: 15–22 August.
+39oeo|Start of preparation
+9psyt|Language, appearance and cards
+3w94j|Русский
+sxc4b|Questions are in English in both versions, as on the exam.
+o0utq|Theme
+kci4z|Same as the system
+zl67v|Light
+kcsem|Dark
+06rb4|New cards per day
+6jud4|Moving to another device
+es17q|Progress is stored in this browser. To continue on your phone, download the file here and load it there. Make a copy once a week.
+r1i2k|Download progress
+0vkt8|Load progress
+r449c|Explanations from Claude
+5lird|Optional. With your own Anthropic API key, an “Explain it differently” button appears under each explanation. The key stays in this browser and is not included in the progress file; requests are billed to your Anthropic account.
+9j9jd|API key
+zc1q3|Model
+fu21o|The key is saved in this browser.
+2xtjr|The key is deleted.
+pi2ma|Save the key
+5pufn|Start from scratch
+vsh8p|All answers, the error log, cards and mock results will be deleted. You can restore them only from a downloaded file.
+3l5nm|Progress deleted.
+phfk8|Delete progress
+9uow6|Do not delete
+4m4x6|Delete progress…
+6eg22|CFA Level I Studio is an independent study aid. CFA Institute did not create, review or endorse it. All questions and texts were written from scratch following the public topic outline. CFA® and Chartered Financial Analyst® are trademarks owned by CFA Institute.
+m53mi|Error log and cards
+jqh75|DSCR, covenants, factoring and more from banking
+18f1a|Search across all 10 topics
+shfyn|Every interactive chart from the lessons
+gq5qa|Check answers and learn the keys
+42638|Weeks, modules and deadlines
+ecbak|By topic, free, in Russian and paid
+gqaq3|Dates, language, reminder, moving progress
+xf4s6|Errors and cards come back on their own at growing intervals. 15–20 minutes a day.
+mvfm1|Error log
+zc52i|A wrong answer in any test lands here and comes back the next day, then after 3, 7 and 21 days. After four correct reviews in a row the question leaves the log. Calculation problems come back with new numbers.
+xlhge| due today, in the log: 
+2z8wr|Answer any 30
+d8kmp|Why I make errors
+9qeb5|Where I make errors
+kvqbk|Cards
+eojqh|Formulas and terms from the lessons you have read, up to 
+hvc4s| new ones a day. Total in the course: 
+q0v8k| due today, learned: 
+oq2eh|Review cards
+qs3hd|That is all for today.
+qvii7|Cards appear once you mark a lesson as read or pass its test.
+6ctp1|That is all for today
+bs40v|No cards due today
+yrreb|Reviewed: ‹0› ‹1›.
+87m1s|New ones appear after you read the next lesson.
+ovobi|To the home page
+xt7nq|left: 
+d6zus|Write the formula on paper, then check.
+w7v4i|Say the definition out loud, then check.
+66ifj|Forgot
+fcgyr|Hard
+9cifj|Got it
+93xhq|Show the answer
+4oi42|‹0› YouTube videos for ‹1› modules, all in English. Your place in each video is saved.
+4y5b9|Open the lesson
+iki2d|Next module
+twu8n|Bookmarks
+dmj0g|While watching, press “Bookmark”: the moment is saved here and you can add a note.
+f0rqz|In other videos
+zrp4j|For this module
+w30hq|Sonnet 5.6, recommended
+yiuav|Haiku 5.5, cheaper
+2k3m7|Opus 5.6, more detailed and more expensive
+i572n|No connection to api.anthropic.com. Check your internet and try again.
+g90ag|The key was not accepted. Check it in Settings.
+8d8fg|Too many requests. Wait a minute.
+5oha7|API error ‹0›: ‹1›
+l85c7|[correct] 
+grrlw|[student's answer] 
+27024|You teach CFA Level I. Explain in English. Plain text without headings or lists, 2–4 short paragraphs. Write formulas in $...$ (KaTeX). Do not use a currency sign.
+3d69v|Module: ‹0›\nQuestion: ‹1›\nChoices:\n‹2›\nShort explanation from the lesson: ‹3›\n\nExplain it differently, with a simple example: why the correct answer is correct and what is wrong with the chosen one.
+3aip8|Quantitative Methods
+cqi19|Economics
+zmgwj|Financial Statement Analysis
+zcgmh|Corporate Finance
+rn4tf|Equities
+aalyi|Fixed Income
+wjxhd|Derivatives
+tfsa4|Alternative Investments
+gg8qm|Portfolio Construction
+l8nnl|24 December 2026
+ejpyv|The whole exam, free
+1o66y|FinQuiz, full course
+ppaer|A YouTube lecture playlist for all ten topics, updated for 2027.
+bzpsm|2,796 questions with solutions and 105 lessons. Needs an account, with a weekly question limit. Good for when you run out of questions here.
+oqi0s|300Hours, mock exam
+y0z5e|90 questions in 2 hours 15 minutes, like one exam session. The result arrives by email. Based on the 2026 curriculum, so a couple of topics may not match.
+mnhv6|Kaplan Schweser, webinars
+i2xjw|Separate recordings on ethics, deferred taxes and interest rate derivatives.
+symip|one section free
+ai832|After you register, one topic of the course is open. The explanations are simple and suit a first pass.
+peyvv|Official 2027 topic outline
+3u0si|All 102 modules and learning outcomes. The lessons here are built on it.
+8htxx|The calculator on the exam
+zpxlu|A CFA Institute guide to the BA II Plus and HP 12C: which functions you need and how to turn them on.
+kkwxw|With a teacher and in Russian
+uyfyf|HSE University, CFA Level 1 preparation
+813xc|RUB 259,000, online RUB 233,100
+j72km|Starts 3 February 2027, 5 months, 216 class hours: Saturdays and one weekday evening, Moscow time. Taught in Russian with textbooks in English. Ends before the August exam.
+2rt1x|Tashkent, in person or online. 25 classes of 3 hours, 4–6 months. Ask for the start date and language by phone: +998 97 170-09-41.
+7i7n8|SF Education via Lerna
+i3vjd|UZS 1,021,387 a month for 18 months
+0jkow|Online, 4 months, 14 modules, 2 mock exams. About UZS 18.4 million in total with the discount.
+0hy6q|SF Education, mini course
+lqaut|free
+fw6he|48-hour access to part of the course. A good way to see whether the teaching suits you before paying for the full one.
+bwbpg|KZT 540,000
+q35fm|Tashkent is among the cities. The site gives no dates or format, so you need to ask.
+u47j6|Included in the exam registration
+tmg7i|in the exam fee
+ij496|Textbooks, more than 1,000 official questions and 2 mock exams. Start with these questions right after you register.
+i7dpe|Paid, if you need more
+28zch|From cheaper to more expensive. You only need one full course.
+8q904|A 45-day review: topic summaries, tests, mock exams. For the last weeks before the exam.
+tzf18|A short course on the essentials: video, notes, questions. Also for review.
+ez3me|Animated lessons of about 15 minutes, more than 800 questions, 1 mock exam.
+uqj2s|More than 140 hours of video and about 1,000 questions. No mock exams in the package.
+09qw7|Another 1,000 official questions and 5 mock exams for August 2027. The closest to the real exam.
+esu9b|The cheaper package has questions and 5 mock exams; the dearer one adds 60 hours of video and notes.
+f3gfy|More than 2,300 questions with detailed explanations. Video starts with the USD 699 package. 7-day trial.
+5ac0g|A classic. Basic has video, questions and 2 mock exams; Essential at USD 799 adds SchweserNotes.
+ghlvq|Detailed lectures, questions, mock exams and a formula sheet. Plenty of calculations.
+nyx00|Short videos, notes and mock exams, with access to the level that does not expire. 14-day trial.
+xikuw|For work and your CV
+i9965|Not required for the exam. Take one at a time, once you have settled into the plan.
+o2x7v|6 hours: how to analyse a corporate borrower and arrive at a rating. A continuation of the deal cases.
+1tb9b|2 weeks of 2 hours each. Beginner level, by the same author.
+s9wj0|subscription
+hg224|Excel models, valuation, bank credit. The FMVA certificate is here too. Discounts are frequent.
+qtbwc|Mathematics for finance, MIT 18.642
+va3ix|Probability, stochastic processes, risk models. Needs higher mathematics. A test for anyone thinking about quant work.
+h0jvz|Khan Academy, statistics and probability
+gh3zl|If distributions and hypothesis testing are hard going.
+onavx|Khan Academy, macroeconomics
+gl0gw|Short videos on GDP, inflation, monetary and fiscal policy.
+1h567|Damodaran, Corporate Finance
+f6jrv|36 videos of 12–20 minutes, each with slides and a test with answers.
+vi276|Accounting from zero to the cash flow statement. Free viewing on Coursera is not always offered; if not, there is a trial period.
+c4nm1|Damodaran, Valuation
+ofvl2|Company valuation: DCF, multiples, growth. Deeper than Level I needs.
+wscaf|Andrew Lo's lectures on bonds, with problems and solutions.
+lm0mb|Khan Academy, derivatives
+ygyy3|Options, futures and swaps with simple examples.
+1kfza|Yale, Financial Markets
+263up|Robert Shiller, 33 hours. The big picture of markets. Free or up to USD 49, depending on the country.
+jr15g|Three lectures on portfolios, then CAPM.
+e8jny|The primary source on ethics, 12th edition. Its examples are all worth reading.
+4wno6|More than 100 situations explained by CFA Institute.
+31rhf|Tax first: ‹0› × (1 − ‹1›) = ‹2›. Then inflation: (1 + ‹3›)/(1 + ‹4›) − 1 = ‹5›.
+rwyeb|Multiply the (1 + R) terms: ‹0›. The cube root minus 1 = ‹1›. The arithmetic mean of ‹2› is never below the geometric mean.
+dz9ms|Half-years: ‹0›/‹1› − 1 = ‹2› and ‹3›/‹4› − 1 = ‹5›. TWR = ‹6› × ‹7› − 1 = ‹8›. The client's contribution does not affect the result.
+p0eyf|, BGN mode
+e51ld|Payments at the start of the period are worth (1 + r) times more.
+ybgpe|Payments at the end of the period make an ordinary annuity.
+9bj5z|(1 + z₂)²/(1 + z₁) − 1 = ‹0›. The forward rate equates “two years” with “one year, then roll over”.
+u10u7|CV = σ / mean = ‹0›/‹1› = ‹2›: risk per unit of return.
+d1rns|The mean is ‹0›%. The sum of squared deviations is ‹1›. Divide by n − 1 = 3 and take the root: ‹2›%. Dividing by 4 gives the population σ.
+ly39a|SFRatio = (E(R) − R_L)/σ = (‹0› − ‹1›)/‹2› = ‹3›. The risk-free rate belongs in the Sharpe ratio; here it is a distractor.
+ohy1j|Standard error = ‹0›/√‹1› = ‹2›. t = ‹3›/‹4› = ‹5›.
+ispkz|Variance = w₁²σ₁² + w₂²σ₂² + 2w₁w₂ρσ₁σ₂ = ‹0›. Its root is ‹1›. The weighted average of ‹2› would hold only at ρ = 1.
+08u09|Slope = Cov(X, Y)/Var(X) = ‹0›/‹1› = ‹2›. Dividing by the product of the σ's gives the correlation.
+820om|SEE = √(SSE/(n − 2)) = √(‹0›/‹1›) = ‹2›. For reference: R² = ‹3›, F = ‹4›.
+69kiq|HHI is the sum of squared shares: ‹0› + ‹1› + ‹2› + ‹3› = ‹4›.
+g0h7t|Multiplier = 1/(1 − c(1 − t)) = 1/(1 − ‹0› × ‹1›) = ‹2›. Multiply by ‹3›: ‹4›.
+yy3z8|The rate of the price currency (USD) goes in the numerator: ‹0› × ‹1›/‹2› = ‹3›. The currency with the higher rate weakens in the forward market.
+1fgqi|JPY/EUR = (JPY/USD) × (USD/EUR) = ‹0› × ‹1› = ‹2›: the dollar cancels out.
+2jy4l|(1 + ΔS)(1 + π_f)/(1 + π_d) − 1 = ‹0›. Rising prices at home lower the real price of the foreign currency.
+x51lm|(1 + ‹0›/‹1›)^(365/‹2›) − 1 = ‹3›. The deferral is ‹4› days, not ‹5›.
+032dd|PV of the cash flows = ‹0›. NPV = ‹1› − ‹2› = ‹3›.
+p1sev|‹0› × ‹1› × (1 − ‹2›) + ‹3› × ‹4› = ‹5›. Only debt has a tax shield.
+g2ver|NOPAT = ‹0› × (1 − ‹1›) = ‹2›. Average invested capital is ‹3›. ROIC = ‹4›.
+xztb0|Treasury stock method: extra shares = ‹0› × (1 − ‹1›/‹2›) = ‹3›. EPS = ‹4›/‹5› = ‹6›.
+1xugz|Weighted average: ‹0› + ‹1› × ‹2›/12 = ‹3›. EPS = (‹4› − ‹5›)/‹6› = ‹7›.
+12blo|‹0› + ‹1› − ‹2› − (‹3›) − (‹4›) + (‹5›) = ‹6›. Subtract the gain on sale: that cash is in CFI. Growth in assets uses cash, growth in liabilities provides it.
+kd7mi|FCFE = CFO − FCInv + Net borrowing = ‹0› − ‹1› + (‹2›) = ‹3›. Interest is already deducted in CFO.
+gtsqv|FIFO COGS = LIFO COGS − change in the LIFO reserve = ‹0› − ‹1› = ‹2›.
+frceh|Year 1: ‹0› × 2/‹1› = ‹2›. Balance ‹3›. Year 2: × 2/‹4› = ‹5›. Do not subtract the residual value.
+ni1yy|ROE = margin × turnover × leverage = ‹0› × ‹1› × ‹2› = ‹3›. ROA = ‹4›.
+upkng|Average receivables are ‹0›. DSO = 365 × ‹1›/‹2› = ‹3› days.
+y01m1|(‹0› − ‹1› + ‹2›)/‹3› = ‹4›. Without the dividend it is ‹5›.
+ven91|D₁ = ‹0›, D₂ = ‹1›. P₂ = D₂ × ‹2›/(‹3› − ‹4›) = ‹5›. V₀ = D₁/(1 + r) + (D₂ + P₂)/(1 + r)² = ‹6›. Discount P₂ for 2 years.
+5nvbq|The dividend is ‹0›. V = D/r = ‹1›/‹2› = ‹3›.
+n9rgu|Payout/(r − g) = ‹0›/‹1› = ‹2›. Multiplying by (1 + g) gives the trailing P/E.
+vc7lg|EV = ‹0›/(‹1› − ‹2›) = ‹3›. Equity = EV − debt + cash = ‹4›. Per share: ‹5›. The FCFF is already next year's, so do not grow it.
+fy8ee|‹0› + ‹1› × (‹2› − ‹3›) = ‹4›. The question gives the market return, not the premium.
+etfrz|Unlevered: ‹0›/(1 + ‹1› × ‹2›) = ‹3›. At the target's leverage: × (1 + ‹4› × ‹5›) = ‹6›.
+59cwd|N = ‹0›, I/Y = ‹1›, PMT = ‹2›, FV = 100 → PV = ‹3›. The coupon is ‹4› the yield, so the price is ‹5› par.
+6okjd|above
+q09dx|below
+wh26e|Price: 100 × (1 − ‹0›/360 × ‹1›) = ‹2›. BEY = 365/‹3› × (100 − ‹4›)/‹5› = ‹6›.
+cv70x|Discount each payment at its own rate: ‹0› + ‹1› + ‹2› = ‹3›.
+lvnvr|ModDur = ‹0›/‹1› = ‹2›. −‹3› × ‹4› = ‹5›. The sign is opposite to the change in yield.
+cexnz|(‹0› − ‹1›)/(2 × 0.0025 × ‹2›) = ‹3›. The 2 in the denominator is there because there are two shifts.
+6yszl|Duration: ‹0›. Convexity: 0.5 × ‹1› × ‹2› = ‹3›. Total ‹4›.
+lqxtx|‹0› × (1 + ‹1› × ‹2›/360) = ‹3›. Interest is charged on the cash received, not on the value of the security.
+h30ep|Payoff max(0; ‹0›) = ‹1›. Less the premium of ‹2›: ‹3›.
+2kmue|(‹0› − ‹1›) × ‹2› = ‹3›. Income to the holder lowers the forward price.
+eglfz|V = S − F/(1 + r)^(T−t) = ‹0› − ‹1› = ‹2›. Discount the fixed price, not the spot.
+c1n18|Hard hurdle: the fee applies only to the excess. 20% × ‹0› × (‹1› − ‹2›) = ‹3›.
+w3v12|Soft hurdle: once it is cleared, the fee applies to the whole gain. 20% × ‹0› × ‹1› = ‹2›.
+pg55g|Year-end value ‹0›. Management fee ‹1›. Performance fee ‹2› × ‹3› = ‹4›. Net return ‹5›.
+1abgp|MOIC = (‹0› + ‹1›)/‹2› = ‹3›×. Time is ignored.
+69ela|Spot + roll + collateral = ‹0› + (‹1›) + ‹2› = ‹3›%. The market is in ‹4›.
+eknxe|contango, so the roll yield is negative
+ehle3|backwardation, so the roll yield is positive
+nhfrf|Weight of the risky portfolio: ‹0›/‹1› = ‹2›. E(R) = ‹3› + ‹4› × ‹5› = ‹6›.
+17wml|CAPM requires ‹0› + ‹1› × ‹2› = ‹3›. Alpha = ‹4›.
+426wj|Treynor = (Rp − Rf)/β = ‹0›/‹1› = ‹2›. The Sharpe ratio has σ in the denominator.
+dc8zi|Review and the first mock
+s8x1b|Mock exam 1 in one day
+v4gzd|Go over every error in the mock
+v95n9|Tests on your three weakest topics
+n7pyt|Cards and errors every day
+7635v|Second mock
+vl7ca|Mock exam 2
+7mbcy|Go over errors, formulas from memory
+dfkk1|Weak topics and ethics
+p8ul4|Review all of ethics
+lvzie|Timed practice: 60 questions
+3zlfm|Third mock
+5kt19|Mock exam 3
+fz3h0|Official CFA Institute mock exams
+6lk3k|Last week before the exam
+t524x|Only errors, formulas and ethics
+uj5st|Passport, calculator, route to the centre
+95k1f|No connection to the server. Check your internet and try again.
+7n3ul|The server returned error ‹0›.
+6zmd3|The app is still loading. Refresh the page and try again.
+zj8fu|Notifications are blocked. Allow them for this site in your phone or browser settings.
+nsf40|Notifications cannot come without permission. Press “Turn on” again.
+dw734|The browser could not connect to the notification service. Check your internet and try again.
+ka2eb|The subscription is gone. Turn the reminder off and on again.
+8qoo6|Lesson
+peh63|Term
+46cp7|Formula
+bf0gi|Deal case
+rqm6e|Test: ‹0›
+2v2b4|Topic test: ‹0›
+agmlj|Practice set
+ma5m8|Error review
+vphq1|Key points
+9udvh|Try it yourself
+kfugs|Did not know the topic
+k5fau|Mixed up the formula
+0fu7q|Misread the question
+jv71c|Calculation slip
+22fl3|Guessed
+o2hmf|This is not a CFA Level I Studio file
+9pjv8|Up ‹0›% one year, down ‹1›% the next. The average is zero, yet the money melts away
+fufln|100 after 10 years
+2i3gm|Size of the swings
+1iaf0|The bigger the swings, the wider the gap between the means. That is why capital growth is measured with the geometric mean.
+omln5|years
+7vl57|capital
+2r70x|Capital after 10 years: ‹0›
+xyvre|A bond's price is the sum of today's values of all its payments
+072dt|Price
+2boel|Total payments
+h87dz|Versus par
+gdiss|Discount rate
+hitsn|Coupon per year
+d7xfl|The light bar is the payment itself, the blue one is its value today. Raise the rate: distant payments lose more than near ones.
+quvkg|year of payment
+u7ky9|Bond payments and their present values
+k8jx7|rare large losses
+6lyc4|the tails are equal
+bkspz|rare large gains
+448mi|The mean moves in the direction of the tail
+22qqp|Shape
+o54xr|Order
+exnej|Tail
+qw8ei|Skewness
+01m22|The mean is sensitive to outliers, so it sits closest to the long tail.
+ndbg5|What is the probability of ending up below the threshold?
+obpys|z = (threshold − mean) / σ
+28wkl|Probability below the threshold
+n6npi|Mean
+6sndn|Threshold
+g53mo|The safety-first ratio is z with the opposite sign. The larger it is, the smaller the red tail.
+pg8d8|return
+ggblg|Probability below the threshold: ‹0›
+ujbej|threshold
+smarj|We reject H₀ only if the statistic lands in the red zone
+jcsab|Critical value
+pkii7|Decision
+6bhvc|t-statistic
+8yp8e|Significance level
+cxmk9|Lower α: the red zone shrinks. Type I errors become rarer, but we miss a real effect more often, which is a Type II error.
+42zuc|The statistic is in the rejection region
+7sqa8|The statistic is outside the rejection region
+a7qha|Correlation changes a portfolio's risk but not its return
+o175o|Return
+fpb5g|Portfolio σ
+fsgdg|Weighted average σ
+6u50y|Correlation ρ
+ll482|Weight in stocks
+wk18r|At ρ = 1 the portfolio lies on a straight line and there is no diversification. At ρ = −1 risk can be removed completely: the weight in stocks is about 29%.
+31zqf|risk, σ
+96ckg|portfolio σ ‹0›%
+5p7pf|stocks
+dx4qy|bonds
+y5c4e|portfolio
+tzz5l|Find the slope that makes the sum of squared errors smallest
+rjwt3|SSE now
+4gcq2|Minimum SSE
+jags0|R² of the best line
+8jmaf|Slope b₁
+33x9v|Done: this is the regression line. Its slope equals Cov(X, Y) / Var(X).
+mhzk2|The red segments are residuals. Regression picks the line that minimises the sum of their squares.
+9bw29|market, X
+yll85|stock, Y
+aytwz|Sum of squared errors ‹0›
+ne4gk|Profit is highest where MR = MC
+yguei|MR and MC
+p67qa|‹0› and ‹1›
+b4l5p|Profit
+qhr1z|Market
+ddsuc|Output Q
+fj2er|This is the maximum. To the left, each extra unit still earns more than it costs; to the right, less.
+69870|MR is above MC: one more unit adds to profit. Increase output.
+obx3k|MC is above MR: the last unit reduced profit. Cut output.
+0suqs|output Q
+hhs1d|price
+07cxc|Profit ‹0› at output ‹1›
+olcn1|Output is below potential but has started to grow. Inflation is still falling. Firms add overtime and do not hire yet. Cyclical sectors do well.
+av08t|Growth is above average, unemployment falls, firms hire and build. Inflation rises moderately.
+vumd3|Growth slows although output is still high. Inflation keeps accelerating, and the spread between long and short rates narrows.
+vi05t|Output falls, inventories pile up, firms cut hours and then staff. Inflation declines. Utilities and consumer staples hold up.
+y3e3o|Tap a phase of the cycle
+gnmby|Phase
+9qdpv|Phase: ‹0›
+ewx6v|potential
+anv6w|peak
+ykpe4|trough
+hzcub|The government spends 100. What does it turn into?
+mecw2|Passed on in each round
+5qrap|Multiplier
+zi55q|Increase in demand
+ab7ka|Marginal propensity to consume, MPC
+q8x31|Tax rate
+5u91e|Each bar is a new round of spending: someone earned income, paid tax and spent part of the rest. The higher the tax, the less reaches the next round.
+vmn6j|round of spending
+f7eg0|Multiplier ‹0›
+4srzs|Who pays for a tariff in a small country?
+f7h6m|Consumers
+qmgvz|Producers
+94qjr|Government
+9exnd|Country as a whole
+cveca|Tariff per unit
+4fce9|Nobody gets the two red triangles. They are the deadweight loss: extra high-cost production and purchases that never happened.
+wxws1|quantity
+d6ohd|Country's loss ‹0›
+fi30u|world price
+y44a0|price with the tariff
+n0vyf|revenue
+1z767|How many days does the business run on its own money?
+t98od|‹0› days
+m4fkg|Goods in stock, DOH
+282uh|Waiting for payment, DSO
+68qae|Paying the supplier after, DPO
+ra4g7|The red segment has to be financed: with your own money or a credit line.
+5c85f|The cycle is negative: customers pay before we pay the supplier. Strong retail chains live like this.
+kwn33|Stock
+tivqy|Receivables
+xerur|Supplier waits
+wcbwt|Own money
+h9jy3|Two projects to choose from: the winner depends on the rate
+0l2l2|NPV of project A
+qlgw3|NPV of project B
+iwqne|We choose
+t2wwx|neither
+at57t|Cost of capital
+rskb3|A pays back late, B early. A line crosses zero at its IRR. B's IRR is higher, but at a low rate A creates more value. For mutually exclusive projects, trust NPV.
+zzopa|rate
+pqkrt|A little debt helps, a lot hurts
+auoln|Tax shield
+ytbtx|Distress costs
+ddbif|Company value
+lri6d|Debt
+l6ywn|The optimum: extra debt brings as much tax benefit as it brings risk.
+0lfa0|The shield grows faster than the risk: the company can take on more debt.
+kjvgt|Bankruptcy risk eats up the benefit: there is too much debt.
+pitnp|debt
+pe8xr|value
+f135c|Value ‹0› with debt of ‹1›
+hdx8o|no debt
+hy81q|tax shield only
+293ac|Prices are rising. Which boxes left first?
+q9qr5|Inventory on the balance sheet
+3p3of|Profit at a price of 20
+1v4oi|Method
+wa5vq|Boxes sold
+rmpyo|The old cheap ones were expensed: COGS is lower, profit and inventory are higher.
+i73p7|The new expensive ones were expensed: COGS is higher, profit is lower, old prices stay on the balance sheet. IFRS does not allow this.
+rr7i9|Every box costs the same, and the result is in the middle.
+y1iu7|January
+bingz|March
+2w86w|May
+vs8gr|One machine, two ways to expense its cost
+urbn8|Year 1, straight-line
+10ffc|Year 1, double-declining
+jg56i|Last year, DDB
+eatz5|Useful life
+uwyyo|year
+6xbww|years
+logdp|years
+4vyxd|Residual value
+17gwj|The accelerated method first understates profit, then overstates it. Over the whole life total expense is the same.
+6e9lf|carrying amount
+0e86u|Carrying amount by year
+gu3h1|Three levers of ROE. Which one does your company pull?
+6ji34|Most of this ROE comes from debt. One bad year and it works in reverse.
+tasiv|Earns through turnover: this is how supermarkets work.
+67061|Earns through margin: a strong brand or a unique product.
+3s0qg|Try to reach an ROE of 20% in three different ways.
+3zd9p|Margin
+73x5w|× turnover = ROA
+4p5jz|× leverage = ROE
+2dh8r|You bought a stock at 100, partly with borrowed money. When will the broker call?
+onbdb|Margin call price
+hfqk2|Return on own money
+6s8dh|Stock price
+pceyq|Your own share is below the maintenance margin: you must add money or the position will be closed.
+t6cx2|The debt is fixed, so the whole price drop falls on your own money.
+0bmcl| own money 
+z6cq5| broker loan, 
+g23bf|One percentage point of growth changes the value by a quarter
+nuvm3|Stock value
+yzl55|Growth g
+63vul|Required return r
+abdpc|The current dividend is 2. The closer g is to r, the steeper the curve. That is why DCF results are shown as a range and growth is capped at the growth of the economy.
+1y84p|growth g
+r1yii|Value ‹0›
+3kol1|Above the line, buy; below it, sell
+1oo2p|The market requires
+8lq9d|You expect
+beg4h|Beta
+ewcwo|Expected return
+wjm2h|The stock is on the line: it is fairly priced.
+2syaa|The stock offers more than its risk requires: undervalued.
+3adgq|The market pays more for this risk: overvalued.
+2djy9|beta
+tzolz|market
+qrfo2|stock
+a2gvd|Yield up, price down. How much depends on maturity and coupon
+6aupl|Yield +1%
+fmnzu|Yield −1%
+e6x5m|Coupon
+nsfa4|Maturity
+87qda|Set the coupon to 0 and the maturity to 30: that is the most sensitive bond. Notice that a fall in yield always adds more than a rise takes away.
+mwgow|Price ‹0›
+cdq88|par
+su5i8|Three curves about the same thing
+q4u4t|all equal
+5xsqc|10 years: forward, spot, par
+uo3lj|Shape of the spot curve
+7100h|Upward
+pjgzd|Flat
+sb1w9|Downward
+l41dh|A forward rate is the rate for each next year, so it runs ahead. The par rate averages the spot rates with most weight on the last year and lags behind.
+ord4a|maturity, years
+2xm6u|Spot, par and forward curves
+xfj5n|Yields changed right after you bought. Who gains?
+stuxr|Reinvestment
+hsmnw|Sale price
+p4p8w|Horizon return
+jmeof|You hold the bond for
+4ifl4|Yield shift
+0gn5y|8% coupon, 10-year maturity, Macaulay duration ‹0›. Near this horizon the line always passes close to 8%: the two risks offset each other.
+kc4v4|horizon, years
+xiks0|horizon return
+yqzmg|Return ‹0› at a horizon of ‹1›
+qpzr9|Duration is a straight ruler on a curve. Convexity corrects it
+8osfk|By duration
+rbap1|With convexity
+cr6q8|Actual
+y8tts|Change in yield
+t2csk|20 years, 5% coupon, ModDur ‹0›, convexity ‹1›. For a small shift the ruler is almost exact; for a large one it always understates the price.
+t55d9|Price, tangent and duration error
+wcuq8|by duration
+3mzuj|The issuer can call: the price hits a ceiling
+4fze2|The investor can put: the price has a floor
+cgbi8|Whose right
+irixu|the issuer's
+y82ti|the investor's
+uf7zd|Price versus a straight bond
+tjwf5|When it is exercised
+ek70n|yields fell
+5tewp|yields rose
+qcfyz|Bond
+krtwk|On the left the curve bends down: yields fall, yet the price barely rises. This is negative convexity. The gap between the lines is the value of the option.
+bevtq|On the right the fall stops: beyond that point it pays to put the bond. Investors accept a lower yield for this protection.
+mnmug|straight
+amqfe|Is the spread enough to cover expected losses?
+h5jxm|Spread
+nkrn1|What is left
+nvmh5|Probability of default, PD
+abwmq|Credit spread
+4gghp| bp
+bq8hl|What is left pays for illiquidity and for the risk that losses exceed the expected ones.
+pnigc|The spread does not cover even average losses. Such a loan loses money.
+9w9q1|Losses
+dyl13|Who loses first if borrowers do not pay?
+eszrh|intact
+j2edc|Pool losses out of 100
+ig6k5|Equity takes everything so far: that is why it is paid the most.
+rdddc|Equity is wiped out and mezzanine is paying. Senior is untouched.
+sgs0b|The protection is used up and losses have reached senior. This is what happened to some securities in 2008.
+u0omh|‹0›: strike 50, premium 5
+hwjna|Payoff
+v8za2|Position
+71jq0|Price of the asset at expiry
+8ed5r|You can lose only the premium and earn without limit.
+qilb1|The mirror image of a long call: the premium is all you can earn, the loss is unlimited.
+4920g|You gain when the price falls. The maximum is 45, if the asset becomes worthless.
+vdrgu|A seller of insurance: collects premiums and occasionally pays out a lot.
+k01ox|asset price
+x57b1|profit
+of12k|Profit ‹0›
+8ei3l|The forward price is the spot price plus the cost of waiting
+a8uc3|Rate + storage − income
+vna5r|One-year forward
+o6ux3|flat
+o2elp|Risk-free rate
+ze1my|Storage
+bfdwh|Income or convenience yield
+0j07i|Raise the convenience yield above the rate and storage: a shortage of the good inverts the curve. There is no price forecast here.
+vus91|forward price
+rwqju|One-year forward ‹0›
+uuzg5|spot
+aqv5v|Two different packages always give the same total
+yerf2|Stock + put
+6zb4w|Call + bond
+0m424|Stock price at expiry
+elkbd|The stock fell: the put tops it up to 50. The call expired, but the bond returned the same 50.
+a5aap|The stock rose: the put expired, and the call added exactly as much to the bond.
+9pke4| stock 
+ng6d3| bond 
+46ii1|An option price without a forecast: two branches and a rate
+2thv7|Call price
+zaq9o|Up move
+jf2vr|Down move
+5jver|Spread the branches: volatility rises and the option costs more. Nobody asks for the probability of an up move.
+nd5ou|Call price ‹0›
+c3ea5|stock 100
+li1av|stock ‹0›
+yhdlr|The fund made money. How much reaches the investor?
+87ieb|To the investor
+nrk7f|Return before fees
+mkstx|The management fee is paid even in a losing year. There is no performance fee, and with a high-water mark there will be none next year either until the previous peak is regained.
+gjmz4|A 2 and 20 structure: 2% of beginning assets, 20% of the gain after the management fee and above the hurdle.
+wsw1o|before fees
+h49mr|to the investor
+3wv8h|To the investor: ‹0›%
+ahhvd|without fees
+yp7qq|Everyone holds the same risky portfolio. Only the weight differs
+x5q2y|In the risky portfolio
+wi34v|Risk σ
+7mdkw|Risk aversion A
+ffa1v|The weight is above 100%: the investor borrowed at the risk-free rate and bought more of the same portfolio.
+u5y7z|A cautious investor does not look for another portfolio but puts more money into the risk-free asset.
+tequ2|Weight of the risky portfolio ‹0›
+7im0m|optimal
+qyl3e|you
+x3kay|VaR is the threshold of bad days, not the worst case
+tibav|‹0›% one-day VaR
+kscnb|Average loss beyond the threshold, CVaR
+bssil|Probability
+jbs6f|Daily volatility
+2gg1o|On ‹0› days out of 100 the loss will be at least ‹1›%. VaR does not say how much bigger: CVaR shows that.
+9vok2|daily result
+ewgkz|Is the information material? Would it move the price, or would a reasonable investor want to know it?
+4u5pv|Is it already public, that is, available to the whole market?
+oxy5e|Is it a ready fact from an inside source? Or your own conclusion from public and immaterial data?
+jkvmc|Allowed
+qnt52|The information is not material. You may use it even if it is nonpublic.
+ochea|Public information is available to everyone.
+kgdg6|Mosaic theory: the conclusion is yours. Keep records of what it was built from.
+muo4m|Not allowed
+aj58h|Material nonpublic information. Do not trade and do not advise others. Report it to compliance.
+ld6io|A fact from inside
+3whdr|My own conclusion
+xjsjt|Yes
+f5dpb|No
+2f087|May you trade on this information?
+yc2cz|Question
+9lwb6|‹0› of 3
+2hz27|Start again
+3o7mx|Picture the case from the question and answer in order.
+bl5s9|, while 
+ovgtb|115 videos, 17 hours, arranged by 2027 module. It is a selection, not the whole curriculum. The most useful ones are already built into the lessons.

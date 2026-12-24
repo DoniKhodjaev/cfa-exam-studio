@@ -1,0 +1,76 @@
+// node scripts/i18n.mjs            — проверить, что переведено всё (выход 1, если нет)
+// node scripts/i18n.mjs ui         — напечатать непереведённые строки интерфейса: ключ|строка
+// node scripts/i18n.mjs content F  — напечатать непереведённые строки файла content/F
+// node scripts/i18n.mjs add F T    — T: переводы строк content/F по порядку; дописать в content/en/
+import { readFileSync, writeFileSync, existsSync, globSync, appendFileSync } from "node:fs";
+import { transformSync } from "@babel/core";
+import plugin from "./i18n-plugin.mjs";
+import { hash } from "../src/lib/t.js";
+
+const CY = /[А-Яа-яЁё]/;
+const dict = (f) => new Map(existsSync(f) ? readFileSync(f, "utf8").split("\n").filter(Boolean).map((l) => [l.slice(0, l.indexOf("|")), l.slice(l.indexOf("|") + 1)]) : []);
+export const enFile = (f) => "content/en/" + f.replace(/^content\//, "").replace(/\//g, "-");
+
+export function uiStrings() {
+  const out = new Map();
+  for (const f of globSync("src/**/*.{js,jsx}")) {
+    if (f.endsWith("lib/t.js")) continue;
+    transformSync(readFileSync(f, "utf8"), {
+      filename: f, babelrc: false, configFile: false, code: false,
+      parserOpts: { plugins: ["jsx"], sourceType: "module" },
+      plugins: [plugin((k, s) => {
+        if (out.has(k) && out.get(k).s !== s) throw new Error(`Ключ ${k} совпал у двух строк`);
+        out.set(k, { s, f });
+      })],
+    });
+  }
+  return out;
+}
+const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) => l.trimEnd()).filter((l) => CY.test(l)))];
+export const contentFiles = () => globSync("content/**/*.txt").filter((f) => !f.startsWith("content/en/")).sort();
+
+// Числа перевода должны совпасть с числами оригинала
+const nums = (s) => s.replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2").match(/\d+(\.\d+)?/g)?.sort().join(" ") || "";
+const shape = (s) => (s.match(/^(@@|%%|##|>>|!!|KK|-|\d+\.|\||>|\?!?|\*)\s?/)?.[1] || "") + "#" + (s.startsWith("|") ? s.replace(/\$[^$]*\$/g, "").split("|").length : "") + "#" + (s.split(" :: ").length);
+
+const [cmd, a, b] = process.argv.slice(2);
+if (cmd === "ui") {
+  const d = dict("src/i18n/en.txt");
+  let last = "";
+  for (const [k, { s, f }] of uiStrings()) if (!d.has(k)) {
+    if (f !== last) console.log("# " + (last = f));
+    console.log(`${k}|${s.replace(/\n/g, "\\n")}`);
+  }
+} else if (cmd === "content") {
+  const d = dict(enFile(a));
+  cyLines(a).filter((l) => !d.has(hash(l))).forEach((l) => console.log(l));
+} else if (cmd === "add") {
+  const d = dict(enFile(a));
+  const src = cyLines(a).filter((l) => !d.has(hash(l)));
+  const tr = readFileSync(b, "utf8").split("\n").map((l) => l.trimEnd()).filter(Boolean);
+  let bad = 0;
+  tr.forEach((t, i) => {
+    const s = src[i];
+    if (!s) return console.log("лишняя строка", t.slice(0, 80)), bad++;
+    if (shape(s) !== shape(t)) return console.log(`НЕ ТА СТРОКА ${i + 1}\n  ${s.slice(0, 120)}\n  ${t.slice(0, 120)}`), bad++;
+    if (nums(s) !== nums(t)) console.log(`числа ${i + 1}: [${nums(s)}] / [${nums(t)}]\n  ${t.slice(0, 160)}`);
+    if (CY.test(t)) console.log(`кириллица ${i + 1}: ${t.slice(0, 120)}`);
+  });
+  if (bad) process.exit(1);
+  appendFileSync(enFile(a), tr.map((t, i) => `${hash(src[i])}|${t}\n`).join(""));
+  console.log(`${a}: добавлено ${tr.length}, осталось ${src.length - tr.length}`);
+} else if (process.argv[1].endsWith("i18n.mjs")) {
+  const d = dict("src/i18n/en.txt");
+  const ui = [...uiStrings()].filter(([k]) => !d.has(k));
+  let left = 0;
+  const strict = process.argv.includes("--strict");
+  for (const f of contentFiles()) {
+    const e = dict(enFile(f));
+    const n = cyLines(f).filter((l) => !e.has(hash(l))).length;
+    left += n;
+    if (n) console.log(`${f}: без перевода ${n}`);
+  }
+  if (ui.length) console.log(`Интерфейс: без перевода ${ui.length}, например «${ui[0][1].s}» (${ui[0][1].f})`);
+  if (!ui.length && !left) console.log("Перевод полный");
+  if (strict && (ui.length || left)) process.exit(1);
+}

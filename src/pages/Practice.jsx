@@ -1,11 +1,14 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS, BANK, caseContext } from "../lib/content.js";
 import { Block } from "./Lesson.jsx";
 import { useStore, setTag, TAGS, errKey, set, PASS } from "../lib/store.js";
-import { startTraining, startExam, pick, goTo, finishRun, startModuleTest } from "../lib/session.js";
+import { startTraining, startExam, startNumeric, startMini, weakTopics, answerNum, numPlaces, pick, goTo, finishRun, startModuleTest } from "../lib/session.js";
+import { Calculator, Clock, Scale, Shuffle, TrendingDown, FileText } from "lucide-react";
+import { VIDEOS } from "../lib/videos.js";
+import { VideoRows } from "../ui/Player.jsx";
 import { Options, Explain } from "../ui/Question.jsx";
 import { T } from "../lib/inline.jsx";
-import { Head, pct, mmss, useTick, useKeys, ruDate } from "../ui/bits.jsx";
+import { Head, pct, mmss, plural, useTick, useKeys, ruDate } from "../ui/bits.jsx";
 
 export function Practice() {
   const s = useStore();
@@ -21,10 +24,21 @@ export function Practice() {
   const go = () => {
     setMsg("");
     if (!codes.length) return setMsg("Выбери хотя бы одну тему.");
+    if (filter === "num") return startNumeric({ codes, n });
     if (!startTraining({ codes, n, timed, filter }))
       setMsg(filter === "wrong" ? "В этих темах нет ошибок в журнале. Выбери другой набор вопросов." : "Для такого выбора вопросов нет. Добавь тему.");
   };
   const resume = s.run && !s.run.done && Object.keys(s.run.picks).length > 0;
+  const weak = weakTopics(s);
+  const all = TOPICS.map((t) => t.code);
+  const quick = [
+    [Calculator, "Расчёты без вариантов", "10 задач, ответ вводишь числом", () => startNumeric({ codes: all, n: 10 })],
+    [Shuffle, "Смешанная", "20 вопросов из всех тем", () => startTraining({ codes: all, n: 20, timed: false, filter: "all" })],
+    [TrendingDown, "Слабые темы", `20 вопросов: ${weak.map((t) => t.ru.toLowerCase()).join(", ")}`, () => startTraining({ codes: weak.map((t) => t.code), n: 20, timed: false, filter: "all" })],
+    [Clock, "Мини-пробный", "30 вопросов за 45 минут, веса как на экзамене", () => startMini(30)],
+    [Scale, "Этика", "20 вопросов-ситуаций", () => startTraining({ codes: ["ET"], n: 20, timed: false, filter: "all" })],
+    [FileText, "Отчётность", "20 вопросов по МСФО и US GAAP", () => startTraining({ codes: ["FS"], n: 20, timed: false, filter: "all" })],
+  ];
 
   return (
     <div className="page">
@@ -34,9 +48,21 @@ export function Practice() {
           Не закончено: {s.run.title}, {Object.keys(s.run.picks).length} из {s.run.ids.length}. <a href="#/run">Продолжить</a>
         </p>
       )}
+      <section>
+        <h2>Быстрый старт</h2>
+        <div className="quick">
+          {quick.map(([I, t, d, f]) => (
+            <button key={t} type="button" onClick={f}>
+              <I size={22} aria-hidden="true" />
+              <b>{t}</b>
+              <small>{d}</small>
+            </button>
+          ))}
+        </div>
+      </section>
       <div className="cols">
-        <section>
-          <h2>Тренировка</h2>
+        <section className="card">
+          <h2>Своя тренировка</h2>
           <fieldset>
             <legend>Темы</legend>
             <div className="chips">
@@ -46,22 +72,24 @@ export function Practice() {
                 </button>
               ))}
             </div>
-            <button type="button" className="link" onClick={() => setCodes(codes.length === TOPICS.length ? [] : TOPICS.map((t) => t.code))}>
+            <button type="button" className="link" onClick={() => setCodes(codes.length === TOPICS.length ? [] : all)}>
               {codes.length === TOPICS.length ? "Снять все" : "Выбрать все"}
             </button>
           </fieldset>
           <fieldset>
             <legend>Вопросы</legend>
-            <Radio name="f" value={filter} set={setFilter} opts={[["all", "Любые"], ["new", "Ещё не решал"], ["wrong", "Из журнала ошибок"], ["calc", "Только расчёты"]]} />
+            <Radio name="f" value={filter} set={setFilter} opts={[["all", "Любые"], ["new", "Ещё не решал"], ["wrong", "Из журнала ошибок"], ["calc", "Только расчёты"], ["num", "Расчёты без вариантов"]]} />
           </fieldset>
           <fieldset>
             <legend>Сколько</legend>
             <Radio name="n" value={n} set={setN} opts={[[10, "10"], [20, "20"], [30, "30"], [60, "60"]]} />
           </fieldset>
-          <fieldset>
-            <legend>Режим</legend>
-            <Radio name="t" value={timed} set={setTimed} opts={[[false, "Разбор после каждого ответа"], [true, "На время, 90 секунд на вопрос"]]} />
-          </fieldset>
+          {filter !== "num" && (
+            <fieldset>
+              <legend>Режим</legend>
+              <Radio name="t" value={timed} set={setTimed} opts={[[false, "Разбор после каждого ответа"], [true, "На время, 90 секунд на вопрос"]]} />
+            </fieldset>
+          )}
           {msg && (
             <p className="warn" role="alert">
               {msg}
@@ -73,19 +101,7 @@ export function Practice() {
         </section>
         <div className="col-stack">
           <Mocks s={s} />
-          <section>
-            <h2>Этика и отчётность</h2>
-            <p>Вместе это 21–29% экзамена. По 20 вопросов с разбором, сначала те, что ты ещё не решал.</p>
-            <div className="btns">
-              <button className="btn" onClick={() => startTraining({ codes: ["ET"], n: 20, timed: false, filter: "all" })}>
-                20 по этике
-              </button>
-              <button className="btn" onClick={() => startTraining({ codes: ["FS"], n: 20, timed: false, filter: "all" })}>
-                20 по отчётности
-              </button>
-            </div>
-          </section>
-          <section>
+          <section className="card">
             <h2>Разборы сделок</h2>
             <p>
               {BANK.length} сделок: DSCR, ковенанты, факторинг, гарантии, залог, валютный риск. Решено {BANK.filter((c) => c.qs.every((q) => s.bank[c.id]?.picks?.[q.id])).length}.
@@ -119,7 +135,7 @@ function Mocks({ s }) {
     ["R", "Случайный вариант"],
   ];
   return (
-    <section>
+    <section className="card">
       <h2>Пробный экзамен</h2>
       <p>
         180 вопросов, две сессии по 135 минут, веса тем как на экзамене 2027 года. Вопросы вариантов 1–3 не встречаются ни в уроках, ни друг у друга; расчётные задачи — с новыми числами. Случайный вариант составлен из того же запаса, поэтому вопросы в нём могут повторяться.
@@ -200,7 +216,7 @@ export function Run() {
     window.scrollTo(0, 0);
   };
   const choose = (k) => {
-    if (now && cur) return;
+    if (run.input || (now && cur)) return;
     pick(run.i, k);
   };
   useKeys((ev) => {
@@ -238,7 +254,7 @@ export function Run() {
       </span>
       {q.bank && <Context key={q.id} q={q} open />}
       <T as="p" className="q" s={q.q} />
-      <Options q={q} order={order} picked={cur?.p} reveal={now && !!cur} onPick={choose} />
+      {run.input ? <NumAnswer key={q.id} q={q} i={run.i} cur={cur} /> : <Options q={q} order={order} picked={cur?.p} reveal={now && !!cur} onPick={choose} />}
       {now && cur && (
         <>
           <p className={cur.ok ? "verdict ok" : "verdict no"} role="status">
@@ -267,6 +283,50 @@ export function Run() {
   );
 }
 
+// Ответ числом, как на настоящем калькуляторе
+function NumAnswer({ q, i, cur }) {
+  const [v, setV] = useState("");
+  const [msg, setMsg] = useState("");
+  const box = useRef(null);
+  useEffect(() => box.current?.focus({ preventScroll: true }), []);
+  const right = q.opts[q.ok];
+  if (cur)
+    return (
+      <dl className="num-res">
+        <div>
+          <dt>Твой ответ</dt>
+          <dd className={cur.ok ? "ok" : "no"}>{cur.x}</dd>
+        </div>
+        <div>
+          <dt>Верный</dt>
+          <dd>{right}</dd>
+        </div>
+      </dl>
+    );
+  const d = numPlaces(q);
+  const send = (e) => {
+    e.preventDefault();
+    const r = answerNum(i, v);
+    if (r === null) setMsg("Введи число.");
+    if (r === "sign") setMsg("Число верное, проверь знак.");
+  };
+  return (
+    <form className="num-form" onSubmit={send}>
+      <label className="field">
+        {right.includes("%") ? "Ответ в процентах" : "Ответ"}
+        <input ref={box} inputMode="text" autoComplete="off" value={v} onChange={(e) => (setV(e.target.value), setMsg(""))} />
+        <small>{d ? `Округли до ${d} ${plural(d, "знака", "знаков", "знаков")} после запятой` : "Округли до целого"}</small>
+      </label>
+      <button className="btn main">Проверить</button>
+      {msg && (
+        <p className="warn" role="alert">
+          {msg}
+        </p>
+      )}
+    </form>
+  );
+}
+
 // Вопрос из банковского разбора вне разбора: показываем условие
 const Context = ({ q, open }) => (
   <details className="ctx" open={open}>
@@ -283,9 +343,9 @@ export function Tags({ id, s }) {
     <fieldset className="tags">
       <legend>Почему ошибся?</legend>
       <div className="chips">
-        {TAGS.map((t) => (
+        {TAGS.map(([t, name]) => (
           <button key={t} type="button" className="chip" aria-pressed={cur === t} onClick={() => setTag(id, cur === t ? undefined : t)}>
-            {t}
+            {name}
           </button>
         ))}
       </div>
@@ -305,7 +365,7 @@ function Summary({ run, s }) {
       {run.kind === "module" && (
         <p>
           {pass
-            ? "Урок засчитан, клавиша на карте загорелась."
+            ? "Урок засчитан и отмечен на карте курса."
             : "До зачёта нужно 70%. Прочитай разбор ниже, вернись к уроку и попробуй ещё раз: расчётные задачи будут с новыми числами."}
         </p>
       )}
@@ -325,9 +385,15 @@ function Summary({ run, s }) {
           {run.kind === "module" ? "К уроку" : run.kind === "topic" ? "К теме" : "Готово"}
         </a>
       </div>
+      {run.kind === "module" && !pass && (
+        <section className="card">
+          <h2>Посмотри ещё раз</h2>
+          <VideoRows m={run.m} list={VIDEOS[run.m]} />
+        </section>
+      )}
       {wrong.length > 0 && <h2>Разбор ошибок</h2>}
       {wrong.map(({ q, i, p }) => (
-        <Reviewed key={i} q={q} n={i + 1} picked={p?.p} seed={run.seed} s={s} />
+        <Reviewed key={i} q={q} n={i + 1} picked={p?.p} typed={p?.x} seed={run.seed} s={s} />
       ))}
       {ok > 0 && (
         <details>
@@ -337,7 +403,7 @@ function Summary({ run, s }) {
           {list
             .filter((x) => x.p?.ok)
             .map(({ q, i, p }) => (
-              <Reviewed key={i} q={q} n={i + 1} picked={p.p} seed={run.seed} s={s} />
+              <Reviewed key={i} q={q} n={i + 1} picked={p.p} typed={p.x} seed={run.seed} s={s} />
             ))}
         </details>
       )}
@@ -345,16 +411,21 @@ function Summary({ run, s }) {
   );
 }
 
-export function Reviewed({ q, n, picked, seed, s }) {
+export function Reviewed({ q, n, picked, typed, seed, s }) {
   const ok = picked === q.ok;
   return (
     <section className="reviewed">
       <p className="muted">
         Вопрос {n}, {topicOf(q.m).ru.toLowerCase()}
-        {picked === undefined && ", без ответа"}
+        {picked === undefined && typed === undefined && ", без ответа"}
       </p>
       {q.bank && <Context q={q} />}
       <T as="p" className="q" s={q.q} />
+      {typed !== undefined && (
+        <p>
+          Твой ответ: <b>{typed}</b>
+        </p>
+      )}
       <Options q={q} order={optionOrder(q, seed)} picked={picked} reveal onPick={() => {}} />
       <Explain q={q} picked={picked} />
       {!ok && s.err[errKey(q.id)] && <Tags id={q.id} s={s} />}

@@ -1,43 +1,12 @@
 import { useEffect, useState } from "react";
+import { Building2, FileText, Gem, GitBranch, Globe, Landmark, Percent, PieChart, Scale, TrendingUp, Check, ChevronLeft, ChevronRight } from "lucide-react";
 import { MODULES, TOPICS } from "../lib/content.js";
+import { EN, LOCALE } from "../lib/t.js";
 import { useStore, moduleState } from "../lib/store.js";
-
-// Семисегментный индикатор, как на экране калькулятора
-const SEG = {
-  a: "M3 1H15L12.6 4H5.4Z",
-  b: "M16 2V14.2L14.6 15.4L13 13.8V5.6Z",
-  c: "M16 17.8V30L13 26.4V18.2L14.6 16.6Z",
-  d: "M3 31H15L12.6 28H5.4Z",
-  e: "M2 17.8V30L5 26.4V18.2L3.4 16.6Z",
-  f: "M2 2V14.2L3.4 15.4L5 13.8V5.6Z",
-  g: "M4.4 16L6 14.5H12L13.6 16L12 17.5H6Z",
-};
-const DIG = { 0: "abcdef", 1: "bc", 2: "abged", 3: "abgcd", 4: "fgbc", 5: "afgcd", 6: "afgedc", 7: "abc", 8: "abcdefg", 9: "abcdfg", "-": "g", " ": "" };
-
-export function Seg({ value, size = 64, pad = 0, label }) {
-  const s = String(value).padStart(pad, " ");
-  return (
-    <span className="seg" role="img" aria-label={label || String(value)}>
-      {[...s].map((ch, i) =>
-        ch === ":" ? (
-          <svg key={i} viewBox="0 0 8 32" height={size} aria-hidden="true">
-            <rect x="2.4" y="9" width="3.2" height="3.4" className="on" />
-            <rect x="2.4" y="20" width="3.2" height="3.4" className="on" />
-          </svg>
-        ) : (
-          <svg key={i} viewBox="0 0 18 32" height={size} aria-hidden="true">
-            {Object.entries(SEG).map(([k, d]) => (
-              <path key={k} d={d} className={DIG[ch]?.includes(k) ? "on" : "off"} />
-            ))}
-          </svg>
-        )
-      )}
-    </span>
-  );
-}
 
 export const pct = (x) => `${Math.round(x * 100)}%`;
 export const plural = (n, one, few, many) => {
+  if (EN) return Math.abs(n) === 1 ? one : many;
   const a = Math.abs(n) % 100;
   const b = a % 10;
   if (a > 10 && a < 20) return many;
@@ -52,13 +21,51 @@ export const mmss = (s) => {
   const x = String(t % 60).padStart(2, "0");
   return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`;
 };
-export const ruDate = (d, opt = { day: "numeric", month: "long" }) => new Date(d).toLocaleDateString("ru-RU", opt).replace(/\s?г\.$/, "");
+export const ruDate = (d, opt = { day: "numeric", month: "long" }) => new Date(d).toLocaleDateString(LOCALE, opt).replace(/\s?г\.$/, "");
+export const dec = (x, d = 1) => (EN ? x.toFixed(d) : x.toFixed(d).replace(".", ","));
+// Английское название под русским; в английской версии оно не нужно
+export const Sub = ({ m, as: As = "small" }) => (EN ? null : <As>{m.en}</As>);
 
 export function Bar({ value, mark, label }) {
   return (
     <span className="bar" role="img" aria-label={label}>
       <i style={{ width: `${Math.min(100, Math.max(0, value * 100))}%` }} className={mark && value >= mark ? "good" : ""} />
       {mark ? <b style={{ left: `${mark * 100}%` }} /> : null}
+    </span>
+  );
+}
+
+export function Ring({ value, size = 104, children }) {
+  const r = 42;
+  const c = 2 * Math.PI * r;
+  return (
+    <span className="ring" style={{ width: size, height: size }}>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r={r} />
+        {value > 0 && <circle cx="50" cy="50" r={r} className="on" strokeDasharray={`${Math.max(0.012, value) * c} ${c}`} transform="rotate(-90 50 50)" />}
+      </svg>
+      <span>{children}</span>
+    </span>
+  );
+}
+
+const LOOK = {
+  QM: [Percent, 24],
+  EC: [Globe, 158],
+  FS: [FileText, 212],
+  CF: [Building2, 272],
+  EQ: [TrendingUp, 352],
+  FI: [Landmark, 190],
+  DE: [GitBranch, 318],
+  AL: [Gem, 44],
+  PC: [PieChart, 234],
+  ET: [Scale, 128],
+};
+export function TopicIcon({ code, size = 20 }) {
+  const [I, h] = LOOK[code];
+  return (
+    <span className="ticon" style={{ "--h": h }} aria-hidden="true">
+      <I size={size} strokeWidth={2} />
     </span>
   );
 }
@@ -80,47 +87,35 @@ export function Head({ title, sub, back, children }) {
   );
 }
 
-export const Chevron = ({ left }) => (
-  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d={left ? "M10 3 5 8l5 5" : "M6 3l5 5-5 5"} />
-  </svg>
+export const Chevron = ({ left }) => (left ? <ChevronLeft size={18} aria-hidden="true" /> : <ChevronRight size={18} aria-hidden="true" />);
+
+export const STATE_TXT = { new: "не начат", open: "открыт", read: "прочитан", passed: "тест сдан" };
+
+export const State = ({ st, n }) => (
+  <span className={`mark k-${st}`} aria-hidden="true">
+    {st === "passed" ? <Check size={14} strokeWidth={3} /> : n}
+  </span>
 );
 
-const STATE_TXT = { new: "не начат", open: "открыт", read: "прочитан", passed: "тест сдан" };
-
-// Карта курса: клавиатура, где клавиша загорается после сданного теста
-export function Keypad({ codes }) {
+// Модули темы: номер загорается после сданного теста
+export function Keys({ code }) {
   const s = useStore();
+  const t = TOPICS.find((x) => x.code === code);
   return (
-    <div className="pad">
-      {TOPICS.filter((t) => !codes || codes.includes(t.code)).map((t) => {
-        const done = t.ids.filter((id) => s.lessons[id]?.passed).length;
+    <div className="keys">
+      {t.ids.map((id) => {
+        const st = moduleState(s, id);
         return (
-          <div className="pad-row" key={t.code}>
-            <a className="pad-name" href={`#/learn/${t.code}`}>
-              <span>{t.ru}</span>
-              <small>
-                {done} из {t.n}
-              </small>
-            </a>
-            <div className="pad-keys">
-              {t.ids.map((id) => {
-                const st = moduleState(s, id);
-                return (
-                  <a key={id} href={`#/m/${id}`} className={`key k-${st}`} title={MODULES[id].ru} aria-label={`${t.ru}, модуль ${id.slice(2)}: ${MODULES[id].ru}, ${STATE_TXT[st]}`}>
-                    {id.slice(2)}
-                  </a>
-                );
-              })}
-            </div>
-          </div>
+          <a key={id} href={`#/m/${id}`} className={`key k-${st}`} title={MODULES[id].ru} aria-label={`${t.ru}, модуль ${id.slice(2)}: ${MODULES[id].ru}, ${STATE_TXT[st]}`}>
+            {id.slice(2)}
+          </a>
         );
       })}
     </div>
   );
 }
 
-export const PadLegend = () => (
+export const KeysLegend = () => (
   <p className="legend">
     <span className="key k-new" aria-hidden="true" /> не начат
     <span className="key k-read" aria-hidden="true" /> прочитан

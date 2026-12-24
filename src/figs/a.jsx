@@ -13,7 +13,7 @@ export function Voldrag() {
   return (
     <Fig
       title={`Год вверх на ${s}%, год вниз на ${s}%. Среднее ноль, а деньги тают`}
-      out={[["Arithmetic mean", "0,0%"], ["Geometric mean", p(gm), "red"], ["100 через 10 лет", f(pts[n][1], 1)]]}
+      out={[["Arithmetic mean", p(0)], ["Geometric mean", p(gm), "red"], ["100 через 10 лет", f(pts[n][1], 1)]]}
       controls={<Slider label="Размах колебаний" value={s} set={setS} min={0} max={50} step={5} show={(v) => `±${v}%`} />}
       note="Чем сильнее колебания, тем больше разрыв между средними. Поэтому рост капитала меряют геометрическим."
     >

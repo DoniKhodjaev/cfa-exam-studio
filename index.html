@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>CFA Level I Studio</title>
     <meta name="description" content="Подготовка к CFA Level I 2027 с нуля до экзамена: уроки, тесты, пробные экзамены." />
-    <meta name="theme-color" content="#23282D" />
+    <meta name="theme-color" content="#FBF9F7" />
     <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%icon.svg" />
     <link rel="apple-touch-icon" href="%BASE_URL%icon-180.png" />
@@ -16,6 +16,7 @@
         var t = (JSON.parse(localStorage.getItem("cfa1:state") || "{}").settings || {}).theme || "auto";
         if (t === "auto") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         document.documentElement.dataset.theme = t;
+        if (t === "dark") document.querySelector('meta[name="theme-color"]').content = "#171513";
       } catch (e) {}
     </script>
   </head>

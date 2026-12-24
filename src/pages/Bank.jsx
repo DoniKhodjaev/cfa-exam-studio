@@ -21,14 +21,14 @@ export function Bank() {
   return (
     <div className="page">
       <Head title="Разборы сделок" sub={`${BANK.length} сделок из корпоративного банка и ${COUNTS.bank} вопросов в формате экзамена. Ответы идут в точность по темам и в журнал ошибок. Компании и цифры вымышлены.`} />
-      <ul className="mods big">
+      <ul className="mods card">
         {BANK.map((c) => {
           const x = s.bank[c.id];
           const done = answered(c, x) === c.qs.length;
           return (
             <li key={c.id}>
               <a href={`#/bank/${c.id}`}>
-                <span className={`key ${done ? "k-passed" : answered(c, x) ? "k-read" : "k-new"}`}>{c.id.slice(1)}</span>
+                <span className={`mark ${done ? "k-passed" : answered(c, x) ? "k-read" : "k-new"}`}>{c.id.slice(1)}</span>
                 <span className="mods-t">
                   <b>{c.title}</b>
                   <small>
@@ -122,11 +122,11 @@ export function Case({ id, at }) {
         </h1>
       </header>
 
-      <article key={i}>
+      <article key={i} className="card">
         {i === 0 && <p className="simple">{c.why}</p>}
         {st.items.map((y, k) => (y.q ? <Ask key={y.q.id} c={c} q={y.q} s={s} /> : y.blocks.map((b, j) => <Block key={`${k}.${j}`} b={b} />)))}
         {i === last && (
-          <section className="callout">
+          <section className="sum">
             <h2>{n === c.qs.length ? `Верно ${score(c, x)} из ${n}` : `Решено ${n} из ${c.qs.length} ${plural(c.qs.length, "вопроса", "вопросов", "вопросов")}`}</h2>
             <p>
               Уроки, на которых держится разбор:{" "}
