@@ -1,0 +1,658 @@
+8a90p|%% A bond's passport and covenants. A banker knows the topic, but the exam needs exact terms.
+bkogu|## Basic features
+t07aq|| Feature | What it is |
+436h2|| **Issuer** | sovereign, quasi-government, supranational, companies, SPE |
+xh4mg|| **Maturity** | ≤ 1 year is the money market; > 1 year is the capital market; no maturity is perpetual |
+stz3d|| **Par (face) value** | the amount to be repaid |
+kf6ab|| **Coupon** | rate and frequency; fixed, floating (**MRR + spread**), zero |
+h6i4y|| **Currency** | the currency of payments |
+1xw3j|| **Seniority** | the place in line in a bankruptcy |
+euxc5|| **Contingency provisions** | embedded options |
+yeryk|**Yield-to-maturity (YTM)** is the bond's IRR if you hold it to maturity, receive every payment and reinvest coupons at the same rate. **Current yield** = annual coupon / price.
+zrcwc|Price > par is a **premium**, < is a **discount**.
+hgola|The **yield curve** shows one issuer's yields for different maturities. It usually slopes upward.
+ngr1y|A contract between the issuer and the bondholders, administered by a **trustee**. It covers the amount, coupon, maturity, source of payments, collateral, covenants.
+2v27k|**Sources of repayment**: a sovereign uses taxes; a municipality uses taxes or project income; a company uses operating cash flow; a securitization uses payments on the assets.
+kh418|**Secured** (collateral) and **unsecured**. **Credit enhancement**: internal (subordination, overcollateralization) and external (a bank guarantee, insurance).
+xycai|| Affirmative: **must** | Negative: **must not** |
+cak10|| pay on time, comply with the law, stay in the same business, insure assets, provide statements, **pari passu**, **cross-default** | new debt above a limit, dividends when ratios are poor, asset sales, a new pledge (**negative pledge**), risky investments |
+g6b74|**Incurrence test**: checked on an action (taking new debt). **Maintenance test**: checked all the time, typical of loans.
+qow0t|!! Affirmative covenants usually do not restrict the business; negative ones do, and protect the lender more. **Pari passu** means equal ranking with other debt of the same seniority.
+kdgx2|Current yield :: \frac{\text{Annual coupon}}{\text{Price}} :: ignores the gain to maturity
+zywfj|FRN coupon :: MRR+\text{Quoted margin} :: the rate is set at the start of the period
+zjau9|Bond indenture :: the contract of a bond issue
+mw9rd|Trustee :: a fiduciary who watches over bondholders' rights
+qau04|Affirmative covenant :: the issuer's duty to do something
+lsu1z|Negative covenant :: a ban on the issuer doing something
+f4rhu|Pari passu :: equal ranking with other senior debt
+kbdw5|Cross-default :: a default on one debt = a default on all
+fdumc|> A ban is negative. The other two are duties.
+lhwel|> Covenants are part of the indenture.
+kbgjn|> Pari passu is equal ranking; a negative pledge is a ban on pledging assets.
+0yefw|> A company pays from operating cash flow, and a sovereign usually has no collateral.
+xf45r|> Up to and including one year is the money market.
+xy0cm|> Reinvesting at a different rate changes the result.
+l0fyc|> They restrict business decisions.
+1303j|%% How principal is repaid, what kinds of coupons there are, and above all who owns the option.
+zintm|## Repayment of principal
+5dakr|| Structure | How it is paid | Credit risk | Reinvestment risk |
+ciw6x|| **Bullet** | all principal at the end | high | low |
+niw7z|| **Fully amortizing** | equal payments, zero at the end | lower | higher |
+39hbq|| **Partially amortizing** | part on schedule + a **balloon** at the end | medium | medium |
+ixpo1|| **Sinking fund** | part of the issue is retired every year, numbers drawn by lot | lower | higher |
+fvqj2|| **Waterfall** | in a securitization: by order of tranches | depends on the tranche | — |
+aodcv|## Coupons
+ndaqq|- **Floating-rate note (FRN)**: MRR + margin. The price hardly changes when interest rates move. A **cap** is a ceiling (good for the issuer), a **floor** is a minimum (good for the investor).
+e39ie|- **Step-up**: the coupon rises on a schedule or after a downgrade. **Credit-linked**, **green (sustainability-linked)**: the coupon depends on the rating or on environmental targets.
+spcue|- **PIK (payment-in-kind)**: pays in new securities, a sign of weak liquidity.
+yu050|- **Deferred coupon**: no coupon in the first years, sold at a discount.
+hghi5|- **Index-linked**: linked to inflation. **Capital-indexed** (TIPS): the coupon rate is fixed and the **principal grows**. **Interest-indexed**: the coupon grows.
+bmb88|>> TIPS: par 1 000, coupon 2% a year, inflation 5% for the year. Principal 1 050, coupon 21.
+t6q6h|- **Zero-coupon**: only the face value at the end.
+kbesw|## Embedded options
+all3l|| | Whose right | Price against a plain bond | Yield | When it is exercised |
+1jcu8|| **Callable** | the issuer's | **lower** | higher | rates **fell**: refinance more cheaply |
+d9i5s|| **Putable** | the investor's | **higher** | lower | rates **rose**: take the money back and invest at more |
+xvif7|| **Convertible** | the investor's | higher | lower | the share rose |
+g9u13|Call: **American** (any time after call protection), **European** (one date), **Bermudan** (set dates). A **make-whole call** redeems at the PV of the remaining payments and hardly harms the investor.
+gceez|**Convertible**: conversion ratio = Par / Conversion price; **conversion value** = ratio × share price; **conversion premium** = bond price − conversion value.
+oec6y|>> Par 1 000, conversion price 40 → ratio 25. Share 45 → conversion value 1 125: conversion pays (above parity).
+j70b3|A **warrant** is a separate option sold together with a bond. A **CoCo** automatically turns into shares when a bank's capital falls: the risk is the **investor's**.
+1zbnf|!! A check: if the option helps the investor → a higher price and a lower yield. If it helps the issuer → the reverse.
+8m9du|## Where issued and how taxed
+rmbj8|**Domestic**: a local issuer in the local market. **Foreign bond**: a foreign issuer in the local market. **Eurobond**: outside the jurisdiction of the currency, less regulation. **Global**: in several markets at once. Coupons are taxed as income; for an **original issue discount** tax is often charged every year although there is no cash.
+iond5|Conversion ratio :: \frac{\text{Par}}{\text{Conversion price}} :: shares per bond
+f6uyz|Conversion value :: \text{Ratio}\times P_{share} :: compare with the bond's price
+nepyh|Sinking fund :: gradual repayment of an issue before maturity
+zq2q4|Balloon payment :: a large final payment
+e5cza|Call protection :: the period when a bond cannot be called
+mz00n|Capital-indexed bond :: principal grows with inflation, the coupon rate is constant
+1xa8a|Contingent convertible (CoCo) :: turns into shares when a bank's capital weakens
+9o7q5|Eurobond :: an issue outside the jurisdiction of its currency
+plbnx|> Old expensive debt is replaced with new cheap debt.
+k6jyb|> The investor has the right and pays for it.
+m5g3s|> Principal of 1 040 × 3% = 31.2.
+pugkr|> All principal is returned on the last day.
+zcece|> 1 000/25 = 40 shares × 28 = 1 120.
+p26o9|> The coupon will not fall below the floor.
+08585|> The currency is the dollar while the market is outside US jurisdiction.
+6owf8|> PIK is chosen when there is not enough cash for the coupon.
+tbtw8|%% Who buys, how bonds are issued, and how the bond market differs from the equity market.
+7ktv9|## Segments
+paug0|By issuer, credit quality (**investment grade** is BBB−/Baa3 and above, **high yield** is below), maturity, currency, region, ESG.
+pbh3h|| Maturity and quality | Who usually buys |
+ljg30|| short, IG | money market funds, corporate treasuries, central banks |
+wmwhn|| intermediate | banks, funds |
+wy4nh|| long, IG | insurers and pension funds, matching long liabilities |
+qjpkn|| HY | hedge funds, HY funds, distressed investors |
+qurqm|A **fallen angel** has lost its investment grade. Funds with restrictions must sell, and the price falls more than is justified.
+242yj|## Bond indexes: why they are harder than equity ones
+aluv6|- There are **far more** securities; one issuer has dozens. - Weights follow the market value of debt, so whoever **borrowed** more weighs more.
+0n8wh|- Bonds mature, so there is **high turnover** and the constituents change every month. - Exact replication is expensive, so a sample is used.
+t0ard|Types: aggregate (the whole market), by sector, quality, ESG.
+j3awx|## Primary market
+qt175|**Public offering** (underwritten or best efforts), **private placement**, **shelf registration**. Government bonds are sold by **auction**. A **reopening** is an additional issue of a bond that already trades, which improves liquidity.
+t69zf|An IG deal takes hours or days, an HY deal takes longer: a roadshow and discussion of covenants. In a **bought deal** a bank buys the whole issue at once.
+oamsp|## Secondary market
+ikm59|Almost everything is **OTC through dealers** (quote-driven). Liquidity shows in the **bid–ask spread**. **On-the-run** is the newest government issue, the most liquid one. Old issues and small issuers hardly trade.
+wx9kd|**Distressed debt**: the issuer is near default; it is bought for the restructuring.
+cw1ej|Settlement: government bonds T+1, corporate usually T+1 or T+2, money market securities the same day.
+j42pe|!! The bond market is larger than the equity market but less transparent and liquid: there are few identical securities, and a trade is a call to a dealer.
+uyq5b|Investment grade :: a rating of BBB−/Baa3 or higher
+vyzwy|Fallen angel :: an issuer that lost its investment-grade rating
+duw12|On-the-run :: the newest issue, the benchmark of liquidity
+56iuc|Reopening :: an additional issue of an existing bond
+mjsdw|Distressed debt :: debt of an issuer close to default
+yh16s|> Bonds mature and are issued all the time.
+ba15w|> It crossed the line of investment grade.
+px31d|> There are too many securities and no single order book.
+nectw|> A life insurer has obligations for decades.
+9e8b4|> A drawback of such indexes: the most indebted weigh the most.
+bx9hs|> The liquidity of an already familiar bond grows.
+n8qmw|> Investors pay for liquidity through the price, so the yield is lower.
+el2pb|> The mandate forbids holding HY.
+aapcb|%% Short-term money, repo, and how long-term debt differs between IG and HY.
+cn7aq|## Short-term funding
+np439|**From banks**: an **uncommitted line** (can be withdrawn, cheap), a **committed line** (a fee on the unused part), a **revolver** (for several years, the most reliable). **Secured loans** against assets, **factoring** as a sale of receivables.
+bug14|**From the market: commercial paper (CP)**, unsecured notes of large reliable companies, usually up to 3 months. It is rolled over constantly, so there is **rollover risk**, covered by a bank's **backup line of credit**.
+znk0y|**For banks**: demand and savings deposits, **certificates of deposit**, the **interbank market**, the **central bank**.
+djva6|A sale of a security with a commitment to buy it back at a higher price is in substance a **secured loan**.
+xy1rf|| | Who | What they do |
+rllfk|| **Repo** | borrows money | hands over the security |
+uhs5f|| **Reverse repo** | lends money | receives the security (a dealer needs it for a short) |
+j38ms|$$\text{Initial margin}=\frac{\text{Value of the security}}{\text{Amount of cash}},\qquad Haircut=\frac{\text{Value}-\text{Cash}}{\text{Value}}$$
+rsn2c|$$\text{Repurchase price}=\text{Cash}\times\left(1+r\frac{days}{360}\right)$$
+h4jph|>> A security worth 1 030, 1 000 received for 30 days at 4.8%. Initial margin 103%, haircut 2.91%, repay 1 004.
+8zw5e|The **repo rate is lower** if the security is safe and liquid, it is in demand (**special**), the term is shorter, or the security is delivered to the lender. **Variation margin** is an extra payment when the price has changed.
+z03ym|**Risks**: counterparty default, collateral loses value, collateral is illiquid, a dispute over documents. In a **triparty repo** a third party holds the collateral.
+covhd|!! The haircut protects the lender: the riskier the security and the longer the term, the larger it is.
+x8s80|## Long-term: IG against HY
+cz78x|| What matters in the analysis | probability of default and spread | **recovery** in default and cash flow |
+m3gxr|| Covenants | few | many and strict |
+4lmuo|| Collateral | usually none | often present |
+sn0qq|| Maturities | up to 30 years | up to 10, often **callable** |
+tfff8|| Behaves like | interest rates | the company's **shares** |
+yujmu|A call lets an HY issuer refinance when its rating has improved. **Leveraged loans** have a floating rate, are secured and can be repaid early.
+1ikep|Repurchase price :: \text{Cash}\times\left(1+r\frac{t}{360}\right) :: simple interest
+guixc|Haircut :: \frac{V-Cash}{V} :: V is the value of the security
+xsxul|Initial margin :: \frac{V}{Cash} :: above 100%
+kf0ut|Commercial paper :: a short-term unsecured note
+hycb2|Backup line of credit :: a reserve line in case CP is not rolled over
+yws8u|Repurchase agreement (repo) :: a sale with a commitment to buy back
+x4d7h|Haircut :: the difference between the value of collateral and the loan amount
+wf6c1|Rollover risk :: the risk of not being able to renew short-term debt
+nprgi|> The lender accepts less for the sake of the security it needs.
+du3zr|> If the market closes, the paper is repaid with the bank's money.
+5vpen|> More risk means more protection. HY is closer to equity.
+mxq76|> Reverse is the side that lends the cash.
+wqox0|> 2 million × (1 + 0.05 × 90/360).
+crtao|> It lasts several years and carries the bank's commitment.
+48ksj|> The rating rose, so they borrow more cheaply.
+x3nb6|%% Sovereign, quasi-sovereign and supranational issuers, auctions.
+yy6w7|## Sovereign debt
+glr78|Backed by the right to collect taxes. The largest issuers are developed countries with debt in their own currency; their securities are considered almost **risk-free** and serve as the market benchmark. **Emerging markets** more often borrow in a **foreign currency** (hard currency) as well: the risk is higher, since they cannot print dollars.
+2x6bx|How to finance: **short-term** debt is cheaper but has rollover risk; **long-term** debt costs more but is safer. Under **Ricardian equivalence** maturity does not matter at all; in practice governments spread issues along the whole curve: a market benchmark, collateral for repo, a tool for the central bank, reserve management.
+xt6hl|US securities: **T-bills** (up to a year, discount), **T-notes** (2–10 years), **T-bonds** (20–30), **TIPS**, FRN.
+0q1ki|## Auctions
+zo4tx|- **Competitive bid**: you state a price and an amount and may get nothing. **Non-competitive**: you take the final price, guaranteed, but the amount is small.
+edvg9|- **Single-price (uniform)**: all winners pay **one** cut-off price. Less risk of overpaying, broader participation. **Multiple-price**: each pays **its own** bid.
+vaulb|**Primary dealers** must take part and support the market.
+tratx|>> 100 is offered. Bids by yield: 4.00% for 40; 4.05% for 50; 4.10% for 30. The cut-off is 4.10%. In a single-price auction everyone gets 4.10%.
+8075g|## Non-sovereign government debt
+umu91|| Type | Source of payments |
+mccov|| **Agency / quasi-government** (Fannie Mae, export agencies) | the agency's income, explicit or implied government support |
+qg2a5|| **General obligation (GO)** of regions and cities | taxes |
+h7jzp|| **Revenue bonds** | project income (a toll road), riskier than GO |
+2g5cm|**Supranational** (World Bank, EBRD, ADB): contributions of member countries, AAA rating, often linked to development goals.
+0gvqq|## A government against a company
+xsxkc|A government is not liquidated and there is no collateral. Instead of ratios there are **debt/GDP**, reserves, political stability, willingness to pay. **Sovereign immunity**: it is almost impossible to force a sovereign to pay.
+47lve|!! The same government may have **different ratings** for debt in its own and in a foreign currency: the second is usually lower.
+edimr|Primary dealer :: a dealer obliged to take part in government auctions
+7tclz|Single-price auction :: all winners pay the cut-off price
+hnswg|General obligation bond :: a regional bond repaid from taxes
+g880m|Revenue bond :: repaid from the income of a specific project
+fuplv|Supranational bond :: a bond of an international organization
+c0p4g|Sovereign immunity :: a limited ability to sue a state
+ydos8|> The cut-off price is the same for all.
+2iqr2|> GO bonds are repaid from taxes.
+kt73k|> Foreign currency cannot be printed; it has to be earned or held in reserves.
+a2mfr|> It accepts any price, but the amount is guaranteed.
+95e6b|> The issuer is an organization of many countries.
+7k6km|> It has to borrow again constantly, and the rate may rise.
+orfln|> It is almost impossible to make a sovereign pay.
+vehf3|> The income is the difference from face value.
+whtbf|%% The price on and between coupon dates, four laws linking price and yield, matrix pricing.
+qbpho|## Price on a coupon date
+hznjk|Semiannual coupons: N × 2, rate ÷ 2, coupon ÷ 2.
+vgcjb|>> 3 years, coupon 6% semiannual, YTM 8%: N=6, I/Y=4, PMT=3, FV=100 → 94.76.
+4mjw6|| Relationship | Price |
+9slyz|## Between coupons: flat, accrued, full
+68lb4|$PV$ is the price on the **last** coupon date, $t$ is the days since then, $T$ is the days in the period.
+sdjnq|**Full (dirty)** is what the buyer pays. **Flat (clean)** is what is quoted, so that the price does not “jump” after a coupon.
+u99r1|**Day count**: **30/360** for corporate, **actual/actual** for government bonds.
+y0kfw|>> Annual coupon 5, YTM 4%, exactly 3 years left on the last coupon date, 90 of 360 days have passed. PV = 102.78; Full = 102.78×1.04^{0.25} = 103.79; AI = 1.25; Flat = 102.54.
+xsay9|!! AI is computed **without** discounting: it is the share of the coupon by days. The full price uses compound interest.
+zvl8x|## Four laws
+css34|1. **Inverse**: yield ↑ → price ↓. 2. **Coupon effect**: a lower coupon → a stronger price reaction. 3. **Maturity effect**: a longer maturity → a stronger reaction (almost always). 4. **Convexity**: a fall in yield raises the price **more** than an equal rise lowers it.
+zxvmn|The most sensitive bond is a long one with a low coupon, that is, a long **zero**.
+ict7u|**Constant-yield price trajectory**: if the YTM does not change, the price of a discount bond rises toward par and that of a premium bond falls. **Pull to par**.
+39fhj|If a bond does not trade, take the yields of similar ones (rating, coupon, maturity) and **interpolate** by maturity.
+uckxw|>> Comparable bonds of the same rating: 3 years at 4.0%, 5 years at 5.0%. For a 4-year bond: 4.5%.
+v8aij|For new issues the same is done with the spread: the **required yield spread** over a government bond.
+wphll|Bond price :: \sum\frac{PMT}{(1+r)^t}+\frac{FV}{(1+r)^N} :: r and N are per coupon period
+6zu4o|Accrued interest :: AI=\frac{t}{T}\times PMT :: by days, without discounting
+vh0zk|Full price :: PV\times(1+r)^{t/T}=Flat+AI :: PV at the last coupon date
+9uc30|Full (dirty) price :: the price including accrued interest
+mx8jt|Flat (clean) price :: the quoted price without accrued interest
+d92mw|Accrued interest :: the coupon earned by the seller since the last payment
+rkn3q|Matrix pricing :: valuing a bond that does not trade from similar ones
+mf990|Pull to par :: the price moves toward par as maturity approaches
+spa8h|> A long maturity and a low coupon.
+9myl8|> N=20, I/Y=2.5, PMT=2, FV=100 → 92.21. 92.28 comes from an annual coupon.
+136b4|> The premium gradually disappears.
+a66og|> A jump on the coupon day would be misleading.
+c8sit|%% Converting yields between frequencies and the whole ladder of spreads: G, I, Z, OAS.
+2ywq4|## Compounding frequency
+zlcu2|For the same effective yield, a yield quoted with a **higher** frequency is **lower**.
+jnaoj|>> 6% compounded semiannually → the quarterly equivalent: ((1.03)^{2/4} − 1)×4 = 5.96%. Effective annual: 6.09%.
+e9d3c|**Semiannual bond basis (BEY)** is twice the semiannual yield.
+qgd9o|## Yield measures
+ajb2e|- **Current yield** = coupon / price: ignores reinvestment and the gain to maturity.
+emvfl|- **Simple yield** = (coupon + straight-line share of the discount) / price.
+4g5dr|- **Street convention** treats all payments as made on schedule; **true yield** allows for weekends and is never above street.
+6pt1y|- **Yield to call / yield to put** use the option's date and price instead of maturity and par. **Yield-to-worst** is the lowest of all.
+qxjo0|>> 5 years, coupon 6, price 104, callable in 2 years at 101. YTM ≈ 5.07%; YTC ≈ 4.35%. Yield-to-worst = 4.35%.
+y5uxq|**Option-adjusted yield** = YTM computed from the option-adjusted price (for a callable it is above the price of the bond itself).
+3ee8v|## Spreads
+ljlnx|Yield = **benchmark** (real rate + inflation: macro) + **spread** (credit, liquidity, tax: the security itself).
+cv9u8|| Spread | Relative to what | Feature |
+gqmcs|| **G-spread** | a government bond of the same maturity | simple, interpolated |
+sh22f|| **I-spread** | the swap rate (MRR) | popular in euros |
+kgss3|| **Z-spread** | the **whole** spot curve | one add-on to every point |
+u9ov6|| **OAS** | Z-spread − option value | pure payment for credit and liquidity |
+v6ou4|For a **callable**: OAS = Z − option value → OAS is **below** Z. For a **putable** OAS is above Z.
+2y7oz|>> A 5-year corporate bond yields 6.20%. Government bonds: 4 years 3.8%, 6 years 4.2% → 5 years 4.0%. G-spread = 220 bps.
+0p1fq|!! If a bond's yield rose and the spread did not change, the reason is **macro** (interest rates). If the spread rose, it is the issuer or liquidity.
+urjam|Changing the frequency :: \left(1+\tfrac{APR_m}{m}\right)^m=\left(1+\tfrac{APR_n}{n}\right)^n :: more frequent compounding, lower APR
+ify6t|G-spread :: YTM_{bond}-YTM_{gov} :: an interpolated government bond
+uc6eg|Z-spread :: PV=\sum\frac{CF_t}{(1+z_t+Z)^t} :: added to every spot rate
+8vylz|Bond equivalent yield :: a yield on a semiannual basis
+3p3v6|Yield-to-worst :: the lowest of the YTM and all yields-to-call
+hvc6r|G-spread :: the spread over a government bond of the same maturity
+x5or8|Z-spread :: a constant add-on to the whole spot curve
+perht|Option-adjusted spread :: a spread with the value of the embedded option removed
+9qcfp|> (1.04^0.5 − 1) × 4 = 7.92%. More frequent compounding means a lower APR.
+trsf3|> Part of the spread pays for call risk, so it is subtracted.
+w0epd|> Micro factors show in the spread, and it did not change.
+kyuhk|> G and I refer to one point of the curve.
+po23e|> The lowest of the possible outcomes.
+zvp1w|> 7 years: 3.0 + (2/5) × 1.0 = 3.4%. 5.6 − 3.4 = 2.2%.
+mezrs|> The investor's option lowers the Z-spread, and removing it brings the spread back.
+807cl|> An interpolated swap.
+kqvov|%% Quoted margin against required margin, and converting a discount rate into an add-on rate. A small but regular topic.
+b354q|## Floaters
+n538u|Coupon = **MRR + quoted margin (QM)**. The market requires a **discount margin (DM, required margin)**, which depends on credit risk today.
+7eh1p|| | Price on the reset date |
+5f58u|| QM > DM (credit improved) | premium |
+u9779|| QM < DM (credit worsened) | discount |
+q93jv|Valuation: discount each coupon of $\frac{(MRR+QM)FV}{m}$ at $\frac{MRR+DM}{m}$.
+c0acd|>> 2 years, semiannual payments, MRR 4%, QM 0.5%, DM 0.8%. Coupon 2.25; rate 2.4%. PV = 99.43.
+pz6hc|!! A floater has almost no price risk from changes in **interest rates**, but it does from changes in the **spread**. That is the whole point of the question.
+i61xt|## The money market
+p1bc9|Instruments up to one year, **simple** interest. Yields are quoted in two ways, on a 360- or 365-day basis.
+h2ecm|**Discount rate (DR)** is based on **face value** (T-bills, CP): $PV=FV\left(1-\frac{Days}{Year}DR\right)$.
+0ymby|**Add-on rate (AOR)** is based on the **amount invested** (deposits, CD, repo): $PV=\frac{FV}{1+\frac{Days}{Year}AOR}$.
+fr9m2|>> A T-bill, 91 days, FV 10 million, DR 2.25%, 360-day basis. PV = 10×(1 − 0.25278×0.0225) = 9.943 million.
+nceb1|**Bond equivalent yield** is an add-on rate on a 365-day basis, a common denominator for comparison:
+xu7e0|>> The same T-bill: BEY = (365/91)×(10 − 9.943125)/9.943125 = 2.294%.
+bxlsn|**How to compare**: compute the PV → convert everything to an AOR on 365 days.
+2sc68|!! A DR always **understates** the investor's return: it divides by face value, which is larger than the amount invested. With equal numbers an instrument quoted by DR yields more than one quoted by AOR.
+xjbm6|Converting to the other basis: 365 = 360 × 365/360.
+obm7w|Floater coupon :: \frac{(MRR+QM)\times FV}{m} :: QM is fixed
+mvjmh|Floater discount rate :: \frac{MRR+DM}{m} :: DM changes with credit risk
+v1kpm|Discount rate :: PV=FV\left(1-\tfrac{Days}{Year}DR\right) :: based on face value
+jgub0|Add-on rate :: AOR=\tfrac{Year}{Days}\cdot\tfrac{FV-PV}{PV} :: based on the amount invested
+a89fi|Quoted margin :: a fixed add-on to the rate under the contract
+t4w6o|Discount (required) margin :: the add-on the market requires today
+wj9jg|Add-on rate :: simple interest on the amount invested
+r6jpr|Discount rate basis :: a yield expressed as a share of face value
+1hfvx|Market reference rate (MRR) :: a base floating rate, such as SOFR
+ekwz8|> It pays more than the market requires.
+tyi1p|> 1 million × (1 − 0.5 × 0.04). 980 392 comes from an add-on rate.
+ckbb3|> (365/90) × 1.5/98.5 = 6.18%. 6.00% is the discount rate on 360.
+ilbhz|> The coupon catches up with the market. The quoted margin is what stays fixed.
+ra6q3|> The base of a DR is larger than the amount invested, so the true return is higher.
+uxs5v|> Only the MRR is reset; the margin is fixed.
+1f857|> 5 million × (1 + 0.03 × 120/360).
+0wawa|> This is the bond equivalent yield.
+e2qgh|%% Three curves describe the same thing. Being able to move from any one to any other gives guaranteed marks.
+i76y7|## Three curves
+fbl74|- **Spot (zero) curve**: yields on zero-coupon government bonds. Each payment has its own rate.
+yqo9l|- **Par curve**: the coupon at which a bond is worth exactly par.
+p9qbx|- **Forward curve**: rates for future periods built into spot rates.
+57pig|**No-arbitrage price**: discount each payment at its own spot rate.
+5b21t|>> Spot: 2%, 3%, 4%. A 3-year bond, coupon 5: 5/1.02 + 5/1.0609 + 105/1.124864 = 102.96. YTM = 3.93%.
+qvz8f|The YTM is a kind of average of spot rates, closer to the last one, where the main payment is.
+g7mak|## Spot → par
+dehaq|>> For the same rates: DF = 0.98039; 0.94260; 0.88900. Par rate = (1 − 0.88900)/2.81199 = 3.95%.
+7hrze|## Par → spot: bootstrapping
+mkz3s|Move from short to long. Given a 1-year par rate of 2% and a 2-year par rate of 3%: $100=\frac{3}{1.02}+\frac{103}{(1+z_2)^2}$ → z₂ = 3.015%.
+812kh|## Spot ↔ forward
+d0r2e|The notation **2y1y** is a rate for 1 year starting in 2 years.
+roivb|In the other direction: $(1+z_3)^3=(1+1y)(1+1y1y)(1+2y1y)$, so spot is the geometric mean of forwards.
+iu2em|>> Forwards 2%, 4%, 5% → z₃ = (1.02×1.04×1.05)^{1/3} − 1 = 3.66%.
+asuom|## How they are placed
+dtj49|| Spot curve | Order |
+a3ou3|| Upward | forward > spot > par |
+qzcfb|| Flat | all equal |
+2biav|| Downward | forward < spot < par |
+x7i6a|!! A forward rate is the **breakeven rate** between “invest for long” and “invest short and roll over”. If you expect the future rate to be **below** the forward, invest for long.
+47k37|Price from spot rates :: \sum\frac{CF_t}{(1+z_t)^t} :: the no-arbitrage price
+dh0y5|Par rate :: \frac{1-DF_N}{\sum DF_t} :: DF are discount factors
+3gzi1|Spot and forward :: (1+z_B)^B=(1+z_A)^A(1+IFR)^{B-A} :: 2y1y: A = 2, B = 3
+9cizr|Spot from forwards :: z_N=\left[\prod(1+f_i)\right]^{1/N}-1 :: the geometric mean
+z23i3|Spot curve :: rates on zero-coupon securities by maturity
+l3ngf|Par curve :: coupon rates of bonds priced at 100
+zqh45|Implied forward rate :: the future rate that follows from two spot rates
+vku2z|Bootstrapping :: deriving spot rates one after another from par rates
+drt2w|> 6/1.03 + 106/1.0816 = 103.83. 103.77 discounts both payments at 4%.
+2hca5|> Early coupons are discounted at low rates. forward > spot > par.
+jm9fv|> At this rate both routes give the same result.
+ba5ti|> The market promises more than the investor expects, so lock it in for the full term.
+sl8uz|> Almost all the weight is on the last payment.
+7zbho|%% What a bond's return is made of and why Macaulay duration is the balance point of two risks.
+xaa2v|## Three sources of return
+bhiv1|1. Coupons and principal. 2. **Reinvestment** of coupons. 3. A **gain or loss** on a sale before maturity.
+wfj14|$$\text{Horizon yield}=\left(\frac{\text{Coupons with reinvestment}+\text{Sale price}}{\text{Purchase price}}\right)^{1/T}-1$$
+vzo1g|| Investor | Yields did not change | Result |
+7fn0o|| to maturity, reinvests at the YTM | — | earns the YTM |
+844oe|| sells early, same YTM | the price is on the trajectory | earns the YTM |
+pgug7|| yields changed | depends on the horizon | more or less than the YTM |
+ky061|>> 10 years, coupon 8%, YTM 10.40%, price 85.50. Reinvesting at 10.40% to maturity gives exactly 10.40%. If yields rise at once to 11.40%, an investor who holds to maturity earns more (10.70%), and one who sells after 4 years earns less (9.67%).
+lkd6u|## Two risks pull in different directions
+zipba|| Yields rose | Reinvestment | Sale price |
+vmaao|| Effect | **better** | **worse** |
+dwltc|- **A short horizon** → the main risk is price. - **A long one** → the main risk is reinvestment.
+zm463|The weighted average time until the cash is received; the weights are the PV share of each payment:
+ljnvg|>> 3 years, coupon 6, YTM 6%, price 100. PV: 5.660; 5.340; 89.000. MacDur = 0.0566 + 0.1068 + 2.67 = 2.833 years.
+j3024|The key property: **when the horizon equals MacDur, price risk and reinvestment risk offset each other** (for one parallel shift).
+aqh1d|| Gap | What dominates | Bad if yields |
+4n0a9|| > 0 | price risk | **rise** |
+z45b3|| = 0 | they offset | — |
+0wb21|| < 0 | reinvestment risk | **fall** |
+n8784|!! For a zero-coupon bond MacDur = time to maturity: there is nothing to reinvest.
+xeb7l|The gain or loss on a sale is measured from the **carrying value** (the price on the constant-yield trajectory), not from the purchase price.
+5nnmn|Horizon yield :: \left(\frac{\text{FV of coupons}+\text{Sale}}{\text{Purchase}}\right)^{1/T}-1 :: the realized return
+7wq13|Macaulay duration :: \sum t\frac{PV(CF_t)}{PV^{Full}} :: in years
+qr6vi|Duration gap :: MacDur-\text{Horizon} :: a plus means we fear rising yields
+x5vb4|Reinvestment risk :: the risk of reinvesting coupons at a lower rate
+0equw|Horizon yield :: the actual annual return over the holding period
+yv3ci|Carrying value :: the price on the constant-yield trajectory
+zds3n|Duration gap :: the difference between Macaulay duration and the horizon
+byan0|> Gap of +3: price risk dominates.
+v1qk3|> Only the two interest rate effects offset each other.
+jeneg|> One payment means all the weight is on the last date.
+dafxp|> Coupons are reinvested at more, and the price at maturity is still 100.
+m1ibk|> There is no gain or loss relative to the trajectory.
+eimbq|> PV: 9.09 and 90.91 → (9.09 + 181.82)/100 = 1.909.
+5do3l|> Reinvestment at lower rates dominates.
+nvx62|> At maturity the price equals the carrying value, so there is no gain relative to the trajectory.
+vbgsn|%% How much the price changes when the yield moves. The most used number in the world of bonds.
+k4ywi|$r$ is the yield **per coupon period**.
+8jfd9|>> MacDur 2.833, YTM 6% with annual coupons → ModDur 2.673. Yields +0.5% → price ≈ −1.34%.
+cqfx6|Without a payment table: move the yield up and down and look at the prices.
+2ktc2|>> PV₀ = 100; at −0.1% the price is 100.45; at +0.1% it is 99.56. ApproxModDur = 0.89/(2×0.001×100) = 4.45.
+xwdlz|## Money duration and PVBP
+okv31|$$MoneyDur=ModDur\times PV^{Full},\qquad PVBP=\frac{PV_--PV_+}{2}\ \text{for a 1 bp move}$$
+vzxro|PVBP is how much **money** a move of 0.01% brings.
+xln83|>> A position of 10 million, ModDur 4.45: MoneyDur = 44.5 million; PVBP = 4 450. Yields +20 bps → a loss of ≈ 89 000.
+adrqk|## What it depends on
+92bx0|| What rises | Duration |
+0c3i5|| Time to maturity | **rises** (for deep-discount very long bonds it may fall) |
+qrl8p|| Coupon | **falls**: more money earlier |
+fx4an|| Yield | **falls**: distant payments lose more value |
+2fskz|| Share of the period since the coupon (t/T) | falls smoothly and jumps on the coupon date |
+sza7j|**Perpetuity**: MacDur = $\frac{1+r}{r}$. **Zero**: MacDur = maturity. **Floater**: MacDur ≈ the fraction of the period to the next reset, almost zero.
+c4zgc|>> A perpetual at 5%: 1.05/0.05 = 21 years.
+i4wpe|!! The sign: yields up means a minus. ModDur 7 and a rise of 1% → **−7%**. Percentages and basis points (100 bps = 1%) are confused more often than formulas.
+dk12w|Modified duration :: \frac{MacDur}{1+r} :: r is per coupon period
+ifn3b|Price change :: \%\Delta PV\approx-ModDur\times\Delta y :: a first approximation
+wg917|Approx. ModDur :: \frac{PV_--PV_+}{2\,\Delta y\,PV_0} :: PV₋ is after a fall in yield
+tgwej|Money duration :: ModDur\times PV^{Full} :: in currency
+v3lcb|PVBP :: MoneyDur\times0.0001 :: the price of one basis point
+cl17s|Perpetuity :: MacDur=\frac{1+r}{r} :: a perpetual bond
+c2ovk|Modified duration :: the percentage change in price for a 1% change in yield
+nirf1|Money duration :: the change in value in money
+bqx5d|Price value of a basis point :: the change in price for a move of 0.01%
+7nh42|> All three features raise duration.
+38q9a|> 8.40/1.025 = 8.195. Divide by the rate per period.
+9dxh9|> 20 million × 5 × 0.0001.
+277jo|> The share of distant payments in the price falls.
+osp8y|> There is a quarter until the next reset. Sensitivity to the spread remains.
+z8ehm|%% The second correction to the price forecast and how to compute a portfolio's duration.
+j5qbr|## Why convexity is needed
+bnlj7|Duration is a tangent to the price–yield curve. The real curve is convex, so the tangent always **understates** the price, and the error grows with the size of the move.
+5zpld|>> ModDur 8, convexity 90, yields +1%: −8% + 0.5×90×0.0001 = −8% + 0.45% = −7.55%. Yields −1%: +8.45%.
+rbzdb|!! The convexity adjustment for an ordinary bond is **always positive**: squaring removes the sign. Plug in Δy as a decimal (0.01), not as a percentage.
+kcyka|## What raises convexity
+ba2ep|A longer maturity, a lower coupon, a lower yield: the same things that raise duration. At **equal** duration, the bond whose payments are more **spread out** in time is more convex: a barbell is more convex than a bullet.
+ea5fo|Convexity has a price: other things equal, a more convex bond costs more and yields less. It is worth more when interest rates are **volatile**.
+drzmy|## A portfolio
+vto4z|| Approach | How | Pros and cons |
+74wlg|| By **aggregate cash flow** | add up all payments and compute | right in theory, inconvenient |
+mcoqy|| **Weighted average** of durations (weights by full price) | $\sum w_i ModDur_i$ | simple, but assumes a **parallel shift** of the curve |
+3t15y|>> 40 million with ModDur 3 and 60 million with ModDur 8: 0.4×3 + 0.6×8 = 6.0. A rise in yields of 0.25% ≈ −1.5 million.
+mpgkc|!! If long rates rise more than short ones, the weighted duration misleads: the shift is not parallel. Then you need key rate durations from the next module.
+30wls|Price with convexity :: -ModDur\,\Delta y+\tfrac12Con(\Delta y)^2 :: Δy as a decimal
+7il0n|Approx. convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta y)^2PV_0} :: a sum, not a difference
+kx7yt|Portfolio duration :: \sum w_i\,ModDur_i :: weights by market value
+oq6fv|Convexity :: the curvature of the price–yield relationship
+ru3f1|Money convexity :: convexity in money
+mdepd|Parallel shift :: all rates change by the same amount
+lwouu|Barbell :: a portfolio of short and long bonds
+4i1ci|> The tangent lies below the curve; the actual price is higher.
+p3s69|> It gains more when yields fall and loses less when they rise.
+9p8x6|> Otherwise every bond has its own Δy.
+weu2m|> That is why a barbell is more convex than a bullet.
+3zzo6|> The square of a change in yield is always above zero.
+o9wps|%% When a bond has an option, ordinary duration does not work. And why computed duration of HY lies in a crisis.
+hk5s3|## Effective duration and convexity
+i4xia|For callable and putable bonds and MBS the **payments change** with interest rates, so the YTM is not uniquely defined. Instead the **benchmark curve** is shifted, and prices come from an option model:
+drz6h|| Security | When rates fall | Duration | Convexity |
+z3qtf|| Option-free | the price rises freely | ordinary | positive |
+0ppuo|| **Callable** | the price runs into the call price | **lower** than an ordinary bond | can be **negative** |
+2s8p8|| **Putable** | — (when rates rise, the put supports the price) | lower than an ordinary bond at high rates | positive, above ordinary |
+y23z1|| **MBS** | borrowers repay early | shortens | negative |
+sohtb|>> A callable: PV₀ 101.0; curve −0.25% → 101.6; +0.25% → 99.9. EffDur = 1.7/(2×0.0025×101) = 3.37. EffCon = (101.6 + 99.9 − 202)/(0.00000625×101) = −792: convexity is negative.
+h0f9a|!! Negative convexity: when rates fall, the bond gains **less** than it loses when they rise by the same amount. That is the price of the option sold.
+pyptt|**Partial duration**: the reaction to a move in **one** point of the curve. The sum of all key rate durations = effective duration. It shows the risk of the curve's **shape**.
+zskbb|>> KRD: 2Y 0.5; 5Y 1.5; 10Y 4.0. The curve steepened: 2Y −0.2%, 5Y 0, 10Y +0.3%. ΔPV = +0.1% − 1.2% = −1.1%, although “on average” rates hardly changed.
+wgiul|## Analytical and empirical duration
+425b8|**Analytical** comes from formulas and assumes that the spread does not change. **Empirical** comes from a regression on actual prices. In a crisis government yields fall while spreads widen, so for credit securities **empirical < analytical**; for HY it can be close to zero. For government bonds the two are close.
+dyew1|Effective duration :: \frac{PV_--PV_+}{2\,\Delta Curve\,PV_0} :: a shift of the benchmark curve
+td5xg|Effective convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta Curve)^2PV_0} :: can be negative
+uqg1f|Key rate :: \%\Delta PV=-\sum KRD_i\Delta z_i :: the sum of KRD = EffDur
+y7xre|Effective duration :: sensitivity to a shift of the benchmark curve
+l1crt|Negative convexity :: price growth slows down when rates fall
+u01si|Key rate duration :: sensitivity to one point of the curve
+sbbni|Empirical duration :: duration estimated from actual data
+d9ruk|> The payments depend on rates, so the YTM does not work.
+b6jnd|> The price runs into the call price: negative convexity.
+yifdm|> For a parallel shift effective duration is enough.
+fiwnt|> The rate goes down, the spread goes up, and the effects offset.
+uuj1j|> Moving all points at once is a parallel shift.
+3yhyv|> Money comes back earlier, so price growth is limited.
+ixg5a|%% PD, LGD, expected loss: your everyday work. Here it is important to link them with the spread.
+cm7jp|## What it consists of
+506ko|In money: EL = PD × LGD × Exposure at default. The expected spread ≈ PD × LGD per year.
+8wdoy|>> PD 3%, recovery 40% → LGD 60%, EL = 1.8%. A spread of 2.5% > 1.8% pays more than the expected loss: the rest is for liquidity and risk aversion.
+wucv2|**5 C**: Capacity, Capital, Collateral, Covenants, Character. **Sources of repayment**: operating cash flow, then asset sales, refinancing, support.
+7zkk6|**Illiquidity** (able to pay, but not now) and **insolvency** (assets below debts) are different things.
+2jpy9|## Ratings
+hx81b|A rating is a **relative** assessment. The problem with relying on it alone: it **lags** the market; litigation risk, a debt-funded takeover or a disaster are hard to include; agencies make mistakes; the issuer pays.
+4019k|**Split rating**: agencies disagree.
+wdbty|!! The market usually changes the spread **before** an agency changes the rating.
+xi9la|## The spread
+k9d8l|What moves spreads: the **credit cycle**, the economy, **market conditions** (risk appetite, dealers), supply, the issuer's quality.
+yjhcw|| Phase | Spreads | HY against IG |
+la5ev|| Growth | narrow | the difference is small |
+d7ohu|| Decline | widen | HY widens much more |
+zcxip|Estimating the effect:
+3efju|>> Spread duration 6, convexity 50, spread +100 bps: −6% + 0.25% = −5.75%.
+calmm|Liquidity cost: (Ask − Bid) / Mid.
+fbt13|**HY** is closely linked to equities and the cycle, **IG** to interest rates.
+s8ofb|Effect of the spread :: -ModDur\,\Delta s+\tfrac12Con(\Delta s)^2 :: Δs as a decimal
+1lg79|Credit spread (approximate) :: \approx PD\times LGD :: per year, without premiums
+lp585|Probability of default :: the probability of default over a period
+kxikc|Loss given default :: the share lost in a default
+2ga5q|Recovery rate :: the share that can be recovered
+o2urz|Credit migration risk :: the risk of a downgrade
+l8rkb|Split rating :: different ratings from different agencies
+v67dg|> Weak issuers suffer more.
+p5mhu|> Spreads react earlier.
+8h3qq|> On Moody's scale it is Baa3.
+kv75x|> There is no money now, but assets are sufficient.
+c3gso|> Inflation and the real rate are already in the benchmark.
+hdulp|%% The ability and willingness to pay: five qualitative factors and four groups of figures.
+57m2a|## A sovereign
+2czl0|**Ability to pay** is the economy and reserves. **Willingness to pay** is politics: a sovereign cannot be forced (sovereign immunity), so the second is just as important.
+nkmmg|**Qualitative factors**
+sq6d5|| Factor | Good for the lender |
+0pp4y|| **Institutions and policy** | the rule of law, predictability, a culture of repaying debt |
+hd5ph|| **Fiscal flexibility** | collects taxes, controls spending |
+4tk2t|| **Monetary effectiveness** | an independent central bank, trust in the currency |
+4cs9c|| **Economic flexibility** | high income per person, diversification, growth |
+ecjyg|| **External status** | a reserve currency, low geopolitical risk |
+bz0s2|**Quantitative**
+onoa7|| Group | Measures |
+3ea4c|| **Economic growth and stability** | size of the economy, income per person, growth and its volatility |
+c5yyo|| **External stability** | reserves/GDP, reserves/external debt, current account, long-term external debt to GDP |
+ngyzh|>> Country A: debt 60% of GDP, 80% in dollars, reserves of 2 months of imports. Country B: debt 110% of GDP, almost all in its own reserve currency. A is more likely to default despite the smaller debt.
+v8q2s|!! Debt/GDP by itself says little. Look at the **currency** of the debt, reserves, and interest as a share of budget revenue.
+sw29v|## Non-sovereign issuers
+yoeqk|- **Agencies**: the rating is close to the sovereign's if there is a legal role and support.
+xhuaj|- **Banks and state-owned companies**: assessed on their own plus the probability of support.
+py7c8|- **Supranational**: the quality of member countries and their capital.
+yk700|- **Regional governments**: for **GO bonds** look at the tax base, the regional economy, the budget, debt, pensions. A region does not print money and is often **required** to balance its budget.
+4wrnw|- **Revenue bonds**: the project feeds itself. The key measure is **DSCR** = the project's net income / debt payments. There is no right to collect taxes, so the risk is higher than for GO.
+rdevi|>> An airport's net income is 90, debt payments are 60: DSCR 1.5.
+y0psr|Project DSCR :: \frac{\text{Net project revenue}}{\text{Debt service}} :: above 1 there is enough for the debt
+a9i54|Willingness to pay :: a sovereign's readiness to meet its obligations
+h2idd|Fiscal strength :: debt and interest relative to GDP and budget revenue
+07ftq|External stability :: a country's reserves and external debt
+j1ofu|Debt service coverage ratio :: project income relative to debt payments
+p56su|> A sovereign cannot be forced through a court the way a company can.
+d5e23|> But it can pay with inflated money, so that risk remains.
+73udl|> The others are fiscal strength and economic stability.
+bhuik|> The whole tax base against a single project.
+4u7ue|> A considerable part of taxes goes to creditors.
+20qjz|> So the deficit cannot be covered by printing money.
+kjchn|> Members provide the capital and guarantees.
+ei1t8|%% What you do every day, in exam format: factors, ratios, ranking, notching.
+27lhc|## Qualitative factors
+plutq|**Business model** is the stability of demand; then **industry competition**; **business risk** is deviations of revenue and margins; **corporate governance** is the attitude to creditors, covenants, aggressive accounting and tax.
+4jowa|## Quantitative factors
+yzucv|A forecast in three ways: top-down, bottom-up, hybrid; then a stress scenario.
+fzr9v|| Group | Ratios |
+g2eiy|**FFO** = NI from continuing operations + depreciation + deferred tax + other noncash items. **RCF** = CFO before changes in working capital − dividends.
+au58q|Lower leverage and higher coverage are better. What matters is not one year but the **trend** and swings over the cycle.
+a3qlg|>> A: EBIT 100, interest 20, debt 300, EBITDA 150. B: EBIT 90, interest 30, debt 500, EBITDA 140. Coverage: 5.0 and 3.0. Debt/EBITDA: 2.0 and 3.6. A is safer.
+boc7o|!! Among collateral and covenants it is easy to forget the main thing: first the **probability of default** (operating cash flow), then the **loss given default** (collateral and ranking).
+rxsz2|## Ranking
+j248z|| Rank | What it is |
+fa4qq|| 1. **First lien / senior secured** | specific collateral |
+vldxk|| 2. **Second lien secured** | the same collateral, second in line |
+scjwl|| 3. **Senior unsecured** | a general claim on assets |
+enl31|| 4. **Senior subordinated, subordinated** | after senior debt |
+treif|| 5. **Junior subordinated** | the last before preferred |
+wsu24|Within a rank claims are **pari passu**. In practice a restructuring breaks the order: to save time junior creditors get a piece, and recovery differs from theory.
+nttkr|**Recovery** is lower for companies without tangible assets and in a recession (more defaults mean lower asset prices).
+h2wt8|## Issuer and issue rating, notching
+iwkq8|The **issuer credit rating** (corporate family) is usually for senior unsecured debt. An **issue rating** is for a specific security and takes ranking into account. The adjustment up or down is **notching**. It is larger for HY: default is more likely, so losses matter more.
+rkrv6|**Structural subordination**: a **holding company's** debt is in effect junior to a subsidiary's debt, because money comes up as dividends after payments to the subsidiary's creditors.
+4uhz6|>> The holding borrowed from investors, while the plant and the cash are in a subsidiary that has its own banks with a covenant on dividends. The subsidiary's banks will be paid first.
+pjtlj|Debt/EBITDA :: \frac{\text{Total debt}}{EBITDA} :: lower is better
+sltkh|EBIT coverage :: \frac{EBIT}{Interest} :: higher is better
+6c7bq|RCF / Net debt :: \frac{RCF}{Debt-Cash} :: cash after dividends to net debt
+rvt7j|Notching :: moving an issue's rating relative to the issuer's rating
+aswjs|Structural subordination :: a holding's debt is junior to the subsidiary's debt
+4e5v0|Second lien :: collateral with second priority
+17kzi|Priority of claims :: the order of satisfying claims in a bankruptcy
+r3p2v|Retained cash flow :: operating cash flow after dividends
+x2fpm|> First in line and with collateral.
+3kgiq|> The subsidiary's creditors are closer to the cash flow.
+u7qv5|> P: 2.5× and 4.0×; Q: 3.2× and 3.1×.
+el1so|> A AAA issuer almost never gets to default.
+yutbk|> Debt grows faster than earnings.
+xb9yn|> On an equal footing.
+msrmd|> A long bankruptcy destroys more value.
+zk5sq|> How the company treated its creditors in the past.
+a4qvm|%% How a bond is made from thousands of loans and who takes part.
+ml7po|## The mechanics
+eyelq|1. A bank (**originator**) made the loans. 2. It sells the pool to a **special purpose entity (SPE)**, a **true sale**. 3. The SPE issues **ABS** and uses that money to pay the bank. 4. Borrowers' payments go to investors.
+fu960|| Participant | Role |
+epqiz|| **Seller / originator** | made and sold the loans |
+ewjws|| **SPE / issuer / trust** | owns the pool, issues the securities |
+0mh7l|| **Servicer** | collects payments, works with late payers |
+zlxpd|| **Trustee** | holds the assets, monitors the contract |
+yifkm|| Lawyers, auditor, rating agency, underwriter, guarantor | support |
+q0tot|**Bankruptcy remote**: if the bank fails, its creditors cannot reach the pool. So ABS can have a **higher** rating than the bank itself.
+uoyle|## Who benefits
+p0w6f|| Who | What they get |
+xhy98|| **The bank** | removes assets and frees capital, fees, new money for loans, a source of funding |
+wowlc|| **The investor** | access to assets without making loans, a choice of risk and maturity, liquidity |
+m0xeu|| **The economy** | cheaper credit, less dependence on banks, the market prices the risk |
+wmki7|Risks: **timing** (early repayments or delays) and **credit** (defaults in the pool). And a systemic one: in 2008 the risk was spread around, but nobody knew who had it.
+n3l2b|## Tranching
+ckj9x|**Subordination**: losses first hit the junior tranche (**equity / first loss**), then the mezzanine, and the senior last.
+2ja7v|>> Pool of 100: senior 80, mezzanine 12, equity 8. Losses of 11: equity loses 8 (everything), mezzanine 3, senior 0.
+9hfkc|**Time tranching** splits maturity risk, **credit tranching** splits default risk.
+sd10w|!! Securitization **redistributes** risk; it does not destroy it. The tranches' risks add up to the risk of the pool.
+37rod|Special purpose entity :: a separate company that owns the pool of assets
+ibp8z|True sale :: a full sale of assets that protects from the seller's bankruptcy
+p8xfq|Servicer :: collects payments from borrowers
+fyhtg|Credit tranching :: splitting default risk between tranches
+wjlhl|Bankruptcy remoteness :: the pool's independence from the seller's bankruptcy
+gp3fz|> The originator sold the loans and no longer owns them.
+swlpi|> The first 15 go to equity, the next 10 to the mezzanine.
+xi4ao|> It is often the bank itself, but in another role.
+zwyeb|> The risk has not gone anywhere; investors have it.
+xernt|> Time tranching is about early repayments.
+1dgan|> Tranches for different risk appetites and maturities.
+0p162|> A repo is a secured loan.
+vrnjz|%% Credit cards, car loans, solar panels, CLOs. What matters is the types of enhancement and how a covered bond differs from ABS.
+wumjp|Issued by a bank; the pool (mortgages) **stays on its balance sheet** but is ring-fenced.
+qkhlx|| Where the pool is | on the bank's balance sheet | with the SPE |
+kzizp|| Claim | **dual recourse**: to the pool **and** to the bank | to the pool only |
+y7nze|| Bad loans | the bank **replaces** them (dynamic pool) | no |
+h3zim|| Maturity | predictable | depends on early repayments |
+9lk0w|| Yield | lower | higher |
+vgjpu|If the bank defaults: **hard bullet** (payment on time or default), **soft bullet** (a deferral of up to a year), **conditional pass-through** (as cash comes in from the pool).
+5u2gc|## Credit enhancement (internal)
+kqe2h|- **Subordination**: junior tranches take the first hit.
+rv03r|- **Overcollateralization**: more assets than securities.
+fkwxk|- **Excess spread**: borrowers pay more than investors receive; the rest absorbs losses.
+n3wle|- **Reserve account**: money set aside.
+vx2jy|External: a guarantee, insurance, a letter of credit. Weaker, because it depends on the guarantor.
+uw9ej|>> A pool of 105 million, securities of 100 million: overcollateralization of 5 million, or 5%.
+3li9g|## Types of non-mortgage ABS
+k9zvt|| Amortization | **no** (revolving) | yes, monthly | yes |
+hkomj|| Lockout | yes: principal is reinvested in new balances and investors get only interest | no | there may be prefunding |
+hwj8g|| Maturity risk | after the lockout; early amortization if performance is poor | low: early repayment is rarer | — |
+d9gqu|**Early (rapid) amortization**: if defaults exceed a threshold, principal is returned at once to protect investors.
+kj9zb|Backed by debt: bonds (CBO), company loans (**CLO**), other ABS (structured finance CDO). There is a **collateral manager** who buys and sells assets, so the cash flow depends on their skill and not only on the pool.
+tcwzg|Income of the equity tranche = income of the pool − payments to seniors − fees. It works like leverage.
+xw1q4|**CLO tests**: coverage (are assets and interest sufficient) and diversity. If a test fails, cash is diverted to repay the senior tranche.
+ez1rc|>> A pool of 100 at 8%; senior 75 at 5%, mezzanine 15 at 7%, equity 10. Income 8 − 3.75 − 1.05 = 3.2 → 32% on equity before losses. Defaults of 3% bring it down almost to zero.
+f6l7b|!! ABS pays from borrowers' payments; a CDO also depends on the manager's decisions. That adds management risk.
+u3iqm|Covered bond :: a bank's bond with a collateral pool on its balance sheet
+dxwyq|Dual recourse :: a claim on both the pool and the issuer
+dop04|Overcollateralization :: the value of the pool is larger than the issue
+28eir|Excess spread :: the difference between the pool's interest and payments to investors
+hp8vr|Lockout period :: the period when principal is not returned to investors
+pjixg|Collateralized loan obligation :: a CDO made of corporate loans
+yk8tw|> Principal is used to buy new balances.
+d759r|> There are 40 million more assets.
+zfhh0|> The assets inside are bought and sold.
+3zqxo|> The risk is lower: the bank is liable and replaces bad loans.
+ejd4l|> Investors start getting principal back.
+hd762|> The first line of defense against losses.
+jd2sm|%% Early repayment is the central risk. CMO tranches split it but do not remove it.
+v7ei3|## Prepayment risk: two sides
+4mj7m|| | Rates fall | Rates rise |
+fvf2x|| Borrowers | refinance, repay earlier | keep the cheap mortgage |
+obb4l|| Risk | **Contraction risk**: money came early and is reinvested at less | **Extension risk**: money came late, high rates are missed |
+e1izy|| For the investor | the price rises less | the price falls more |
+e1rjl|Hence the **negative convexity**.
+3sapd|## Mortgages
+p9z85|**LTV** = loan / value of the home (lower is better, more own money). **DTI** = debt payments / income (lower is better). **Agency RMBS**: a government or quasi-government guarantee, loans meet standards. **Non-agency**: no guarantee, so subordination and other enhancements are needed.
+1hpm5|Rights: **recourse** (the bank can also claim other property) and **non-recourse** (only the home, an incentive to “hand over the keys” if its price falls below the debt).
+e00jq|>> A home worth 200, a loan of 160: LTV 80%. Income of 5 a month, debt payments of 1.5: DTI 30%.
+vjxke|Payments on the pool, less servicing and the guarantee, pass through to investors pro rata. **Pass-through rate** < **weighted average coupon (WAC)**. **Weighted average maturity (WAM)** is the average remaining term weighted by balances.
+2rlic|Speed of repayment: **SMM** is monthly, **CPR** is annual. **PSA 100** is the benchmark, 150 is 1.5 times faster.
+u9nch|## CMO: splitting maturity
+hwhby|| Structure | How it works |
+ad4kp|| **Sequential-pay** | all principal goes first to tranche A, then B, C. A is protected from extension, the last one from contraction |
+dvgux|| **PAC** (planned amortization class) | a stable schedule within a band of speeds |
+rkw9s|| **Support (companion)** | absorbs excess and shortfall for the PAC: the highest maturity risk, a higher yield |
+s4nr3|| **Z-tranche** | interest accrues until senior tranches are repaid |
+itm14|| **PO / IO** | principal only / interest only |
+68gh1|| **Floater / inverse floater** | a floating coupon and an inverse one |
+0pf5u|!! An **IO** loses value when rates **fall**: mortgages are repaid and there is no more interest. A **PO** does the opposite and gains.
+v5j14|Commercial real estate is analyzed by property: **DSCR** = NOI / debt service, **LTV**. There is **call protection**: prepayment lockout, defeasance, penalties. The key risk is **balloon risk**: a large balance at the end must be refinanced; if that fails, the term is extended.
+8ynqe|>> NOI 12, debt payments 8 → DSCR 1.5. Loan 100, value 160 → LTV 62.5%.
+2uxal|LTV :: \frac{\text{Loan}}{\text{Property value}} :: lower is safer
+azl54|DTI :: \frac{\text{Monthly debt payments}}{\text{Gross income}} :: lower is safer
+irjse|DSCR :: \frac{NOI}{\text{Debt service}} :: the main one for CMBS
+gagdw|Contraction risk :: money comes back earlier when rates fall
+huk6j|Extension risk :: money comes back later when rates rise
+cj0bm|Pass-through rate :: the investor's coupon: the pool's rate less costs
+4cc5w|PAC tranche :: a tranche with a stable schedule
+w5md4|Support tranche :: absorbs swings in early repayments
+73o3c|Balloon risk :: the risk of not refinancing the balance at the end of the term
+hjnry|> Refinancing speeds up the return of principal.
+mcuuh|> The support tranche pays more for that.
+g67q4|> It receives principal first even if repayments slow down.
+csz68|> Credit risk is covered by the guarantee; maturity risk remains.
+e5u1l|> No balance, no interest.
+ue77c|> Lockout, defeasance, penalties. There are few loans, so the property's income is analyzed.
