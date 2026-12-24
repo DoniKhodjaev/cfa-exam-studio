@@ -1,0 +1,462 @@
+dswr4|%% Which information is where, who is responsible for it, and how audit opinions differ.
+jd1nf|## Six steps of the analysis
+n13bs|1. **Purpose and context**: which question, for whom, in what format. 2. **Collect data**. 3. **Process data**: adjustments, ratios, charts. 4. **Analyze and interpret**. 5. **Conclusions and recommendations**. 6. **Follow-up**.
+msfc9|## What the statements include
+axbo4|| Statement | What it shows |
+unwjj|| **Balance sheet** | assets, liabilities and equity **at a date** |
+7aqnq|| **Income statement** | the result **for a period** |
+r21kw|| **Statement of comprehensive income** | profit + **OCI** (revaluations, currency differences, part of pensions) |
+wiatj|| **Statement of changes in equity** | movements in equity |
+k12qg|| **Cash flow statement** | operating, investing and financing cash flows |
+rsj8y|| **Notes** | accounting policies, estimates, segments, events after the date |
+9a7qk|**MD&A** (management commentary) covers trends, liquidity and risks; it is usually **unaudited**. The **proxy statement** covers matters to be voted on, compensation, the board. **Segment reporting**: a segment is disclosed if it accounts for ≥ 10% of revenue, assets or profit.
+1smsl|SEC documents: **10-K** (year), **10-Q** (quarter, unaudited), **8-K** (an important event), **DEF 14A** (proxy).
+xvins|## The audit opinion
+pleou|| Opinion | When |
+p16g9|| **Unqualified (unmodified)** | the statements are fair in all material respects |
+mvwg5|| **Qualified** | there is a specific exception |
+k3vzu|| **Adverse** | the statements are materially misstated |
+6dgac|| **Disclaimer of opinion** | the auditor could not form an opinion |
+bybas|An audit gives **reasonable assurance**, not a guarantee. **Management** is responsible for the statements, not the auditor. **Key audit matters** are the most difficult areas of the audit.
+78847|!! A clean opinion does not mean that the company is good or that its shares are worth buying. It only means that the figures are fairly presented under the rules.
+4gzbk|## Who sets the rules
+7c460|**IASB** → IFRS, **FASB** → US GAAP. These are standard-setters. **Regulators** (SEC, FCA) enforce the rules; **IOSCO** coordinates them. The qualities of useful information are **relevance** (including materiality) and **faithful representation**; comparability, verifiability, timeliness and understandability enhance them.
+prrdn|Other sources: investor calls, press releases, industry reports, **peer companies**, your own checks (suppliers, customers).
+blx2l|Other comprehensive income :: income and expenses that bypass the income statement
+udn6o|MD&A :: management's commentary on the statements, usually unaudited
+n0qvh|Qualified opinion :: an audit opinion with an exception
+8nfw8|Materiality :: whether the information affects a user's decision
+aepv5|Proxy statement :: a document for voting: board, compensation
+zgqw3|> The notes are part of the statements and are audited. MD&A is management's commentary.
+3n7ox|> The misstatement is material and pervasive, so the opinion is adverse. A disclaimer is given when no opinion could be formed.
+flhnc|> The proxy statement is sent to shareholders before a vote.
+o999h|> The auditor expresses an opinion, but management prepares the statements.
+hsqe3|> Profit does not see them until a sale (for debt securities); they go to OCI.
+osm11|> The IASB writes IFRS. The SEC is a regulator, and IOSCO coordinates regulators.
+8muai|> Raw data are turned into data fit for analysis.
+s7an4|> The other four only enhance usefulness.
+ejudz|%% Revenue recognition, capitalizing or expensing, one-off items and EPS. The most computational module of FSA.
+tzza9|## Revenue: five steps
+rksu3|1. Identify the **contract**. 2. Identify the **performance obligations**. 3. Determine the **transaction price** (allowing for likely discounts and returns). 4. **Allocate** the price to the obligations. 5. Recognize revenue when the obligation is **satisfied**, at a point in time or over time.
+cn0vo|A long-term contract: revenue by degree of completion, for example by the share of costs.
+cbyxp|>> A contract of 100, planned costs of 80, 20 spent in the year. 25% complete: revenue 25, costs 20, profit 5.
+mbb60|**Principal or agent?** A principal controls the goods before the transfer and shows revenue **gross**. An agent shows only its commission, **net**. Profit is unaffected, margins change a lot.
+ytr9n|Money received earlier → a liability, **unearned (deferred) revenue**.
+muokz|## Costs: expense or capitalize
+pkt2i|| | Capitalize | Expense at once |
+wwabk|| Profit in the first year | higher | lower |
+22a25|| Profit later | lower (depreciation) | higher |
+qxa3i|| Assets and equity | higher | lower |
+l67p9|| **CFO** | **higher** | lower |
+zsap7|| **CFI** | **lower** | higher |
+6y2v4|| Total cash flow | the same (ignoring tax) | the same |
+gaodr|| Volatility of profit | lower | higher |
+wkpu1|**Capitalized interest** on an asset under construction goes to CFI instead of CFO and inflates coverage. An analyst adds it back to interest.
+94wcj|## One-off items
+t12yi|- **Discontinued operations**: a separate line, **net of tax**, excluded from the forecast.
+kv4xg|- **Unusual or infrequent items**: within operating items, before tax, with disclosure.
+rvizo|- **Change in accounting policy**: **retrospective**, the past is restated.
+4015j|- **Change in an estimate** (useful life): **prospective**, only going forward.
+e5zdb|- **Correction of an error**: prior statements are restated, a sign of weak controls.
+wewfw|A split and a stock dividend are applied **from the start of the year** to all shares that existed before them. A new issue and a buyback count from the date of the transaction.
+canyn|**Diluted EPS** asks “what if everyone converts into shares”:
+7zc8y|- **Convertible preferred** (if-converted): do not subtract the dividend, add the shares.
+8nolt|- **Convertible debt**: add back after-tax interest, add the shares.
+az5eg|- **Options** (treasury stock method): new shares = $N\left(1-\frac{\text{Exercise}}{\text{Avg price}}\right)$.
+256j0|>> NI = 1 000, preferred 100, 400 shares. Options on 100 shares at 30 with an average price of 40. Basic = 900/400 = 2.25. New shares 100×(1 − 30/40) = 25. Diluted = 900/425 = 2.12.
+ddnj2|!! **Antidilutive** securities (those that **raise** EPS) are left out. Diluted EPS is never above basic.
+12g38|## Common-size and margins
+razwr|Each line ÷ revenue. **Gross margin, operating margin, pretax margin, net margin** show at which level profit is lost.
+qou9e|Basic EPS :: \frac{NI-D_{pref}}{\text{WA shares}} :: preferred dividends only
+wfm4j|Diluted EPS (debt) :: \frac{NI-D_{pref}+Int(1-t)}{\text{WA shares}+\text{conv. shares}} :: if-converted
+2d3zv|Treasury stock method :: \Delta\text{shares}=N\left(1-\frac{X}{P_{avg}}\right) :: when X < P
+xf8to|Net profit margin :: \frac{NI}{Revenue} :: each line ÷ revenue
+4uhb9|Performance obligation :: a promise to transfer a distinct good or service
+reqp7|Capitalize :: to record a cost as an asset and expense it gradually
+r5qb1|Discontinued operations :: a part of the business being disposed of, a separate after-tax line
+zcsx0|Antidilutive security :: a security whose conversion would raise EPS
+wgps6|Treasury stock method :: options are exercised and the proceeds buy back shares at the average price
+kaa35|> The outflow moves from CFO to CFI, and the expense in profit is postponed.
+g3tis|> The weighted average is 120 000 shares; 450 000/120 000 = 3.75.
+w4res|> It does not control the goods, so it is an agent with net revenue.
+mswkk|> This is a change in an estimate, not in policy.
+bywgk|> 120/480 = 25% × 600 = 150. 30 is the profit.
+0o4aj|> A separate line after profit from continuing operations.
+qgqch|> 1 090/530 = 2.06 > 2.00, so the security is antidilutive and is excluded. Diluted = basic = 2.00.
+cb5ck|%% Intangible assets, goodwill, financial instruments and the common-size balance sheet.
+i13yn|## Intangible assets
+krod5|| | How it appeared | Accounting |
+iktxh|| **Purchased** | bought separately | at the purchase price |
+xqocr|| **Internally developed** | created in-house | usually an **expense**. IFRS: research is an expense, development may be capitalized if the conditions are met. US GAAP: almost all is expensed, except software |
+eeu8i|| **Acquired in business combination** | together with a company | at fair value; the remainder is goodwill |
+kg98m|**Finite-lived** assets are amortized and tested when there are signs of impairment. **Indefinite-lived** ones (a brand, a license) are not amortized but are tested **every year**.
+y6dbe|$$Goodwill=\text{Purchase price}-\text{Fair value of net identifiable assets}$$
+5gn3a|It is not amortized and is tested for impairment every year. Impairment lowers profit but **not cash**, and it cannot be reversed. If the price is below the value of the assets (a **bargain purchase**), the difference goes straight to profit.
+37utz|>> Bought for 500, fair value of assets 620, of liabilities 200. Goodwill = 500 − 420 = 80.
+q4vd2|!! Analysts often remove goodwill from assets and its write-downs from profit to compare a company that grows by acquisitions with one that grows by itself. Internally generated goodwill **never** appears on the balance sheet.
+ja7qh|## Financial assets
+mr73u|| IFRS category | US GAAP equivalent | Balance sheet | Unrealized gain |
+g1xzo|| **Amortized cost** | Held-to-maturity | amortized cost | not recognized |
+say2r|| **FVOCI** | Available-for-sale (debt only) | fair value | in **OCI** |
+glqob|| **FVPL** | Trading | fair value | in **profit** |
+w76vl|Amortized cost suits a security held for its coupons and principal. Under US GAAP equities are always at fair value through profit. Interest and dividends go to profit in every category.
+8c1um|>> Bought a bond for 1 000, at year end it is worth 1 030, the coupon is 40. FVPL: profit +70. FVOCI: profit +40, OCI +30. Amortized cost: +40.
+3ht5c|## Long-term liabilities
+2forz|Loans and bonds are at **amortized cost**. A **deferred tax liability** is tax that will be paid later. Leases and pensions have separate modules.
+4rel7|## Common-size balance sheet and liquidity
+zoavz|Each line ÷ total assets. It shows the structure: the share of inventory, goodwill, debt. Ratios: current, quick, cash (liquidity); debt-to-equity, debt-to-assets, **financial leverage** = Assets/Equity (solvency).
+2mcvk|The balance sheet does not show market value: some items are at historical cost, and many valuable things (reputation, people) are not there at all.
+awhh9|Goodwill :: P_{acq}-FV(\text{net identifiable assets}) :: assets less liabilities
+mf67a|Financial leverage :: \frac{\text{Avg total assets}}{\text{Avg total equity}} :: the equity multiplier
+bt2ab|Debt-to-equity :: \frac{\text{Total debt}}{\text{Total equity}} :: interest-bearing debt only
+tss0l|Goodwill :: the excess of the purchase price over the value of net assets
+rmn7b|Identifiable intangible :: an intangible asset that can be separated: a patent, a license
+8wktm|FVPL :: fair value with changes shown in profit
+0sy1y|FVOCI :: fair value with changes shown in other comprehensive income
+pg9x7|Common-size balance sheet :: a balance sheet in which each line is a share of assets
+c60k6|> AFS corresponds to FVOCI. Trading goes to profit, HTM nowhere.
+rwtmq|> Research is always an expense; development is capitalized when the conditions are met.
+ert3x|> A noncash expense. A goodwill impairment cannot be reversed.
+5g6v3|> The coupon of 45 + the unrealized gain of 30.
+u9rl8|> There is amortization only when the life is finite.
+dob9t|> Revenue for the income statement, assets for the balance sheet.
+jy750|> This removes a difference that comes only from the way the company grew.
+mkmkz|%% Build CFO by the direct and the indirect method and know where IFRS and US GAAP put interest and dividends.
+z2bk4|## Three sections
+yb7gp|**CFO** is ordinary business. **CFI** is buying and selling long-term assets and financial investments. **CFF** is debt and equity.
+j7x8o|| Item | US GAAP | IFRS |
+vlscg|| Interest **paid** | CFO | CFO **or** CFF |
+4pg37|| Interest **received** | CFO | CFO **or** CFI |
+kgv98|| Dividends **received** | CFO | CFO **or** CFI |
+qhk2o|| Dividends **paid** | **CFF** | CFO **or** CFF |
+m62yf|| Taxes | CFO | CFO, or CFI/CFF if they relate to them |
+p6odn|!! An IFRS company that puts interest paid in CFF shows a higher CFO than an identical one under US GAAP. Bring them to the same basis before comparing.
+f3dod|**Noncash transactions** (buying a building for shares, converting bonds) are not in the statement; they are disclosed separately.
+3nr4b|## The link to the balance sheet
+di3yd|Beginning + additions − reductions = ending. Any unknown line is found this way.
+fuswp|>> Receivables: 100 → 120, revenue 500. Collected from customers = 500 − 20 = **480**.
+rmz3a|## The indirect method (CFO from profit)
+qv7p3|1. Start with **net income**.
+kezg3|2. **+** noncash expenses: depreciation, impairment, an increase in deferred tax liability.
+haf8e|3. **−** a gain (**+** a loss) on the sale of assets: the sale proceeds belong entirely to CFI.
+hl8tl|4. **Working capital**: an increase in a current **asset** is a minus, an increase in a **liability** is a plus.
+1v3x7|>> NI 100, depreciation 30, gain on the sale of a machine 10, receivables +15, inventory −5, payables +8. CFO = 100 + 30 − 10 − 15 + 5 + 8 = 118.
+tnh3n|!! Inventory **fell** → cash was released → a **plus**. For assets the sign is always reversed.
+gxpu9|## The direct method
+7e4cg|| Line | How to get it |
+lnq3m|>> COGS 300, inventory +20, payables +12. Paid to suppliers 300 + 20 − 12 = 308.
+jitpw|Both methods give the **same CFO**. The direct one shows the sources, the indirect one why profit is not equal to cash. Under US GAAP the direct method also requires a reconciliation to profit.
+yspao|## CFI: sale of an asset
+ogrrh|$$\text{Sale proceeds}=\text{Carrying amount of the asset sold}+\text{Gain}$$
+8a3ul|Balance: PP&E gross beginning + purchases − original cost of what was sold = ending. The same for accumulated depreciation.
+d18mb|Indirect method :: CFO=NI+\text{Noncash}-\text{Gains}-\Delta CA+\Delta CL :: operating items only
+wg18a|Cash from customers :: Revenue-\Delta AR+\Delta Unearned :: Δ is ending minus beginning
+83t1x|Cash to suppliers :: COGS+\Delta Inv-\Delta AP :: an outflow
+ec3id|Proceeds from an asset sale :: \text{Book value}+\text{Gain} :: entirely in CFI
+1y81k|Direct method :: CFO from actual receipts and payments
+b77re|Indirect method :: CFO from adjustments to net income
+p5590|Noncash investing and financing :: transactions without cash, disclosed in the notes
+3e2o9|Working capital changes :: changes in receivables, inventory and payables
+ur2hf|> Dividends paid are the only item among interest and dividends that US GAAP puts in CFF.
+6t0s4|> The full sale amount is in CFI, and the gain is subtracted from CFO.
+968eq|> There was no cash, so it is not in the statement itself.
+twt1n|> Under US GAAP only operating.
+citms|> A different presentation, the same total.
+44qfk|%% Assess the quality of cash: where it comes from, where it went, how much is free. FCFF and FCFE will be needed in equity valuation.
+gij2i|## How to read it
+nhi8u|1. The main source: for a mature company it is **CFO**, for a young one CFF.
+r7o8y|2. CFO against net income: CFO **consistently below** NI is a warning sign.
+nllg9|3. What is inside CFO: profit, or a one-off stretching of payables?
+j5sbo|4. CFI: is it investing in growth or selling assets? 5. CFF: does it borrow to pay dividends?
+oqnyp|Common-size: each line ÷ revenue or ÷ total inflows.
+p39rs|>> Profit grows by 15% a year while CFO does not change and receivables grow faster than revenue. Revenue may be recognized too early.
+4h7ta|**FCFF** is cash available to **all** providers of capital:
+ovmzc|**FCFE** is cash available to **shareholders**:
+90dfa|FCInv is purchases of fixed assets less proceeds from selling them.
+mj9mn|>> CFO 200, interest 20, tax 25%, capital spending 90, new debt 50, repaid 15. FCFF = 200 + 15 − 90 = 125. FCFE = 200 − 90 + 35 = 145.
+7j4xy|!! Add back interest **only if** it was subtracted in CFO. Under IFRS, if interest is in CFF, no adjustment is needed.
+8r82z|!! FCFE can be **higher** than FCFF if the company borrows a lot.
+cs3kz|## Ratios
+vm6vd|| Performance | Formula |
+9g0yr|| Coverage | Formula |
+x1dvj|Cash-to-income well below 1 for several years in a row means profit is not turning into cash.
+kf7hy|FCFF from CFO :: CFO+Int(1-t)-FCInv :: add interest if it is in CFO
+uu0w2|FCFF from profit :: NI+NCC+Int(1-t)-FCInv-WCInv :: NCC is noncash charges
+041ct|FCFE :: CFO-FCInv+\text{Net borrowing} :: new debt less repayments
+6pfs2|Cash-to-income :: \frac{CFO}{\text{Operating income}} :: quality of earnings
+mseux|Free cash flow to the firm :: cash for everyone who provided capital
+k12hd|Free cash flow to equity :: cash available to shareholders
+cdcqr|Net borrowing :: new borrowing less repayments
+ju95n|Cash flow quality :: how well profit is backed by cash
+29j6f|> 500 + 30 − 200 = 330. 250 is FCFE.
+63vsz|> Assets and borrowing limits will run out one day.
+oppcn|> Profit is not backed by cash. High depreciation would do the opposite and lift CFO above profit.
+0sx9l|> After capital spending and payments to creditors.
+92v1s|> CFO is already before interest.
+9xvf8|> FCFE = FCFF − after-tax interest + net borrowing.
+9pksg|%% FIFO, LIFO, average cost: how the method changes profit, tax and ratios.
+gldo9|## What the cost includes
+2h8my|**Include**: purchase, conversion, delivery to the warehouse, normal production overhead. **Expense at once**: abnormal waste, storage of finished goods, administration, selling.
+sosa7|## Methods
+abmfw|| | FIFO | LIFO (US GAAP only) | Weighted average |
+ah7id|| In COGS | old prices | new prices | average |
+rallv|| In inventory | new prices | old prices | average |
+pkb6i|**With rising prices and stable inventory:**
+3zmm5|| Measure | FIFO | LIFO |
+2kw5d|| COGS | lower | **higher** |
+pru3k|| Profit and tax | higher | lower |
+h6k14|| Inventory, working capital | higher | lower |
+e1c0w|| **CFO** | lower (more tax) | **higher** |
+u3h0x|| Current ratio | higher | lower |
+9pmws|| Inventory turnover | lower | higher |
+6wqvc|| Debt/Assets | lower | higher |
+c7zqp|With falling prices everything is reversed. FIFO gives the better **balance sheet** (current prices), LIFO the better **income statement** (current costs).
+c2fng|>> Purchases: 10 units at 5, 10 units at 7. Sold 12. FIFO COGS = 50 + 14 = 64; inventory 8×7 = 56. LIFO COGS = 70 + 10 = 80; inventory 40. Average: 12×6 = 72.
+qzh8w|!! The only cash effect of choosing a method is **tax**. Physically the goods and the suppliers are the same.
+1fhf3|Reserve = FIFO inventory − LIFO inventory. Converting a company from LIFO to FIFO:
+b8p3z|- Inventory + reserve; COGS − the **change** in the reserve; equity + reserve × (1 − t); tax + reserve × t.
+3i270|**LIFO liquidation**: more was sold than bought, and cheap old layers entered COGS → the margin rose temporarily and **artificially**.
+tjube|## Write-downs
+1rj04|| Valuation | min(cost, **NRV**) | the same, but lower of cost or market for LIFO and retail |
+chhz7|| Reversal | **allowed** up to the original cost | **not allowed** |
+sxfyl|NRV = selling price − costs to complete and sell.
+fl8dc|>> Cost 100, price 95, selling costs 8. NRV = 87, write-down 13. A year later NRV = 110: IFRS reverses 13 (up to 100), US GAAP keeps 87.
+zngi9|## What to look for in disclosures
+od5ck|Raw materials and work in progress are growing: demand is expected. **Finished** goods grow faster than revenue while raw materials fall: goods are not selling, write-downs lie ahead.
+c0b0s|COGS :: Beg+Purchases-End :: works for any method
+bvuk3|NRV :: \text{Selling price}-\text{Costs to complete and sell} :: compare with cost
+4zskg|FIFO inventory from LIFO :: Inv_{LIFO}+\text{LIFO reserve} :: the reserve is in the notes
+1v9dn|FIFO COGS from LIFO :: COGS_{LIFO}-\Delta\text{LIFO reserve} :: change for the year
+2k5hc|Net realizable value :: the selling price less costs to complete and sell
+hs8o9|LIFO reserve :: the difference between FIFO and LIFO inventory
+su9qx|LIFO liquidation :: old cheap layers are expensed and the margin is temporarily inflated
+a9uk0|Weighted average cost :: the average cost method
+3p2zx|> COGS is higher, profit lower, tax lower, so there is more cash.
+op6jw|> Under US GAAP a reversal is not allowed.
+vv2px|> Delivery is part of the cost. The rest are period expenses.
+6ywu9|> Goods are piling up while purchases are already being cut.
+slfn3|> Old cheap layers entered COGS.
+37bvz|%% Depreciation, impairment, revaluation, disposal. The main thing is how a management decision changes profit today and tomorrow.
+ug6g5|## Depreciation
+ra892|- **Double-declining balance**: 2/Life × the remaining carrying amount; the residual value is **not subtracted**, but you do not go below it.
+54xtp|- **Units-of-production**: by output.
+1ksiq|An accelerated method gives lower profit first and higher profit later. A longer life or a larger residual value → less depreciation → higher profit today.
+j4wan|>> A machine costs 100, residual value 10, 5 years. SL: 18 a year. DDB: year 1 40% × 100 = 40, year 2 40% × 60 = 24.
+wc9o2|**Component depreciation** (required by IFRS): parts with different lives are depreciated separately.
+3vz35|## Models of accounting for PP&E
+dkd0c|| | Cost model | Revaluation model (IFRS only) |
+ynvgc|| On the balance sheet | cost − depreciation − impairment | fair value − subsequent depreciation |
+qh5za|| Increase in value | not shown | to the **revaluation surplus** (OCI), unless it reverses an earlier loss |
+9raog|| Decrease | impairment in profit | first uses up the surplus, then goes to profit |
+bo3on|**Investment property** (IFRS): cost or fair value, with changes in **profit**.
+1gun7|## Impairment
+newrh|| When | Carrying > **recoverable amount** | 1) Carrying > **undiscounted** cash flows |
+1wsbu|| Loss | Carrying − recoverable | 2) Carrying − **fair value** |
+ha75k|| Reversal | allowed (except goodwill) | not allowed for held-for-use |
+pt5iw|>> Carrying 100; undiscounted cash flows 105; PV of cash flows 85; fair value less costs to sell 80. IFRS: recoverable = 85, loss 15. US GAAP: 100 < 105, **no** impairment.
+7odoh|!! The US GAAP test has two steps: first **recoverability** with undiscounted cash flows, and only then the loss. IFRS has one step and is triggered earlier.
+tkrdj|**After an impairment**: assets and equity are lower, and this year's profit and ROA are lower; in later years depreciation is smaller, so profit, ROA and turnover are **higher**. Cash does not change.
+esfx3|## Disposal
+944r4|Sale: gain/loss = proceeds − carrying amount. Abandonment: a loss equal to the carrying amount. **Held for sale**: depreciation stops, valued at the lower of the carrying amount and fair value less costs to sell.
+htol7|## What an analyst computes
+n4225|- Average age ≈ Accumulated depreciation / Depreciation expense.
+9o0un|- Average total life ≈ Gross PP&E / Depreciation expense.
+vqb0k|- Remaining life ≈ Net PP&E / Depreciation expense.
+yltjd|>> Gross 500, accumulated 300, expense 50. Age 6 years, life 10, remaining 4. Large capital spending is coming soon.
+bzlbz|Straight-line :: \frac{Cost-Salvage}{Life} :: the same every year
+uqmuu|DDB :: \frac{2}{Life}\times\text{Beginning book value} :: without subtracting salvage
+dl1w4|Recoverable amount (IFRS) :: \max(FV-CTS,\;VIU) :: loss = carrying − recoverable
+vh5gm|Remaining life :: \frac{\text{Net PP\&E}}{\text{Depreciation}} :: the lower it is, the closer the capital spending
+mz5ud|Impairment :: the carrying amount is above the recoverable amount
+d9uhe|Value in use :: the present value of future cash flows from an asset
+zinog|Revaluation model :: accounting at fair value, IFRS only
+dkltn|Derecognition :: removing an asset from the balance sheet
+gqycu|Salvage (residual) value :: the value at the end of the useful life
+gn35g|> The first step is the recoverability test with undiscounted cash flows.
+q1d6t|> Recoverable = max(160, 175) = 175. The loss is 25.
+pz32a|> Depreciation and assets are lower: the numerator is larger, the denominator smaller.
+u1289|> Year 1: 40% × 50 000 = 20 000. Year 2: 40% × 30 000 = 12 000.
+ns4mc|> Net PP&E 600/80 = 7.5. The full life is 10, the age is 2.5.
+yjwi6|> It goes to the revaluation surplus within equity.
+a2waz|> Less depreciation means higher profit and assets.
+l8bmt|> The lower of the carrying amount and fair value less costs to sell; depreciation has stopped.
+wnzas|%% Three topics where a liability is easy to hide. The exam checks what goes on the balance sheet and into which line of profit.
+rdu8e|## Leases for the lessee
+r52yn|If a lease is longer than a year, a **right-of-use asset** and a **lease liability** = PV of payments appear on the balance sheet.
+yx8z7|| | IFRS (all) and US GAAP **finance lease** | US GAAP **operating lease** |
+86j6o|| In profit | interest + amortization (more at the start) | **one equal** amount in operating expenses |
+4wlcn|| Interest payments | US GAAP: CFO; IFRS: CFO or CFF | CFO |
+e7c2f|| Principal payments | **CFF** | **CFO** |
+eqwya|| EBIT, EBITDA | higher | lower |
+7zovj|It is a **finance lease** (US GAAP) if at least one holds: ownership transfers, a bargain purchase option, the term ≈ most of the asset's life, the PV of payments ≈ all of the fair value, a specialized asset.
+72bfc|>> A payment of 100 at the end of the year, 3 years, 8%. The liability is 257.7. Year one: interest 20.6, amortization 85.9, 106.5 in total. In an operating lease it is exactly 100.
+g23qz|!! A finance lease inflates CFO relative to an operating one: principal payments go to CFF. Total cash flow is the same.
+wkof8|## Leases for the lessor
+ahf5k|**Finance lease**: derecognizes the asset, records a receivable and interest income. **Operating lease**: keeps the asset, records lease income and depreciation.
+fwq6b|## Pensions
+xa0ep|| Promise | a contribution | a **payment** in retirement |
+l0eym|| Who bears the risk | the employee | the **employer** |
+radda|| On the balance sheet | nothing (except unpaid contributions) | **funded status** = fair value of plan assets − obligation |
+7nso6|A deficit (fewer assets) is a net liability. Under IFRS, service cost and net interest go to profit, while **remeasurements** go to OCI and never reach profit.
+b66s9|>> The obligation is 900, plan assets are 750. The balance sheet shows a net liability of 150, and an analyst adds it to debt.
+eqaye|## Share-based compensation
+p4pmy|The expense = **fair value at the grant date**, spread over the period until the rights are earned (the **vesting period**). No cash is paid, but shareholders are diluted. The fair value of options grows with expected volatility and term, so management can understate the expense through its assumptions.
+5gmdz|**Stock options, restricted stock, RSU**: the expense is recognized even if the option is never exercised. **Stock appreciation rights** are paid in cash based on the price increase, with no dilution.
+gittu|Lease liability :: \sum\frac{\text{Payment}}{(1+r)^t} :: at the start of the lease
+q1w2n|Funded status :: FV(\text{plan assets})-PBO :: a minus is a net liability
+vqpbt|Annual option expense :: \frac{FV_{grant}}{\text{Vesting period}} :: evenly
+05sgo|Right-of-use asset :: the right to use a leased asset
+tojrd|Funded status :: pension plan assets less the obligation
+8whua|Vesting date :: the date when an employee earns the right to the shares
+rjb86|Grant date :: the date of the award, when its value is measured
+qb79l|Defined benefit plan :: a plan with a promised pension amount
+jk7sf|> Interest is high at the start, and principal payments go to CFF.
+awo2a|> The employer promises only a contribution.
+tp83a|> The net balance, funded status, is shown.
+udgvm|> The grant date fixes the valuation.
+1d9rs|> A receivable and interest are signs of a finance lease.
+o5xgh|> N 4, I/Y 6, PMT 50 → 173.3. 200 is the sum without discounting.
+i6zdm|> Under US GAAP part of it is later amortized to profit, under IFRS it is not.
+a496u|> A cheaper option means a smaller expense.
+f9hip|%% Deferred tax: why the tax in the report is not equal to the tax paid. Remember two lines of a table and the module is solved.
+ub1hs|## Two profits
+hez7b|| Financial accounting | Tax accounting |
+xsech|| **Income tax expense** | **Taxes payable** (due for the year) |
+tsmlw|| Carrying amount of an asset | **Tax base** |
+f9ub5|## Temporary and permanent differences
+2r78c|**Temporary** differences disappear over time and create deferred tax:
+cl8x6|| **Asset** | **DTL** | **DTA** |
+xljno|| **Liability** | **DTA** | **DTL** |
+jyuxr|**Permanent** differences never disappear (fines, tax-exempt interest). There is no deferred tax, but they change the effective rate.
+tjuvp|>> A machine costs 100. Depreciation is 20 in the accounts and 40 for tax. Carrying 80 > tax base 60 → DTL = 20 × 25% = 5. We pay less now and more later.
+62ysp|Common sources: **DTL**: accelerated tax depreciation. **DTA**: warranty provisions, prepaid revenue taxed at once, **tax loss carryforwards**.
+81stc|>> A warranty provision of 40: the expense is recognized, but the tax office will recognize it when paid. The carrying amount of the liability 40 > base 0 → DTA = 40 × 25% = 10.
+k8d2q|## A change in the tax rate
+0ev14|DTL and DTA are recalculated at the **new** rate. If the rate falls, both shrink. If the DTL is larger than the DTA, profit **rises**.
+h5iu3|>> DTL 50 and DTA 20 at a rate of 25%. The new rate is 20%: DTL 40, DTA 16. The net liability goes 30 → 24, a gain of 6 in profit.
+253lc|## Is the DTA real
+5dbwb|A DTA is valuable only if there will be profit to use it against. US GAAP: a **valuation allowance** covers the part that is unlikely to be used. Reducing the allowance **raises** profit, a convenient way to manipulate. IFRS recognizes the DTA only in the probable amount from the start.
+mr7ai|## Rates
+16vqn|- **Statutory**: by law. **Effective** = Tax expense / EBT. **Cash tax rate** = Cash taxes / EBT.
+na3kl|Use the effective rate to forecast profit and the cash rate to forecast cash flow. Reasons for the difference from the statutory rate are disclosed in the **rate reconciliation** table: other countries, incentives, permanent differences, one-off recalculations.
+82cdv|!! A DTL that will not reverse (the company grows and keeps buying new equipment) is treated by an analyst as **equity**. If it will reverse, as a liability.
+pzv16|Tax expense :: Tax\ expense=Tax\ payable+\Delta DTL-\Delta DTA :: links the two sets of accounts
+aosm6|DTL / DTA :: (\text{Carrying}-\text{Tax base})\times t :: the sign comes from the table
+i1m1q|Effective tax rate :: \frac{\text{Tax expense}}{EBT} :: to forecast profit
+41as1|Cash tax rate :: \frac{\text{Cash taxes paid}}{EBT} :: to forecast cash
+0mdca|Tax base :: the value of an asset or liability for tax purposes
+2l2fn|Temporary difference :: a difference that disappears over time
+1x09m|Permanent difference :: a difference that does not disappear and creates no deferred tax
+go2pp|Valuation allowance :: a reserve against a DTA that is unlikely to be used
+bokyo|Tax loss carryforward :: the right to offset losses against future profit
+zn1c3|> The carrying amount of the asset is above its tax base, so it is a DTL.
+ir0l9|> The liability fell, so tax expense is lower.
+onf46|> A permanent difference: the tax is the same while accounting profit is lower.
+gqdtt|> (300 − 220) × 30% = 24, the carrying amount is above the base.
+7eqks|> Management has less faith in using the DTA, so tax expense rises.
+cvppu|> It will not have to be paid, so in substance it is shareholders' money.
+sipms|> The liability in the accounts is above its tax base, so it is a DTA.
+f63jf|%% Telling honest figures from embellished ones. A very practical module that credit analysts use every day.
+vqdt2|## Two different qualities
+cmso6|**Reporting quality** is how useful and honest the report is. **Earnings quality** is how sustainable and sufficient the result is. Low reporting quality makes earnings hard to judge. An honest report on a weak profit has high reporting quality and low earnings quality.
+5wewz|## The quality spectrum
+ff9e7|1. Within GAAP, useful for decisions, earnings are **sustainable**. 2. Within GAAP, useful, but earnings are not sustainable. 3. Within GAAP, but **biased** choices. 4. Within GAAP, but **earnings management**. 5. **Not** compliant with GAAP. 6. **Fraud**: invented.
+49ui7|| understates profit now | overstates profit now |
+vfu1v|| short useful life, large provisions | long useful life, small provisions |
+2qgol|| profit can be “released” later | it has to be paid for later |
+iq5su|**Cookie-jar reserves**: an excessive provision in good years to smooth the bad ones. **Big bath**: write off everything at once in a bad year.
+3vy3m|## The fraud triangle
+cw825|**Opportunity** (weak controls, a complex structure) + **motivation** (bonuses, covenants, market expectations) + **rationalization** (an excuse for oneself).
+63wre|What restrains it: the regulator, the auditor, private contracts (covenants). Their limits: an audit is based on samples and relies on the company's data.
+xkohw|## Techniques
+0oiqg|| Area | How it is overstated |
+ao23w|| Revenue | early recognition, **channel stuffing** (loading up the distributor), **bill-and-hold** |
+w40z8|| Expenses | capitalizing ordinary costs, a long useful life |
+ain8u|| Provisions | understating bad debts, warranties, the allowance on DTA |
+2aam5|| Inventory | choice of method, LIFO liquidation, a delayed write-down |
+8k4hl|| **CFO** | stretch payables, sell receivables, move expenses to CFI |
+qt332|| Presentation | **non-GAAP** profit without “inconvenient” expenses |
+ptx73|Non-GAAP: US rules require the closest GAAP measure to be shown just as prominently, with a reconciliation between them.
+ejjhb|## Red flags
+7pali|- Revenue grows faster than at competitors with no explanation; **DSO is rising**.
+8r3te|- CFO is constantly below net income. Inventory grows faster than sales.
+dhtnw|- The company capitalizes what others expense. Transactions with related parties.
+uw5nt|- Growth in the last quarter. Frequent changes of auditor or CFO. Many “one-off” expenses every year.
+un6e3|>> Revenue +12%, receivables +35%, CFO −10%, net income +15%. Three flags at once: it looks like early revenue recognition.
+a7ft6|!! One flag is a reason to ask, not to accuse. In the exam the right answer is usually “investigate further”, not “this is fraud”.
+g95rd|Earnings management :: deliberately smoothing or inflating profit within the rules
+xsgaq|Channel stuffing :: shipping more to distributors than demand requires, for the sake of revenue
+bw568|Cookie-jar reserve :: an excessive provision used to raise profit later
+zkkhf|Bill-and-hold :: an invoice is issued but the goods stay with the seller
+qkqvn|Non-GAAP measure :: a measure outside the standards: adjusted EBITDA
+opukz|> The report is honest, but the profit will not be repeated.
+yi5ea|> There is no demand; the goods were simply moved along the channel.
+ccf38|> Less depreciation means more profit today.
+jd54k|> There is revenue but no cash.
+t34r0|> Write off everything at once and secure “growth” for yourself.
+d1wyd|> The useful life does not affect CFO (except through tax), and purchases lower it.
+hv1fo|> And show the GAAP measure just as prominently.
+8h7zy|%% All the ratios in one place. Learn them by heart: the formulas will come back in Equities and Fixed Income.
+vuhd5|## Average or year-end
+9jibg|If the numerator is a flow (revenue, COGS) and the denominator is a balance, use the **average** for the period. If both are balance sheet items, use the year-end.
+y3uy8|| Ratio | Formula |
+kdcc2|Current, quick, cash. **Defensive interval** = (Cash + securities + receivables) / daily cash expenses: how many days we can live without inflows.
+4hs9n|Three factors:
+dxtki|Five factors: the margin is split into tax burden, interest burden and EBIT margin:
+tkwrg|>> Margin 5%, turnover 1.2, leverage 2.5 → ROE 15%. Last year: 7% × 1.2 × 1.8 = 15.1%. ROE is almost the same but its quality is worse: profitability was replaced with debt.
+khu4k|!! Tax burden = NI/EBT = 1 − t. **Higher** is better: less was paid in tax. The same holds for interest burden = EBT/EBIT.
+uz4cd|## How to interpret
+ksq1u|Compare with the company's **past**, with the **industry** and with **targets**. Look at the group: DSO rises and DOH falls, so perhaps the company sells on credit to anyone. First remove accounting differences (LIFO, leases).
+eketq|## By industry
+1x398|Banks: **capital adequacy**, net interest margin. Retail: **same-store sales**, revenue per m². Hotels: **ADR**, occupancy, RevPAR. Insurers: combined ratio. Services: revenue per employee.
+trzcy|Forecast: ratios + expected revenue → pro forma. It is tested with **sensitivity**, **scenario** analysis and simulation.
+knwd1|DuPont (3) :: ROE=\frac{NI}{Rev}\times\frac{Rev}{A}\times\frac{A}{E} :: margin × turnover × leverage
+72w39|DuPont (5) :: \frac{NI}{EBT}\cdot\frac{EBT}{EBIT}\cdot\frac{EBIT}{Rev}\cdot\frac{Rev}{A}\cdot\frac{A}{E} :: tax × interest × EBIT margin × turnover × leverage
+p7gat|Interest coverage :: \frac{EBIT}{Interest} :: how many times interest is covered
+5xs4m|Fixed charge coverage :: \frac{EBIT+Lease}{Interest+Lease} :: including leases
+akq8l|Defensive interval :: \frac{Cash+Sec+AR}{\text{Daily cash expenses}} :: days without inflows
+xs4r5|DuPont analysis :: breaking ROE into components
+vksre|Tax burden :: NI/EBT, the share of profit left after tax
+qynk2|Interest burden :: EBT/EBIT, the share of profit left after interest
+7y32i|Same-store sales :: sales growth in stores that were already open
+9th8o|Sensitivity analysis :: what happens when one assumption changes
+atlh8|> The product is the same: one factor fell, another rose.
+sh021|> 1 460/160 = 9.125 turns; 365/9.125 = 40.
+39rer|> Interest takes a smaller share of EBIT.
+qg01v|> Only stores that were also open in the previous period.
+isrn4|> Fast turnover is not always a virtue: the shelves may be empty.
+hu3vv|%% How to get three statements from a revenue forecast and which thinking errors spoil a forecast. Direct preparation for case interviews.
+t0pnb|## Order of assembly
+7jd9c|1. **Revenue**: market growth × share, or volume × price, or GDP growth + a premium.
+13ltg|2. **COGS**: % of revenue or by product. 3. **SG&A**: the variable part as % of revenue, the fixed part by cost growth.
+98jn8|4. **EBIT** → interest (debt × rate) → tax (effective rate) → **NI**.
+ky6cs|5. **Working capital** through DSO, DOH, DPO. 6. **Capex** (maintenance + growth) and depreciation. 7. **Capital structure**: debt and buybacks.
+jlqej|8. Assemble the balance sheet and the CFS; cash is the balancing item.
+t8fwz|>> Revenue 1 000, growth 8%. Gross margin 40%, SG&A 25%, interest 20, tax 25%. NI = (1 080×0.15 − 20)×0.75 = 106.5.
+3jqsa|## Approaches to revenue
+qd6f8|**Top-down**: from the economy to the company. **Bottom-up**: from stores, products, customers. **Hybrid**: both, which helps to find contradictions.
+xof73|## Inflation
+4dbvv|Whether higher costs can be passed on to customers depends on the **elasticity of demand**, competition and industry structure. If costs rose and prices were raised by the same **amount**, gross profit in money stays the same while the **percentage margin falls**.
+1udp5|>> Price 100, costs 60: margin 40%. Costs +10, price +10: the profit is the same 40, but the margin is 40/110 = 36.4%.
+51kis|## Competition: Porter's five forces
+l3e8e|Stronger rivalry, buyers, suppliers, substitutes and threat of entry → less control over price → a lower margin in the forecast.
+kega2|## Behavioral errors of an analyst
+uz3yj|| Bias | How it shows | Cure |
+g5nii|| **Overconfidence** | the range is too narrow | scenarios, a record of past errors |
+h0uje|| **Illusion of control** | a model with 500 rows feels more accurate | keep the variables that matter |
+7ywow|| **Conservatism** | clinging to the old forecast | rules for updating |
+y5pu3|| **Representativeness** | “it looks like Amazon” | industry base rates |
+jr3oq|| **Confirmation** | looking only for confirmation | read the opposite opinion |
+zq02i|## Horizon
+b7rxe|It depends on the investor's strategy, the cyclicality of the industry and the employer's requirements. A cyclical company needs a horizon that reaches **normalized** earnings, the middle of the cycle. **Terminal value** rests on long-term assumptions: perpetual growth no higher than growth of the economy. Allow for **inflection points**, when the past stops explaining the future: regulation, technology, the end of a patent.
+flk4x|Pro forma statements :: forecast statements
+ns2lp|Top-down approach :: a forecast from the economy and the industry to the company
+fd5bb|Bottom-up approach :: a forecast from products and customers to the company
+4ulw7|Normalized earnings :: earnings in the middle of the cycle
+mfyv5|Inflection point :: the moment when past trends stop working
+5eeeu|> We go from the market to the company.
+uj82o|> The profit in money is the same while revenue is higher.
+4yl2a|> New information is underweighted by clinging to the old estimate.
+yldy8|> A peak or a trough would distort the terminal value.
+mjpbh|> Complexity creates a feeling of control, not accuracy.
+x437g|> The customer can easily leave, so the price cannot be raised.

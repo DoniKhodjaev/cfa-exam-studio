@@ -1,0 +1,432 @@
+8dzsx|%% Common, preferred and convertible shares, depository receipts and private capital.
+u5gil|## Common shares
+i4oc3|A residual claim on assets and profit, voting rights, no maturity, dividends are not mandatory. Return: price increase + dividends + **currency gain or loss** for foreign shares.
+1n4dd|**Callable** common: the company can buy it back at a set price (good for the issuer). **Putable**: the investor can sell it back (good for the investor, so it costs more).
+dp8u1|## Preferred shares
+jjg6t|A fixed dividend, priority over common shares, usually no vote, payment is **not mandatory** (unlike a coupon).
+f4oyn|| Type | Feature |
+pa19b|| **Cumulative** | missed dividends accumulate and are paid before common dividends |
+5ixzt|| **Non-cumulative** | a missed dividend is lost |
+aukv5|| **Participating** | an extra payment if profit is above a threshold |
+5phvg|| **Convertible** | can be exchanged for common shares; less risk, some upside |
+phcqw|| **Callable / putable** | the same as for common shares |
+ahonw|>> Cumulative preferred, dividend of 5 a year, not paid for two years. In year three 15 per share must be paid before common shareholders get anything.
+lvtys|**Risk in descending order**: common > preferred non-cumulative > preferred cumulative > putable preferred. **Callable** is riskier than an ordinary one: the upside is capped by the call price.
+0ecj1|## Foreign shares
+3nyiv|- **Direct investing**: on a foreign exchange, in a foreign currency, with other rules and liquidity.
+boykf|- **Depository receipts**: a bank holds the shares and issues receipts. **Sponsored**: with the company's participation, the holder votes; **unsponsored**: the bank votes.
+430hm|- **GDR**: issued outside the US and the company's home country, usually in dollars. **ADR**: in the US. **Basket of listed DRs**: an ETF of receipts. **Global registered shares**: one share on several exchanges in different currencies.
+jz4ox|!! A DR in dollars does not remove **currency risk**: the price of the shares in local currency is still converted at the exchange rate.
+z8i96|| Liquidity | high | low |
+pkua0|| Price | the market | negotiation |
+v5ck0|| Disclosure | extensive | limited |
+o160s|| Management focus | quarterly expectations | the long term |
+vnwrd|Types: **venture capital** (early stages), **LBO / MBO**, **PIPE** (a private deal with a public company at a discount, quick money).
+uogee|Cumulative preferred :: unpaid dividends accumulate
+cocd7|Participating preferred :: an additional dividend when profit is high
+zz7wd|American depository receipt :: a receipt for a foreign share, traded in the US
+0geir|Sponsored DR :: issued with the company's participation, the investor has voting rights
+3e52n|PIPE :: a private placement of a public company's shares
+2o265|> The right to sell back and the accumulation of dividends protect the investor.
+m5opf|> Two missed plus the current one: 3 × 4.
+al63m|> With a sponsored one the investor votes.
+rsjjl|> The right belongs to the company, so the investor's upside is limited.
+ikbmj|> The ADR price = the price in yen converted into dollars.
+248y5|> No quarterly market expectations.
+cqus6|> Quick capital, usually at a discount to the market.
+8ie7h|> Missing a dividend is not a default.
+d7tsc|%% A new separate module for 2027: whose rights are stronger, how share classes differ, and how voting works.
+dxad9|## Jurisdiction
+stknz|A shareholder's rights are set by the law of the country of registration, exchange rules and the company's charter. Differences:
+lljs6|- **Common law** (US, UK): court precedents, usually stronger protection for minority shareholders and creditors. **Civil law** (continental Europe): codes, court decisions are secondary.
+ydq7m|- Board structure: **one-tier** (executive and independent directors together) or **two-tier** (a supervisory board separate from the management board).
+dor35|- The right to buy new shares first (**preemptive rights**): often mandatory in Europe, rare in the US.
+qs9gr|- Ownership: **dispersed** or **concentrated**. Families, the state, **pyramids** and **cross-holdings** strengthen control without a proportional amount of money.
+a14h6|## Classes of shares
+fe6w2|**Economic rights** are dividends and a share of the assets. **Voting rights** are influence. They may not match.
+845is|>> Class A: 1 vote, 90 million shares, traded. Class B: 10 votes, 10 million shares held by the founder. The founder has 10% of the capital and 100/190 = 52.6% of the votes.
+ld5zx|Pros of two classes: the founder keeps a long-term course. Cons: minority shareholders cannot replace management. Shares with weaker rights often trade **at a discount**. The remedy is a **sunset provision**: special rights expire after a period or an event.
+iu215|## How voting works
+qj17w|1. The company sets the **record date**: whoever is in the register votes.
+ssfc5|2. It sends out **proxy materials**. 3. A shareholder votes in person or through a representative (**proxy**).
+fu960|| Participant | Role |
+jf4z1|| **Custodian / broker** | holds the shares, passes on the owner's vote |
+uyoww|| **Proxy adviser** | recommends how to vote |
+2xhlo|| **Institutional investor** | votes in the clients' interest under its own policy |
+s2zud|| **Activist** | proposes its own candidates and gathers votes, a **proxy contest** |
+hb247|Matters: electing directors, the auditor, compensation (**say on pay**, often advisory), mergers, changes to the charter, shareholder proposals.
+6pm73|**Statutory voting**: votes for each seat separately. **Cumulative**: all votes can go to one candidate.
+k6g1t|!! Shares lent for a short sale are voted by the **new buyer**, not by the lender of the securities. To vote, they must be recalled before the record date.
+rlrcd|Dual-class shares :: two classes with different numbers of votes
+9ciiz|Record date :: the date that determines who has the right to vote or to a dividend
+ukyu9|Proxy :: an authorization to vote on a shareholder's behalf
+rii51|Preemptive right :: the right to buy new shares first and keep one's stake
+w4kzi|Sunset provision :: a condition under which a class's special rights expire
+hvpkv|> 50/(50 + 45) = 52.6%, with 10% of the capital.
+8dgkh|> You can buy new shares in proportion to your stake.
+d5n9j|> The custodian holds the securities and passes on the vote.
+eigw2|> The market pays for control.
+9mw4c|> Whoever is recorded as the owner on the record date votes.
+a6xgd|> Typical of Germany.
+a0hyb|> The rights “set” like the sun.
+89d94|> Control multiplies without a proportional investment.
+acwfv|%% The primary and secondary market, margin, short sales, order types, liquidity.
+garc6|**IPO** is the first issue, a **seasoned (secondary) offering** is a later one. **Underwritten**: the bank guarantees the price and buys the remainder. **Best efforts**: it only tries. **Private placement**: to qualified investors, cheaper but at a lower price. **Shelf registration**: an issue in parts. **Rights offering**: the right to buy new shares in proportion to the stake. **Dutch auction**: bids set the price.
+5kllm|IPO **underpricing**: shares often rise on the first day. Investors pay less because of the risk, and the company “leaves money on the table”.
+k2y9t|It provides **liquidity** and **price discovery**, which makes capital cheaper in the primary market.
+iadak|| Type | How the price is found |
+u6w2z|| **Quote-driven** (dealer, OTC) | the dealer sets bid and ask |
+hjylk|| **Order-driven** (exchange) | rules match orders: price priority, then display and time |
+nq11n|| **Brokered** | a broker looks for a counterparty for unique assets |
+qxvhb|**Call market**: trading at set moments, **continuous**: all the time. **Off-exchange**: **dark pools** take large orders without displaying them, with less price impact but worse transparency.
+3lwi1|## Orders
+llku7|| Instruction | Meaning |
+90mzr|| **Market** | execute at once at the best price; the price is not guaranteed |
+qp4jq|| **Limit** | no worse than the set price; execution is not guaranteed |
+iw4qg|| **Stop** | becomes a market order when the price reaches a level |
+lb1ig|| **Hidden / iceberg** | the size is hidden fully or partly |
+o2os3|| **Day, GTC, IOC, FOK** | period of validity |
+r4lx3|A stop-loss sell is placed **below** the market, a stop buy **above** it (protection for a short position).
+1q78y|!! Once triggered, a stop becomes a **market** order: in a sharp fall it will be executed far below the level.
+ficjy|## Buying on margin
+vzfq5|The margin call price for a long position:
+cidn7|>> Bought at 50, initial 40%, maintenance 25%. P = 50×0.6/0.75 = 40. Leverage is 2.5: a 10% rise in the share gives 25% before interest and commissions.
+jfm05|You borrow a share, sell it, later buy it cheaper and return it. You pay the dividends to the owner and post margin. The gain is limited (the price cannot go below zero), the **loss is unlimited**.
+7j0e6|## Liquidity
+3deau|- **Free float** = shares − those held by insiders and strategic owners. **Average daily volume (ADV)** = volume / days.
+i1pbk|- **Days to exit** = position / (ADV × allowed share of volume).
+ifz1d|>> A position of 600 thousand shares, ADV of 400 thousand, trading no more than 15% of volume: 600/(400×0.15) = 10 days.
+wmrcu|**Equity indexes**: broad market, multi-market, sector, style (value/growth, large/small).
+jmnfy|Leverage :: \frac{1}{\text{Initial margin}} :: 40% margin → 2.5×
+a40r8|Margin call (long) :: P_0\frac{1-IM}{1-MM} :: IM is initial, MM is maintenance margin
+g911n|Float :: \text{Shares outstanding}-\text{Insider/strategic} :: as a share or in units
+bz4wo|Days to exit :: \frac{Position}{ADV\times\text{participation}} :: the more days, the worse the liquidity
+p7faf|Underwritten offering :: the bank guarantees the placement and the price
+bxeup|Price discovery :: the process by which trading reveals a fair price
+jpvvw|Limit order :: an order with a limit price
+n889y|Dark pool :: an off-exchange venue that does not display orders
+w64ei|Maintenance margin :: the minimum share of own funds in the account
+lbtnq|> A market order guarantees execution but not the price.
+x48q2|> The price can rise without limit.
+j34kt|> With best efforts the risk stays with the company.
+u4khl|> Price first, then time.
+afo43|> It is placed above the market: the price rises, we buy and close the short.
+517af|%% The dividend timeline, the effect of splits and buybacks, total return.
+8816i|## Dividends
+fj0le|**Regular**, **extra (special)**, **liquidating** (a return of capital). **DRIP**: automatic reinvestment. The timeline:
+9e0hl|| Date | What happens |
+z0vbu|| **Declaration** | the board announced it |
+gj614|| **Ex-dividend** | whoever buys on this day or later does **not** get the dividend; the price falls by about its amount |
+3jor1|| **Holder-of-record** | who is in the register; with T+1 settlement it is the same as the ex-date, with T+2 one day later |
+o1ejq|| **Payment** | the money arrives |
+h1737|!! The last day to buy “with the dividend” is the business day **before** the ex-date.
+n8qxc|No cash changes hands: more shares, a lower price, the **same** market cap and stake.
+xni20|>> 100 shares at 90. A 3-for-1 split → 300 at 30. A 1-for-5 reverse split → 20 at 450. A stock dividend of 10% → 110 at 81.82.
+kkcpm|A split is often done after a rise (affordability), a reverse split after a fall (to avoid being delisted).
+9a1l2|Methods: **open market** (flexible), **fixed-price tender**, **Dutch auction tender**, **private negotiation** (greenmail). For shareholder wealth a buyback at the market price is **equal** to a dividend of the same amount if taxes are the same.
+byhyq|Effect on EPS:
+f7wgn|- With own cash: EPS rises if E/P is higher than the after-tax income lost on that cash.
+0qqod|- With borrowed money: EPS rises if the **earnings yield (E/P) > after-tax cost of debt**.
+yafap|Effect on book value per share: a buyback **above** BVPS lowers it, **below** BVPS raises it.
+vk5xw|>> E/P = 5%, after-tax cost of debt 3% → EPS will rise. But leverage rose too, so higher EPS is not yet higher value.
+zsg2k|Reasons for a buyback: a signal “we are cheap”, flexibility (not a promise like a dividend), offsetting dilution from options, raising leverage, tax.
+vs980|## Return
+swju6|>> Bought at 40, received 1.2, sold at 43. Price return 7.5%, total return 10.5%.
+ir4ai|Ratios: **dividend payout** = D/NI, **dividend yield** = D/P, **dividend coverage** = NI/D (better FCFE / (dividends + buybacks)). Coverage below 1 means the payout is not sustainable.
+3shie|Total return :: \frac{P_1-P_0+D_1}{P_0} :: price increase + dividend
+edyhm|Price after a split :: P\times\frac{\text{old}}{\text{new}} :: market cap does not change
+xyxkt|EPS after a buyback :: \frac{NI-\text{after-tax cost of funds}}{\text{Shares}-\text{Buyback}} :: rises if E/P > cost
+ygpbw|Dividend coverage :: \frac{NI}{D} :: or FCFE/(D + buybacks)
+l78se|Ex-dividend date :: the first day a share trades without the right to the dividend
+xk3rp|Special dividend :: a one-time extra payment
+xn6kk|Reverse stock split :: shares are combined and the price rises
+hzyks|Tender offer :: an offer to buy shares from everyone at a set price
+zzywc|Earnings yield :: E/P, the inverse of P/E
+s7t9p|> From the ex-date the share trades without the dividend.
+cfuhg|> Everyone has twice as many shares.
+xbkv2|> The income lost is less than the effect of having fewer shares.
+2k70f|> More left equity than was attributable to the shares bought back.
+tjw84|> The form changes, not the wealth.
+wewez|> The record date is between ex-dividend and payment (or is the same as the ex-date).
+s893o|%% Price against value, three families of models, and the difference between market capitalization and enterprise value.
+6xkzh|## Price and value
+o2udd|**Intrinsic value** is the value a fully informed investor would assign. Value > price → **undervalued**, buy. Value < price → **overvalued**.
+9xbuw|Before acting, ask: how large is the gap, how sure am I of the model and the inputs, do other analysts follow the security, and **why** will the market come back to my estimate.
+kzyad|!! The fewer analysts follow a share, the more plausible a market mistake is. For a large well-known company a big gap more often means a mistake in **your** model.
+rh2h5|## Four “values”
+hi2xl|| | What it is | When it is useful |
+2nmog|| **Book value** | assets − liabilities on the balance sheet | banks, tangible assets |
+aqibr|| **Market cap** | price × number of shares | value of equity today |
+13sfl|| **Enterprise value (EV)** | market cap + debt + preferred + minority − cash and short-term investments | comparing companies with different leverage, acquisitions |
+h0z4g|| **Liquidation value** | what is left if sold in parts | threat of bankruptcy |
+17i2c|>> Market cap 500, debt 200, cash 80. EV = 620. The buyer gets the business, the debt and the cash.
+ysx1g|P/B > 1 means the market expects a return above the required one (ROE > r).
+rjdao|## Three families of models
+2hmb7|| Model | Idea | Pros | Cons |
+q52wq|| **Present value (DCF)** | the sum of future payments | theoretically correct | very sensitive to r and g |
+f7aeb|| **Multiplier** | comparison by P/E, EV/EBITDA | simple, fast, market-based | if the whole group is overvalued, we are wrong together with it |
+mxwh5|| **Asset-based** | assets − liabilities at market price | private, resource and liquidating companies | misses intangibles and growth |
+5r1n4|Best practice is to use **several** models and compare the results. Choose the model to fit the available data and the company itself.
+gzsbv|Enterprise value :: MV_{equity}+MV_{debt}+Pref+NCI-Cash :: the price of the whole business
+5o9mk|Book value per share :: \frac{\text{Equity}-\text{Pref}}{\text{Shares}} :: for P/B
+zaaxy|Intrinsic value :: value based on fundamental data
+8qxqk|Enterprise value :: the market value of the business with debt and without cash
+o6k2l|Asset-based valuation :: valuation by the market value of assets less liabilities
+dcmnz|Multiplier model :: valuation by comparing ratios
+qq11e|> Value is above price.
+41xs2|> The value of the others is in people and growth, which are not on the balance sheet.
+nxg4t|> Relative valuation. For loss-making companies there are P/S and EV/S.
+avoww|> EV does not depend on capital structure.
+mh6w3|> Equity is worth more than its book value if it earns more than required.
+ifmhx|> A small change in r − g changes the result a lot.
+nhf7k|> A mistake in the model is more likely than such a miss by the market.
+cvmf2|%% DDM, FCFE, FCFF, residual income. We compute a two-stage model and preferred shares.
+j2wca|## What we discount and at which rate
+5wa6a|| Model | Cash flow | Rate | Result |
+mycgg|| **DDM** | dividends | required return on equity | equity |
+rwjuh|| **FCFE** | cash to shareholders | required return on equity | equity |
+9vh2t|| **FCFF** | cash to everyone | **WACC** | the business; less debt = equity |
+4aihf|| **Residual income** | profit above the required one | required return on equity | book value + PV(RI) |
+e33e4|!! FCFF goes with WACC, FCFE with the cost of equity. Mixing up the pair is the most common mistake in the exam and in case interviews.
+lp441|**DDM** works if dividends are stable and reflect earnings. **FCFE**: if a company pays nothing or not as much as it could. **FCFF**: if leverage changes. **Residual income**: if there are no dividends and FCF is negative.
+afbty|>> NI 12, equity 80, r = 10%: RI = 4. The company creates value.
+zud2l|$b=1-\text{payout}$ is the retention rate. Suitable for mature companies growing at about the rate of the economy. It does not work when $g\ge r$.
+0oxzc|1. Discount the dividends of the fast stage one by one.
+5bljx|2. At the end of the stage: $P_n=\frac{D_{n+1}}{r-g_L}$. 3. Bring $P_n$ back $n$ years.
+8o9ye|>> D₀ = 1; growth 15% for two years, then 5%; r = 10%. D₁ = 1.15; D₂ = 1.3225; D₃ = 1.3886. P₂ = 1.3886/0.05 = 27.77. V₀ = 1.045 + (1.3225 + 27.77)/1.21 = 25.09.
+nbvcf|!! $P_2$ stands **at the end of year 2**, although it is computed from $D_3$. Discount it by 2 years, not 3.
+4me94|**Two-stage**: fast growth, then stable. **Three-stage**: growth, transition, maturity, for young companies. **H-model**: growth declines smoothly.
+a6hez|Perpetual: $V_0=\frac{D}{r}$. With a maturity: PV of dividends + par value.
+tyyhg|**Options**: callable → **cheaper** (the company has the right). Putable, convertible → **more expensive** (the investor has the right).
+f70yp|>> Par 100, dividend 6%, r = 7.5%: V = 80.
+xwn4u|## Weak points
+9msg2|Terminal value is often 60–80% of the answer. With r = 9%, growth of 4% → a multiplier of 20, growth of 5% → 25: one percentage point changes the answer by a quarter. So the result is shown as a **range** (a sensitivity table).
+1hbf9|Gordon growth :: V_0=\frac{D_1}{r-g} :: when r > g
+ginmb|Two-stage DDM :: V_0=\sum_{t=1}^{n}\frac{D_t}{(1+r)^t}+\frac{D_{n+1}/(r-g_L)}{(1+r)^n} :: bring P_n back n years
+gckp6|Preferred :: \frac{D}{r} :: perpetual, without options
+xcvlf|Dividend discount model :: the value of a share as the PV of future dividends
+yzp8r|Sustainable growth rate :: growth without issuing shares at the same capital structure
+tinrm|Residual income :: profit above the required return on book equity
+7f0w0|Terminal value :: value at the end of the forecast period
+jiiyj|> The cash flow belongs to all providers of capital.
+ljomn|> The issuer will redeem it when that suits the issuer.
+jzikx|> FCFE shows how much it could pay.
+uv6q2|> The denominator r − g is small, so any change is magnified.
+kle5n|%% P/E, P/B, P/S, P/CF, EV/EBITDA: which one to use when, and how to link it to fundamentals.
+epvh8|## Two ways to get the “right” multiple
+0ynof|1. **Comparables**: see what the market pays for similar companies (**law of one price**).
+kizyq|2. **Forecasted fundamentals**: derive it from growth, risk and payout:
+pqui6|>> Payout 40%, r = 11%, g = 7%: justified forward P/E = 0.4/0.04 = 10. It trades at 14 → overvalued if the assumptions are right.
+fbanu|!! A higher payout does not always raise P/E by itself: less reinvestment → lower g. This is the “dividend displacement of earnings”.
+rhhcl|**Trailing** uses earnings for the last 12 months (a fact, but may contain one-offs). **Current** uses the current year, part fact and part forecast. **Forward (leading)** uses a forecast for the next 12 months; more logical, but depends on the forecast. With growing earnings the forward P/E is **lower** than the trailing one.
+hqmwi|## Which multiple to choose
+s027n|| Multiple | Pros | Cons |
+k95is|| **P/E** | earnings are the main driver | does not work with a loss, depends on accounting and leverage |
+et5m5|| **P/B** | almost always positive, banks | misses intangibles, distorted by inflation |
+v3ua6|| **P/S** | for loss-making and cyclical companies, hard to distort | misses costs and leverage |
+e5oin|| **P/CF** | harder to manipulate | many definitions, FCF is better |
+s31do|| **EV/EBITDA** | compares companies with **different leverage** and depreciation | EBITDA ignores capital spending and WC |
+58wvm|| **EV/Sales** | like P/S but includes debt | misses margins |
+1byxv|>> Company A: P/E 12, D/E 2.0. Company B: P/E 16, D/E 0.1. A may be cheap simply because of its risk. EV/EBITDA will show it: 9 against 9.
+lobcr|A similar **business**, size, growth, risk, margin, region. The median is used to remove outliers. The **harmonic mean** is used for portfolio multiples.
+lyycd|**Time-series**: compare with the company's own history. **Cross-sectional**: compare with peers today.
+dbxek|## The cycle
+0woc7|For cyclical companies earnings are low and P/E is **high** at the **bottom**, and the reverse at the peak (the Molodovsky effect). The cure is normalized earnings.
+80kz6|Justified forward P/E :: \frac{P_0}{E_1}=\frac{1-b}{r-g} :: b is the retention rate
+uaxc0|Justified trailing P/E :: \frac{P_0}{E_0}=\frac{(1-b)(1+g)}{r-g} :: (1+g) times the forward one
+el8rs|EV/EBITDA :: \frac{MV_{eq}+Debt-Cash}{EBITDA} :: different leverage
+r93ak|P/B and ROE :: \frac{P_0}{B_0}=\frac{ROE-g}{r-g} :: P/B > 1 when ROE > r
+o3r9o|Law of one price :: identical assets should cost the same
+qzrml|Trailing P/E :: price to earnings of the last 12 months
+1r2w4|Forward P/E :: price to forecast earnings
+cbgo8|Peer group :: a group of comparable companies
+iy5oz|> 0.30/0.03 = 10. Using the retention rate instead of the payout gives 23.3.
+2k0a2|> Both the numerator and the denominator are before the split between debt and equity.
+ljglb|> The same price, higher earnings.
+hacxi|> There is no profit, but there is revenue.
+gzgsy|> Earnings are almost zero, while the price already looks ahead.
+4expj|> r − g is smaller.
+igmbb|> A bank's balance sheet is close to market value.
+xpcd1|%% How a forecast turns into a value. A practical continuation of FS12.
+h3sb8|## Why you need a model
+46rl5|A forecast of the statements links the **story** of a company with a **number**. It shows which assumptions matter and lets you quickly recalculate the valuation after news.
+iq15t|## How it is built
+hcrrt|1. Choose the **drivers**: volume and price, market share, utilization, customers and average ticket.
+3maz4|2. Income statement → balance sheet → cash flow, with a check: cash in the CFS = cash on the balance sheet.
+zsajl|3. Cash flows (dividends, FCFE, FCFF) → terminal value → discounting.
+9w5vt|4. Scenarios and sensitivity.
+l1mws|| Type of company | What matters in the model |
+6exiw|| Mature | margin, payouts, growth near GDP |
+xmuog|| Growing | market size, share, time to profit, need for capital |
+yf9j8|| Cyclical | position in the cycle, normalized earnings |
+vzcf1|| Bank | loan book, margin, provisions, capital; FCFF does not apply |
+w6o8b|| Resource | commodity price, reserves, cost of extraction |
+20y3t|## What to check in someone else's model
+5wi6l|- Revenue growth against market growth: a company cannot grow faster than its industry forever.
+c5xfj|- Growth without capital spending and working capital is a mistake.
+niv6j|- The margin grows every year for no reason. - The tax rate and debt are consistent.
+4tv5k|- Terminal growth ≤ nominal growth of the economy. - The share of terminal value in the answer.
+fdc8f|>> FCFF: 50, 55, 60 over three years, then growth of 3%, WACC 9%. TV₃ = 60×1.03/0.06 = 1 030. EV = 45.9 + 46.3 + 46.3 + 795.3 = 933.8. Debt 200, cash 34, 100 shares → 7.68 per share. TV gives 85%.
+8g0ht|## From EV to the share price
+pkv17|$$\text{Share price}=\frac{EV-\text{Debt}-\text{Preferred}-\text{NCI}+\text{Cash}}{\text{Diluted shares}}$$
+unvz3|!! Use **diluted** shares: employee options will take part of the value.
+ik2rs|An **exit multiple** is another way to get TV: last year's EBITDA × the industry EV/EBITDA. It is useful to compare it with the growth method: what growth does the multiple imply.
+f42rz|Terminal value of FCFF :: TV_n=\frac{FCFF_{n+1}}{WACC-g} :: g ≤ growth of the economy
+140l9|Share price from EV :: \frac{EV-Debt-Pref-NCI+Cash}{\text{Diluted shares}} :: a bridge from the business to a share
+0xyux|Value driver :: the measure on which value depends most
+zw776|Exit multiple :: a multiple for terminal value
+mv0t7|Scenario analysis :: valuation under consistent sets of assumptions
+1eh34|Base case :: the most likely scenario
+ckjyb|> The company would become larger than the economy.
+v4bhq|> Including options and convertible securities.
+7q57d|> For a bank debt is a raw material, not a source of financing, so FCFF loses its meaning.
+of6f1|> Almost the whole answer depends on two numbers, so show their range.
+44zlb|> Value through a market multiple.
+pwnru|> Growth needs investment, which reduces free cash flow.
+lmr7e|> There are no earnings or dividends yet.
+b3k9y|%% How to define an industry, measure it, and see who will hold on to the profit.
+l9mz6|## Why
+csinp|Industry explains a large part of the differences in profitability and returns. The analysis is needed to understand the business, screen ideas, forecast and compare.
+tytr4|## How companies are grouped
+yl6ci|- **By products and services**: the main method. Systems: **GICS** (S&P/MSCI), **ICB** (FTSE), **TRBC**. Levels: sector → industry group → industry → sub-industry. Assigned by the main source of **revenue**.
+tl5he|- **By sensitivity to the cycle**: cyclical (cars, housing) and non-cyclical (defensive and growth).
+3o85p|- **Statistically**: by correlation of returns. The drawback: groups may be accidental.
+uii06|- By geography, size, ESG.
+p710h|!! An analyst makes a **peer group** narrower than a classification: similar activity, the same drivers of demand and costs. A company with two large segments belongs to two groups.
+ermb9|## Measuring an industry
+1tclm|Size (sales), growth against GDP, profitability (ROIC against WACC), concentration, shares and their stability.
+ne5ko|**Market shares are stable** if switching costs are high, product cycles are long, and there are few new products. **High concentration** usually, but not always, gives pricing power; what matters more is what companies compete on. **Capacity utilization**: excess → a price war. Physical capacity takes long to build and close; services adjust quickly.
+bxiwy|| Force | Competition is stronger when |
+liqdd|| **Rivalry** | many equal players, slow growth, high fixed costs, an identical product, difficult to exit |
+4k4n6|| **New entrants** | barriers are low |
+k4bjw|| **Substitutes** | there is a cheap replacement and it is easy to switch |
+lh981|| **Buyers** | few large buyers, a standard product |
+ptbf6|| **Suppliers** | few suppliers, a unique resource |
+bw7dc|Strong forces → low industry profit.
+bnczz|>> Airlines: an identical product, high fixed costs, strong suppliers (two aircraft makers), price-sensitive customers. That is why ROIC stays below WACC for years.
+sg9kt|**Political, Economic, Social, Technological, Legal, Environmental**: outside forces that affect growth and risk.
+hmga9|## Industry life cycle
+gw9gg|| Stage | Signs |
+qiccj|| **Embryonic** | slow growth, high prices, many failures |
+dtfqt|| **Growth** | fast growth, falling prices, weak competition |
+9oxkh|| **Shakeout** | growth slows, excess capacity, the weak leave |
+t5hqm|| **Mature** | growth like the economy, consolidation, stable shares |
+nk9bb|| **Decline** | negative growth, price wars, mergers |
+fah0b|GICS :: an international industry classification by S&P and MSCI
+u9ey7|Barriers to entry :: obstacles for new competitors
+69grx|Shakeout :: the stage when weak companies leave the industry
+fva1b|Peer group :: a narrow group of comparable companies
+2tsi1|PESTLE :: outside factors: political, economic, social, technological, legal, environmental
+utvyi|> At the mature stage the weak have already left and shares are stable.
+jqyft|> Everyone fights for utilization by cutting prices.
+epds9|> What counts is the main source of revenue.
+a5ynp|> Few players and no excess capacity, so the price can be held.
+vi1r3|> A large buyer dictates the terms.
+spb04|> Legal / Environmental factors.
+h26r7|> Demand depends little on the phase.
+ghr8t|> Customers stay because there is no reason to leave.
+putmf|%% From the industry to the company: strategy, revenue, operating leverage, capital.
+bl3ol|## Strategy
+yh9r2|| Strategy | What it is | What the figures show |
+1ynaq|| **Cost leadership** | the lowest costs | high share, scale, low margin, high turnover |
+d920i|| **Differentiation** | uniqueness, customers willing to pay more | high gross margin, spending on R&D and marketing |
+rjno9|| **Focus** | one of the two in a narrow niche | small size, loyal customers |
+1r288|Being stuck in the middle is the worst option.
+c7rby|## Revenue
+kw5ub|Break it into drivers: **volume × price** or market × share. **Pricing power** is easy to test: the company raises its price and neither share nor margin falls.
+nblqe|Economic meaning: assess organic growth, acquisitions, currency and sales mix separately.
+lplvh|>> Revenue +12%: of this 8% is an acquired company, 3% is the exchange rate, 1% is organic growth. The story is much weaker than the headline.
+tjida|## Operating profitability
+y9cqn|High fixed costs → high DOL → profit fluctuates more.
+ld427|>> Q = 1 000, P = 20, V = 12, F = 5 000. DOL = 8 000/3 000 = 2.67. Sales +10% → operating profit +26.7%.
+v2tcf|## Capital
+fa4pf|- **Working capital**: CCC against competitors, reasons for the differences.
+n33kt|- **Capital investments**: ROIC against WACC, the share of maintenance spending, the history of acquisitions.
+6644z|- **Capital structure**: Debt/EBITDA, coverage, maturities, currency of the debt.
+sc42l|**Sources and uses of cash**: where it came from and where it went is the best evidence of what management does rather than says.
+y5vd5|## The future
+5g19j|A base forecast + what could break it. The past is useful if the industry structure and the strategy have not changed.
+760qr|!! A high gross margin with a low operating margin means expensive selling and administration, not a problem with the product.
+nzacc|Operating leverage :: DOL=\frac{Q(P-V)}{Q(P-V)-F} :: sensitivity of EBIT to sales
+t0p3w|Financial leverage :: DFL=\frac{EBIT}{EBIT-Interest} :: sensitivity of profit to EBIT
+qamua|Total leverage :: DTL=DOL\times DFL :: sensitivity of profit to sales
+ga2si|Cost leadership :: a strategy of the lowest costs
+aab2r|Differentiation :: a strategy of a unique product
+6kj8u|Pricing power :: the ability to raise prices without losing customers
+axoa1|Operating leverage :: the share of fixed costs that magnifies swings in profit
+khna0|Organic growth :: growth without acquisitions and currency effects
+o8k7a|> The customer pays for uniqueness.
+nsh11|> Customers stay even after a price increase.
+w6nrh|> It earns through volume.
+j213m|> Every dollar invested brings less than it costs.
+rb9jl|%% A new module for 2027. Useful right at work: the structure of a report and the difference between the sell side and the buy side.
+xetnz|## What a report consists of
+zsgw1|| Section | What is there |
+jawkx|| **Front page** | recommendation, target price, current price, key figures, the idea in 3–4 sentences |
+w7kdx|| **Investment thesis** | why the market is wrong and what will correct it (**catalysts**) |
+gqqip|| **Company and industry** | business, share, competition |
+ttpwz|| **Financial analysis and forecasts** | drivers, forecast, comparison with **consensus** |
+dyijx|| **Valuation** | methods, assumptions, sensitivity |
+gd6ta|| **Risks** | what could disprove the idea, in both directions |
+f089f|| **ESG and governance** | material factors |
+y6i9l|| **Disclosures** | conflicts of interest, definitions of ratings |
+imdtv|**Initiating coverage** is the first large report. After that come short **notes** on events.
+bxiz6|!! Facts and opinions must be clearly separated in a report, and a recommendation needs a reasonable basis. Standard V requires this too.
+mu4ux|## Sell-side and buy-side
+706qm|| Where they work | a broker, an investment bank | a fund, an asset manager |
+gwfdg|| Reader | clients, the public | their own portfolio manager |
+7w705|| Coverage | several companies in one industry, in depth | broader, only what the fund needs |
+s9d5z|| Output | a recommendation, a target price | a decision on a position |
+kisaq|| Conflict | investment banking, access to management, commissions | own positions |
+qtmiv|Sell-side recommendations are biased toward “Buy”. So a change in the rating or the forecast tells you more than the level itself.
+w1ip8|**Independent research**: no trading or investment banking, income from subscriptions.
+br1tw|## Why valuations differ
+39g9w|Analysts see the same statements but differ in growth and margin, the required return, the method and peer group, the horizon, and scenario probabilities.
+nq2sa|>> Analyst A: g = 3%, r = 9%, FCFE₁ = 6 → 100. Analyst B: g = 4%, r = 9% → 120. One percentage point of growth is 20% of the price.
+bv0x5|When you read someone else's report, find the one or two assumptions that explain most of the difference from your own estimate.
+t6rfg|Investment thesis :: the case for why a security is mispriced
+sj6lk|Catalyst :: an event that will bring the price closer to value
+ggn3o|Sell-side analyst :: a broker's analyst who writes for clients
+fdlca|Buy-side analyst :: a fund's analyst who writes for their own manager
+pafdq|Consensus estimate :: the average analyst forecast in the market
+woj2a|> Their own firm buys, so this is the buy side.
+aikhx|> For example, a product launch or the sale of a division.
+tfjmx|> The past and the price are the same for everyone.
+1kzf5|> The other two are buy-side conflicts.
+ijw6c|> A requirement of fair presentation.
+lae2p|> The reader must understand the idea in a minute.
+wk70e|> Everyone's level is too high, but a change is news.
+sd9tj|> Short updates follow.
+gsx4x|%% Where the required return on equity comes from. In 2027 the section on multifactor models was extended.
+d3bid|The brackets contain the **equity risk premium (ERP)**. The market pays only for **systematic** risk: the rest is removed by diversification for free.
+ixczo|Where the inputs come from: Rf is the yield on long-term government bonds; β is a regression on an index, often **adjusted** = 2/3 × raw + 1/3 × 1 (beta tends toward one); ERP is historical or forward-looking.
+sbfvp|This is a **statistical** model: it describes what happened. The CAPM is an **equilibrium theory**: it says what should be. The market model is used to split risk:
+tkp1u|>> β = 1.2, σ_m = 15%, σ_i = 25%. Systematic: 0.0324, total 0.0625, specific 0.0301. R² = 52%.
+n0p0u|## Beta without debt
+yvt9k|If a share is not traded, take a peer's beta, remove the effect of its debt and apply your own:
+amdo5|>> A peer: β = 1.5, D/E = 0.5, t = 20% → β_asset = 1.071. Our D/E = 1.0 → β = 1.071×1.8 = 1.93.
+42iwv|## APT and multifactor models
+9o32m|**Arbitrage pricing theory**: return depends linearly on several factors. It needs fewer assumptions than the CAPM, but the theory **does not name** the factors and does not require a market portfolio.
+1qs59|| Type of model | Factors |
+1ozpr|| **Macroeconomic** | surprises in inflation, GDP, interest rates |
+9whio|| **Fundamental** | size, value, profitability, momentum |
+14thn|| **Statistical** | principal components, without names |
+nggtf|**Fama–French 3**: market (MKT), size (**SMB**, small minus big), value (**HML**, high B/M minus low). **Carhart** added momentum (**WML/UMD**). The five-factor model adds profitability (**RMW**) and investment (**CMA**).
+dd9oh|>> Rf 3%; β_mkt 1.1; β_SMB 0.4; β_HML −0.2; premiums 5%, 2%, 3%. E(R) = 3 + 5.5 + 0.8 − 0.6 = 8.7%.
+oadpl|!! A negative β_HML means the share behaves like **growth**. A positive β_SMB means like a **small cap**.
+1xbne|**Bond yield plus risk premium** is a quick alternative: the yield on the company's own bonds + 3–5%.
+00zoa|CAPM :: E(R_i)=R_f+\beta_i[E(R_m)-R_f] :: systematic risk only
+bjlly|Adjusted beta :: \tfrac23\beta_{raw}+\tfrac13 :: tends toward one
+umlmr|Unlevered beta :: \beta_a=\frac{\beta_e}{1+(1-t)D/E} :: back: multiply by the bracket
+7a2n0|Breaking down risk :: \sigma_i^2=\beta_i^2\sigma_m^2+\sigma_\varepsilon^2 :: R² = systematic/total
+et1ve|Fama–French :: R_f+\beta_1MKT+\beta_2SMB+\beta_3HML :: + WML in Carhart
+rb33r|Equity risk premium :: the expected market return above the risk-free rate
+jvepk|Arbitrage pricing theory :: a multifactor theory based on no arbitrage
+9zua6|SMB :: the return of small companies minus large ones
+bzkoo|HML :: the return of value minus growth
+720eh|Pure-play method :: estimating beta from a traded peer
+dan2g|> 3 + 1.4 × (9 − 3) = 11.4%. 15.6% treats 9% as the premium.
+urlwa|> Specific risk is removed by diversification.
+nsxq6|> You have to choose the factors yourself.
+spgbl|> SMB > 0 is small, HML < 0 is growth.
+rwviw|> A share is riskier than the same company's bonds.
