@@ -1,8 +1,7 @@
-import { lazy, Suspense, useState } from "react";
+import { useState } from "react";
 import { MODULES, TOPICS } from "../lib/content.js";
 import { Head } from "../ui/bits.jsx";
-
-const Figure = lazy(() => import("../figs/index.jsx"));
+import { Fig } from "../ui/Fig.jsx";
 
 // Первый урок, где встречается график
 const LIST = TOPICS.map((t) => ({ t, items: t.ids.flatMap((id) => MODULES[id].blocks.filter((b) => b.t === "fig").map((b) => ({ id, name: b.s }))) })).filter((g) => g.items.length);
@@ -20,16 +19,14 @@ export default function Figures() {
           </button>
         ))}
       </div>
-      <Suspense fallback={<div className="fig fig-wait" />}>
-        {g.items.map(({ id, name }) => (
-          <div key={id + name}>
-            <Figure name={name} />
-            <p>
-              <a href={`#/m/${id}`}>Урок: {MODULES[id].ru}</a>
-            </p>
-          </div>
-        ))}
-      </Suspense>
+      {g.items.map(({ id, name }) => (
+        <div key={id + name}>
+          <Fig name={name} />
+          <p>
+            <a href={`#/m/${id}`}>Урок: {MODULES[id].ru}</a>
+          </p>
+        </div>
+      ))}
     </div>
   );
 }

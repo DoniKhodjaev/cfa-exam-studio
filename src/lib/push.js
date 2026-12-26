@@ -48,9 +48,12 @@ async function call(body) {
   } catch {
     throw new Error("Нет связи с сервером. Проверь интернет и попробуй ещё раз.");
   }
-  const d = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error(d.error || `Сервер ответил ошибкой ${r.status}.`);
-  return d;
+  // сервер пишет ошибки по-русски, поэтому объясняем их здесь
+  if (r.status === 404) throw new Error("Подписка пропала. Выключи напоминание и включи снова.");
+  if (r.status === 429) throw new Error("Свободных мест для напоминаний больше нет.");
+  if (r.status === 502) throw new Error("Служба уведомлений не приняла сообщение. Выключи напоминание и включи снова.");
+  if (!r.ok) throw new Error(`Сервер ответил ошибкой ${r.status}. Попробуй ещё раз позже.`);
+  return r.json();
 }
 
 const bytes = (b64) => Uint8Array.from(atob(b64.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(b64.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
@@ -61,6 +64,7 @@ const facts = () => {
   const s = get();
   const next = nextLesson(s);
   const last = s.hist.at(-1);
+  // по языку названия сервер выбирает язык напоминания
   return { day: s.active || (last ? dayKey(new Date(last[0])) : undefined), next: next ? MODULES[next].ru : "Пробный экзамен", exam: s.settings.exam };
 };
 const mark = (pid, f) => [pid, f.day, f.next, f.exam].join("|");
@@ -113,17 +117,17 @@ async function sync() {
   if (busy || !navigator.onLine) return;
   busy = true;
   try {
-    if (local && local.pid !== s.pid) {
-      // прогресс загружен из файла или удалён: подписка переезжает к новому номеру
+    const f = facts();
+    const m = mark(s.pid, f);
+    const news = s.pid && read(PING) !== m;
+    if (news && s.active && (!local || local.pid === s.pid)) {
+      await call({ action: "active", pid: s.pid, ...f });
+      write(PING, m);
+    } else if (local && (news || local.pid !== s.pid)) {
+      // ещё не занимался, но сменил язык или дату экзамена; или прогресс загружен из файла либо удалён,
+      // и подписка переезжает к новому номеру
       const sub = await current();
       if (sub) await register(sub, local.hour);
-    } else if (s.pid && s.active) {
-      const f = facts();
-      const m = mark(s.pid, f);
-      if (read(PING) !== m) {
-        await call({ action: "active", pid: s.pid, ...f });
-        write(PING, m);
-      }
     }
   } catch {
     /* повторим при следующем действии */

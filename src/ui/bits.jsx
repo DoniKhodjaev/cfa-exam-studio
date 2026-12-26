@@ -123,13 +123,18 @@ export const KeysLegend = () => (
   </p>
 );
 
-export function useTick(on = true) {
-  const [, f] = useState(0);
+// Раз в секунду передаёт в tick, сколько секунд прошло с прошлого раза
+export function useClock(on, tick) {
   useEffect(() => {
     if (!on) return;
-    const t = setInterval(() => f((x) => x + 1), 1000);
+    let last = Date.now();
+    const t = setInterval(() => {
+      const now = Date.now();
+      tick((now - last) / 1000);
+      last = now;
+    }, 1000);
     return () => clearInterval(t);
-  }, [on]);
+  }, [on, tick]);
 }
 
 export function useKeys(handler) {

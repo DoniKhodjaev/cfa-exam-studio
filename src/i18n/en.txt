@@ -31,7 +31,6 @@ lg6si|Review
 0djvh|Watched
 lzxdk|Watch: ‹0›
 ysryw|Resume at 
-5lvo4|YouTube did not allow this video to play here.
 rbys6|Open on YouTube
 lg0ub|, ‹0› curriculum
 15we9| Bookmark
@@ -301,8 +300,6 @@ l82p2|180 questions, two sessions of 135 minutes, topic weights as on the 2027 e
 afen1|In progress: 
 z6c3u|random form
 ybxuv|mock ‹0›
-5skya|, session 
-oopuq|, time left 
 jybos|not taken yet
 idmsk|Take it again
 cskfs|Start a new mock?
@@ -400,8 +397,6 @@ zdjvr|What else needs doing
 c04k0|Check your international passport: it is the only ID accepted, and the name must match your registration letter for letter.
 tv1rm|Register by 20 January 2027: the early fee is USD 1,140 instead of USD 1,490.
 r1u4w|Choose the day and the Prometric center right after paying.
-2crkj|Complete one Practical Skills Module in your CFA Institute account: without it you will not get a result. June is a good time.
-v95do|Take the official CFA Institute mock exams in July: they are the closest to the real questions.
 p5apn|Courses and materials
 gmcjm|This platform covers theory and tests. Videos help you get used to spoken English, and official questions to the style of the exam.
 fr72y|If you only take three
@@ -488,11 +483,9 @@ yiuav|Haiku 5.5, cheaper
 i572n|No connection to api.anthropic.com. Check your internet and try again.
 g90ag|The key was not accepted. Check it in Settings.
 8d8fg|Too many requests. Wait a minute.
-5oha7|API error ‹0›: ‹1›
 l85c7|[correct] 
 grrlw|[student's answer] 
 27024|You teach CFA Level I. Explain in English. Plain text without headings or lists, 2–4 short paragraphs. Write formulas in $...$ (KaTeX). Do not use a currency sign.
-3d69v|Module: ‹0›\nQuestion: ‹1›\nChoices:\n‹2›\nShort explanation from the lesson: ‹3›\n\nExplain it differently, with a simple example: why the correct answer is correct and what is wrong with the chosen one.
 3aip8|Quantitative Methods
 cqi19|Economics
 zmgwj|Financial Statement Analysis
@@ -648,7 +641,6 @@ fz3h0|Official CFA Institute mock exams
 t524x|Only errors, formulas and ethics
 uj5st|Passport, calculator, route to the center
 95k1f|No connection to the server. Check your internet and try again.
-7n3ul|The server returned error ‹0›.
 6zmd3|The app is still loading. Refresh the page and try again.
 zj8fu|Notifications are blocked. Allow them for this site in your phone or browser settings.
 nsf40|Notifications cannot come without permission. Press “Turn on” again.
@@ -1048,3 +1040,31 @@ sookh|‹0›^(1/‹1›) − 1 = ‹2›. Dividing the gain by the number of ye
 8h9lo|Weight of the risky portfolio: ‹0›/‹1› = ‹2›. ‹3› + ‹4› × ‹5› = ‹6›.
 xrd51|β²σ_m²/σ² = (‹0› × ‹1›)²/‹2›² = ‹3›. This is the R² of the market model.
 0zbou|NAV = (‹0› − ‹1›)/‹2› = ‹3›. ‹4›/‹5› − 1 = ‹6›. A minus sign means a discount.
+ayrh2|The exam is behind you
+o20mb|: first session submitted, second not started yet
+81wwo|: session ‹0›, time left ‹1›
+d3ym0|This page did not open
+j7qj8|Your progress is saved. Reload the page, and if that does not help, open another section.
+0a4q8|Reload the page
+6xe1v|Register on the CFA Institute website: every window has its own deadlines, and early registration is cheaper.
+rh8s2|Register: 1,490 USD, the early price ended on 20 January 2027. See the CFA Institute website for the last day to register.
+vqjnl|Complete one Practical Skills Module in your CFA Institute account: without it you will not get a result. Two months before the exam is a good time.
+yd8hl|Take the official CFA Institute mock exams in the last month: they are the closest thing to the real questions.
+ehwb8|Read as: 
+toipg|Claude's servers are overloaded or not responding. Try again in a minute.
+42oar|API error ‹0›. ‹1›
+9a5r7|Claude declined to answer this question.
+01nt5|Claude sent an empty answer. Try again.
+jpg1k|Case facts:\n‹0›\n
+3w8zg|Choices:\n‹0›
+hqt3u|Correct answer: ‹0›\nStudent's answer: ‹1›
+a0ca4|Explain it differently, with a simple example: how to get the correct answer. If the student's number is wrong, suggest which step went wrong.
+t9rjz|Explain it differently, with a simple example: why the correct answer is correct and the others are not.
+d9cgf|Explain it differently, with a simple example: why the correct answer is correct and what is wrong with the chosen one.
+rijv2|Module: ‹0›\n‹1›Question: ‹2›\n‹3›\nShort explanation from the lesson: ‹4›\n\n‹5›
+n9ijw|Your previous progress is back.
+537v2|Restore the previous one
+iuxsc|The chart did not load. Check your internet connection and reload the page.
+w888a|There are no free places for reminders left.
+jnvh9|The notification service did not accept the message. Turn the reminder off and on again.
+03ijv|The server answered with error ‹0›. Try again later.

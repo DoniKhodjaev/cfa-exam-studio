@@ -150,7 +150,7 @@ dvxjv|For a currency forward: $V_t=S_{f/d,t}-F_0\,e^{-(r_f-r_d)(T-t)}$ (in units
 8nr09|## Forward rates
 qx3iz|From FI9: the rate “A by B−A” from spot rates:
 0czbm|**Forward rate agreement**: fix a rate for a future period. The long (**pay-fixed, fixed-rate payer**) gains when rates rise. Cash is settled **at the start** of the period, so it is discounted:
-iuvby|>> FRA 3×6 (in 3 months for 3 months), 10 million, rate 4%. MRR on the date is 5%, 90 days: a difference of 25 000, discount factor 1.0125 → 24 691.
+iuvby|>> FRA 3×6 (in 3 months for 3 months), 10 million, rate 4%. MRR on the date is 5%, 90 days: a difference of 25,000, discount factor 1.0125 → 24,691.
 ymq20|A bank whose liabilities reprice before its assets fears rising rates, so it buys an FRA (pays fixed).
 zslk2|!! A floating-rate borrower → **long** FRA. A lender and a depositor → **short**.
 y4f74|Value of a long forward :: V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}} :: 0 at the start
@@ -164,7 +164,7 @@ xflt3|Fixed-rate payer :: pays fixed and gains when rates rise
 8wmte|> The gain on the FRA offsets the rise in rates.
 3c4l1|> The PV of the fixed price became smaller.
 bbidy|> While interest on the loan is paid at the end.
-i6yrd|> 20 million × 0.5% × 0.5 = 50 000; / 1.015 = 49 261. The rate is lower, so the long pays.
+i6yrd|> 20 million × 0.5% × 0.5 = 50,000; / 1.015 = 49,261. The rate is lower, so the long pays.
 64ubw|%% The price is the same as for a forward, but the value is reset to zero every day. And why interest rate futures have a convexity bias.
 11p7x|## Price
 ssh1e|With a constant interest rate the futures price **equals** the forward price: $f_0(T)=S_0(1+r)^T$ with the same adjustments.
@@ -183,7 +183,7 @@ kmver|| Zero, or rates are constant | no difference | equal |
 smutf|In practice the difference is small for short maturities.
 6r6v9|## Interest rate futures
 2vmfq|Quoted as $100-MRR$. A price of 96.50 → a rate of 3.50%. The rate **rises** → the price **falls**, so a borrower hedges with a **short**.
-kett3|>> 1 million for 3 months: BPV = 1 000 000×0.0001×0.25 = 25.
+kett3|>> 1 million for 3 months: BPV = 1,000,000×0.0001×0.25 = 25.
 4o3fo|A futures payoff is **linear**: 25 for every bp. An FRA payoff is discounted and therefore **convex**: the receiver gains more from a fall in rates than it loses from a rise. The difference is the **convexity bias**, noticeable for long maturities.
 fq281|!! A long interest rate futures position gains from a **fall** in rates, a long FRA (pay-fixed) from a **rise**. The signs are opposite.
 6xaya|**Central clearing** brings forwards closer to futures: OTC contracts now also have margin.

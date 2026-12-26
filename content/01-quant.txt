@@ -253,10 +253,11 @@ Divisor :: делитель индекса, сохраняет сопостав�
 > Как только цены сдвинулись, веса перестают быть равными. Капитализационный индекс подстраивается сам.
 ?! An investor buys one share at 100. After one year she buys another at 120, and after two years sells both at 126 each. No dividends are paid. The annual time-weighted return is *closest* to:
 * 12.25%.
-- 9.67%.
+- 9.71%.
 - 14.55%.
-> HPR₁ = 20%, HPR₂ = 5%. √(1,2 × 1,05) − 1 = 12,25%.
+> HPR₁ = 20%, HPR₂ = 5%. √(1,2 × 1,05) − 1 = 12,25%. 9,71% — это money-weighted: во втором, слабом году денег было больше.
 #= Math.sqrt(1.26)-1 ~ 0.1225
+#= (Math.sqrt(120**2+4*100*252)-120)/200-1 ~ 0.0971
 ?! Compared with a market-cap-weighted index, a fundamentally weighted index *most likely* has a:
 * value tilt and a contrarian effect.
 - growth tilt and a momentum effect.
@@ -321,7 +322,7 @@ No-arbitrage :: одинаковые потоки должны стоить од
 * 96.53.
 - 100.00.
 - 103.55.
-> N=4, I/Y=6, PMT=5, FV=100 → PV=96,53. Купон ниже доходности — цена ниже номинала. 103,55 получится при доходности 4%.
+> N=4, I/Y=6, PMT=5, FV=100 → PV=96,53. Купон ниже доходности — цена ниже номинала. 103,55 получится, если поменять местами купон и доходность.
 #= 5*(1-1.06**-4)/0.06+100/1.06**4 ~ 96.53
 ? A stock just paid a dividend of 3.00. Dividends grow 5% forever and the required return is 11%. The value is *closest* to:
 * 52.50.

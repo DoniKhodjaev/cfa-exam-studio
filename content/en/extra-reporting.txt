@@ -23,12 +23,12 @@ yr34d|> FCFE = CFO − FCInv + net borrowing = 130 − 60 + 25 = 95. Interest is
 l84ue|> CFO / Total debt = 0.25: the debt could be repaid from about four years of operating cash flow. 4.0 is the fraction upside down.
 gl724|> 90 / 750 = 12%. 30% is the cash return on equity; 40% is equity to assets.
 xn78o|> For a fast-growing company this can be normal, but only for a while. See what ate the cash: inventory, receivables, or profit on paper.
-caf8w|> The average is (200 + 460 + 260) / 40 = 23, and 15 are left: 15 × 23 = 345. 375 is FIFO: 10 × 26 + 5 × 23.
+iucrn|> The average is (200 + 460 + 260) / 40 = 23, and 15 are left: 15 × 23 = 345. 375 is FIFO: 10 × 26 + 5 × 23. 315 is LIFO: 10 × 20 + 5 × 23.
 9fh0n|> The increase in the reserve is how much LIFO COGS exceeds FIFO COGS. Pretax profit is higher by 30, after-tax profit by 22.5.
 4q5uo|> Allowed under IFRS, but not above the original cost. Not allowed under US GAAP.
 bh1fy|> NRV = 52 − 3 − 2 = 47, so the write-down is 50 − 47 = 3. 0 is what you get by comparing cost with the selling price and relaxing.
 g2566|> COGS = opening inventory + purchases − closing inventory. Overstated inventory understates COGS. That is why pledged stock is counted by hand.
-bas1l|> (90 000 − 10 000) / 40 000 × 6 000 = 12 000. 13 500 forgets the residual value.
+bas1l|> (90,000 − 10,000) / 40,000 × 6,000 = 12,000. 13,500 forgets the residual value.
 4novl|> The recoverability test comes first: 125 > 120, so there is **no** impairment, although fair value is lower. Under IFRS the result could differ.
 dlco6|> First reverse what previously went through profit (10); the remaining 4 goes to the revaluation surplus.
 786mx|> Depreciation is higher and the carrying amount lower, so revenue to assets is higher. Margins and profit are lower.
@@ -56,7 +56,7 @@ ze50z|> Purchases = COGS + increase in inventory = 520. 520 / 52 = 10. 9.6 uses 
 c4w5y|> The difference between them is inventory. Current rises while quick falls: more and more of the liquidity sits in the warehouse.
 n77jk|> 300 / (300 + 500) = 37.5%. 60% is debt-to-equity. The two are easy to mix up in covenants.
 x25sx|> Consolidated ratios blend different businesses. Segment reporting gives revenue, profit and assets for each one.
-8l442|> It was 1 000 − 500 − 300 = 200 and becomes 1 100 − 550 − 300 = 250. This is operating leverage. It works the same way in reverse.
+8l442|> It was 1,000 − 500 − 300 = 200 and becomes 1,100 − 550 − 300 = 250. This is operating leverage. It works the same way in reverse.
 7yjaw|> 1.05 × 0.98 − 1 = 2.9%. The simple difference of 3.0% is close, but the error grows with larger percentages.
 m9fkm|> Cannibalization: 30 were taken from your own product. The forecast gets 100 − 30 = 70.
 08x4u|> We start from a business unit and add up. Top-down starts from the economy and the market; hybrid combines both.

@@ -49,12 +49,12 @@ o2naz|| Mean | When to use it |
 cjblj|| Harmonic | average purchase price when investing equal amounts (cost averaging) |
 jzs48|It is always true that **AM ≥ GM ≥ HM**, with equality only if all numbers are the same. The higher the volatility, the larger the gap: $GM \approx AM - \sigma^2/2$.
 246c4|>> The same +20%, −10%, +5%: AM = 5.0%, GM = $1.134^{1/3}-1 = 4.28\%$.
-7k0tw|>> Every month you buy shares for 1 000 at prices of 10, 12.5 and 8. The average price is harmonic: $3/(1/10+1/12.5+1/8)=9.84$, not 10.17.
+7k0tw|>> Every month you buy shares for 1,000 at prices of 10, 12.5 and 8. The average price is harmonic: $3/(1/10+1/12.5+1/8)=9.84$, not 10.17.
 ahhp3|If the data contain outliers, use a **trimmed mean** (drop the extreme x%) or a **winsorized mean** (replace extreme values with boundary values).
 p078y|## Annualizing
 hl050|Annualized return: $(1+R)^{c}-1$, where $c$ is the number of such periods in a year. A week: $c=52$. 18 months: $c = 12/18$.
 czgyc|>> A return of 0.2% in a week: $1.002^{52}-1 = 10.95\%$. A return of 20% in 15 months: $1.2^{12/15}-1=15.7\%$.
-0x7m9|!! Annualizing assumes that the result can be repeated. A gain of 5% in a week does not mean a real 1 164% a year.
+0x7m9|!! Annualizing assumes that the result can be repeated. A gain of 5% in a week does not mean a real 1,164% a year.
 m0xst|## Continuous compounding
 ts941|$r_{cc}=\ln(P_1/P_0)=\ln(1+R)$. The convenience is that such returns **add up** over time. A continuously compounded return is always below the HPR (except at zero).
 yxobx|KK $\ln$ on the BA II Plus: `1.10` `LN` → 0.0953. Back: `0.0953` `2ND` `LN` ($e^x$) → 1.10.
@@ -104,7 +104,7 @@ fkb7q|| Price-weighted | sum of prices / divisor | an expensive share weighs mor
 rkv9g|| Market-cap (float-adjusted) | weight = price × shares available | toward large companies and past winners; rebalances itself |
 zcze6|| Fundamental | weights by revenue, earnings, dividends | toward value; contrarian effect |
 8c8bm|**Price return** is prices only. **Total return** is prices plus reinvested dividends. They are equal on the first day; afterward total return ≥ price return.
-g36kj|>> Shares A: 10 → 12, 1 000 shares; B: 50 → 45, 100 shares. Price-weighted: (57/60 − 1) = −5%. Equal: (20% − 10%)/2 = +5%. Cap: (16 500/15 000 − 1) = +10%. The same shares, three different “markets”.
+g36kj|>> Shares A: 10 → 12, 1,000 shares; B: 50 → 45, 100 shares. Price-weighted: (57/60 − 1) = −5%. Equal: (20% − 10%)/2 = +5%. Cap: (16,500/15,000 − 1) = +10%. The same shares, three different “markets”.
 9j4wi|**Rebalancing** brings weights back to target. **Reconstitution** replaces the securities in the index.
 3el2j|!! When a stock in a price-weighted index splits, the **divisor** is changed so that the index value stays the same. A market-cap index does not react to a split.
 qnbl5|MWR (IRR) :: \sum_{t=0}^{T}\frac{CF_t}{(1+MWR)^t}=0 :: reflects the size and timing of cash flows
@@ -158,7 +158,7 @@ mm2kr|Annuity :: equal payments at equal intervals
 03uqy|Terminal value :: the value of all cash flows after the forecast period
 0sfo0|Cash flow additivity :: the PV of a sum of cash flows equals the sum of their PVs
 o1z57|No-arbitrage :: identical cash flows must cost the same
-g5lmb|> N=4, I/Y=6, PMT=5, FV=100 → PV=96.53. The coupon is below the yield, so the price is below par. 103.55 comes from a yield of 4%.
+d1t15|> N=4, I/Y=6, PMT=5, FV=100 → PV=96.53. The coupon is below the yield, so the price is below par. 103.55 comes from swapping the coupon and the yield.
 cexrr|> D₁ = 3.15; 3.15/0.06 = 52.50. 50.00 forgets to grow the dividend.
 m27vd|> 1.05²/1.04 − 1 = 6.01%. Check: the curve slopes upward, and the forward is above both spot rates.
 3njsn|> The payment is constant. The balance falls, so there is less interest and more principal.
@@ -212,7 +212,7 @@ hev7k|**Total probability rule**: $E(X)=\sum E(X|S_j)P(S_j)$. Walk through the t
 reddn|## Bayes: updating a probability
 bfutf|In words: new probability = (probability of the information given the event ÷ unconditional probability of the information) × prior probability.
 l21pp|>> 10% of companies default. A model catches 80% of defaulters but wrongly flags 5% of healthy ones. The model raised a flag. P(flag) = 0.1×0.8 + 0.9×0.05 = 0.125. P(default|flag) = 0.08/0.125 = 64%.
-tytuv|!! Intuition suggests 80%. The easiest way is to take 1 000 companies and count: 80 true flags out of 125.
+tytuv|!! Intuition suggests 80%. The easiest way is to take 1,000 companies and count: 80 true flags out of 125.
 7nhjt|## Normal distribution
 qno2q|Fully described by its mean and variance. Skewness = 0, kurtosis = 3. A linear combination of normal variables is also normal, which is why all of portfolio theory rests on it.
 nt99i|| Interval | Probability |
@@ -430,3 +430,4 @@ gq6rj|> A model can invent a fact. Responsibility for a reasonable basis stays w
 3cb1j|> Velocity is speed, variety is formats.
 en054|> Free text does not fit into a table without processing.
 933rr|> Sentiment analysis of text is a classic NLP task.
+hzdrr|> HPR₁ = 20%, HPR₂ = 5%. √(1.2 × 1.05) − 1 = 12.25%. 9.71% is the money-weighted return: more money was invested in the second, weaker year.

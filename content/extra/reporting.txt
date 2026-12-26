@@ -165,10 +165,11 @@
 == quiz
 ? A company buys 10 units at 20, then 20 units at 23, then 10 units at 26. It sells 25 units. Using the periodic weighted average cost method, ending inventory is *closest* to:
 * 345.
-- 306.
+- 315.
 - 375.
-> Средняя (200 + 460 + 260) / 40 = 23, осталось 15 × 23 = 345. 375 — это FIFO: 10 × 26 + 5 × 23.
+> Средняя (200 + 460 + 260) / 40 = 23, осталось 15 × 23 = 345. 375 — это FIFO: 10 × 26 + 5 × 23. 315 — LIFO: 10 × 20 + 5 × 23.
 #= (200+460+260)/40*15 ~ 345
+#= 10*20+5*23 ~ 315
 #= 10*26+5*23 ~ 375
 ? A company using LIFO reports that its LIFO reserve rose by 30 during the year. The tax rate is 25%. Under FIFO, net income for the year would be *closest* to:
 * 22.5 higher.

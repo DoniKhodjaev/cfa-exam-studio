@@ -72,16 +72,16 @@ ui09a|| Whose credit risk | the buyer's | the supplier's |
 w3w79|| On the supplier's balance sheet | receivables usually leave | receivables usually stay and debt appears |
 ilo44|> The second option is a loan secured by receivables (assignment). The third is a discount for early payment, a trade discount.
 0c68x|## What it costs
-ebeu9|An invoice of 1 000 million soums, payable in 60 days. The advance is 90%, the rate is 26% a year on the amount advanced, the fee is 0.8% of the invoice. The factor deducts interest and the fee up front.
-yzga3|> Interest: 900 × 26% × 60 / 365 = 38.5. Fee: 1 000 × 0.8% = 8. Together 46.5. 50.7 comes from charging interest on the whole invoice instead of the advance.
+ebeu9|An invoice of 1,000 million soums, payable in 60 days. The advance is 90%, the rate is 26% a year on the amount advanced, the fee is 0.8% of the invoice. The factor deducts interest and the fee up front.
+yzga3|> Interest: 900 × 26% × 60 / 365 = 38.5. Fee: 1,000 × 0.8% = 8. Together 46.5. 50.7 comes from charging interest on the whole invoice instead of the advance.
 on2v9|> Cash received: 900 − 46.5 = 853.5. For 60 days: 46.5 / 853.5 = 5.44%. Per year: 1.0544^(365/60) − 1 = 38.1%. 33.1% is the same without compounding, 26% is the quoted rate.
 5iura|For comparison: a credit line at 28% a year with interest paid every 60 days costs 31.5% effective. Factoring is more expensive, but the price includes checking the buyers, collecting the money and, without recourse, protection against nonpayment.
 2gao5|## What an analyst will see
 ui5ot|| Virelo, UZS billion | Before | After selling 120 |
-9rlyi|| Revenue for the year | 1 825 | 1 825 |
+9rlyi|| Revenue for the year | 1,825 | 1,825 |
 ze4d1|| Receivables | 300 | 180 |
 usq4t|| Debt | 200 | 200 |
-aeyp9|> 180 / 1 825 × 365 = 36. Buyers did not start paying faster; part of what they owe is simply off the balance sheet now.
+aeyp9|> 180 / 1,825 × 365 = 36. Buyers did not start paying faster; part of what they owe is simply off the balance sheet now.
 sq42p|> The risk of nonpayment stayed with Virelo, so in substance this is borrowing against receivables. Put the asset back and recognize the debt.
 3rjtl|> (200 + 120) / 80 = 4.0 instead of 2.5. For a covenant of 3.5 the difference is decisive.
 vfh99|!! The rise in CFO after a sale of receivables is a **one-off**: next quarter's cash came earlier. It can be repeated only by selling more and more.
@@ -183,8 +183,8 @@ tw0he|- Good collateral does not fix a weak cash flow: it reduces the loss, not 
 3xwq0|@@ B8 | A dollar loan with revenue in soums | 25 | An importer chooses between 9% and 23%
 wogza|%% Tessaro imports building materials and sells them at home for soums. A bank offers 5 million dollars at 9% or a soum loan at 23%. The client is sure that 9% is cheaper.
 xh6ol|## What is already inside the rate difference
-lohd3|The exchange rate is 12 000 soums per dollar. If markets are free, the forward is set by **covered interest parity**: a higher rate in soums means a more expensive dollar in the future.
-vfc08|> 12 000 × 1.23 / 1.09 = 13 541. The rate of the price currency (UZS) goes into the numerator. 13 680 simply adds the difference of 14%.
+lohd3|The exchange rate is 12,000 soums per dollar. If markets are free, the forward is set by **covered interest parity**: a higher rate in soums means a more expensive dollar in the future.
+vfc08|> 12,000 × 1.23 / 1.09 = 13,541. The rate of the price currency (UZS) goes into the numerator. 13,680 simply adds the difference of 14%.
 78k5n|> 1.23 / 1.09 − 1 = 12.8%. If the dollar rises more than that, the cheap loan becomes the expensive one. 11.4% is the same move seen from the other side, 14% is the simple difference.
 o1xhc|## If the dollar rises by 15%
 35ee7|> 1.09 × 1.15 − 1 = 25.4%, more expensive than the soum loan. 24% adds 9 and 15, but the interest becomes more expensive too.
