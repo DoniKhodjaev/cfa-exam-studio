@@ -227,8 +227,8 @@ G("FS2", "basic-eps", (r) => {
 G("FS4", "cfo-indirect", (r) => {
   const ni = r.n(200, 900, 10), da = r.n(40, 150, 10), rec = r.n(-60, 80, 10), inv = r.n(-40, 60, 10), ap = r.n(-40, 60, 10), g = r.n(5, 40, 5);
   const a = ni + da - g - rec - inv + ap;
-  const ch = (x, n) => `${n} ${x >= 0 ? "increased" : "decreased"} by ${Math.abs(x)}`;
-  return Q(`Net income is ${ni}, depreciation ${da}, and gain on the sale of equipment ${g}. ${ch(rec, "Receivables")}, ${ch(inv, "inventory").replace("inventory", "inventory")}, and ${ch(ap, "payables")}. Cash flow from operations is:`,
+  const ch = (x, n) => (x ? `${n} ${x > 0 ? "increased" : "decreased"} by ${Math.abs(x)}` : `${n} did not change`);
+  return Q(`Net income is ${ni}, depreciation ${da}, and gain on the sale of equipment ${g}. ${ch(rec, "Receivables")}, ${ch(inv, "inventory")}, and ${ch(ap, "payables")}. Cash flow from operations is:`,
     a, [a + 2 * g, a + 2 * rec + 2 * inv - 2 * ap, a + g], N(0), `${ni} + ${da} − ${g} − (${e(rec, 0)}) − (${e(inv, 0)}) + (${e(ap, 0)}) = ${e(a, 0)}. Прибыль от продажи вычитаем: эти деньги в CFI. Рост активов забирает деньги, рост обязательств даёт.`);
 });
 G("FS5", "fcff", (r) => {
@@ -246,6 +246,7 @@ G("FS6", "lifo", (r) => {
 });
 G("FS7", "ddb", (r) => {
   const c = r.n(500, 2000, 100), s = r.n(50, 200, 50), n = r.pick([4, 5, 8, 10]), a = (c - (c * 2) / n) * (2 / n);
+  if (c * (1 - 2 / n) ** 2 < s) return null; // ниже остаточной стоимости не списывают
   return Q(`Equipment costs ${num(c, 0)}, has a residual value of ${s} and a useful life of ${n} years. Under the double-declining balance method, depreciation in year 2 is *closest* to:`,
     a, [(c * 2) / n, (c - s) / n, (c - s) * (1 - 2 / n) * (2 / n)], N(0), `Год 1: ${e(c, 0)} × 2/${n} = ${e((c * 2) / n, 0)}. Остаток ${e(c - (c * 2) / n, 0)}. Год 2: × 2/${n} = ${e(a, 0)}. Остаточную стоимость не вычитаем.`);
 });
@@ -738,7 +739,9 @@ export function generate(index, seed) {
     const wrong = [...fill(low, place, -1), ...fill(high, 2 - place, 1)];
     if (new Set(wrong).size < 2 || (x.ans > 0 && wrong.some((s) => /^−?0(\.0+)?%?$/.test(s)))) continue;
     const opts = [right, ...wrong].sort((a, b) => toNum(a) - toNum(b));
-    return { id: `g:${index}:${seed}`, m: g.m, q: x.q, opts, ok: opts.indexOf(right), exp: x.exp, gen: true, sorted: true };
+    // точный ответ в тех же единицах, что на экране: по нему проверяется ввод числом
+    const val = right.endsWith("%") ? x.ans * 100 : x.ans;
+    return { id: `g:${index}:${seed}`, m: g.m, q: x.q, opts, ok: opts.indexOf(right), val, exp: x.exp, gen: true, sorted: true };
   }
   return null;
 }

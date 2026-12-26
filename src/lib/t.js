@@ -27,11 +27,15 @@ export function hash(s) {
   return ((h >>> 0) % 60466176).toString(36).padStart(5, "0");
 }
 const CY = /[А-Яа-яЁё]/;
+// В объяснении из одних чисел переводить нечего, но запись другая: 0,25 → 0.25 и 1 000 → 1,000.
+// Условия и варианты вопросов уже написаны по-английски, их не трогаем.
+const enNums = (l) =>
+  /^(>|\|)/.test(l) ? l.split(/(\$[^$]*\$)/).map((p, i) => (i % 2 ? p : p.replace(/(\d),(?=\d)/g, "$1.").replace(/(\d)[ \u00a0](?=\d{3}(?!\d))/g, "$1,"))).join("") : l;
 // Перевод текста уроков построчно
 export const trText = (text) =>
   text
     .split("\n")
-    .map((l) => (CY.test(l) ? dict.get(hash(l.trimEnd())) || l : l))
+    .map((l) => (CY.test(l) ? dict.get(hash(l.trimEnd())) || l : enNums(l)))
     .join("\n");
 
 export async function loadDict() {

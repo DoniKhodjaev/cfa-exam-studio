@@ -47,7 +47,7 @@ e39ie|- **Step-up**: the coupon rises on a schedule or after a downgrade. **Cred
 spcue|- **PIK (payment-in-kind)**: pays in new securities, a sign of weak liquidity.
 yu050|- **Deferred coupon**: no coupon in the first years, sold at a discount.
 hghi5|- **Index-linked**: linked to inflation. **Capital-indexed** (TIPS): the coupon rate is fixed and the **principal grows**. **Interest-indexed**: the coupon grows.
-bmb88|>> TIPS: par 1 000, coupon 2% a year, inflation 5% for the year. Principal 1 050, coupon 21.
+bmb88|>> TIPS: par 1,000, coupon 2% a year, inflation 5% for the year. Principal 1,050, coupon 21.
 t6q6h|- **Zero-coupon**: only the face value at the end.
 kbesw|## Embedded options
 all3l|| | Whose right | Price against a plain bond | Yield | When it is exercised |
@@ -56,7 +56,7 @@ d9i5s|| **Putable** | the investor's | **higher** | lower | rates **rose**: take
 xvif7|| **Convertible** | the investor's | higher | lower | the share rose |
 g9u13|Call: **American** (any time after call protection), **European** (one date), **Bermudan** (set dates). A **make-whole call** redeems at the PV of the remaining payments and hardly harms the investor.
 gceez|**Convertible**: conversion ratio = Par / Conversion price; **conversion value** = ratio × share price; **conversion premium** = bond price − conversion value.
-oec6y|>> Par 1 000, conversion price 40 → ratio 25. Share 45 → conversion value 1 125: conversion pays (above parity).
+oec6y|>> Par 1,000, conversion price 40 → ratio 25. Share 45 → conversion value 1,125: conversion pays (above parity).
 j70b3|A **warrant** is a separate option sold together with a bond. A **CoCo** automatically turns into shares when a bank's capital falls: the risk is the **investor's**.
 1zbnf|!! A check: if the option helps the investor → a higher price and a lower yield. If it helps the issuer → the reverse.
 8m9du|## Where issued and how taxed
@@ -71,9 +71,9 @@ mz00n|Capital-indexed bond :: principal grows with inflation, the coupon rate is
 9o7q5|Eurobond :: an issue outside the jurisdiction of its currency
 plbnx|> Old expensive debt is replaced with new cheap debt.
 k6jyb|> The investor has the right and pays for it.
-m5g3s|> Principal of 1 040 × 3% = 31.2.
+m5g3s|> Principal of 1,040 × 3% = 31.2.
 pugkr|> All principal is returned on the last day.
-zcece|> 1 000/25 = 40 shares × 28 = 1 120.
+zcece|> 1,000/25 = 40 shares × 28 = 1,120.
 p26o9|> The coupon will not fall below the floor.
 08585|> The currency is the dollar while the market is outside US jurisdiction.
 6owf8|> PIK is chosen when there is not enough cash for the coupon.
@@ -122,7 +122,7 @@ rllfk|| **Repo** | borrows money | hands over the security |
 uhs5f|| **Reverse repo** | lends money | receives the security (a dealer needs it for a short) |
 j38ms|$$\text{Initial margin}=\frac{\text{Value of the security}}{\text{Amount of cash}},\qquad Haircut=\frac{\text{Value}-\text{Cash}}{\text{Value}}$$
 rsn2c|$$\text{Repurchase price}=\text{Cash}\times\left(1+r\frac{days}{360}\right)$$
-h4jph|>> A security worth 1 030, 1 000 received for 30 days at 4.8%. Initial margin 103%, haircut 2.91%, repay 1 004.
+h4jph|>> A security worth 1,030, 1,000 received for 30 days at 4.8%. Initial margin 103%, haircut 2.91%, repay 1,004.
 8zw5e|The **repo rate is lower** if the security is safe and liquid, it is in demand (**special**), the term is shorter, or the security is delivered to the lender. **Variation margin** is an extra payment when the price has changed.
 z03ym|**Risks**: counterparty default, collateral loses value, collateral is illiquid, a dispute over documents. In a **triparty repo** a third party holds the collateral.
 covhd|!! The haircut protects the lender: the riskier the security and the longer the term, the larger it is.
@@ -278,7 +278,7 @@ wj9jg|Add-on rate :: simple interest on the amount invested
 r6jpr|Discount rate basis :: a yield expressed as a share of face value
 1hfvx|Market reference rate (MRR) :: a base floating rate, such as SOFR
 ekwz8|> It pays more than the market requires.
-tyi1p|> 1 million × (1 − 0.5 × 0.04). 980 392 comes from an add-on rate.
+tyi1p|> 1 million × (1 − 0.5 × 0.04). 980,392 comes from an add-on rate.
 ckbb3|> (365/90) × 1.5/98.5 = 6.18%. 6.00% is the discount rate on 360.
 ilbhz|> The coupon catches up with the market. The quoted margin is what stays fixed.
 ra6q3|> The base of a DR is larger than the amount invested, so the true return is higher.
@@ -365,7 +365,7 @@ cqfx6|Without a payment table: move the yield up and down and look at the prices
 xwdlz|## Money duration and PVBP
 okv31|$$MoneyDur=ModDur\times PV^{Full},\qquad PVBP=\frac{PV_--PV_+}{2}\ \text{for a 1 bp move}$$
 vzxro|PVBP is how much **money** a move of 0.01% brings.
-xln83|>> A position of 10 million, ModDur 4.45: MoneyDur = 44.5 million; PVBP = 4 450. Yields +20 bps → a loss of ≈ 89 000.
+xln83|>> A position of 10 million, ModDur 4.45: MoneyDur = 44.5 million; PVBP = 4,450. Yields +20 bps → a loss of ≈ 89,000.
 adrqk|## What it depends on
 92bx0|| What rises | Duration |
 0c3i5|| Time to maturity | **rises** (for deep-discount very long bonds it may fall) |

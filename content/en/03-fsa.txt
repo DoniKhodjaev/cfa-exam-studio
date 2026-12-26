@@ -63,7 +63,7 @@ canyn|**Diluted EPS** asks “what if everyone converts into shares”:
 7zc8y|- **Convertible preferred** (if-converted): do not subtract the dividend, add the shares.
 8nolt|- **Convertible debt**: add back after-tax interest, add the shares.
 az5eg|- **Options** (treasury stock method): new shares = $N\left(1-\frac{\text{Exercise}}{\text{Avg price}}\right)$.
-256j0|>> NI = 1 000, preferred 100, 400 shares. Options on 100 shares at 30 with an average price of 40. Basic = 900/400 = 2.25. New shares 100×(1 − 30/40) = 25. Diluted = 900/425 = 2.12.
+256j0|>> NI = 1,000, preferred 100, 400 shares. Options on 100 shares at 30 with an average price of 40. Basic = 900/400 = 2.25. New shares 100×(1 − 30/40) = 25. Diluted = 900/425 = 2.12.
 ddnj2|!! **Antidilutive** securities (those that **raise** EPS) are left out. Diluted EPS is never above basic.
 12g38|## Common-size and margins
 razwr|Each line ÷ revenue. **Gross margin, operating margin, pretax margin, net margin** show at which level profit is lost.
@@ -77,12 +77,12 @@ r5qb1|Discontinued operations :: a part of the business being disposed of, a sep
 zcsx0|Antidilutive security :: a security whose conversion would raise EPS
 wgps6|Treasury stock method :: options are exercised and the proceeds buy back shares at the average price
 kaa35|> The outflow moves from CFO to CFI, and the expense in profit is postponed.
-g3tis|> The weighted average is 120 000 shares; 450 000/120 000 = 3.75.
+g3tis|> The weighted average is 120,000 shares; 450,000/120,000 = 3.75.
 w4res|> It does not control the goods, so it is an agent with net revenue.
 mswkk|> This is a change in an estimate, not in policy.
 bywgk|> 120/480 = 25% × 600 = 150. 30 is the profit.
 0o4aj|> A separate line after profit from continuing operations.
-qgqch|> 1 090/530 = 2.06 > 2.00, so the security is antidilutive and is excluded. Diluted = basic = 2.00.
+qgqch|> 1,090/530 = 2.06 > 2.00, so the security is antidilutive and is excluded. Diluted = basic = 2.00.
 cb5ck|%% Intangible assets, goodwill, financial instruments and the common-size balance sheet.
 i13yn|## Intangible assets
 krod5|| | How it appeared | Accounting |
@@ -100,7 +100,7 @@ g1xzo|| **Amortized cost** | Held-to-maturity | amortized cost | not recognized 
 say2r|| **FVOCI** | Available-for-sale (debt only) | fair value | in **OCI** |
 glqob|| **FVPL** | Trading | fair value | in **profit** |
 w76vl|Amortized cost suits a security held for its coupons and principal. Under US GAAP equities are always at fair value through profit. Interest and dividends go to profit in every category.
-8c1um|>> Bought a bond for 1 000, at year end it is worth 1 030, the coupon is 40. FVPL: profit +70. FVOCI: profit +40, OCI +30. Amortized cost: +40.
+8c1um|>> Bought a bond for 1,000, at year end it is worth 1,030, the coupon is 40. FVPL: profit +70. FVOCI: profit +40, OCI +30. Amortized cost: +40.
 3ht5c|## Long-term liabilities
 2forz|Loans and bonds are at **amortized cost**. A **deferred tax liability** is tax that will be paid later. Leases and pensions have separate modules.
 4rel7|## Common-size balance sheet and liquidity
@@ -275,7 +275,7 @@ gqycu|Salvage (residual) value :: the value at the end of the useful life
 gn35g|> The first step is the recoverability test with undiscounted cash flows.
 q1d6t|> Recoverable = max(160, 175) = 175. The loss is 25.
 pz32a|> Depreciation and assets are lower: the numerator is larger, the denominator smaller.
-u1289|> Year 1: 40% × 50 000 = 20 000. Year 2: 40% × 30 000 = 12 000.
+u1289|> Year 1: 40% × 50,000 = 20,000. Year 2: 40% × 30,000 = 12,000.
 ns4mc|> Net PP&E 600/80 = 7.5. The full life is 10, the age is 2.5.
 yjwi6|> It goes to the revaluation surplus within equity.
 a2waz|> Less depreciation means higher profit and assets.
@@ -421,7 +421,7 @@ qynk2|Interest burden :: EBT/EBIT, the share of profit left after interest
 7y32i|Same-store sales :: sales growth in stores that were already open
 9th8o|Sensitivity analysis :: what happens when one assumption changes
 atlh8|> The product is the same: one factor fell, another rose.
-sh021|> 1 460/160 = 9.125 turns; 365/9.125 = 40.
+sh021|> 1,460/160 = 9.125 turns; 365/9.125 = 40.
 39rer|> Interest takes a smaller share of EBIT.
 qg01v|> Only stores that were also open in the previous period.
 isrn4|> Fast turnover is not always a virtue: the shelves may be empty.
@@ -432,7 +432,7 @@ t0pnb|## Order of assembly
 98jn8|4. **EBIT** → interest (debt × rate) → tax (effective rate) → **NI**.
 ky6cs|5. **Working capital** through DSO, DOH, DPO. 6. **Capex** (maintenance + growth) and depreciation. 7. **Capital structure**: debt and buybacks.
 jlqej|8. Assemble the balance sheet and the CFS; cash is the balancing item.
-t8fwz|>> Revenue 1 000, growth 8%. Gross margin 40%, SG&A 25%, interest 20, tax 25%. NI = (1 080×0.15 − 20)×0.75 = 106.5.
+t8fwz|>> Revenue 1,000, growth 8%. Gross margin 40%, SG&A 25%, interest 20, tax 25%. NI = (1,080×0.15 − 20)×0.75 = 106.5.
 3jqsa|## Approaches to revenue
 qd6f8|**Top-down**: from the economy to the company. **Bottom-up**: from stores, products, customers. **Hybrid**: both, which helps to find contradictions.
 xof73|## Inflation

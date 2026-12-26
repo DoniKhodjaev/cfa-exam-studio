@@ -5,7 +5,8 @@ import "./styles.css";
 import { loadDict } from "./lib/t.js";
 
 // Сначала перевод, потом приложение: тексты уроков собираются один раз при загрузке
-loadDict()
+const dict = loadDict();
+dict
   .then(() => import("./App.jsx"))
   .then(({ default: App }) =>
     createRoot(document.getElementById("root")).render(
@@ -13,22 +14,23 @@ loadDict()
         <App />
       </React.StrictMode>
     )
-  );
+  )
+  .catch((err) => {
+    console.error(err);
+    window.notLoaded(); // index.html
+  });
 
 if ("serviceWorker" in navigator && import.meta.env.PROD) {
   window.addEventListener("load", async () => {
     try {
-      await navigator.serviceWorker.register(import.meta.env.BASE_URL + "sw.js");
-      await loadDict();
+      const sw = navigator.serviceWorker;
+      const save = async () => (await sw.ready).active?.postMessage({ type: "cache" });
+      sw.addEventListener("controllerchange", save); // вышла новая версия
+      await sw.register(import.meta.env.BASE_URL + "sw.js");
+      save();
+      await dict;
       const { startPush } = await import("./lib/push.js");
       startPush();
-      await import("./figs/index.jsx"); // чтобы графики работали без интернета
-      const reg = await navigator.serviceWorker.ready;
-      const urls = performance
-        .getEntriesByType("resource")
-        .map((r) => r.name)
-        .filter((u) => u.startsWith(location.origin) && u.includes("/assets/"));
-      reg.active?.postMessage({ type: "cache", urls: [import.meta.env.BASE_URL, ...urls] });
     } catch {
       /* без офлайн-режима сайт тоже работает */
     }

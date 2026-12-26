@@ -1,21 +1,22 @@
 import { useMemo, useState } from "react";
 import { MODULES, TOPICS, topicOf } from "../lib/content.js";
 import { useStore, setSettings, setLang, exportData, importData, resetAll, getAiKey, setAiKey, dayKey, moduleState } from "../lib/store.js";
-import { buildPlan, currentWeek } from "../lib/plan.js";
-import { solveTVM, npv, irr } from "../lib/finance.js";
+import { buildPlan, currentWeek, todo } from "../lib/plan.js";
+import { solveTVM, npv, irr, readNum, readFlows, writeNum } from "../lib/finance.js";
+import { fold } from "../lib/search.js";
 import { MODELS } from "../lib/ai.js";
 import { T, Tex } from "../lib/inline.jsx";
 import { Head, ruDate, plural, dec } from "../ui/bits.jsx";
 import { Reminder } from "../ui/Reminder.jsx";
 import { GROUPS, BY_TOPIC, CHECKED, ffLink } from "../lib/courses.js";
-import { LOCALE, EN } from "../lib/t.js";
+import { EN } from "../lib/t.js";
 
 // ---------- Формулы и словарь ----------
 export function Formulas() {
   const [q, setQ] = useState("");
   const [tab, setTab] = useState("f");
   const [code, setCode] = useState("all");
-  const t = q.trim().toLowerCase();
+  const t = fold(q.trim());
   const groups = useMemo(
     () =>
       TOPICS.filter((x) => code === "all" || x.code === code)
@@ -24,8 +25,8 @@ export function Formulas() {
           mods: x.ids
             .map((id) => {
               const m = MODULES[id];
-              const hit = !t || (m.ru + m.en).toLowerCase().includes(t);
-              const list = tab === "f" ? m.formulas.filter((f) => hit || (f.name + f.note).toLowerCase().includes(t)) : m.terms.filter((w) => hit || (w.en + w.ru).toLowerCase().includes(t));
+              const hit = !t || fold(m.ru + m.en).includes(t);
+              const list = tab === "f" ? m.formulas.filter((f) => hit || fold(f.name + f.note).includes(t)) : m.terms.filter((w) => hit || fold(w.en + w.ru).includes(t));
               return { id, m, list };
             })
             .filter((g) => g.list.length),
@@ -107,11 +108,8 @@ export function Formulas() {
 
 // ---------- Калькулятор ----------
 const cm = (s) => (EN ? s : s.replace(",", "\u00a0").replace(".", ","));
-const parse = (s) => {
-  const x = parseFloat(String(s).replace(/\s/g, "").replace(",", ".").replace("−", "-"));
-  return Number.isFinite(x) ? x : null;
-};
-const show = (x, d = 4) => (x === null || !Number.isFinite(x) ? "" : x.toLocaleString(LOCALE, { maximumFractionDigits: d }).replace("-", "−"));
+const parse = (s) => readNum(s, EN);
+const show = (x, d = 4) => (x === null || !Number.isFinite(x) ? "" : writeNum(x, EN, d).replace("-", "−"));
 
 export function Calc() {
   const [v, setV] = useState({ n: "10", iy: "6", pv: "-1000", pmt: "50", fv: "1000" });
@@ -132,10 +130,11 @@ export function Calc() {
     if (miss.length) return setOut({ err: `Заполни ${miss.join(", ")}.` });
     const r = solveTVM(key, x, bgn);
     if (r === null || !Number.isFinite(r)) return setOut({ err: "Решения нет. Проверь знаки: вложенные деньги — с минусом, полученные — с плюсом." });
-    setV({ ...v, [key]: EN ? String(+r.toFixed(6)) : String(+r.toFixed(6)).replace(".", ",") });
+    // все поля переписываем одинаково: видно, как прочитаны введённые числа
+    setV(Object.fromEntries(F.map(([a]) => [a, writeNum(a === key ? r : x[a], EN)])));
     setOut({ key, r });
   };
-  const cf = flows.split(/[;,\s]+(?=-?−?\d)/).map(parse).filter((x) => x !== null);
+  const cf = readFlows(flows, EN);
   const N = cf.length > 1 && parse(k) !== null ? npv(parse(k) / 100, cf) : null;
   const I = cf.length > 1 ? irr(cf) : null;
   return (
@@ -174,6 +173,7 @@ export function Calc() {
           <label className="field">
             Потоки через запятую, начиная с сегодняшнего
             <input value={flows} onChange={(e) => setFlows(e.target.value)} />
+            {cf.length > 0 && <small>Прочитано: {cf.map((x) => show(x)).join("; ")}</small>}
           </label>
           <label className="field">
             Ставка, %
@@ -280,11 +280,9 @@ export function Plan() {
       </table>
       <h2>Что ещё нужно сделать</h2>
       <ul>
-        <li>Проверить загранпаспорт: на экзамен пускают только по нему, имя должно совпадать с регистрацией буква в букву.</li>
-        <li>Зарегистрироваться до 20 января 2027 года: ранняя цена 1 140 USD вместо 1 490 USD.</li>
-        <li>Выбрать день и центр Prometric сразу после оплаты.</li>
-        <li>Пройти один Practical Skills Module в кабинете CFA Institute: без него не выдадут результат. Удобно в июне.</li>
-        <li>Решить официальные mock-экзамены CFA Institute в июле: они ближе всего к настоящим вопросам.</li>
+        {todo(s.settings.exam).map((x) => (
+          <li key={x}>{x}</li>
+        ))}
       </ul>
     </div>
   );
@@ -363,8 +361,8 @@ export function Settings() {
     ev.target.value = "";
     if (!f) return;
     try {
-      importData(await f.text());
-      setMsg({ ok: true, t: "Прогресс загружен." });
+      const undo = importData(await f.text());
+      setMsg({ ok: true, t: "Прогресс загружен.", undo });
     } catch (e) {
       setMsg({ t: `Не получилось загрузить: ${e instanceof SyntaxError ? "файл повреждён" : e.message}.` });
     }
@@ -430,7 +428,12 @@ export function Settings() {
         </div>
         {msg && (
           <p className={msg.ok ? "okmsg" : "warn"} role="status">
-            {msg.t}
+            {msg.t}{" "}
+            {msg.undo && (
+              <button type="button" className="link" onClick={() => (msg.undo(), setMsg({ ok: true, t: "Прежний прогресс на месте." }))}>
+                Вернуть прежний
+              </button>
+            )}
           </p>
         )}
       </section>

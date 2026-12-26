@@ -3,13 +3,14 @@ import { Bell, BookOpen, Briefcase, Calculator, CalendarDays, ChartLine, CircleP
 import { MODULES, TOPIC, CASE } from "./lib/content.js";
 import { VIDEOS } from "./lib/videos.js";
 import { EN } from "./lib/t.js";
-import { useStore, dueErrors, saveFailed, setLang, setSettings } from "./lib/store.js";
+import { useStore, dueErrors, useSaveFailed, setLang, setSettings } from "./lib/store.js";
 import { dueCards } from "./lib/cards.js";
 import { nextLesson } from "./lib/push.js";
 import { stepsOf } from "./lib/steps.js";
 import { find, KINDS } from "./lib/search.js";
 import { Bar, pct } from "./ui/bits.jsx";
 import { Cover, share, titleOf } from "./ui/Player.jsx";
+import { Guard } from "./ui/Guard.jsx";
 import Home from "./pages/Home.jsx";
 import { Learn, Topic } from "./pages/Learn.jsx";
 import { Lesson } from "./pages/Lesson.jsx";
@@ -149,10 +150,15 @@ function Found({ q }) {
   const [v, setV] = useState(q);
   useEffect(() => setV(q), [q]);
   const list = useMemo(() => find(v), [v]);
+  // запрос остаётся в адресе, чтобы «Назад» из результата вернул тот же список
+  const type = (t) => {
+    setV(t);
+    history.replaceState(null, "", "#/search" + (t.trim() ? "/" + encodeURIComponent(t.trim()) : ""));
+  };
   return (
     <div className="page narrow">
       <h1>Поиск</h1>
-      <input type="search" value={v} autoFocus aria-label="Поиск" placeholder="Например, duration" onChange={(e) => setV(e.target.value)} />
+      <input type="search" value={v} autoFocus aria-label="Поиск" placeholder="Например, duration" onChange={(e) => type(e.target.value)} />
       {v.trim() && !list.length && <p className="muted">Ничего не найдено. Попробуй английское слово.</p>}
       {list.length > 0 && (
         <div className="card">
@@ -182,21 +188,21 @@ function Resume({ s }) {
     .filter(([, x]) => !x.done && x.t > 30)
     .sort((a, b) => b[1].ts - a[1].ts)[0];
   const next = nextLesson(s);
-  let m, vid, p, title, href;
+  let head, m, vid, p, title, href;
   if (v && VIDEOS[v[1].m]) {
     m = v[1].m;
     vid = VIDEOS[m].find((x) => x.id === v[0]);
-    if (vid) [p, title, href] = [share(v[1], vid), titleOf(vid, m), `#/videos/${m}/${vid.id}`];
+    if (vid) [head, p, title, href] = ["Досмотреть", share(v[1], vid), titleOf(vid, m), `#/videos/${m}/${vid.id}`];
   }
   if (!vid && next) {
     m = next;
     vid = VIDEOS[m][0];
-    [p, title, href] = [(s.lessons[m]?.step || 0) / (stepsOf(m).length - 1), MODULES[m].ru, `#/m/${m}`];
+    [head, p, title, href] = ["Дальше по курсу", (s.lessons[m]?.step || 0) / (stepsOf(m).length - 1), MODULES[m].ru, `#/m/${m}`];
   }
   if (!vid) return null;
   return (
     <section className="resume">
-      <h2>{v ? "Досмотреть" : "Дальше по курсу"}</h2>
+      <h2>{head}</h2>
       <Cover v={vid} m={m} />
       <b>{title}</b>
       <span className="bar-cell">
@@ -210,8 +216,18 @@ function Resume({ s }) {
   );
 }
 
+// Внешний Guard ловит ошибку в самом меню, внутренний — на странице
 export default function App() {
+  return (
+    <Guard>
+      <Shell />
+    </Guard>
+  );
+}
+
+function Shell() {
   const s = useStore();
+  const saveFailed = useSaveFailed();
   const r = useRoute();
   const at = "#/" + (PARENT[r[0]] || r[0]);
   const due = dueErrors(s).length + dueCards(s).length;
@@ -224,12 +240,20 @@ export default function App() {
     const f = () => {
       const t = s.settings.theme === "auto" ? (mq.matches ? "dark" : "light") : s.settings.theme;
       document.documentElement.dataset.theme = t;
+      // строка браузера и рамка приложения — в цвет фона, как в index.html
+      document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#171513" : "#FBF9F7";
       setDark(t === "dark");
     };
     f();
     mq.addEventListener("change", f);
     return () => mq.removeEventListener("change", f);
   }, [s.settings.theme]);
+
+  // вкладка и история браузера называют страницу её заголовком
+  useEffect(() => {
+    const h = r[0] && document.querySelector("main h1")?.textContent;
+    document.title = (h ? `${h} | ` : "") + "CFA Level I Studio";
+  });
 
   const link = ([href, label, I]) => (
     <a key={href} href={href} aria-current={at === href ? "page" : undefined}>
@@ -281,7 +305,7 @@ export default function App() {
               Браузер не сохраняет прогресс: закончилось место или включён приватный режим. Скачай копию в настройках.
             </p>
           )}
-          {page(r)}
+          <Guard at={r.join("/")}>{page(r)}</Guard>
         </main>
       </div>
       {!inExam && (

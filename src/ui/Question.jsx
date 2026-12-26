@@ -22,13 +22,13 @@ export function Options({ q, order, picked, reveal, onPick }) {
   );
 }
 
-export function Explain({ q, picked, inCase }) {
+export function Explain({ q, picked, typed, inCase }) {
   const m = MODULES[q.m];
   const [ai, setAi] = useState({ state: "idle", text: "" });
   const ask = async () => {
     setAi({ state: "load", text: "" });
     try {
-      setAi({ state: "ok", text: await explain(q, picked, get().settings.model) });
+      setAi({ state: "ok", text: await explain(q, { picked, typed }, get().settings.model) });
     } catch (err) {
       setAi({ state: "err", text: err.message });
     }
@@ -48,7 +48,7 @@ export function Explain({ q, picked, inCase }) {
         )}
         {ai.state === "load" && <span className="muted">Claude пишет объяснение…</span>}
       </p>
-      {ai.text && <div className={`ai ${ai.state}`}>{ai.text.split(/\n+/).map((p, i) => <T key={i} as="p" s={p} />)}</div>}
+      {ai.text && <div className={`ai ${ai.state}`} role="status">{ai.text.split(/\n+/).map((p, i) => <T key={i} as="p" s={p} />)}</div>}
     </div>
   );
 }

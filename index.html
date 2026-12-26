@@ -12,12 +12,36 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="CFA Studio" />
     <script>
+      var saved = {};
       try {
-        var t = (JSON.parse(localStorage.getItem("cfa1:state") || "{}").settings || {}).theme || "auto";
+        saved = JSON.parse(localStorage.getItem("cfa1:state") || "{}").settings || {};
+        var t = saved.theme || "auto";
         if (t === "auto") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         document.documentElement.dataset.theme = t;
         if (t === "dark") document.querySelector('meta[name="theme-color"]').content = "#171513";
       } catch (e) {}
+
+      // Файлы сайта не загрузились: оборвалась связь или только что вышла новая версия.
+      // Первый раз страница обновляется сама, потом просит человека
+      var failed = false;
+      function notLoaded() {
+        var root = document.getElementById("root");
+        if (failed || root.firstChild) return; // сайт уже открыт
+        failed = true;
+        try {
+          if (Date.now() - sessionStorage.getItem("cfa1:reload") > 60000) {
+            sessionStorage.setItem("cfa1:reload", Date.now());
+            return location.reload();
+          }
+        } catch (e) {}
+        var s = saved.lang === "en"
+          ? ["The site did not load", "Your progress is saved. Check your internet connection and reload the page.", "Reload the page"]
+          : ["Сайт не загрузился", "Прогресс сохранён. Проверь интернет и обнови страницу.", "Обновить страницу"];
+        root.innerHTML = '<div class="page narrow"><h1>' + s[0] + "</h1><p>" + s[1] + '</p><button class="btn main" onclick="location.reload()">' + s[2] + "</button></div>";
+      }
+      addEventListener("error", function (e) {
+        if (e.target.tagName === "SCRIPT" && e.target.src.indexOf("/assets/") > 0) notLoaded();
+      }, true);
     </script>
   </head>
   <body>

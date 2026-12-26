@@ -2,13 +2,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS, BANK, caseContext } from "../lib/content.js";
 import { Block } from "./Lesson.jsx";
 import { useStore, setTag, TAGS, errKey, set, PASS } from "../lib/store.js";
-import { startTraining, startExam, startNumeric, startMini, weakTopics, answerNum, numPlaces, pick, goTo, finishRun, startModuleTest } from "../lib/session.js";
+import { startTraining, startExam, startNumeric, startMini, weakTopics, answerNum, numPlaces, pick, goTo, finishRun, tickRun, leftOf, runTitle, startModuleTest } from "../lib/session.js";
 import { Calculator, Clock, Scale, Shuffle, TrendingDown, FileText } from "lucide-react";
 import { VIDEOS } from "../lib/videos.js";
 import { VideoRows } from "../ui/Player.jsx";
 import { Options, Explain } from "../ui/Question.jsx";
 import { T } from "../lib/inline.jsx";
-import { Head, pct, mmss, plural, useTick, useKeys, ruDate } from "../ui/bits.jsx";
+import { Head, pct, mmss, plural, useClock, useKeys, ruDate } from "../ui/bits.jsx";
 
 export function Practice() {
   const s = useStore();
@@ -45,7 +45,7 @@ export function Practice() {
       <Head title="Практика" sub={`${COUNTS.questions} вопросов с разбором и ${COUNTS.gens} видов расчётных задач, в которых числа каждый раз новые.`} />
       {resume && (
         <p className="note">
-          Не закончено: {s.run.title}, {Object.keys(s.run.picks).length} из {s.run.ids.length}. <a href="#/run">Продолжить</a>
+          Не закончено: {runTitle(s.run)}, {Object.keys(s.run.picks).length} из {s.run.ids.length}. <a href="#/run">Продолжить</a>
         </p>
       )}
       <section>
@@ -142,7 +142,8 @@ function Mocks({ s }) {
       </p>
       {s.exam && (
         <p className="note">
-          Начат {s.exam.form === "R" ? "случайный вариант" : `пробный ${s.exam.form}`}: сессия {s.exam.sec}, осталось {mmss(s.exam.left)}. <a href="#/exam">Продолжить</a>
+          Начат {s.exam.form === "R" ? "случайный вариант" : `пробный ${s.exam.form}`}
+          {s.exam.phase === "break" ? ": первая сессия сдана, вторая ещё не начата" : `: сессия ${s.exam.sec}, осталось ${mmss(s.exam.left)}`}. <a href="#/exam">Продолжить</a>
         </p>
       )}
       <ul className="forms">
@@ -199,13 +200,10 @@ export function Run() {
   const s = useStore();
   const { run } = s;
   const live = !!run && !run.done;
-  useTick(live && run.limit > 0);
+  useClock(live, tickRun);
   const q = useMemo(() => (run ? getQ(run.ids[Math.min(run.i, run.ids.length - 1)]) : null), [run?.ids, run?.i]);
   const order = useMemo(() => (q ? optionOrder(q, run.seed) : []), [q, run?.seed]);
-  const leftSec = run?.limit ? run.limit - (Date.now() - run.started) / 1000 : 0;
-  useEffect(() => {
-    if (live && run.limit > 0 && leftSec <= 0) finishRun();
-  });
+  const leftSec = run?.limit ? leftOf(run) : 0;
 
   const cur = run?.picks[run.i];
   const now = run?.fb === "now";
@@ -241,7 +239,7 @@ export function Run() {
   return (
     <div className="page quiz">
       <div className="quiz-top">
-        <span>{run.title}</span>
+        <h1>{runTitle(run)}</h1>
         <span className="tnum">
           {run.i + 1} из {run.ids.length}
         </span>
@@ -260,7 +258,7 @@ export function Run() {
           <p className={cur.ok ? "verdict ok" : "verdict no"} role="status">
             {cur.ok ? "Верно" : "Неверно. Вопрос добавлен в журнал ошибок."}
           </p>
-          <Explain key={q.id} q={q} picked={cur.p} />
+          <Explain key={q.id} q={q} picked={cur.p} typed={cur.x} />
           {!cur.ok && <Tags id={q.id} s={s} />}
         </>
       )}
@@ -288,7 +286,7 @@ function NumAnswer({ q, i, cur }) {
   const [v, setV] = useState("");
   const [msg, setMsg] = useState("");
   const box = useRef(null);
-  useEffect(() => box.current?.focus({ preventScroll: true }), []);
+  useEffect(() => void box.current?.focus({ preventScroll: true }), []);
   const right = q.opts[q.ok];
   if (cur)
     return (
@@ -361,7 +359,7 @@ function Summary({ run, s }) {
   const wrong = list.filter((x) => !x.p?.ok);
   return (
     <div className="page quiz">
-      <Head title={`${pct(run.score)}: ${ok} из ${run.ids.length}`} sub={`${run.title}, ${mmss(run.spent)}`} />
+      <Head title={`${pct(run.score)}: ${ok} из ${run.ids.length}`} sub={`${runTitle(run)}, ${mmss(run.spent)}`} />
       {run.kind === "module" && (
         <p>
           {pass
@@ -393,7 +391,7 @@ function Summary({ run, s }) {
       )}
       {wrong.length > 0 && <h2>Разбор ошибок</h2>}
       {wrong.map(({ q, i, p }) => (
-        <Reviewed key={i} q={q} n={i + 1} picked={p?.p} typed={p?.x} seed={run.seed} s={s} />
+        <Reviewed key={i} q={q} n={i + 1} picked={p?.p} typed={p?.x} ok={false} seed={run.seed} s={s} />
       ))}
       {ok > 0 && (
         <details>
@@ -403,7 +401,7 @@ function Summary({ run, s }) {
           {list
             .filter((x) => x.p?.ok)
             .map(({ q, i, p }) => (
-              <Reviewed key={i} q={q} n={i + 1} picked={p.p} typed={p.x} seed={run.seed} s={s} />
+              <Reviewed key={i} q={q} n={i + 1} picked={p.p} typed={p.x} ok seed={run.seed} s={s} />
             ))}
         </details>
       )}
@@ -411,8 +409,7 @@ function Summary({ run, s }) {
   );
 }
 
-export function Reviewed({ q, n, picked, typed, seed, s }) {
-  const ok = picked === q.ok;
+export function Reviewed({ q, n, picked, typed, ok, seed, s }) {
   return (
     <section className="reviewed">
       <p className="muted">
@@ -427,7 +424,7 @@ export function Reviewed({ q, n, picked, typed, seed, s }) {
         </p>
       )}
       <Options q={q} order={optionOrder(q, seed)} picked={picked} reveal onPick={() => {}} />
-      <Explain q={q} picked={picked} />
+      <Explain q={q} picked={picked} typed={typed} />
       {!ok && s.err[errKey(q.id)] && <Tags id={q.id} s={s} />}
     </section>
   );

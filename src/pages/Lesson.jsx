@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { MODULES, ORDER, topicOf, gensOf, genId, newSeed, getQ, optionOrder, casesOf } from "../lib/content.js";
 import { useStore, set, get, setSettings, dayKey } from "../lib/store.js";
 import { startModuleTest, testSize } from "../lib/session.js";
@@ -9,18 +9,12 @@ import { LessonVideo, VideoRows } from "../ui/Player.jsx";
 import { VIDEOS } from "../lib/videos.js";
 import { EN } from "../lib/t.js";
 import { Head, pct, Chevron, plural, useKeys, Sub } from "../ui/bits.jsx";
+import { Fig } from "../ui/Fig.jsx";
 import { Check } from "lucide-react";
-
-const Figure = lazy(() => import("../figs/index.jsx"));
 
 export function Block({ b }) {
   if (b.t === "p") return <T as="p" s={b.s} />;
-  if (b.t === "fig")
-    return (
-      <Suspense fallback={<div className="fig fig-wait" />}>
-        <Figure name={b.s} />
-      </Suspense>
-    );
+  if (b.t === "fig") return <Fig name={b.s} />;
   if (b.t === "math")
     return (
       <div className="math-row">

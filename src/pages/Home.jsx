@@ -39,16 +39,8 @@ export default function Home() {
   const errs = dueErrors(s).length;
   const cards = dueCards(s).length;
   const cardsToday = Object.keys(s.cardLog).includes(today);
-  const { byDay, nums } = useMemo(() => {
-    const m = {};
-    let k = 0;
-    for (const [ts, , , num] of s.hist) {
-      const d = dayKey(new Date(ts));
-      m[d] = (m[d] || 0) + 1;
-      if (num && d === today) k++;
-    }
-    return { byDay: m, nums: k };
-  }, [s.hist, today]);
+  const byDay = s.days;
+  const nums = useMemo(() => s.hist.filter(([ts, , , num]) => num && dayKey(new Date(ts)) === today).length, [s.hist, today]);
   const doneN = byDay[today] || 0;
   const read = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
 
@@ -90,7 +82,7 @@ export default function Home() {
   return (
     <div className="page dash">
       <div className="dash-main">
-        <Head title="Сегодня" sub={`${left > 0 ? `${left} ${plural(left, "день", "дня", "дней")} до экзамена` : "День экзамена"}, ${ruDate(s.settings.exam + "T12:00", { day: "numeric", month: "long", year: "numeric" })}`} />
+        <Head title="Сегодня" sub={`${left > 0 ? `${left} ${plural(left, "день", "дня", "дней")} до экзамена` : left === 0 ? "День экзамена" : "Экзамен прошёл"}, ${ruDate(s.settings.exam + "T12:00", { day: "numeric", month: "long", year: "numeric" })}`} />
 
         {next ? (
           <section className="card hero">
@@ -260,7 +252,7 @@ export default function Home() {
             </div>
             <div>
               <dt>Ответов</dt>
-              <dd>{s.hist.length}</dd>
+              <dd>{Object.values(s.days).reduce((a, n) => a + n, 0)}</dd>
             </div>
             <div>
               <dt>Видео, часов</dt>

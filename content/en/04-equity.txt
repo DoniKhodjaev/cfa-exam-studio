@@ -266,7 +266,7 @@ w6o8b|| Resource | commodity price, reserves, cost of extraction |
 c5xfj|- Growth without capital spending and working capital is a mistake.
 niv6j|- The margin grows every year for no reason. - The tax rate and debt are consistent.
 4tv5k|- Terminal growth ≤ nominal growth of the economy. - The share of terminal value in the answer.
-fdc8f|>> FCFF: 50, 55, 60 over three years, then growth of 3%, WACC 9%. TV₃ = 60×1.03/0.06 = 1 030. EV = 45.9 + 46.3 + 46.3 + 795.3 = 933.8. Debt 200, cash 34, 100 shares → 7.68 per share. TV gives 85%.
+fdc8f|>> FCFF: 50, 55, 60 over three years, then growth of 3%, WACC 9%. TV₃ = 60×1.03/0.06 = 1,030. EV = 45.9 + 46.3 + 46.3 + 795.3 = 933.8. Debt 200, cash 34, 100 shares → 7.68 per share. TV gives 85%.
 8g0ht|## From EV to the share price
 pkv17|$$\text{Share price}=\frac{EV-\text{Debt}-\text{Preferred}-\text{NCI}+\text{Cash}}{\text{Diluted shares}}$$
 unvz3|!! Use **diluted** shares: employee options will take part of the value.
@@ -338,7 +338,7 @@ nblqe|Economic meaning: assess organic growth, acquisitions, currency and sales 
 lplvh|>> Revenue +12%: of this 8% is an acquired company, 3% is the exchange rate, 1% is organic growth. The story is much weaker than the headline.
 tjida|## Operating profitability
 y9cqn|High fixed costs → high DOL → profit fluctuates more.
-ld427|>> Q = 1 000, P = 20, V = 12, F = 5 000. DOL = 8 000/3 000 = 2.67. Sales +10% → operating profit +26.7%.
+ld427|>> Q = 1,000, P = 20, V = 12, F = 5,000. DOL = 8,000/3,000 = 2.67. Sales +10% → operating profit +26.7%.
 v2tcf|## Capital
 fa4pf|- **Working capital**: CCC against competitors, reasons for the differences.
 n33kt|- **Capital investments**: ROIC against WACC, the share of maintenance spending, the history of acquisitions.

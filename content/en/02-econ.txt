@@ -480,7 +480,7 @@ v3xn4|4. **Sunk costs**: leave out. **Opportunity costs**: include. **Externalit
 59j65|!! Loan interest in project cash flows is double counting. The most popular trap.
 a1tjo|## NPV and IRR
 u1dj3|NPV > 0 means accept: this is how much value the project adds. IRR > the required rate means accept.
-jjs3m|>> Invest 1 000, receive 400, 500, 400. At 10%: NPV = −1 000 + 363.6 + 413.2 + 300.5 = 77.4. IRR = 14.3%.
+jjs3m|>> Invest 1,000, receive 400, 500, 400. At 10%: NPV = −1,000 + 363.6 + 413.2 + 300.5 = 77.4. IRR = 14.3%.
 pr1g0|**When they disagree.** For independent projects the answer is the same. For **mutually exclusive** ones the ranking can differ because of the size or timing of cash flows. Trust **NPV**: it measures money and assumes reinvestment at the cost of capital. IRR assumes reinvestment at the IRR itself.
 g4kj5|**Multiple IRR**: if the cash flows change sign more than once, there may be several solutions or none.
 azthw|ROIC > WACC means the company creates value. Plus: it can be computed from the statements, from outside. Minus: it is accounting-based, backward-looking and averaged.
@@ -551,7 +551,7 @@ te2dn|- **Offering**: what we sell and which customer problem we solve. The **va
 73lrm|- **Channels**: direct sales (own team), through intermediaries (a distributor, a retailer), **drop shipping**, **omnichannel**, an agency model.
 w4a24|- **Pricing**, the **value chain** (internal steps that create value) and the **supply chain** (all steps, including other companies').
 jqluj|- **Profitability and unit economics**: how much we earn per unit.
-dabbj|>> Price 50, variable costs 30, fixed costs 100 000. The contribution margin is 20 per unit, the breakeven point is 5 000 units.
+dabbj|>> Price 50, variable costs 30, fixed costs 100,000. The contribution margin is 20 per unit, the breakeven point is 5,000 units.
 xdk6z|## Pricing
 m60wd|| Approach | Essence |
 wlo6s|| **Value-based** | by value to the customer |

@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { TOPICS, getQ, optionOrder } from "../lib/content.js";
-import { useStore, set, get, PASS } from "../lib/store.js";
-import { finishExam, SECTION_TIME } from "../lib/session.js";
+import { useStore, set, PASS } from "../lib/store.js";
+import { endSection, tickExam, SECTION_TIME } from "../lib/session.js";
 import { Options } from "../ui/Question.jsx";
 import { Reviewed } from "./Practice.jsx";
 import { T } from "../lib/inline.jsx";
-import { Head, Bar, pct, mmss, useKeys, ruDate, plural } from "../ui/bits.jsx";
+import { Head, Bar, pct, mmss, useClock, useKeys, ruDate, plural } from "../ui/bits.jsx";
 
 const upd = (p) => set((s) => (s.exam ? { exam: { ...s.exam, ...(typeof p === "function" ? p(s.exam) : p) } } : {}));
 
@@ -13,24 +13,9 @@ export function Exam() {
   const { exam } = useStore();
   const [nav, setNav] = useState(false);
   const [ask, setAsk] = useState(false);
-  const last = useRef(Date.now());
   const running = exam?.phase === "run";
-
-  // время идёт, только пока открыта страница экзамена
-  useEffect(() => {
-    if (!running) return;
-    last.current = Date.now();
-    const t = setInterval(() => {
-      const d = (Date.now() - last.current) / 1000;
-      last.current = Date.now();
-      const x = get().exam;
-      if (!x) return;
-      const left = x.left - d;
-      if (left <= 0) endSection();
-      else upd({ left });
-    }, 1000);
-    return () => clearInterval(t);
-  }, [running, exam?.sec]);
+  useClock(running, tickExam);
+  useEffect(() => void window.scrollTo(0, 0), [exam?.phase]);
 
   const q = useMemo(() => (exam ? getQ(exam.ids[exam.i]) : null), [exam?.ids, exam?.i]);
   const order = useMemo(() => (q ? optionOrder(q, 5) : []), [q]);
@@ -83,7 +68,7 @@ export function Exam() {
           Отвечено {done} из 90{flags ? `, отмечено флагом ${flags}` : ""}. Осталось {mmss(exam.left)}. За неверный ответ баллы не снимают, поэтому пустых вопросов быть не должно.
         </p>
         <div className="btns">
-          <button className="btn main" onClick={() => (setAsk(false), endSection())}>
+          <button className="btn main" onClick={() => (setAsk(false), setNav(false), endSection())}>
             {exam.sec === 1 ? "Сдать сессию" : "Завершить и посмотреть результат"}
           </button>
           <button className="btn" onClick={() => setAsk(false)}>
@@ -96,9 +81,9 @@ export function Exam() {
   return (
     <div className="page exam">
       <div className="exam-top">
-        <span>
+        <h1>
           Сессия {exam.sec}, вопрос {exam.i - base + 1} из 90
-        </span>
+        </h1>
         <span className={`exam-clock ${exam.left < 600 ? "low" : ""}`}>
           <span className="vh">Осталось</span> {mmss(exam.left)}
         </span>
@@ -145,14 +130,6 @@ export function Exam() {
       <p className="muted small">Время останавливается, если уйти с этой страницы.</p>
     </div>
   );
-}
-
-function endSection() {
-  const x = get().exam;
-  if (!x) return;
-  if (x.sec === 1) upd({ phase: "break", left: SECTION_TIME });
-  else finishExam();
-  window.scrollTo(0, 0);
 }
 
 export function Result({ n }) {
@@ -223,7 +200,7 @@ export function Result({ n }) {
         {shown.length} {plural(shown.length, "вопрос", "вопроса", "вопросов")}
       </p>
       {shown.map(({ id, i, p }) => (
-        <Reviewed key={i} q={getQ(id)} n={i + 1} picked={p} seed={5} s={s} />
+        <Reviewed key={i} q={getQ(id)} n={i + 1} picked={p} ok={getQ(id).ok === p} seed={5} s={s} />
       ))}
     </div>
   );

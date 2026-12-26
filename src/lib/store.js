@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import { LANG } from "./t.js";
 
 const KEY = "cfa1:state";
 const AI_KEY = "cfa1:aikey";
@@ -7,7 +8,8 @@ const initial = {
   v: 1,
   settings: { exam: "2027-08-15", start: "2027-01-04", theme: "auto", newCards: 15, view: "steps", lang: "ru", model: "claude-sonnet-5-6" },
   lessons: {}, // QM1: { read, best, passed, tries }
-  hist: [], // [время, модуль, 1|0]
+  hist: [], // последние 4000 ответов: [время, модуль, 1|0]
+  days: {}, // день: сколько ответов, за всё время
   seen: {}, // id вопроса: сколько раз отвечал
   err: {}, // ключ: { m, seed, step, due, n, tag, ts }
   cards: {}, // id: { b, due }
@@ -31,61 +33,128 @@ function upgrade(raw) {
     const id = Object.keys(OLD_TAGS).find((x) => OLD_TAGS[x] === e.tag);
     if (id) err[k] = { ...e, tag: id };
   }
-  return { ...initial, ...raw, err, settings: { ...initial.settings, ...raw.settings } };
+  const out = { ...initial, ...raw, err, settings: { ...initial.settings, ...raw.settings } };
+  // поле неожиданного типа (файл правили руками) уронило бы страницы: берём пустое
+  for (const k in initial) if (initial[k] !== null && kind(out[k]) !== kind(initial[k])) out[k] = initial[k];
+  if (!out.run?.ids || !out.run.picks) out.run = null;
+  if (!out.exam?.ids || !out.exam.ans) out.exam = null;
+  // раньше ответы по дням отдельно не считались
+  if (!raw.days) {
+    out.days = {};
+    for (const [ts] of out.hist) addDay(out.days, dayKey(new Date(ts)), 1);
+  }
+  return out;
 }
+const kind = (x) => (Array.isArray(x) ? "list" : x === null ? "null" : typeof x);
+const addDay = (days, d, n) => (days[d] = (days[d] || 0) + n);
 
-function load() {
+function parse(text) {
   try {
-    const raw = JSON.parse(localStorage.getItem(KEY));
-    if (raw && raw.v === 1) return upgrade(raw);
+    const raw = JSON.parse(text);
+    if (raw?.v === 1) return upgrade(raw);
   } catch {
     /* пусто или испорчено — начинаем заново */
   }
   return initial;
 }
 
-let state = load();
-const subs = new Set();
-let timer = null;
-export let saveFailed = false;
+// ---------- Сохранение ----------
+// Сайт бывает открыт в двух окнах, а копия на диске одна. Поэтому перед записью и по событию storage
+// забираем чужие изменения, а поверх кладём только то, что изменили здесь
+const read = () => {
+  try {
+    return localStorage.getItem(KEY);
+  } catch {
+    return null; // хранилище недоступно
+  }
+};
+let text = read(); // что лежит на диске
+let state = parse(text);
+let base = state; // state в тот момент, когда он совпадал с диском
+const own = new Set(); // поля, изменённые здесь после этого
+if (text && state === initial) {
+  // не прочиталось: исходный текст ещё может пригодиться
+  try {
+    localStorage.setItem(KEY + ":bad", text);
+  } catch {
+    /* места нет */
+  }
+}
 
+const subs = new Set();
+const tell = () => subs.forEach((f) => f());
+let timer = null;
+let due = 0;
+let failed = false;
+let asked = false;
+
+function pull() {
+  const now = read();
+  if (!now || now === text) return;
+  const disk = parse(now);
+  if (disk === initial) return;
+  // ход часов уступает: если там тест изменился, берём его оттуда
+  const mine = Object.keys(state).filter((k) => state[k] !== base[k] && (own.has(k) || JSON.stringify(base[k]) === JSON.stringify(disk[k])));
+  state = { ...disk, ...Object.fromEntries(mine.map((k) => [k, state[k]])) };
+  base = disk;
+  text = now;
+  tell();
+}
 function flush() {
   clearTimeout(timer);
   timer = null;
+  pull();
+  if (state === base) return;
+  const was = failed;
   try {
-    localStorage.setItem(KEY, JSON.stringify(state));
-    saveFailed = false;
+    const next = JSON.stringify(state);
+    localStorage.setItem(KEY, next);
+    text = next;
+    base = state;
+    own.clear();
+    failed = false;
   } catch {
-    saveFailed = true;
+    failed = true;
+  }
+  if (failed !== was) tell();
+  // когда на диске мало места, браузер может удалить данные сайта; просим этого не делать
+  if (!asked && state.hist.length > 100) {
+    asked = true;
+    navigator.storage?.persist?.().catch(() => {});
   }
 }
 if (typeof window !== "undefined") {
   window.addEventListener("pagehide", flush);
   document.addEventListener("visibilitychange", () => document.hidden && flush());
-  // другая вкладка изменила прогресс
-  window.addEventListener("storage", (ev) => {
-    if (ev.key === KEY && !timer) {
-      state = load();
-      subs.forEach((f) => f());
-    }
-  });
+  window.addEventListener("storage", (ev) => ev.key === KEY && pull());
+  window.addEventListener("pageshow", pull); // вернулись кнопкой «Назад»: страница могла устареть
 }
 
 export const get = () => state;
-export function set(patch) {
-  state = { ...state, ...(typeof patch === "function" ? patch(state) : patch) };
-  subs.forEach((f) => f());
-  if (!timer) timer = setTimeout(flush, 250);
+// idle — ход часов: пишем на диск раз в 10 секунд, а не при каждом тике
+export function set(patch, idle = false) {
+  const p = typeof patch === "function" ? patch(state) : patch;
+  state = { ...state, ...p };
+  if (!idle) Object.keys(p).forEach((k) => own.add(k));
+  tell();
+  const at = Date.now() + (idle ? 10000 : 250);
+  if (timer && due <= at) return;
+  clearTimeout(timer);
+  due = at;
+  timer = setTimeout(flush, at - Date.now());
 }
 export const subscribe = (f) => (subs.add(f), () => subs.delete(f));
 export const useStore = () => useSyncExternalStore(subscribe, get);
+export const useSaveFailed = () => useSyncExternalStore(subscribe, () => failed);
 export const setSettings = (p) => set((s) => ({ settings: { ...s.settings, ...p } }));
-// Тексты переводятся при загрузке, поэтому смена языка перезагружает страницу
+// Тексты переводятся при загрузке, поэтому смена языка перезагружает страницу.
+// Сравниваем с языком страницы: настройку могли сменить в другом окне
 export function setLang(lang) {
-  if (lang === state.settings.lang) return;
-  setSettings({ lang });
-  flush();
-  location.reload();
+  if (lang !== state.settings.lang) {
+    setSettings({ lang });
+    flush();
+  }
+  if (lang !== LANG) location.reload();
 }
 
 // Даты по местному времени
@@ -115,6 +184,7 @@ export const errKey = (id) => (id.startsWith("g:") ? id.split(":").slice(0, 2).j
 
 // list: [{ id, m, ok }], review — ответ дан при повторении ошибок, num — ответ числом без вариантов
 export function record(list, review = false, num = false) {
+  if (!list.length) return;
   set((s) => {
     const now = Date.now();
     const today = dayKey();
@@ -133,7 +203,9 @@ export function record(list, review = false, num = false) {
         else err[k] = { ...err[k], step, due: addDays(today, ERR_STEPS[step]) };
       }
     }
-    return { hist: hist.slice(-4000), seen, err, active: today };
+    const days = { ...s.days };
+    addDay(days, today, list.length);
+    return { hist: hist.slice(-4000), days, seen, err, active: today };
   });
 }
 export const setTag = (id, tag) =>
@@ -189,20 +261,19 @@ export function exportData() {
   ensurePid();
   return JSON.stringify({ app: "cfa-exam-studio", saved: new Date().toISOString(), state });
 }
-export function importData(text) {
-  const x = JSON.parse(text);
+const replace = (s) => (set(s), flush());
+// Возвращает функцию отмены
+export function importData(file) {
+  const x = JSON.parse(file);
   if (x?.app !== "cfa-exam-studio" || x.state?.v !== 1) throw new Error("Это не файл CFA Level I Studio");
+  const old = state;
+  const s = upgrade(x.state);
   // язык остаётся тем, что выбран на этом устройстве
-  const { lang } = state.settings;
-  state = upgrade(x.state);
-  state.settings.lang = lang;
-  subs.forEach((f) => f());
-  flush();
+  replace({ ...s, settings: { ...s.settings, lang: old.settings.lang } });
+  return () => replace(old);
 }
 export function resetAll() {
-  state = { ...initial, settings: { ...initial.settings, lang: state.settings.lang } };
-  subs.forEach((f) => f());
-  flush();
+  replace({ ...initial, settings: { ...initial.settings, lang: state.settings.lang } });
 }
 
 // Ключ Anthropic хранится отдельно и в выгрузку не попадает

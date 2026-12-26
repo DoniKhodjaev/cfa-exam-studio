@@ -2,6 +2,7 @@
 // Подписки и ключи лежат в таблицах cfa_push_subs и cfa_push_config: доступ только у service role.
 import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { diff, message } from "./message.js";
 
 const APP = "https://donikhodjaev.github.io/cfa-exam-studio/";
 const cors = {
@@ -55,22 +56,6 @@ function goodTz(tz: unknown) {
   } catch {
     return "Asia/Tashkent";
   }
-}
-const diff = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
-const plural = (n: number, one: string, few: string, many: string) => {
-  const a = n % 100, b = n % 10;
-  return a > 10 && a < 20 ? many : b === 1 ? one : b > 1 && b < 5 ? few : many;
-};
-
-function message(s: any, today: string, test = false) {
-  const gap = s.last_active ? diff(s.last_active, today) : 1;
-  const left = s.exam ? diff(today, s.exam) : 0;
-  const parts = [s.next ? `Дальше: «${s.next}».` : "Реши десять вопросов.", "Хватит и 15 минут."];
-  if (left > 0) parts.push(`До экзамена ${left} ${plural(left, "день", "дня", "дней")}.`);
-  return {
-    title: test ? "Напоминания включены" : gap >= 2 ? `Перерыв уже ${gap} ${plural(gap, "день", "дня", "дней")}` : "Сегодня ещё не занимался",
-    body: test ? `Придёт в ${s.hour}:00, если за день не было ни одного занятия.` : parts.join(" "),
-  };
 }
 
 async function send(s: any, payload: unknown) {

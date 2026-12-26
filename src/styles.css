@@ -120,8 +120,10 @@ main { min-width: 0; padding: 14px clamp(16px, 3vw, 36px) 80px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
 .card-h { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
 .card-h a { font-size: 0.92rem; white-space: nowrap; }
+.card-h a, .step-top > a, .exp-links a { padding: 5px 0; margin: -5px 0; }
 .head { display: grid; gap: 6px; }
-.head-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+.head-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }
+.head-row > h1 { flex: 1 1 0; min-width: min-content; } /* соседу новая строка, только если не помещается самое длинное слово */
 .sub, .head > p { color: var(--soft); max-width: 72ch; }
 .back { display: inline-flex; align-items: center; gap: 2px; justify-self: start; text-decoration: none; padding: 4px 0; margin-left: -4px; }
 .cols, .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
@@ -383,7 +385,7 @@ article #test { display: grid; gap: 12px; }
 
 /* Вопросы */
 .quiz-top, .exam-top { display: flex; align-items: center; gap: 20px; color: var(--soft); }
-.quiz-top span:first-child, .exam-top span:first-child { margin-right: auto; }
+.quiz-top h1, .exam-top h1 { margin-right: auto; font: inherit; letter-spacing: normal; }
 .quiz-top .tnum { white-space: nowrap; }
 .steps { display: flex; gap: 3px; }
 .steps i { flex: 1; height: 6px; border-radius: 99px; background: var(--line2); }
@@ -532,7 +534,7 @@ input::placeholder { color: var(--soft); opacity: 1; }
   .tabs a { position: relative; display: grid; place-items: center; gap: 2px; padding: 5px 0 3px; border-radius: 10px; font-size: 0.72rem; line-height: 1.2; font-weight: 550; color: var(--soft); text-decoration: none; }
   .tabs a[aria-current] { color: var(--link); }
   .tabs a[aria-current] svg { color: var(--acc); }
-  .tabs .badge { position: absolute; top: 0; left: calc(50% + 6px); font-size: 0.64rem; padding: 3px 4px; min-width: 0; }
+  .tabs .badge { position: absolute; top: 0; left: calc(50% + 6px); font-size: 0.7rem; padding: 3px 4px; min-width: 0; }
   main { padding: 10px 16px calc(96px + env(safe-area-inset-bottom)); }
   .app.focus main { padding: calc(18px + env(safe-area-inset-top)) 16px 32px; }
   .cols, .tiles, .tgrid, .dash-side { grid-template-columns: minmax(0, 1fr); }
@@ -568,6 +570,8 @@ input::placeholder { color: var(--soft); opacity: 1; }
   .vrows [aria-current] { padding: 6px; }
   .lesson-video .vrows { grid-template-columns: minmax(0, 1fr); }
   .fig { padding: 14px 12px; margin-inline: -8px; }
+  .tvm label { grid-template-columns: 5.6rem minmax(0, 1fr); }
+  .tvm label small { display: block; }
   .fig-out { gap: 7px; }
   .fig-out > div { padding: 7px 11px; }
   .fig-out dd { font-size: 1.05rem; }
@@ -575,7 +579,11 @@ input::placeholder { color: var(--soft); opacity: 1; }
   .lanes > span:not(:first-child) { margin-top: 8px; }
   .lanes > span:empty { display: none; }
   .mods { padding: 4px 14px; }
+  .hits small { white-space: normal; }
   .quick button { grid-template-columns: minmax(0, 1fr); padding: 13px; gap: 5px; align-content: start; }
   .quick svg { grid-row: auto; }
   .marks li { grid-template-columns: 3.6em minmax(0, 1fr) auto; }
+}
+@media (max-width: 360px) {
+  .ready .bar { display: none; } /* процент рядом остаётся */
 }

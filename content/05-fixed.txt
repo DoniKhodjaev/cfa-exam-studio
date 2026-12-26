@@ -1359,7 +1359,7 @@ Bankruptcy remoteness :: независимость пула от банкрот
 - a pass-through.
 > Репо — это заём под залог.
 
-@@ FI18 | Asset-Backed Security (ABS) Instrument and Market Features | ABS, covered bonds, CDO | 40
+@@ FI18 | Asset-Backed Security (ABS) Instrument and Market Features | ABS, covered bonds и CDO | 40
 %% Кредитные карты, автокредиты, солнечные панели, CLO. Главное — способы усиления и чем covered bond отличается от ABS.
 ## Covered bonds
 Выпускает банк, пул (ипотеки) **остаётся на балансе**, но отделён.
