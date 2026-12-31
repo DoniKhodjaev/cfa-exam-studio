@@ -1,26 +1,26 @@
-d1trq|> The fixed 5 plus participation in the excess: 4 − 3 = 1.
-iav14|> The right to sell the share back at a known price puts a floor under losses. Investors pay for it.
-c0979|> All 200 × 5 votes can go to one candidate. Under statutory voting the limit is 200 per candidate.
-dbohe|> Its own votes are not enough, so it needs other shareholders' proxies: a proxy contest.
-n6rfh|> The price is worse than the best bid, so the order waits. A new market would be inside the spread; a marketable order starts at 25.00.
-vbjvx|> (4 × 20 + 1 × 16)/5.
-7li7p|> The paperwork is prepared once and the shares are sold in parts.
-1hymy|> 42/1.05: there are 5% more shares and the value of the company is unchanged.
-ct6qj|> A new buyer does not receive the dividend, so the price is lower by 0.80.
-nwuzj|> The fewer people look for a pricing error, the longer it survives.
-32b0s|> (800 + 50 − 350)/20. The method works when the assets have an observable market value.
-575zl|> V₃ = 1.50/(0.10 − 0.04) = 25, one year before the first dividend. Discount for 3 years, not 4.
-ouvfg|> There is a maturity date, so value it like a bond. 75.00 is the perpetual version, 6/0.08.
-ylf3a|> EV = 600. Equity is 600 − 150 = 450, or 18 per share. The 24 choice ignores debt.
-pfgcv|> Accruals and estimates change earnings, not cash.
-g6ltg|> A low multiple is a question, not an answer. First compare growth, risk and profitability.
-9w4b9|> 500 × 1.08 × 0.22. Apply the margin to forecast revenue, not to last year's.
-rsy4i|> 730/365 = 2 a day, times 45.
-uylb4|> Revenue was 200 and becomes 2,100 × 11% = 231. The growth rates multiply: 1.05 × 1.10.
-lx4so|> Another industry meets the same need. A new entrant would be another airline.
-wpcrg|> 1.03 × 0.99 − 1 = 1.97%. Demand barely reacted, a sign of pricing power.
-o80vh|> The dividend rests on lenders. When they stop, it will be cut.
-tev8p|> (60 − 50 + 1)/50.
-lkvsg|> The conflict is disclosed at the end of the report. The numbers may still be useful; treat the rating with care.
-16d3k|> 3.0 + 1.1 × 5.0 + 0.4 × 2.0 − 0.2 × 3.0. The HML term is negative: a growth stock.
-cjrr7|> The model expects 0.2 + 0.9 × 4.0 = 3.8%. The residual is 5.3 − 3.8.
+apve5|> The fixed 5 is always paid. Common shares got 4, which is 1 above the threshold, and the preference share gets the same extra amount: $5+(4-3)=6$. You get 9 if you add both dividends in full.
+afo7a|> The investor has the right to give the share back to the company at a price known in advance, so the loss is limited and the risk is lower. Such protection costs money, so the price is higher. A callable share would be cheaper than an ordinary one, because there the right belongs to the company.
+q06y4|> With cumulative voting the votes for all five seats are added up: $200\times5=1000$, and all of them can go to one candidate. 200 is the limit with statutory voting. You get 40 if you divide the shares by the number of seats instead of multiplying.
+lk9e8|> With 4% of the votes you cannot change directors, so the activist asks other shareholders for their proxies: this is a proxy contest. Directors cannot be appointed without a vote, and debt gives no voting rights.
+0hs9r|> Others already offer to pay 24.95, so an order at 24.90 waits behind them. An order between 24.95 and 25.00 would make a new best price, and an order at 25.00 or higher would be filled at once.
+nk7kv|> Four old shares at 20 and one new share at 16 are worth 96 together, which is $96/5=19.20$ for each of the five. 18.00 is the simple average of 20 and 16: it forgets that there are four times as many old shares.
+ql9g1|> With a shelf registration the documents are prepared once, and the shares are sold in parts when conditions are right. A private placement is a sale to a small group of investors, and a rights offering offers new shares to existing shareholders.
+uic9x|> There are now 5% more shares, but the company is worth the same, so the price is divided by 1.05: $42/1.05=40.00$. You get 39.90 if you subtract 5% instead.
+grxvx|> Someone who buys on the ex-dividend date no longer gets the dividend and pays 0.80 less: $31.50-0.80=30.70$. You get 32.30 if you add the dividend, but a payout makes the share cheaper, not more expensive.
+m30dv|> The fewer analysts follow a company, the longer a mistake in its price goes unnoticed. Many analysts follow the companies in the main indexes, and the payments on short government securities are known in advance.
+g3k2k|> You take assets at market value, subtract debt and divide by the number of shares: $(800+50-350)/20=25$. You get 42.50 if you forget the debt, and 22.50 if you forget the other assets.
+fcrdl|> The formula gives the value one year before the first dividend, that is, at the end of the third year: $1.50/0.06=25$. Then you discount it for three years: $25/1.10^3=18.78$. You get 17.08 if you use four years, and 25.00 if you do not discount at all.
+9xdfz|> There is a maturity date, so you calculate it like a bond: `5` `N`; `8` `I/Y`; `6` `PMT`; `100` `FV`; `CPT` `PV` → −92.0146. 75.00 is the value of a share with no maturity date, $6/0.08$. The share would be worth 100 if investors required exactly 6%.
+2qedv|> The business is worth $7.5\times80=600$. Subtract net debt of 150, and 450 is left for the shareholders, or $450/25=18$ per share. You get 24.00 if you forget the debt, and 30.00 if you add it.
+jglf0|> Earnings depend on estimates: how long machines will last, how large provisions should be, when revenue is recognized. Cash that has come in is harder to change. But cash flow can be negative, and growth in inventory and receivables reduces it.
+sj8yc|> A low P/E may be the price of slow growth or high risk, so first you compare growth, risk and profitability. A difference of 25% does not prove by itself that the market is wrong, and it says nothing about the quality of accounting either.
+22ipn|> The margin is applied to future revenue: $500\times1.08=540$, and $540\times0.22=118.8$. You get 110.0 if you use past revenue, and 128.3 if you add the growth twice.
+3g8gh|> The company sells $730/365=2$ a day and waits 45 days to be paid, so customers always owe it about $2\times45=90$. You get 60 if you use an ordinary month of 30 days.
+7u5v6|> Revenue was $2000\times0.10=200$, and now it is $2100\times0.11=231$, a rise of 15.5%. You get 15.0% if you add 5% and 10%, but growth rates are multiplied: $1.05\times1.10$. You get 6.0% if you add one percentage point of market share to the growth of the market.
+lpg5u|> Video calls meet the same need, talking to a partner, but with a different product: this is a substitute. A new entrant would be one more airline. Suppliers are those who sell it aircraft and fuel.
+fepzu|> Revenue is price times quantity: $1.03\times0.99-1=1.97\%$, almost 2%. You get 4% if you add the fall in sales instead of subtracting it, and 3% if you forget it. Demand hardly reacted to the price, and this is a sign of pricing power.
+25ypi|> The company has had no free cash of its own for three years, and the dividend depends on lenders. When they refuse, it will be cut. The company has no extra cash either, and it does not hide its debt: you can see it growing in the balance sheet.
+mwh0x|> The price rises by 10, and the dividend is 1, on an investment of 50: $(60-50+1)/50=22\%$. You get 20% if you forget the dividend, and 2% is the dividend alone.
+h7dt8|> The bank does not want to spoil its relationship with a future client, so the rating may be too high. The facts and calculations are still useful, because you can check them. The report was written by the bank's analyst, not by the client, and it must disclose the conflict.
+38d24|> $3.0+1.1\times5.0+0.4\times2.0-0.2\times3.0=8.7\%$. You get 9.9% if you lose the minus before HML. 8.5% is the market alone, without SMB and HML, that is, the CAPM answer.
+exxlz|> The market model expected $0.2+0.9\times4.0=3.8\%$, and the share returned 5.3%. The difference of 1.5% is the company's own news. You get 1.3% if you simply compare the share with the market, and 1.7% if you forget alpha.

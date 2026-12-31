@@ -1,0 +1,486 @@
+bob1w|%% The early price is USD 350 lower than the standard one, and registration closes more than three months before the exam. Sort out the documents and dates in your first week of study, and then you can forget about them.
+w368l|%+ check whether you can already take Level I
+b7yvx|%+ check your passport and the name in your CFA Institute account
+xhv43|%+ work out what the exam will cost you
+irao5|%+ name the deadlines you must not miss
+5n4oy|%+ say what happens if your plans change
+vctx8|## Who can register
+46u8y|The exam is run by CFA Institute, an international organization based in the United States. To sign up for Level I you need just one of three things:
+hz9aw|- **A degree.** You have a bachelor's degree or its equivalent.
+low16|- **Studies.** You are a student, and there are no more than 23 months between your exam window and the month you graduate.
+61qs7|- **Work.** You have 4,000 hours of work, university study or both, built up over at least three consecutive years. A year at university counts as 1,000 hours. Any paid job counts, not only in finance.
+pd47e|>> You graduate in June 2029. Counting back 23 months from June 2029 gives July 2027. The August 2027 window works, the May 2027 window does not yet.
+3x57x|These conditions were taken from the CFA Institute website in December 2026. Before you pay, open the page there about who can take part: the rules do change sometimes.
+g81t3|?? Someone without a degree has worked full-time as a shop assistant for two years and has 3,800 hours. Can they register now?
+fkkbe|=> No. That is less than 4,000 hours, and they were built up over two years, while at least three are needed.
+0bqto|=> If they keep working, both conditions will be met in a year.
+qm4wz|## Passport and name
+f2x2m|You are let into the exam only with a valid international travel passport. A national ID card, an internal passport or a driving license will not do. This is what they check:
+z09yn|- it is the document itself, not a copy or a picture on your phone;
+rabm4|- the photo page has a machine-readable line;
+0e0ng|- it does not expire before exam day;
+yzbxp|- the first and last name match those in your account on the CFA Institute website.
+f4fgj|Since 2026 you are no longer asked for the passport number when you register, only for the country that issued it. So nobody will remind you about an old passport. Open it now: check the expiry date and compare the name with your account letter by letter.
+yw04j|In some countries another document is accepted instead of a passport. You have to arrange this with CFA Institute in advance, at least 30 days before the exam.
+59oyl|!! You show the passport twice: before each half of the exam. If you forget it, you lose the exam, and the money is not returned.
+kgb2s|## When the exam is held
+dg7zv|Level I is held four times a year: in February, May, August and November. Each time it is not one day but an **exam window** of about a week. Inside the window you choose the day, time and place yourself. You take the exam on a computer at a **Prometric** center.
+vnnvq|You get at most two attempts in a calendar year and at most six in total. You cannot sit in two windows in a row: at least six months must pass between attempts.
+0c68x|## What it costs
+lg4xr|| What you pay for | USD |
+kngbr|| Early registration | 1,140 |
+7g72c|| Standard registration | 1,490 |
+6jize|| Changing the date within the window, each time | 250 |
+vtj1g|| BA II Plus calculator | about 35–60 |
+2dmy4|There is no separate enrollment fee any more: it was dropped starting with the 2026 exams. The price includes the **Learning Ecosystem**, a section of your account with the electronic textbook, more than a thousand questions and two mock exams.
+nq8k2|There are scholarships. The **Access Scholarship** cuts the price of Level I to USD 400. You apply long before the exam, and only if you have not registered yet. Applications for windows up to August 2027 are closed; for November 2027 they are open from 9 February to 2 March 2027. Students of partner universities can get a Student Scholarship: ask about it at your university.
+1lq9y|?? You take the exam in August 2027 and register on 15 February instead of 15 January. Then you change the day once. How much extra did that cost?
+h0yhq|=> The early price ended on 20 January: USD 1,490 instead of USD 1,140, which is USD 350 more.
+tic9x|=> Changing the day costs another USD 250. In total, USD 600 extra.
+8w187|## How to register
+66zet|1. Check whether the exam is held in your country or nearby: because of sanctions it is not available everywhere.
+t8sje|2. Create an account at cfainstitute.org. Write your name as in your passport.
+4abwg|3. Choose Level I and a window, and answer the questions about education, work and following the code of ethics.
+cjing|4. Pay and save the receipt.
+z28tl|5. Choose the day and the center right away. Convenient dates go first.
+e0n6h|6. Set the exam date in the settings of this site: the weekly plan will be recalculated.
+a05as|If the center is far away, add the cost of the trip and a place to stay, and do not put the exam on the first day after you arrive.
+a4wxz|## If your plans change
+dhku9|- **You change your mind at once.** Within 14 days of paying you get all your money back.
+cr4ni|- **The day does not suit you.** Change it within the same window for USD 250.
+4mey4|- **You need another window.** You can no longer pay to move the exam: this rule applies from the 2027 exams. A move is allowed only in hard cases, such as serious illness, for USD 100 and with documents.
+c268n|- **You did not come.** The money is not returned.
+q6awy|So first be honest about how many hours a week you have. The Plan page shows how much time each week will take up to the date you choose.
+1vdpk|Exam window :: about a week within which you choose your exam day
+uv5io|Prometric :: the company whose centers host the computer-based exam
+g0e70|Learning Ecosystem :: a section of your CFA Institute account with the textbook, questions and two mock exams
+i67sf|Access Scholarship :: a scholarship that cuts the exam price to USD 400
+2vxzz|- To register you need one of three things: a degree, no more than 23 months until graduation, or 4,000 hours of work and study over at least three years.
+rxjqp|- Your passport must be valid on exam day, and the name must match your account.
+rp4dv|- Choose the day and the center right after you pay.
+zecqd|- You cannot pay to move the exam to another window, but within 14 days of paying you get everything back.
+stm1z|? Which document do you need at the exam?
+4g7m1|* A valid international passport
+dofw8|- Any document with a photo
+mnmcd|- A certified copy of a passport
+z6umq|> You need the passport itself. A substitute is accepted only in a few countries, and it has to be arranged at least 30 days ahead.
+s7emo|? A student graduates in May 2029. Which of these windows is the earliest they can register for?
+x74m6|* August 2027
+09c9y|- February 2027
+4zho2|- May 2028
+extxt|> No more than 23 months may be left until graduation. Counting back 23 months from May 2029 gives June 2027, so February 2027 is too early, while August already works.
+uvvsk|? How many times can you take Level I in one calendar year?
+j0v7u|* At most twice
+rf163|- At most once
+qoulm|- At most four times
+m3s0u|> There are four windows a year, but you cannot choose two in a row: at least six months must pass between attempts. So at most two attempts fit into a year.
+cbc09|? A candidate paid for the exam ten days ago and has decided not to take it. What can they do?
+eygdc|* Get all the money back
+vrhrw|- Get half of the money back
+f3esm|- Move to the next window for USD 250
+jfpre|> A full refund is available for 14 days after payment. For USD 250 you can only change the day within the same window.
+mcu2a|? A candidate paid the standard price of USD 1,490 and changed the day within the window once. How much did they spend?
+yfz2u|> 1,490 + 250 = 1,740. You get 1,390 if you add 250 to the early price of 1,140.
+p2jqw|%% Besides the exam, CFA Institute requires you to finish a short practical course. Skip it and your result is voided, even if you passed. Here you will find out what the course is, which one to choose and where to put it in your plan.
+pm228|%+ explain what the Practical Skills Module is and what happens without it
+2p6tz|%+ name the final deadline for finishing the module
+5uqgj|%+ choose a module that fits your goal
+jwwob|%+ fit the module into your plan so that it does not get in the way of revision
+13ky4|## Why one more course
+cadjv|The exam checks whether you know the rules and can do the math. At work that is not enough: you have to build a company model in a spreadsheet or process data with a program. This is what the **Practical Skills Module** (PSM) teaches, an online course in your CFA Institute account.
+8s9w3|At each level of the program you have to finish at least one module. Its material does not appear in the exam questions.
+12we2|## What is inside and how long it takes
+splzb|You take the course at home, in parts, whenever it suits you. Inside:
+bq2jp|- short videos;
+37jdv|- multiple-choice questions;
+rkxxt|- exercises with step-by-step hints;
+3fm76|- one work situation solved from start to finish.
+a1s39|All of it takes 10 to 20 hours. As CFA Institute describes it, you get credit for completing the module; nothing is said about a grade. It does not add to your exam score.
+zfk8i|## When it has to be finished
+772xm|The final deadline is the day the results for your window are released. You can start right after you register. The rules let you take the module after the exam too, but that is risky: an illness or work can easily eat up the weeks that are left.
+kkm98|If you do not finish before the results are released, your result is voided. You have to register, pay and take the exam again.
+7hsk8|!! This is a condition, not advice. Someone who passes the exam and forgets about the module is left without a result.
+0aqae|?? The exam window is 15–22 August, and results are expected at the end of September. A candidate took the exam on 20 August but has not started the module. Is everything lost?
+ehbc8|=> No. There are about five weeks before the results, and the module takes 10–20 hours.
+gj58r|=> They have to start right away. Once the results are out, it is too late.
+9g89u|## Which module to choose
+chdd5|In December 2026 two directions were described for Level I:
+gupw9|- **Financial Modeling**: how to link a company's three statements in a spreadsheet and build a forecast. A good fit if you want to work with financial statements, loans or company valuation.
+yp2es|- **Python Programming Fundamentals**: how to write simple programs that work with data. A good fit if you are interested in data analysis. No programming experience is needed.
+dss3i|Check the exact list in your account, because it changes. Choose something you will use at work or can talk about at an interview. The choice does not affect your exam result.
+1gnhu|## When to take it
+1p85k|The best time is a month or two before the exam, when the lessons are nearly finished and the mock exams have not started yet. Financial modeling will also help you revise how the three statements are connected.
+fgqze|1. After you register, find the section with the modules in your account.
+q7bvh|2. Mark two weeks in your calendar and study for an hour or two a day instead of new lessons.
+6qx2j|3. When you finish, check that the module is marked as completed in your account. Save a screenshot.
+fzshu|If your account asks you to pay separately for the module, ask support first: we found no mention of a price on the CFA Institute website.
+k05ba|>> The exam is on 20 August. The financial modeling module will take Olga 15 hours. In June she spends 8 hours a week on lessons and 5 on the module, and finishes it in three weeks, before the July mock exams. If something goes wrong, she still has July in reserve.
+8ak76|?? The exam is six weeks away, you have 10 hours a week for study, and the module is not started. When should you do it?
+9j60p|=> It takes 10–20 hours, which is one or two weeks of your time.
+8p8j8|=> Do it now. You need the last month for mock exams and mistakes.
+u7yox|## How not to get stuck halfway
+fe9kv|The module is short, so it is easy to put off. Split it into one-hour pieces and put each one in your calendar like a meeting.
+uribe|Do the exercises yourself and only then look at the solution: you will remember a spreadsheet you built with your own hands, while a video you only watched is forgotten in a day. If you are stuck for more than twenty minutes, write the question down and move on. Tomorrow the answer will come faster.
+35837|Practical Skills Module :: an online course of 10–20 hours; without it your exam result is voided
+upjcr|Financial Modeling :: a module on linking the three statements in a spreadsheet and building a forecast
+rnq1y|- At each level you have to finish at least one Practical Skills Module.
+sx5pe|- The final deadline is the day the results are released. Without the module the result is voided.
+1qo24|- The module takes 10–20 hours, and you can start right after you register.
+ji7yn|- The best time is a month or two before the exam, before the first mock.
+9v701|? What happens if you pass the exam but do not finish the Practical Skills Module before the results are released?
+o9irg|* The result is voided
+uopap|- The result comes without a certificate
+zbmf2|- The module is moved to Level II
+9ikx0|> The module is a condition for getting a result. Without it you have to register, pay and take the exam again.
+8hir3|? How long does the module take?
+o0fi2|* From 10 to 20 hours
+q7qzf|- From 1 to 2 hours
+jo0fc|- From 100 to 120 hours
+8f3xv|> That is one or two weeks at an hour or two a day. You cannot get through it in one evening before the deadline.
+uktub|? Why is it better to finish the module before your first mock exam?
+vebah|* The last weeks are needed for mocks and mistakes
+9s8s4|- You are not allowed to take it after the exam
+tfpmx|- Its material will be part of the exam questions
+83pgj|> You can take the module after the exam if you finish before the results are released, and it is not part of the questions. It is only about time: in the last weeks you need it for other things.
+jhbjp|? How is the module's material connected with the exam questions?
+9posw|* It does not appear in the exam questions
+avi7r|- Half of the questions are taken from it
+dsgtd|- The ethics questions are taken from it
+0oq3y|> The module is credited separately. The exam covers only the topics of the curriculum.
+dypep|? A candidate has 12 hours a week. How many weeks will an 18-hour module take if they study nothing else?
+88inh|> 18 / 12 = 1.5 weeks. You get 0.7 if you divide 12 by 18.
+k9c6x|%% You have a minute and a half per question. With the same knowledge, your result depends on how you read the question, do the math and manage your time.
+0lybv|%+ work through a question step by step instead of rereading it several times
+s2vwf|%+ recognize the mistake a wrong option is built on
+n9pru|%+ choose an answer when you do not know it for sure
+u05ac|%+ watch the clock and leave a hard question in time
+jg0q8|%+ answer ethics questions
+kvzzr|## How the exam is set up
+65vec|180 questions in two halves of 90. Each half lasts 135 minutes, which is a minute and a half per question. Between the halves there is a break of about 30 minutes.
+dsmxu|The first half covers ethics, quantitative methods, economics, financial reporting and corporate finance. The second covers equities, fixed income, derivatives, alternative investments and portfolio management.
+5wofz|Within a half you can go back to any question. After the break the first half is closed.
+cvgbo|Every question stands alone: three options, one of them right. All questions are worth the same, and nothing is taken off for a mistake. Some questions may be there only as a trial, and their answers do not count toward the score. You are not told which ones, so answer them all.
+zycam|!! Do not leave blank answers. If time is running out, mark any option in the rest: on average one in three will be right.
+agm3h|## Steps for a question with a calculation
+el2we|1. Read the last line: what do you have to find, and in what units?
+6rr7t|2. Find the numbers you need. There are often extra ones.
+ein1r|3. Check for traps: do the rate and the number of periods match? Percentages or decimals? The beginning or the end of the year?
+3grtt|4. Calculate and compare with the options.
+p1rw0|5. Ask yourself whether the number makes sense: is a bond price 97 or 970, a yield 8% or 80%?
+esrpl|The last line asks for the value of a share. You need the dividend, its growth rate and the required return. P/E is not needed here. The dividend is already next year's, so there is no need to raise it by 4%: $2.10/(0.11-0.04)=30.00$.
+g6edf|## Where wrong options come from
+19jpy|One option in that same question is 31.20. You get it if you raise the dividend after all: $2.10\times1.04/(0.11-0.04)=31.20$. Wrong options are the results of common mistakes. So finding your number among the options does not yet prove that it is right.
+ynrqf|| Common mistake | How to check yourself |
+yvo5i|| an annual rate with semiannual payments | divide the rate by 2 and multiply the number of years by 2 |
+4naia|| last year's dividend instead of next year's | look for *just paid* or *next year* in the question |
+syflo|| variance instead of standard deviation | do you need a square root |
+m1xlu|| percentages instead of decimals in a formula with a square | 20% is 0.20 |
+34ist|| the calculator is in BGN mode or P/Y = 12 | look at the screen before you calculate |
+0xwvq|| the minus sign on the money invested is missing | the screen shows Error 5 |
+12bqu|If your number is not among the options, do not calculate the same thing again. Reread the question first: usually one word was missed.
+cb2uw|## If you do not know the answer
+pizp4|One of the three options can almost always be crossed out. This is the **process of elimination**. When you guess between two, you are right half of the time, not a third. How to eliminate:
+lvfpp|- **By direction.** The rate went up, so the bond price went down. Options with a rise are wrong.
+hsoal|- **By limits.** An average is never above the largest number or below the smallest.
+aj32v|- **By strong words.** *Always*, *never* and *guarantees* are rarely right: in finance almost everything depends on conditions.
+uhus3|- **By plugging in.** If you have to find a rate, plug in the middle option. The result shows whether you need a higher or a lower one.
+4cie8|?? A bond has a 5% coupon and sells at 96 per 100 of face value. The options for its yield to maturity are 4.1%, 5.0% and 5.9%. How can you answer without a calculation?
+x77a4|=> The price is below face value, so the yield is above the coupon.
+w8a0q|=> 4.1% and 5.0% are out, which leaves 5.9%.
+63qen|## Time
+zkyp1|30 questions should take you 45 minutes. Look at the clock after question 30 and question 60, not after every one.
+himpc|If two minutes have passed and you do not see a way to the answer, mark the best option, set a **flag** and move on. One hard question is not worth three easy ones you will never get to.
+lr2ns|1. First pass: all questions in order, with a guess and a flag on the hard ones.
+av8bq|2. Second pass: only the flagged questions.
+qza4e|3. The last minutes: check that every question has an answer.
+guljq|Change an answer only if you found a mistake: a different number, a missed word *least*. Doubt alone is not a reason.
+llq5b|?? 80 minutes have passed and you have done 45 questions. Are you on time?
+ly08w|=> 45 questions should take $45\times1.5=67.5$ minutes. You are about 12 minutes behind.
+kf4an|=> There are 55 minutes left for 45 questions, about 73 seconds each. From now on, flag the hard ones at once.
+hn67q|## Questions without a calculation
+wfjnr|These check definitions, directions and differences. Answer in your head first and only then look at the options: if you start with the options, every one of them looks plausible.
+dwynr|- If they ask about direction, draw arrows: rate ↑, price ↓.
+j3e1h|- If they compare two concepts, recall one feature that separates them. A forward is a contract between two parties, a futures contract trades on an exchange.
+gexew|- If the question has *not*, *least likely* or *except*, look for the false statement. Write "looking for the false one" on your scratch paper so that you do not forget it by the third option.
+1qpak|## Ethics
+9n4b9|Ethics makes up 10–15% of the questions, and nearly all of them are short stories.
+zcn3j|1. Who is acting, and what exactly did they do?
+udark|2. Which standard does it concern?
+k54p0|3. What does the standard require: to refuse, to disclose, to get consent, to keep records?
+ta4ae|Answer by the standards, not by the customs of your own market. If the law is softer than the standard, follow the standard. But the strictest option is not always right: sometimes it is enough to disclose the information.
+rqu6x|If two options begin with "violated", they differ in the reason. Both the conclusion and the reason have to be right.
+umea0|Process of elimination :: answering by crossing out the options that are clearly wrong
+8y2rc|Flag :: a mark that lets you return to a question before the end of the half
+o88jh|- Read the last line first: what to find and in what units.
+vfp6v|- Wrong options are built on common mistakes, so a number among the options is not yet the right answer.
+2vvg2|- A minute and a half per question, 45 minutes per 30 questions. After two minutes, set a flag and move on.
+cxi3h|- Nothing is taken off for a mistake: leave no blank answers.
+1j5qw|- In ethics, answer by the standards, not by market customs. Check both the conclusion and the reason.
+rnol1|? Two minutes are left in the half, and six questions have no answer. What is the best thing to do?
+e5fca|* Mark an option in all six
+7fqxh|- Work carefully through one of them
+huycs|- Leave them blank to avoid mistakes
+w4cae|> Nothing is taken off for a mistake. Six guesses give two right answers on average, while solving one gives at most one.
+zo75c|? 45 minutes of the first half have passed. How many questions should be done to stay on schedule?
+2u0pm|> A question takes a minute and a half: 45 / 1.5 = 30. You would get 45 at one minute per question.
+jocup|? You worked out an answer, and the number is among the options. What does this prove?
+3whpp|* Nothing on its own
+nclsy|- That the answer is right
+yzdmj|- That you understood the question
+8ptbk|> Wrong options are built on common mistakes, so a wrong number is often on the list too.
+utqqz|> The price is above face value, so the yield is below the coupon. It would equal the coupon at a price of 100.
+3yz9k|? In a story, local market custom allows something that a CFA Institute standard prohibits. What should you follow?
+uhmud|* The CFA Institute standard
+fnphb|- The custom of the local market
+njpd1|- The manager's instructions
+lfvao|> Of the law, the rules and the standard, you follow the strictest requirement. A custom or a request from your boss does not cancel it.
+rf4we|? Out of 180 questions you know the answer to 100, in another 40 you can cross out one option, and in the other 40 you guess among three. How many right answers should you expect on average?
+uesin|* About 133
+zg1jo|- About 100
+tvw34|- About 140
+42emf|> 100 + 40 / 2 + 40 / 3 = 100 + 20 + 13.3 = 133. Without guessing it would be only 100.
+x6e3d|%% Reading all the lessons is not enough: the first ones will fade over several months. In the last weeks you need to recall everything at once, find your weak topics and get used to a long exam.
+f0dmj|%+ split the last eight weeks between revision, mock exams and mistakes
+yoqp6|%+ take a mock exam in a way that makes its result worth trusting
+u91ju|%+ go through your mistakes and decide what to revise
+3xaws|%+ judge whether you are ready
+kcufr|## When to finish new lessons
+lc96j|Finish your last new lesson six to eight weeks before the exam. The Plan page counts the same way: the last quarter of your time, but no more than six weeks, is left for revision.
+h430n|If you are running late, finish the topics with the largest weights first: ethics, quantitative methods, financial reporting, equities and fixed income. Even at the low end of their weights they make up more than half of the exam.
+lh1yv|!! Do not drop a whole topic. The smallest one is 6–9% of the exam, which is 11–16 questions, and each topic has some easy ones.
+rz37g|## Week by week
+2xazg|| Weeks before the exam | What to do |
+t7g0j|| 8 and 7 | the last lessons, plus cards and formulas for all topics |
+jwlgu|| 6 | the first full mock exam, then go through the mistakes |
+4un93|| 5 | your three weakest topics: lessons, calculations, topic tests |
+iz1yv|| 4 | the second mock and its mistakes, formulas from memory |
+uu1e0|| 3 | weak topics, all of ethics, timed sets of questions |
+xsg9k|| 2 | the third mock and an official CFA Institute mock |
+mkkeq|| 1 | only mistakes, formulas and ethics, nothing new |
+arz3o|If you have less time, cut the revision but not the mocks: you need to work through at least two full exams.
+am3fv|## How to take a mock exam
+e3221|A **mock exam** is useful only if it feels like the real one.
+xq460|- 90 questions in 135 minutes, a 30-minute break, then another 90 questions in 135 minutes.
+exi6g|- At a desk, without a phone, lessons or hints.
+vgb53|- With the same calculator you will take to the exam.
+aogtw|- At the time of day you are booked for.
+swnnc|This site has three mock exams: no question appears in more than one of them, and calculation problems get new numbers every time. Two more are in your CFA Institute account, and they open about 60 days before the window. They are the closest to the real exam, so save at least one for the last two weeks.
+5y3gm|!! A mock done in parts over a week with the lessons open says nothing about whether you are ready.
+0xqyo|## Going through your mistakes
+x3cxb|Spend as much time on this as on the mock itself. Go through every wrong answer and every guess. Mark the reason under the question: the site remembers it, and the Review page will show what gets in your way most often.
+xlxw5|| Reason | What to do |
+dczxn|| Did not know the topic | go back to the lesson, then take its quiz again |
+3qq87|| Mixed up the formula | write both side by side and say how they differ |
+sal9y|| Misread the question | find the word you missed; in question sets, write such words on your scratch paper |
+hgqbm|| Calculation slip | repeat the keystrokes and check the calculator settings |
+qxl4s|| Guessed | work out which option you could have crossed out at once |
+935dy|Two or three days later, do these questions again. If you answer correctly and can explain why, the question is closed.
+bwp5z|?? You scored 58% on the first mock. Half of your mistakes are in the last 20 questions of each half, where you ran out of time. Where do you start?
+pfppt|=> Not by rereading all the lessons: you did noticeably better at the start of each half.
+1cjsj|=> For two weeks, do sets of 30 questions in 45 minutes and learn to set a flag in time. Then check yourself with the second mock.
+ezq7s|## Are you ready
+biz1k|The **minimum passing score** for Level I is 1600 on a scale that goes up to 1900. CFA Institute does not say how many right answers that is: versions of the exam differ slightly in difficulty. For practice it suggests aiming for 70% or more.
+f9mrt|Look at three things:
+tsqee|- your last two mocks, with questions you had not seen, gave about 70% or more;
+8q0ri|- there is no topic where you get fewer than half of the answers right;
+aw0u6|- the result grows from one mock to the next.
+4z7rp|Give ethics special attention. CFA Institute writes that for people close to the passing score, the ethics result can decide the outcome.
+mxw05|For comparison: in August 2026, 43% of those who came passed Level I, and the five-year average is 41%. The ones who pass are not the most gifted but those who finished the whole curriculum and did a lot of questions.
+pjh1u|?? The exam is three weeks away. Your mocks gave 66% and 71%, but only 45% in fixed income and 48% in alternatives. Where should your time go?
+0cx3t|=> Fixed income first: its weight is 11–14% against 6–9% for alternatives, so the same progress brings more points.
+ma3df|=> Then alternatives and ethics. Keep the other topics alive with cards and mixed practice.
+pnkbb|Mock exam :: a practice exam with the same number of questions and the same time as the real one
+li0mq|Minimum passing score :: the score you need to pass: 1600 on the Level I scale from 1000 to 1900
+mne3v|- Finish new lessons six to eight weeks before the exam.
+38bc9|- Take at least two full mock exams under real exam conditions.
+n51vu|- Spend as much time on the mistakes as on the mock itself. Find the reason for each one.
+fgnvz|- You are about ready at 70% on questions you have not seen, with no topic below 50%.
+ivl7e|- In the last week revise mistakes, formulas and ethics, and learn nothing new.
+rb8vz|? When is it best to finish new lessons?
+m5kll|* Six to eight weeks before the exam
+z3ttt|- One week before the exam
+0y9vt|- The day before the exam
+knaxb|> Revision, mock exams and work on mistakes take at least six weeks. One week is not enough even for two mocks and their mistakes.
+c9yzg|? What is the right way to take a mock exam?
+k5wty|* Two halves of 135 minutes with one break
+erkzw|- 20 questions a day over a week
+h2dze|- With no time limit and the lessons open
+mse45|> A mock checks both what you know and whether you can keep the pace for four and a half hours. In parts or with the lessons open, you will not see that.
+v0svy|? A candidate knew the formula but used the annual rate instead of the semiannual one: they missed the word semiannual in the question. Which reason should they mark?
+gue1g|* Misread the question
+8u7d5|- Did not know the topic
+z5jq9|- Mixed up the formula
+x7c4u|> They know the rule and the formula but missed a word in the question. Rereading the lesson will not help; writing such words on scratch paper will.
+f4fow|? The exam is three weeks away, and out of five weak topics you have time to revise two. Which ones do you choose?
+l8tu0|* Those with a large weight and a low score
+2fjpi|- Those with the shortest lessons
+rsuet|- Those with the highest score
+8we4y|> The topic with many questions and many mistakes adds the most points. A short lesson saves an hour but brings two or three questions.
+oywd6|? A mock exam gave 120 right answers out of 180. What is the result?
+dcmrc|> 120 / 180 = 66.7%. That is slightly below the 70% target: you need 6 more right answers to reach it.
+0vftz|%% On exam day you need your energy for the questions, not for looking for your passport or the way there. Get everything ready the day before, using a list.
+s5m4e|%+ pack the things that are needed and allowed
+ip0se|%+ name what you cannot take into the test room
+a7xwf|%+ picture the whole day hour by hour
+cdgo9|%+ say what to do if something goes wrong
+sstd8|## What to bring
+vbgoo|The evening before, put these in one folder:
+u0s7z|- your passport, valid on exam day;
+4ftzu|- the confirmation letter with the address of the center and the time;
+4fcn5|- your BA II Plus or HP 12C calculator;
+oaekk|- spare batteries and a small screwdriver for changing them;
+z14id|- food for the break: you cannot take it into the test room, so it stays in the locker.
+f698k|Into the test room you can take your calculator, your passport, glasses without a case, and water in a clear container with a lid. The center will give you paper or a board to write on.
+jlbzw|Dress so that you can take off a layer: the room can be cold or hot.
+e4p6g|## What you cannot take into the test room
+xfgkn|- a phone or any watch, even an ordinary one;
+v3pk7|- a bag, a wallet, a glasses case;
+2iz05|- food and drinks other than water;
+rrj3z|- your own paper, pens, notes or the calculator manual;
+urjpc|- jewelry other than wedding and engagement rings;
+0b6px|- smart glasses and other electronics.
+86cki|All of this stays in the locker or in your car. The full list is called the **Personal Belongings Policy**. It is on the CFA Institute website, and it changes from time to time. Read it again a week before the exam. It also says what to do if you need medicine or food for medical reasons.
+6at95|!! No other calculator model is allowed. If you use one, your result is voided. You cannot borrow a calculator in the test room either.
+l0wgy|?? A candidate left an old wristwatch with no electronics in their pocket. Is this a problem?
+1dszg|=> Yes. All watches are banned. It has to go into the locker before they enter the test room.
+02b19|=> Check the time on the screen: it shows a countdown.
+dbbns|## How the day goes
+0co26|| When | What happens |
+um39t|| 30 minutes before the start | arrival, passport check, security check, belongings into the locker |
+3jxj6|| before the start | the rules and the **Candidate Pledge**, a promise not to reveal the questions |
+7of3y|| 2 hours 15 minutes | first half, 90 questions |
+x8f1f|| about 30 minutes | break, optional |
+16p0u|| 2 hours 15 minutes | second half, 90 questions |
+v88id|Together with the checks and the break, allow about six hours. If you are late, you may not be let in. If you do not know the area, go there a day or two earlier and see how long the trip takes.
+ngued|You can skip the break, but it is better to rest: eat, walk around, and do not discuss the questions. Come back a few minutes before it ends: they check your passport and pockets again at the door.
+01zhj|## The week before and the day before
+61wdm|- A week before, start getting up and doing questions at the hour your exam will start.
+ztvpl|- The day before, revise formulas and ethics for no more than two or three hours. Do not open anything new.
+bxbmt|- Check the calculator: P/Y = 1, four decimals, AOS, END mode. If the battery is old, replace it and set everything up again.
+sxts9|- Set two alarms and go to bed on time, even if you do not feel sleepy.
+lqsci|?? In the morning you realize that you left your calculator at work. The exam starts in three hours, and work is forty minutes from the center. What do you do?
+p9qnb|=> Go and get it: there is enough time for the trip and for arriving 30 minutes before the start.
+j4ihv|=> If there were no time, you should still go. Most questions can be done without a calculator, and the money for a missed exam is not returned.
+ugcux|## During the exam
+fl1gv|Almost everyone is nervous in the first minutes. After five or six answers you calm down. If the very first question is a hard one, set a flag and move on.
+s0ce9|Once the clock is running, write down on the paper you were given the formulas you are afraid to forget. You cannot write before the start.
+9efg3|If the computer freezes, or it is noisy or cold, raise your hand. A member of the center's staff will help and make a record of the case. Ask for the record number and write to CFA Institute the same day. Later it will be hard to prove.
+un8f3|## After the exam
+r0fmr|You cannot discuss the questions with friends or in a chat. This breaks Standard VII(A), and your result can be voided for it. You can say that the exam was hard. You cannot say what it asked about.
+6sqec|If you have not finished the practical module yet ([[EX2]]), start it in the next few days: without it you will not get a result.
+z7jg2|Candidate Pledge :: the candidate's promise not to reveal the questions and to follow the exam rules
+335fd|Personal Belongings Policy :: the CFA Institute list of what you can and cannot take into the test room
+cjiy7|- Bring your passport, an approved calculator, and water in a clear container with a lid.
+r4q4x|- Your phone, any watch, your bag and your notes stay in the locker.
+g4m38|- Arrive 30 minutes early and allow about six hours.
+oui9f|- The day before, revise formulas and ethics and learn nothing new.
+jtsfn|- If there is a problem in the test room, say so at once and ask for it to be recorded.
+zrp9d|- You cannot discuss the content of the questions with anyone.
+qt2hl|? What can you take into the test room?
+j3y5e|* Glasses without a case
+bmj1d|- An ordinary wristwatch
+yqtgu|- The calculator manual
+lzaib|> All watches are banned, and so is the manual. The screen shows the time, and you should know your calculator well before the day.
+qzp92|? The screen goes dark during the exam. What do you do first?
+xllf9|* Raise your hand and call the staff
+x1i9j|- Wait until the half ends and write a complaint
+vjx4z|- Restart the computer yourself
+3obhp|> The staff will help and make a record of the case. Without a record, it is much harder to prove a failure after the exam.
+xrwp0|? After the exam a colleague asks which topics came up. What can you answer?
+wd9r9|* Only that the exam was hard
+ofrcb|- Only the topics, not the questions
+7xtke|- Only the questions you did not answer
+tsl2s|> The pledge does not let you reveal the content, and topics are part of the content.
+9dwt9|? What is the best way to spend the last day before the exam?
+0vbsi|* Revise formulas and ethics for two or three hours
+ke6jl|- Go through the lessons you did not get to
+xelzw|- Work through one more full mock exam
+6jkzq|> A new lesson will not stick in one day, and a mock of four and a half hours takes the energy you need tomorrow.
+83ktm|? The exam is set for 9:00. When should you be at the center?
+iy8jv|* At 8:30 or earlier
+u6uf6|- At 8:55
+bno10|- Exactly at 9:00
+vq9mu|> CFA Institute asks you to come 30 minutes early: your passport and pockets are checked before the start. If you are late, you may not be let in.
+q3ysk|%% The result comes a few weeks later. Here you will find out how to read it, what to write on your resume, what the CFA charter takes, and how to prepare again if it did not work out.
+kgzlw|%+ say when and where your result will appear
+sjcac|%+ read the report and find your weak topics in it
+0codo|%+ describe the exam correctly on your resume
+9d2k5|%+ list what else the CFA charter requires
+v2wpv|%+ make a plan for a retake
+e3vh0|## When the result comes
+z4idi|Results are released 5–9 weeks after the window ends. On that day you get an email, and the result itself stays in your CFA Institute account for about a year. Download it and keep it.
+4lkf9|You get a result only if you have finished the practical module ([[EX2]]).
+dy2gc|## How to read the report
+bdm3y|The first page shows the outcome, **Pass** or **Did Not Pass**, and your **scale score**. For Level I the scale runs from 1000 to 1900, and the passing score is 1600.
+hm84i|Why not the number of right answers? Candidates get different versions of the exam, and one is slightly harder than another. The answers are converted to a common scale so that 1600 means the same knowledge in any version.
+90tz2|The second page shows **topic performance**: your share of right answers in each topic and, for comparison, the average of everyone who took the exam in that window. There is no separate passing score for a topic: a strong topic makes up for a weak one.
+67ucw|There is a rectangle around each score. It shows the range your result could fall into on another version of the exam. The fewer questions a topic has, the wider the rectangle.
+3c5l7|!! You cannot look at the questions, dispute an answer or ask for a recount.
+kt4lf|?? A candidate scored 1570, and the rectangle around the score crosses the 1600 line. What does this mean?
+m7s3b|=> They did not pass: 1570 is below 1600.
+nnjv8|=> But they were close to the passing score. They need their weak topics and practice, not the whole course from the start.
+gnnu0|## If you passed
+y0jqq|Level I counts for good: it never expires. On your resume, state only the fact:
+1pg87|| You can write | You cannot write |
+xdrcu|| Passed Level I of the CFA Program | CFA Level I (as a title next to your name) |
+6yczp|| Level II candidate in the CFA Program, if you are already registered | CFA, expected 2029 |
+jvudf|Only people who hold the charter put the letters CFA after their name. Standard VII(B) requires this, and one line in your profile is enough to break it.
+neuu4|Level II is held in May, August and November. After August 2027 the nearest window you can take is May 2028. That comes from third-party guides, so check the date in your account. The topics are almost the same, but the questions come in groups about one long text, and the calculations go deeper. Start in a month or two, while you still remember the basics.
+nskx4|## What the CFA charter takes
+k9ymp|The **CFA charter** is a professional title, not just a passed exam. It takes:
+so7vm|1. Level I, Level II and Level III.
+x4oc4|2. 4,000 hours of qualifying work over at least three years. Work qualifies if it helps to make investment decisions: analysis, valuation, lending, risk management. Work before the exams counts too.
+0ps8p|3. Membership in CFA Institute: references, a yearly fee and a promise to follow the code of ethics.
+k9wnb|?? Someone has passed all three levels but works as an accountant and has nothing to do with investments. Can they write CFA after their name?
+9fttc|=> No. They still need 4,000 hours of qualifying work and membership.
+aanls|=> They can write: Passed all three levels of the CFA Program.
+ug8by|## If you did not pass
+ay3tk|This is how it ends for more than half of those who come: in August 2026, 43% passed. What you learned has not gone anywhere, so the second time takes less.
+82868|1. Rest for a week and do no questions.
+n7le7|2. Open your results by topic. If a topic's whole rectangle is below 50%, go through the topic again. If it is between 50% and 70%, revision and questions are enough.
+gk2xp|3. Start with the topics that have a large weight.
+jjtv7|4. Think about what got in the way: you did not reach some topics, did too few questions, ran out of time, were too nervous. The plan depends on the reason.
+2b0es|5. Choose a window. The next one in a row is not allowed: at least six months between attempts and at most two attempts a year.
+lj334|Do not reset your progress on this site: the error log will tell you where to start.
+kqkwx|>> You took the exam in August 2027. The November window is the next one in a row, so it is out. The earliest is February 2028. Until then, revise your weak topics, redo every mistake and take three full mock exams.
+avzzz|Scale score :: a score on the common scale used to compare exam versions of different difficulty
+84nzd|Topic performance :: your share of right answers in each topic, shown in the result report
+su7ds|CFA charter :: the CFA title: three levels, 4,000 hours of qualifying work and membership in CFA Institute
+9upu6|- The result comes 5–9 weeks after the window ends, if you have finished the practical module.
+vxf5a|- The passing score for Level I is 1600 on a scale from 1000 to 1900. The report does not show the number of right answers.
+g1cqq|- There is no separate passing score for a topic, but the second page of the report shows your weak topics.
+mqa9k|- On your resume, write "Passed Level I of the CFA Program". The letters CFA are only for charterholders.
+f38af|- The charter takes three levels, 4,000 hours of qualifying work and membership.
+eifnq|- If you did not pass, start with weak topics that have a large weight. The next attempt is at least six months later.
+n8gq6|? What is the right way to mention a passed exam on your resume?
+4vpcn|> Before you have the charter, you can state only the fact: which exam you passed. In the second and third options the letters CFA look like a title.
+302pb|? What does the result report show?
+xpqyh|* A score on a scale and your results by topic
+x9dr4|- The number of right answers out of 180
+t5ljr|- A list of the questions you got wrong
+09fvh|> The number of right answers and the questions themselves are not revealed: candidates have different versions, and only a common scale can compare them.
+l42w9|? What does the CFA charter require besides the three exams?
+8blio|* 4,000 hours of qualifying work and membership
+etcq9|- A master's degree in finance
+ae5gd|- One more exam in ethics
+pekv0|> Ethics is tested within every level, and a master's degree is not required. The hours are built up over at least three years, and work before the exams counts too.
+7loxi|? A candidate did not pass in May 2027. Which is the earliest window they can register for?
+p0htm|* November 2027
+rvl8x|- August 2027
+ffmhd|> August is the next window in a row, only three months away, and at least six are needed. November works.
+szohj|? A candidate scored 1580, with 80% in financial reporting and 35% in fixed income. Did they pass?
+i4ltp|* No, the score is below 1600
+7wy3w|- Yes, the average of the two topics is above 50%
+low1q|- No, because one of the topics is below 50%
+oeoup|> Only the total score decides: 1580 is below 1600. There is no passing score for a single topic, and a strong topic could have made up for a weak one.
+y0ydw|| Exam | 11–17 May | 15–22 August | 13–19 November |
+oiiw4|Results come 5–9 weeks after the end of the window. For August that is from late September to late October.
+5o0yq|!! These dates come from the Dates and Fees page of the CFA Institute website, as of 31 December 2026. Open that page again before you pay: the dates may change. Every deadline ends at 11:59 p.m. New York time, not your local time.
+god0r|- The early price is USD 1,140 and the standard price is USD 1,490. For August 2027 the early price ends on 20 January.
+qx5r5|| Deadline | May | August | November |
+cdw9o|| Registration opens | 12 August 2026 | 3 November 2026 | 9 February |
+1ffpm|| Early price until | 14 October 2026 | 20 January | 13 April |
+7bc6k|| Registration until | 10 February | 29 April | 3 August |
+prvrx|| Choose a test center and a date by | 16 February | 6 May | 10 August |
+a43x0|| Change the date within the window by | 30 April | 4 August | 30 October |
+lu16y|Here are the deadlines for three windows. “Until” and “by” include the day itself. Where no year is given, it is 2027:

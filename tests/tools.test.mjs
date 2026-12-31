@@ -77,14 +77,41 @@ test("посчитанное число читается обратно без �
   assert.equal(writeNum(-100000.5, false).replace(/\s/g, " "), "-100 000,5");
 });
 
-test("дела до экзамена не обещают прошедших сроков", async () => {
+test("дела до экзамена: сроки своего окна и ничего прошедшего", async () => {
   const { todo } = await app.lib("plan");
-  const all = (exam, today) => todo(exam, today).join("\n");
-  assert.match(all("2027-08-15", "2026-12-26"), /до 20 января 2027 года: ранняя цена 1 140 USD/);
-  assert.match(all("2027-08-15", "2027-01-20"), /до 20 января 2027 года/);
-  assert.doesNotMatch(all("2027-08-15", "2027-01-21"), /до 20 января/);
-  assert.match(all("2027-08-15", "2027-01-21"), /1 490 USD/);
-  // другое окно экзамена: у него свои сроки и цены
-  assert.doesNotMatch(all("2027-11-15", "2026-12-26"), /января|USD/);
-  assert.equal(todo("2027-08-15", "2026-12-26").length, todo("2027-11-15", "2026-12-26").length);
+  const raw = (exam, today) => todo(exam, today).map((x) => x.text).join("\n");
+  const all = (exam, today) => raw(exam, today).replace(/\u00a0/g, " ");
+  const aug = (today) => all("2027-08-15", today);
+  for (const d of ["2026-12-26", "2027-01-20"]) assert.match(aug(d), /до 20 января: ранняя цена 1 140 USD вместо 1 490 USD/);
+  assert.match(aug("2027-01-21"), /до 29 апреля. Цена 1 490 USD/);
+  assert.doesNotMatch(aug("2027-01-21"), /до 20 января/);
+  assert.match(aug("2027-04-30"), /Регистрация закончилась 29 апреля/);
+  assert.match(aug("2027-05-06"), /крайний срок — 6 мая/);
+  assert.doesNotMatch(aug("2027-05-07"), /6 мая/);
+  assert.match(all("2027-11-15", "2026-12-31"), /откроется 9 февраля. До 13 апреля она стоит 1 140 USD/);
+  // сумма и дата не рвутся между строками
+  assert.doesNotMatch(raw("2027-08-15", "2026-12-26"), /\d (USD|января|мая|\d{3})/);
+  // окно, сроков которого ещё нет
+  assert.doesNotMatch(all("2028-02-20", "2026-12-26"), /января|USD/);
+  assert.equal(new Set(["2027-05-12", "2027-08-15", "2028-02-20"].map((x) => todo(x, "2026-12-26").map((y) => y.id).join())).size, 1);
+});
+
+test("о сроке напоминаем за месяц и пока дело не отмечено", async () => {
+  const { nextDue, todoKey } = await app.lib("plan");
+  const due = (today, ids = [], exam = "2027-08-15") => nextDue({ settings: { exam }, todo: Object.fromEntries(ids.map((id) => [todoKey(exam, id), 1])) }, today);
+  assert.equal(due("2026-12-20"), null);
+  assert.match(due("2026-12-31").text, /20\u00a0января.* 1\u00a0140\u00a0USD/);
+  assert.equal(due("2026-12-31").id, "register");
+  assert.equal(due("2026-12-31", ["register"]), null);
+  assert.equal(due("2027-02-10"), null);
+  assert.match(due("2027-04-10").text, /29\u00a0апреля/);
+  assert.equal(due("2027-04-10", ["register"]).id, "place");
+  assert.equal(due("2027-04-10", ["register", "place"]), null);
+  // практический модуль нужен до объявления результатов
+  assert.equal(due("2027-06-20", ["register", "place"]).id, "module");
+  assert.equal(due("2027-09-10", ["register", "place"]).id, "module");
+  assert.equal(due("2027-06-20", ["register", "place", "module"]), null);
+  // у другого окна свои дела
+  assert.equal(due("2027-04-01", [], "2027-11-15").id, "register");
+  assert.equal(due("2026-12-31", [], "2028-02-20"), null);
 });

@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { MODULES, TOPICS, topicOf } from "../lib/content.js";
+import { MODULES, TOPIC, topicOf } from "../lib/content.js";
 import { useStore, dueErrors, TAGS } from "../lib/store.js";
 import { startErrorReview, startTraining } from "../lib/session.js";
 import { dueCards, card, grade, CARD_COUNT } from "../lib/cards.js";
@@ -13,10 +13,10 @@ export function Review() {
   const cards = dueCards(s).length;
   const learned = Object.keys(s.cards).length;
   const tags = TAGS.map(([t, name]) => [name, all.filter((e) => e.tag === t).length]).filter(([, n]) => n);
-  const byTopic = TOPICS.map((t) => [t, all.filter((e) => e.m.startsWith(t.code)).length]).filter(([, n]) => n);
+  const byTopic = Object.values(TOPIC).map((t) => [t, all.filter((e) => e.m.startsWith(t.code)).length]).filter(([, n]) => n);
   return (
     <div className="page">
-      <Head title="Повторение" sub="Ошибки и карточки возвращаются сами, с растущими паузами. 15–20 минут в день." />
+      <Head title="Повторение" sub="Ошибки и карточки возвращаются сами, с растущими паузами. 10–20 минут в день." />
       <div className="cols">
         <section className="card">
           <h2>Журнал ошибок</h2>
@@ -31,7 +31,7 @@ export function Review() {
               Разобрать ошибки
             </button>
             {all.length > 0 && (
-              <button className="btn" onClick={() => startTraining({ codes: TOPICS.map((t) => t.code), n: 30, timed: false, filter: "wrong" })}>
+              <button className="btn" onClick={() => startTraining({ codes: Object.keys(TOPIC), n: 30, timed: false, filter: "wrong" })}>
                 Решить любые 30
               </button>
             )}
@@ -137,7 +137,7 @@ export function Cards() {
               {c.back.note && <T as="p" s={c.back.note} />}
             </div>
           ) : (
-            <p className="card-back">{c.back.ru}</p>
+            <T as="p" className="card-back" s={c.back.ru} />
           )
         ) : (
           <p className="muted">{c.kind === "f" ? "Напиши формулу на бумаге, потом проверь." : "Скажи определение вслух, потом проверь."}</p>

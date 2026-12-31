@@ -4,13 +4,13 @@
 * 17.50.
 - 35.00.
 - 70.00.
-> 1 000 × 7%/4.
+> За год купон 70, а платят его четырьмя частями: 1 000 × 7% / 4 = 17,50. 35,00 — выплата раз в полгода, 70,00 — купон сразу за весь год.
 #= 1000*0.07/4 ~ 17.50
 ? A covenant that requires the issuer to publish audited financial statements every year is *best* described as:
 * an affirmative covenant.
 - a negative covenant.
 - a cross-default clause.
-> Affirmative — что делать обязан. Negative — чего делать нельзя без согласия кредиторов.
+> Компания обязана что-то делать, здесь — сдавать отчётность. Negative covenant, наоборот, запрещает, например новый долг сверх лимита. Cross-default говорит о дефолте по другим долгам эмитента.
 
 @@ FI2
 == quiz
@@ -18,13 +18,14 @@
 * 30,803
 - 33,333
 - 38,803
-> Платёж 38 803, проценты первого года 8 000. Остальное — тело долга.
+> `3` `N`; `8` `I/Y`; `100000` `PV`; `0` `FV`; `CPT` `PMT` → −38803.3514. Проценты за первый год 8 000, остальные 30 803 — тело. 38 803 — весь платёж, а 33 333 было бы, если бы тело возвращали равными частями.
+#= 100000*0.08/(1-1.08**-3) ~ 38803.3514
 #= 100000*0.08/(1-1.08**-3)-8000 ~ 30803
 ? A bond's coupon rises by 25 basis points each time the issuer's credit rating is cut. The bond is *best* described as:
 * a credit-linked coupon bond.
 - a payment-in-kind bond.
 - a deferred coupon bond.
-> Инвестор защищён от понижения рейтинга, но эмитенту такой купон добавляет расходов в плохое время.
+> Купон зависит от рейтинга эмитента, это и значит credit-linked. Payment-in-kind bond платит купон новым долгом, deferred coupon bond начинает платить позже, и рейтинг на них не влияет.
 
 @@ FI3
 == quiz
@@ -32,20 +33,20 @@
 * sells what it can for a commission.
 - buys the whole issue from the issuer.
 - guarantees the offering price.
-> Риск непроданных бумаг остаётся у эмитента. В underwritten offering его берёт банк.
+> Банк обещает только постараться, поэтому непроданные бумаги остаются у эмитента. Выкупить весь выпуск и гарантировать цену он обязан в underwritten offering, и риск там несёт банк.
 
 @@ FI4
 == quiz
-? A company that funds long-term equipment with 60-day commercial paper is *most* exposed to:
-* rollover risk.
-- call risk.
-- extension risk.
-> Каждые 60 дней нужно находить новых покупателей. Если рынок закроется, долг нечем вернуть.
+? A company's commercial paper matures next week, and investors have stopped buying new paper. The company's *most* reliable source of cash for the repayment is:
+* a committed line of credit.
+- an uncommitted line of credit.
+- a new issue of commercial paper.
+> По committed line банк обязан дать деньги, для такого случая её и держат. По uncommitted line он вправе отказать и в плохое время обычно так и делает, а новую бумагу сейчас никто не купит.
 ? A lender in a repo wants more protection against a fall in the value of the collateral. It should *most appropriately*:
 * increase the haircut.
 - lower the repo rate.
 - accept a longer term.
-> Чем больше запас стоимости залога над суммой займа, тем меньше потери при его падении.
+> Больше haircut — меньше денег под тот же залог, и подешеветь он может сильнее, прежде чем кредитор потеряет. Низкая ставка от этого не защищает, а долгий срок даёт залогу больше времени упасть в цене.
 
 @@ FI5
 == quiz
@@ -53,21 +54,23 @@
 * its own bid price.
 - the lowest accepted price.
 - the average accepted price.
-> В single-price аукционе все платят одну цену отсечения.
+> В multiple-price auction каждый платит столько, сколько сам предложил. Одну для всех цену, самую низкую из принятых, назначают в single-price auction, а среднюю победители с competitive bids не платят.
 
 @@ FI6
 == quiz
-? A 3-year bond with a 5% coupon paid semiannually has a yield-to-maturity of 4%. Its price per 100 of par is *closest* to:
-* 102.80
-- 97.25
-- 105.00
-> `6` `N` `2` `I/Y` `2.5` `PMT` `100` `FV` `CPT` `PV`. Купон выше доходности, поэтому цена выше номинала.
-#= 2.5*(1-1.02**-6)/0.02+100/1.02**6 ~ 102.80
+? A 7-year bond with a 3% coupon paid semiannually has a yield-to-maturity of 4%. Its price per 100 of par is *closest* to:
+* 93.95
+- 96.76
+- 106.27
+> `14` `N`; `2` `I/Y`; `1.5` `PMT`; `100` `FV`; `CPT` `PV` → −93.9469. 96,76 выйдет, если забыть удвоить число периодов. 106,27 — если перепутать купон с доходностью: при купоне ниже YTM цена выше 100 не бывает.
+#= 1.5*(1-1.02**-14)/0.02+100/1.02**14 ~ 93.9469
+#= 1.5*(1-1.02**-7)/0.02+100/1.02**7 ~ 96.76
+#= 2*(1-1.015**-14)/0.015+100/1.015**14 ~ 106.27
 ? Three bonds have the same yield and maturity. When yields rise by 1%, the smallest percentage price drop will *most likely* be in the bond with a coupon of:
 * 9%.
 - 5%.
 - 0%.
-> Высокий купон возвращает деньги раньше, поэтому дюрация ниже.
+> Высокий купон возвращает много денег рано, а близкие выплаты от новой ставки почти не дешевеют. Сильнее всех упадёт облигация с купоном 0%: все её деньги придут в последний день.
 
 @@ FI7
 == quiz
@@ -75,12 +78,13 @@
 * Coupon rate < current yield < yield-to-maturity
 - Yield-to-maturity < current yield < coupon rate
 - Current yield < coupon rate < yield-to-maturity
-> Current yield делит купон на низкую цену, а YTM добавляет ещё рост цены к номиналу.
+> Возьми купон 5% и цену 96,49. Current yield 5/96,49 = 5,18% — уже больше купона. YTM учитывает ещё и рост цены до 100, при сроке 4 года это 6%. Обратный порядок бывает у облигаций с премией.
+#= 5/96.49 ~ 0.0518
 ? A corporate bond yields 6.10%. The interpolated government yield for its maturity is 4.35% and the interpolated swap rate is 4.60%. The bond's G-spread is *closest* to:
 * 175 bps
 - 150 bps
 - 25 bps
-> G-spread считают к государственной кривой: 6,10 − 4,35. К свопам — это I-spread, 150 б. п.
+> G-spread считают к государственной доходности: 6,10% − 4,35% = 1,75%. 150 — это I-spread, его считают к ставке свопа. 25 — разница между двумя ставками, а не спред облигации.
 #= (6.1-4.35)*100 ~ 175
 
 @@ FI8
@@ -89,23 +93,27 @@
 * 12,500
 - 10,500
 - 50,000
-> (4,20% + 0,80%) × 90/360 × 1 000 000.
+> Ставка 4,20% + 0,80% = 5,00% в год, за 90 дней из 360: 1 000 000 × 0,05 × 90/360 = 12 500. 10 500 выйдет, если забыть надбавку, 50 000 — это проценты за целый год.
+#= 1000000*0.042*90/360 ~ 10500
 #= 1000000*0.05*90/360 ~ 12500
-? A 90-day money market instrument is priced at 98.75 per 100 of face value. Its add-on rate for a 360-day year is *closest* to:
-* 5.06%
-- 5.00%
-- 5.13%
-> 1,25/98,75 × 4: делим на вложенные деньги. Discount rate делит на номинал и даёт 5,00%.
-#= (100-98.75)/98.75*360/90*100 ~ 5.06
+? A 120-day money market instrument is priced at 98.20 per 100 of face value. Its add-on rate for a 360-day year is *closest* to:
+* 5.50%
+- 5.40%
+- 5.58%
+> Заработок делят на вложенные деньги: 1,80/98,20 × 360/120 = 5,50%. 5,40% — это discount rate, там делят на номинал. 5,58% выйдет, если взять год в 365 дней.
+#= 1.8/98.2*360/120*100 ~ 5.50
+#= 1.8/100*360/120*100 ~ 5.40
+#= 1.8/98.2*365/120*100 ~ 5.58
 
 @@ FI9
 == quiz
-? The 1-year spot rate is 2.00% and the 2-year spot rate is 3.00%. The 2-year par rate is *closest* to:
-* 2.99%
-- 2.50%
-- 4.01%
-> Коэффициенты 0,9804 и 0,9426: (1 − 0,9426)/(0,9804 + 0,9426). 4,01% — это форвард 1y1y.
-#= (1-1/1.03**2)/(1/1.02+1/1.03**2)*100 ~ 2.99
+? The 1-year spot rate is 3.00% and the 2-year spot rate is 4.00%. The 2-year par rate is *closest* to:
+* 3.98%
+- 3.50%
+- 5.01%
+> Discount factors 0,97087 и 0,92456, par rate (1 − 0,92456)/(0,97087 + 0,92456) = 3,98%. 3,50% — простое среднее, но почти все деньги приходят на второй год. 5,01% — forward rate 1y1y.
+#= (1-0.92456)/(0.97087+0.92456)*100 ~ 3.98
+#= (1.04**2/1.03-1)*100 ~ 5.01
 
 @@ FI10
 == quiz
@@ -113,12 +121,16 @@
 * below the original yield.
 - equal to the original yield.
 - above the original yield.
-> Duration gap 7,8 − 10 отрицательный: главный риск — реинвестирование купонов под меньшую ставку.
+> Duration gap: 7,8 − 10 = −2,2. На долгом сроке важнее проценты на купоны, а вкладывать их теперь приходится под меньшую ставку. Цена от падения ставок выросла, но это помогло бы только тому, кто скоро продаёт.
+#= 7.8-10 ~ -2.2
 ? A 3-year zero-coupon bond is bought at a yield of 6% and sold after one year, when its yield is still 6%. The horizon return is *closest* to:
 * 6.0%
 - 2.0%
 - 18.0%
-> Цена шла по траектории постоянной доходности, поэтому прироста или потери капитала сверх неё нет.
+> Цена выросла с 83,96 до 89,00: 89,00/83,96 − 1 = 6,0%. Ставка не изменилась, поэтому доход равен исходной YTM. 18% — это 6% за три года, сложенные вместе, 2% — те же 6%, поделённые на три.
+#= 100/1.06**3 ~ 83.96
+#= 100/1.06**2 ~ 89.00
+#= 89.00/83.96-1 ~ 0.060
 
 @@ FI11
 == quiz
@@ -126,13 +138,18 @@
 * 229,500
 - 225,000
 - 2,295,000
-> Рыночная стоимость 51 млн × 4,5 × 0,001. Берём полную цену, а не номинал.
+> Позиция стоит 50 млн × 1,02 = 51 млн. Потеря: 51 млн × 4,5 × 0,001 = 229 500. 225 000 выйдет, если взять номинал вместо полной цены, 2 295 000 — если принять 10 bps за 1%.
 #= 50000000*1.02*4.5*0.001 ~ 229500
-? Which change will *most likely* increase the modified duration of an option-free bond?
-* A decrease in its yield-to-maturity
-- An increase in its coupon rate
-- The passage of time between coupon dates
-> При низкой доходности далёкие выплаты весят больше. Рост купона и ход времени дюрацию сокращают.
+#= 50000000*4.5*0.001 ~ 225000
+#= 51000000*4.5*0.01 ~ 2295000
+? A 25-year bond with a 2% annual coupon trades at a deep discount, at a yield of 14%. Compared with this bond, a 60-year bond with the same coupon and yield *most likely* has a Macaulay duration that is:
+* lower.
+- higher.
+- the same.
+> Обычно с ростом срока дюрация растёт, но не у очень длинной облигации с большим дисконтом. Номинал через 60 лет сегодня почти ничего не стоит, остаются купоны, и дюрация приближается к (1 + r)/r = 8,1 года. У 25-летней она около 11.
+#= 1.14/0.14 ~ 8.1
+#= (1.14/0.14)-(1.14+25*(0.02-0.14))/(0.02*(1.14**25-1)+0.14) ~ 11
+#= (1.14/0.14)-(1.14+60*(0.02-0.14))/(0.02*(1.14**60-1)+0.14) ~ 8.3
 
 @@ FI12
 == quiz
@@ -140,17 +157,22 @@
 * −5.71%
 - −6.00%
 - −6.29%
-> Дюрация 6,0, выпуклость 58,8. −6,00% + 0,5 × 58,8 × 0,01² = −5,71%. Поправка на выпуклость всегда в плюс.
+> Дюрация портфеля 0,4 × 3 + 0,6 × 8 = 6,0, convexity 0,4 × 12 + 0,6 × 90 = 58,8. Итог: −6,00% + 0,5 × 58,8 × 0,01² = −5,71%. −6,00% — без поправки, −6,29% — если её вычесть, а она у обычных облигаций всегда с плюсом.
+#= 0.4*3+0.6*8 ~ 6.0
+#= 0.4*12+0.6*90 ~ 58.8
 #= -(0.4*3+0.6*8)+0.5*(0.4*12+0.6*90)*0.01 ~ -5.71
+#= -6-0.5*58.8*0.01 ~ -6.29
 
 @@ FI13
 == quiz
 ? The 30-year rate rises by 50 basis points while all other rates stay the same. A portfolio has a 30-year key rate duration of 3.2 and an effective duration of 7.0. Its value changes by an amount *closest* to:
 * −1.6%
 - −3.5%
-- −0.6%
-> Сдвинулась одна точка кривой: −3,2 × 0,5%. Эффективная дюрация нужна для параллельного сдвига.
+- −1.9%
+> Сдвинулась ставка одного срока, поэтому берут его дюрацию: −3,2 × 0,5% = −1,6%. −3,5% выйдет с effective duration, но она для сдвига всей кривой. −1,9% — если взять 7,0 − 3,2, то есть все остальные сроки, а их ставки стояли на месте.
 #= -3.2*0.5 ~ -1.6
+#= -7.0*0.5 ~ -3.5
+#= -(7.0-3.2)*0.5 ~ -1.9
 
 @@ FI14
 == quiz
@@ -158,13 +180,15 @@
 * 67,500
 - 150,000
 - 82,500
-> 5 000 000 × 3% × 45%. 82 500 получится, если взять recovery rate вместо LGD.
+> 5 000 000 × 3% × 45% = 67 500. 150 000 выйдет, если забыть, что часть долга вернут, 82 500 — если взять recovery rate, 55%, вместо loss given default.
 #= 5000000*0.03*0.45 ~ 67500
-? A rating agency changes the outlook on a BBB− issuer from stable to negative. Prices of the issuer's bonds fell two months earlier. This *best* illustrates that:
-* ratings tend to lag market pricing.
-- ratings replace the need for analysis.
-- outlooks always lead to a downgrade.
-> Спреды реагируют раньше агентств. Рейтинг — один из источников, а не ответ.
+#= 5000000*0.03 ~ 150000
+#= 5000000*0.03*0.55 ~ 82500
+? One agency rates a bond Baa3, while another rates the same bond BB+. This situation is *best* described as:
+* a split rating.
+- a fallen angel.
+- a credit migration.
+> Baa3 — последняя ступень investment grade, BB+ — уже high yield: два агентства оценили одну облигацию по-разному. Credit migration — это когда рейтинг изменили, а fallen angel — когда его понизили из investment grade.
 
 @@ FI15
 == quiz
@@ -172,7 +196,7 @@
 * willingness to repay debt.
 - currency mix of reserves.
 - volume of exports.
-> Суверена нельзя обанкротить через суд, поэтому желание платить важно не меньше способности.
+> Законы, предсказуемая политика и привычка платить при любом правительстве показывают, захочет ли страна рассчитаться: через суд её не заставишь. Валюта резервов и объём экспорта говорят о возможности платить, а не о желании.
 
 @@ FI16
 == quiz
@@ -180,22 +204,25 @@
 * 3.0
 - 3.6
 - 4.2
-> (900 − 150)/250. Без вычета денег получится 3,6.
+> (900 − 150)/250 = 3,0. 3,6 выйдет, если не вычесть деньги на счетах, 4,2 — если прибавить их к долгу.
 #= (900-150)/250 ~ 3.0
+#= 900/250 ~ 3.6
+#= (900+150)/250 ~ 4.2
 ? A first-lien loan of 80 is backed by collateral that sells for 100. The company also has unsecured debt of 60 and no other assets. Unsecured creditors recover *closest* to:
 * 33%
 - 71%
 - 0%
-> Сначала 80 обеспеченному кредитору, остаток 20 делят на 60.
+> Сначала 80 получает кредитор с залогом, остаток 20 делят на 60 долга без залога: 33%. 71% вышло бы, если бы все стояли в одной очереди: 100/140. 0% — если отдать первому весь залог, но ему положено только 80.
 #= (100-80)/60*100 ~ 33
+#= 100/(80+60)*100 ~ 71
 
 @@ FI17
 == quiz
 ? The originator of a securitized pool keeps the equity tranche. For investors in the senior tranche this is *most likely*:
-* favourable, because interests are aligned.
-- unfavourable, because it adds leverage.
+* favorable, because interests are aligned.
+- unfavorable, because it adds leverage.
 - irrelevant, because losses are shared equally.
-> Первые потери несёт тот, кто выдавал кредиты, поэтому плохие он в пул не положит.
+> Первым за плохие кредиты теряет тот, кто их выдавал, поэтому класть их в пул ему невыгодно. Потери делят не поровну, а по очереди, и долга у покупателя senior от этого не прибавляется.
 
 @@ FI18
 == quiz
@@ -203,12 +230,12 @@
 * amortizes over the life of the deal.
 - revolves during a lockout period.
 - has no physical security behind it.
-> Автокредит гасится по графику и обеспечен машиной. Карточный пул возобновляется.
+> По автокредиту каждый месяц возвращают часть долга, и пул тает. Lockout period бывает у карт: там вернувшийся долг тратят на новые остатки. Залога нет тоже у карт, а за автокредитом стоит машина.
 ? A solar ABS allows the issuer to add new loans to the pool for a limited time after closing. This feature is *best* described as:
 * a pre-funding period.
 - an early amortization trigger.
 - a clean-up call.
-> Часть собранных денег ждёт на счёте, пока найдутся подходящие кредиты.
+> Облигации уже продали на всю сумму, а кредиты в пул ещё докупают, это pre-funding period. Early amortization — долг возвращают раньше из-за больших потерь, clean-up call — выкупают маленький остаток пула в конце.
 
 @@ FI19
 == quiz
@@ -216,10 +243,13 @@
 * 93.8%
 - 75.0%
 - 95.0%
-> 300 000/320 000. Чем ближе LTV к 100%, тем слабее стимул платить.
+> Дом стоит теперь 320 000, долг прежний: 300 000/320 000 = 93,8%. 75,0% — LTV до падения цены, 95,0% выйдет, если просто прибавить к нему 20. Чем ближе к 100%, тем меньше у заёмщика причин платить.
+#= 400000*0.8 ~ 320000
 #= 300000/320000*100 ~ 93.8
+#= 300000/400000*100 ~ 75.0
+#= 75+20 ~ 95.0
 ? Mortgage rates rise sharply after an investor buys a pass-through security at par. The investor will *most likely* face:
 * slower prepayments and a longer average life.
 - faster prepayments and a shorter average life.
 - no change, because payments are scheduled.
-> Extension risk: никто не рефинансирует дешёвую ипотеку, деньги возвращаются медленнее как раз тогда, когда их выгодно вложить.
+> Новая ипотека дороже старой, поэтому старую досрочно не гасят, и долг возвращают медленнее. Это extension risk: деньги застряли под прежнюю ставку, когда рынок даёт больше. График не спасает: досрочно гасить можно, просто теперь это никому не выгодно.

@@ -1,8 +1,9 @@
 // Напоминание, если за день не занимался. Сервер знает только адрес уведомлений,
 // дату последнего занятия, название следующего урока и день экзамена (supabase/functions/cfa-push).
 import { useSyncExternalStore } from "react";
-import { MODULES, ORDER } from "./content.js";
+import { MODULES } from "./content.js";
 import { get, subscribe, ensurePid, dayKey } from "./store.js";
+import { nextLesson } from "./plan.js";
 
 const FN = "https://dcneuqtjulqyvtfslopa.supabase.co/functions/v1/cfa-push";
 const KEY = "cfa1:push"; // { endpoint, hour, pid } — включено на этом устройстве
@@ -57,8 +58,6 @@ async function call(body) {
 }
 
 const bytes = (b64) => Uint8Array.from(atob(b64.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(b64.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
-
-export const nextLesson = (s) => ORDER.filter((id) => s.lessons[id]?.step && !s.lessons[id].passed).at(-1) || ORDER.find((id) => !s.lessons[id]?.passed);
 
 const facts = () => {
   const s = get();

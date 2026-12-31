@@ -1,204 +1,27 @@
-8a90p|%% A bond's passport and covenants. A banker knows the topic, but the exam needs exact terms.
-bkogu|## Basic features
-t07aq|| Feature | What it is |
-436h2|| **Issuer** | sovereign, quasi-government, supranational, companies, SPE |
-xh4mg|| **Maturity** | ≤ 1 year is the money market; > 1 year is the capital market; no maturity is perpetual |
-stz3d|| **Par (face) value** | the amount to be repaid |
-kf6ab|| **Coupon** | rate and frequency; fixed, floating (**MRR + spread**), zero |
-h6i4y|| **Currency** | the currency of payments |
-1xw3j|| **Seniority** | the place in line in a bankruptcy |
-euxc5|| **Contingency provisions** | embedded options |
-yeryk|**Yield-to-maturity (YTM)** is the bond's IRR if you hold it to maturity, receive every payment and reinvest coupons at the same rate. **Current yield** = annual coupon / price.
-zrcwc|Price > par is a **premium**, < is a **discount**.
-hgola|The **yield curve** shows one issuer's yields for different maturities. It usually slopes upward.
-ngr1y|A contract between the issuer and the bondholders, administered by a **trustee**. It covers the amount, coupon, maturity, source of payments, collateral, covenants.
-2v27k|**Sources of repayment**: a sovereign uses taxes; a municipality uses taxes or project income; a company uses operating cash flow; a securitization uses payments on the assets.
-kh418|**Secured** (collateral) and **unsecured**. **Credit enhancement**: internal (subordination, overcollateralization) and external (a bank guarantee, insurance).
-xycai|| Affirmative: **must** | Negative: **must not** |
-cak10|| pay on time, comply with the law, stay in the same business, insure assets, provide statements, **pari passu**, **cross-default** | new debt above a limit, dividends when ratios are poor, asset sales, a new pledge (**negative pledge**), risky investments |
-g6b74|**Incurrence test**: checked on an action (taking new debt). **Maintenance test**: checked all the time, typical of loans.
-qow0t|!! Affirmative covenants usually do not restrict the business; negative ones do, and protect the lender more. **Pari passu** means equal ranking with other debt of the same seniority.
-kdgx2|Current yield :: \frac{\text{Annual coupon}}{\text{Price}} :: ignores the gain to maturity
-zywfj|FRN coupon :: MRR+\text{Quoted margin} :: the rate is set at the start of the period
-zjau9|Bond indenture :: the contract of a bond issue
-mw9rd|Trustee :: a fiduciary who watches over bondholders' rights
 qau04|Affirmative covenant :: the issuer's duty to do something
-lsu1z|Negative covenant :: a ban on the issuer doing something
-f4rhu|Pari passu :: equal ranking with other senior debt
-kbdw5|Cross-default :: a default on one debt = a default on all
-fdumc|> A ban is negative. The other two are duties.
-lhwel|> Covenants are part of the indenture.
-kbgjn|> Pari passu is equal ranking; a negative pledge is a ban on pledging assets.
-0yefw|> A company pays from operating cash flow, and a sovereign usually has no collateral.
-xf45r|> Up to and including one year is the money market.
-xy0cm|> Reinvesting at a different rate changes the result.
-l0fyc|> They restrict business decisions.
-1303j|%% How principal is repaid, what kinds of coupons there are, and above all who owns the option.
-zintm|## Repayment of principal
-5dakr|| Structure | How it is paid | Credit risk | Reinvestment risk |
-ciw6x|| **Bullet** | all principal at the end | high | low |
-niw7z|| **Fully amortizing** | equal payments, zero at the end | lower | higher |
-39hbq|| **Partially amortizing** | part on schedule + a **balloon** at the end | medium | medium |
-ixpo1|| **Sinking fund** | part of the issue is retired every year, numbers drawn by lot | lower | higher |
-fvqj2|| **Waterfall** | in a securitization: by order of tranches | depends on the tranche | — |
-aodcv|## Coupons
-ndaqq|- **Floating-rate note (FRN)**: MRR + margin. The price hardly changes when interest rates move. A **cap** is a ceiling (good for the issuer), a **floor** is a minimum (good for the investor).
-e39ie|- **Step-up**: the coupon rises on a schedule or after a downgrade. **Credit-linked**, **green (sustainability-linked)**: the coupon depends on the rating or on environmental targets.
-spcue|- **PIK (payment-in-kind)**: pays in new securities, a sign of weak liquidity.
-yu050|- **Deferred coupon**: no coupon in the first years, sold at a discount.
-hghi5|- **Index-linked**: linked to inflation. **Capital-indexed** (TIPS): the coupon rate is fixed and the **principal grows**. **Interest-indexed**: the coupon grows.
-bmb88|>> TIPS: par 1,000, coupon 2% a year, inflation 5% for the year. Principal 1,050, coupon 21.
-t6q6h|- **Zero-coupon**: only the face value at the end.
-kbesw|## Embedded options
-all3l|| | Whose right | Price against a plain bond | Yield | When it is exercised |
-1jcu8|| **Callable** | the issuer's | **lower** | higher | rates **fell**: refinance more cheaply |
-d9i5s|| **Putable** | the investor's | **higher** | lower | rates **rose**: take the money back and invest at more |
-xvif7|| **Convertible** | the investor's | higher | lower | the share rose |
-g9u13|Call: **American** (any time after call protection), **European** (one date), **Bermudan** (set dates). A **make-whole call** redeems at the PV of the remaining payments and hardly harms the investor.
-gceez|**Convertible**: conversion ratio = Par / Conversion price; **conversion value** = ratio × share price; **conversion premium** = bond price − conversion value.
-oec6y|>> Par 1,000, conversion price 40 → ratio 25. Share 45 → conversion value 1,125: conversion pays (above parity).
-j70b3|A **warrant** is a separate option sold together with a bond. A **CoCo** automatically turns into shares when a bank's capital falls: the risk is the **investor's**.
-1zbnf|!! A check: if the option helps the investor → a higher price and a lower yield. If it helps the issuer → the reverse.
-8m9du|## Where issued and how taxed
-rmbj8|**Domestic**: a local issuer in the local market. **Foreign bond**: a foreign issuer in the local market. **Eurobond**: outside the jurisdiction of the currency, less regulation. **Global**: in several markets at once. Coupons are taxed as income; for an **original issue discount** tax is often charged every year although there is no cash.
 iond5|Conversion ratio :: \frac{\text{Par}}{\text{Conversion price}} :: shares per bond
 f6uyz|Conversion value :: \text{Ratio}\times P_{share} :: compare with the bond's price
-nepyh|Sinking fund :: gradual repayment of an issue before maturity
 zq2q4|Balloon payment :: a large final payment
 e5cza|Call protection :: the period when a bond cannot be called
-mz00n|Capital-indexed bond :: principal grows with inflation, the coupon rate is constant
-1xa8a|Contingent convertible (CoCo) :: turns into shares when a bank's capital weakens
-9o7q5|Eurobond :: an issue outside the jurisdiction of its currency
-plbnx|> Old expensive debt is replaced with new cheap debt.
-k6jyb|> The investor has the right and pays for it.
-m5g3s|> Principal of 1,040 × 3% = 31.2.
-pugkr|> All principal is returned on the last day.
-zcece|> 1,000/25 = 40 shares × 28 = 1,120.
-p26o9|> The coupon will not fall below the floor.
-08585|> The currency is the dollar while the market is outside US jurisdiction.
-6owf8|> PIK is chosen when there is not enough cash for the coupon.
-tbtw8|%% Who buys, how bonds are issued, and how the bond market differs from the equity market.
-7ktv9|## Segments
-paug0|By issuer, credit quality (**investment grade** is BBB−/Baa3 and above, **high yield** is below), maturity, currency, region, ESG.
-pbh3h|| Maturity and quality | Who usually buys |
-ljg30|| short, IG | money market funds, corporate treasuries, central banks |
-wmwhn|| intermediate | banks, funds |
-wy4nh|| long, IG | insurers and pension funds, matching long liabilities |
-qjpkn|| HY | hedge funds, HY funds, distressed investors |
-qurqm|A **fallen angel** has lost its investment grade. Funds with restrictions must sell, and the price falls more than is justified.
-242yj|## Bond indexes: why they are harder than equity ones
-aluv6|- There are **far more** securities; one issuer has dozens. - Weights follow the market value of debt, so whoever **borrowed** more weighs more.
-0n8wh|- Bonds mature, so there is **high turnover** and the constituents change every month. - Exact replication is expensive, so a sample is used.
-t0ard|Types: aggregate (the whole market), by sector, quality, ESG.
-j3awx|## Primary market
-qt175|**Public offering** (underwritten or best efforts), **private placement**, **shelf registration**. Government bonds are sold by **auction**. A **reopening** is an additional issue of a bond that already trades, which improves liquidity.
-t69zf|An IG deal takes hours or days, an HY deal takes longer: a roadshow and discussion of covenants. In a **bought deal** a bank buys the whole issue at once.
-oamsp|## Secondary market
-ikm59|Almost everything is **OTC through dealers** (quote-driven). Liquidity shows in the **bid–ask spread**. **On-the-run** is the newest government issue, the most liquid one. Old issues and small issuers hardly trade.
-wx9kd|**Distressed debt**: the issuer is near default; it is bought for the restructuring.
-cw1ej|Settlement: government bonds T+1, corporate usually T+1 or T+2, money market securities the same day.
-j42pe|!! The bond market is larger than the equity market but less transparent and liquid: there are few identical securities, and a trade is a call to a dealer.
 uyq5b|Investment grade :: a rating of BBB−/Baa3 or higher
 vyzwy|Fallen angel :: an issuer that lost its investment-grade rating
 duw12|On-the-run :: the newest issue, the benchmark of liquidity
 56iuc|Reopening :: an additional issue of an existing bond
 mjsdw|Distressed debt :: debt of an issuer close to default
-yh16s|> Bonds mature and are issued all the time.
-ba15w|> It crossed the line of investment grade.
-px31d|> There are too many securities and no single order book.
-nectw|> A life insurer has obligations for decades.
-9e8b4|> A drawback of such indexes: the most indebted weigh the most.
-bx9hs|> The liquidity of an already familiar bond grows.
-n8qmw|> Investors pay for liquidity through the price, so the yield is lower.
-el2pb|> The mandate forbids holding HY.
-aapcb|%% Short-term money, repo, and how long-term debt differs between IG and HY.
-cn7aq|## Short-term funding
-np439|**From banks**: an **uncommitted line** (can be withdrawn, cheap), a **committed line** (a fee on the unused part), a **revolver** (for several years, the most reliable). **Secured loans** against assets, **factoring** as a sale of receivables.
-bug14|**From the market: commercial paper (CP)**, unsecured notes of large reliable companies, usually up to 3 months. It is rolled over constantly, so there is **rollover risk**, covered by a bank's **backup line of credit**.
-znk0y|**For banks**: demand and savings deposits, **certificates of deposit**, the **interbank market**, the **central bank**.
-djva6|A sale of a security with a commitment to buy it back at a higher price is in substance a **secured loan**.
-xy1rf|| | Who | What they do |
-rllfk|| **Repo** | borrows money | hands over the security |
-uhs5f|| **Reverse repo** | lends money | receives the security (a dealer needs it for a short) |
-j38ms|$$\text{Initial margin}=\frac{\text{Value of the security}}{\text{Amount of cash}},\qquad Haircut=\frac{\text{Value}-\text{Cash}}{\text{Value}}$$
-rsn2c|$$\text{Repurchase price}=\text{Cash}\times\left(1+r\frac{days}{360}\right)$$
-h4jph|>> A security worth 1,030, 1,000 received for 30 days at 4.8%. Initial margin 103%, haircut 2.91%, repay 1,004.
-8zw5e|The **repo rate is lower** if the security is safe and liquid, it is in demand (**special**), the term is shorter, or the security is delivered to the lender. **Variation margin** is an extra payment when the price has changed.
-z03ym|**Risks**: counterparty default, collateral loses value, collateral is illiquid, a dispute over documents. In a **triparty repo** a third party holds the collateral.
-covhd|!! The haircut protects the lender: the riskier the security and the longer the term, the larger it is.
-x8s80|## Long-term: IG against HY
-cz78x|| What matters in the analysis | probability of default and spread | **recovery** in default and cash flow |
 m3gxr|| Covenants | few | many and strict |
-4lmuo|| Collateral | usually none | often present |
-sn0qq|| Maturities | up to 30 years | up to 10, often **callable** |
-tfff8|| Behaves like | interest rates | the company's **shares** |
-yujmu|A call lets an HY issuer refinance when its rating has improved. **Leveraged loans** have a floating rate, are secured and can be repaid early.
 1ikep|Repurchase price :: \text{Cash}\times\left(1+r\frac{t}{360}\right) :: simple interest
 guixc|Haircut :: \frac{V-Cash}{V} :: V is the value of the security
 xsxul|Initial margin :: \frac{V}{Cash} :: above 100%
 kf0ut|Commercial paper :: a short-term unsecured note
 hycb2|Backup line of credit :: a reserve line in case CP is not rolled over
 yws8u|Repurchase agreement (repo) :: a sale with a commitment to buy back
-x4d7h|Haircut :: the difference between the value of collateral and the loan amount
 wf6c1|Rollover risk :: the risk of not being able to renew short-term debt
-nprgi|> The lender accepts less for the sake of the security it needs.
-du3zr|> If the market closes, the paper is repaid with the bank's money.
-5vpen|> More risk means more protection. HY is closer to equity.
-mxq76|> Reverse is the side that lends the cash.
-wqox0|> 2 million × (1 + 0.05 × 90/360).
-crtao|> It lasts several years and carries the bank's commitment.
-48ksj|> The rating rose, so they borrow more cheaply.
-x3nb6|%% Sovereign, quasi-sovereign and supranational issuers, auctions.
-yy6w7|## Sovereign debt
-glr78|Backed by the right to collect taxes. The largest issuers are developed countries with debt in their own currency; their securities are considered almost **risk-free** and serve as the market benchmark. **Emerging markets** more often borrow in a **foreign currency** (hard currency) as well: the risk is higher, since they cannot print dollars.
-2x6bx|How to finance: **short-term** debt is cheaper but has rollover risk; **long-term** debt costs more but is safer. Under **Ricardian equivalence** maturity does not matter at all; in practice governments spread issues along the whole curve: a market benchmark, collateral for repo, a tool for the central bank, reserve management.
-xt6hl|US securities: **T-bills** (up to a year, discount), **T-notes** (2–10 years), **T-bonds** (20–30), **TIPS**, FRN.
-0q1ki|## Auctions
-zo4tx|- **Competitive bid**: you state a price and an amount and may get nothing. **Non-competitive**: you take the final price, guaranteed, but the amount is small.
-edvg9|- **Single-price (uniform)**: all winners pay **one** cut-off price. Less risk of overpaying, broader participation. **Multiple-price**: each pays **its own** bid.
-vaulb|**Primary dealers** must take part and support the market.
-tratx|>> 100 is offered. Bids by yield: 4.00% for 40; 4.05% for 50; 4.10% for 30. The cut-off is 4.10%. In a single-price auction everyone gets 4.10%.
-8075g|## Non-sovereign government debt
-umu91|| Type | Source of payments |
-mccov|| **Agency / quasi-government** (Fannie Mae, export agencies) | the agency's income, explicit or implied government support |
-qg2a5|| **General obligation (GO)** of regions and cities | taxes |
-h7jzp|| **Revenue bonds** | project income (a toll road), riskier than GO |
-2g5cm|**Supranational** (World Bank, EBRD, ADB): contributions of member countries, AAA rating, often linked to development goals.
-0gvqq|## A government against a company
-xsxkc|A government is not liquidated and there is no collateral. Instead of ratios there are **debt/GDP**, reserves, political stability, willingness to pay. **Sovereign immunity**: it is almost impossible to force a sovereign to pay.
-47lve|!! The same government may have **different ratings** for debt in its own and in a foreign currency: the second is usually lower.
 edimr|Primary dealer :: a dealer obliged to take part in government auctions
 7tclz|Single-price auction :: all winners pay the cut-off price
 hnswg|General obligation bond :: a regional bond repaid from taxes
 g880m|Revenue bond :: repaid from the income of a specific project
 fuplv|Supranational bond :: a bond of an international organization
 c0p4g|Sovereign immunity :: a limited ability to sue a state
-ydos8|> The cut-off price is the same for all.
-2iqr2|> GO bonds are repaid from taxes.
-kt73k|> Foreign currency cannot be printed; it has to be earned or held in reserves.
-a2mfr|> It accepts any price, but the amount is guaranteed.
-95e6b|> The issuer is an organization of many countries.
-7k6km|> It has to borrow again constantly, and the rate may rise.
-orfln|> It is almost impossible to make a sovereign pay.
-vehf3|> The income is the difference from face value.
-whtbf|%% The price on and between coupon dates, four laws linking price and yield, matrix pricing.
-qbpho|## Price on a coupon date
-hznjk|Semiannual coupons: N × 2, rate ÷ 2, coupon ÷ 2.
-vgcjb|>> 3 years, coupon 6% semiannual, YTM 8%: N=6, I/Y=4, PMT=3, FV=100 → 94.76.
-4mjw6|| Relationship | Price |
-9slyz|## Between coupons: flat, accrued, full
-68lb4|$PV$ is the price on the **last** coupon date, $t$ is the days since then, $T$ is the days in the period.
-sdjnq|**Full (dirty)** is what the buyer pays. **Flat (clean)** is what is quoted, so that the price does not “jump” after a coupon.
-u99r1|**Day count**: **30/360** for corporate, **actual/actual** for government bonds.
-y0kfw|>> Annual coupon 5, YTM 4%, exactly 3 years left on the last coupon date, 90 of 360 days have passed. PV = 102.78; Full = 102.78×1.04^{0.25} = 103.79; AI = 1.25; Flat = 102.54.
-xsay9|!! AI is computed **without** discounting: it is the share of the coupon by days. The full price uses compound interest.
-zvl8x|## Four laws
-css34|1. **Inverse**: yield ↑ → price ↓. 2. **Coupon effect**: a lower coupon → a stronger price reaction. 3. **Maturity effect**: a longer maturity → a stronger reaction (almost always). 4. **Convexity**: a fall in yield raises the price **more** than an equal rise lowers it.
-zxvmn|The most sensitive bond is a long one with a low coupon, that is, a long **zero**.
-ict7u|**Constant-yield price trajectory**: if the YTM does not change, the price of a discount bond rises toward par and that of a premium bond falls. **Pull to par**.
-39fhj|If a bond does not trade, take the yields of similar ones (rating, coupon, maturity) and **interpolate** by maturity.
-uckxw|>> Comparable bonds of the same rating: 3 years at 4.0%, 5 years at 5.0%. For a 4-year bond: 4.5%.
-v8aij|For new issues the same is done with the spread: the **required yield spread** over a government bond.
 wphll|Bond price :: \sum\frac{PMT}{(1+r)^t}+\frac{FV}{(1+r)^N} :: r and N are per coupon period
 6zu4o|Accrued interest :: AI=\frac{t}{T}\times PMT :: by days, without discounting
 vh0zk|Full price :: PV\times(1+r)^{t/T}=Flat+AI :: PV at the last coupon date
@@ -207,32 +30,6 @@ mx8jt|Flat (clean) price :: the quoted price without accrued interest
 d92mw|Accrued interest :: the coupon earned by the seller since the last payment
 rkn3q|Matrix pricing :: valuing a bond that does not trade from similar ones
 mf990|Pull to par :: the price moves toward par as maturity approaches
-spa8h|> A long maturity and a low coupon.
-9myl8|> N=20, I/Y=2.5, PMT=2, FV=100 → 92.21. 92.28 comes from an annual coupon.
-136b4|> The premium gradually disappears.
-a66og|> A jump on the coupon day would be misleading.
-c8sit|%% Converting yields between frequencies and the whole ladder of spreads: G, I, Z, OAS.
-2ywq4|## Compounding frequency
-zlcu2|For the same effective yield, a yield quoted with a **higher** frequency is **lower**.
-jnaoj|>> 6% compounded semiannually → the quarterly equivalent: ((1.03)^{2/4} − 1)×4 = 5.96%. Effective annual: 6.09%.
-e9d3c|**Semiannual bond basis (BEY)** is twice the semiannual yield.
-qgd9o|## Yield measures
-ajb2e|- **Current yield** = coupon / price: ignores reinvestment and the gain to maturity.
-emvfl|- **Simple yield** = (coupon + straight-line share of the discount) / price.
-4g5dr|- **Street convention** treats all payments as made on schedule; **true yield** allows for weekends and is never above street.
-6pt1y|- **Yield to call / yield to put** use the option's date and price instead of maturity and par. **Yield-to-worst** is the lowest of all.
-qxjo0|>> 5 years, coupon 6, price 104, callable in 2 years at 101. YTM ≈ 5.07%; YTC ≈ 4.35%. Yield-to-worst = 4.35%.
-y5uxq|**Option-adjusted yield** = YTM computed from the option-adjusted price (for a callable it is above the price of the bond itself).
-3ee8v|## Spreads
-ljlnx|Yield = **benchmark** (real rate + inflation: macro) + **spread** (credit, liquidity, tax: the security itself).
-cv9u8|| Spread | Relative to what | Feature |
-gqmcs|| **G-spread** | a government bond of the same maturity | simple, interpolated |
-sh22f|| **I-spread** | the swap rate (MRR) | popular in euros |
-kgss3|| **Z-spread** | the **whole** spot curve | one add-on to every point |
-u9ov6|| **OAS** | Z-spread − option value | pure payment for credit and liquidity |
-v6ou4|For a **callable**: OAS = Z − option value → OAS is **below** Z. For a **putable** OAS is above Z.
-2y7oz|>> A 5-year corporate bond yields 6.20%. Government bonds: 4 years 3.8%, 6 years 4.2% → 5 years 4.0%. G-spread = 220 bps.
-0p1fq|!! If a bond's yield rose and the spread did not change, the reason is **macro** (interest rates). If the spread rose, it is the issuer or liquidity.
 urjam|Changing the frequency :: \left(1+\tfrac{APR_m}{m}\right)^m=\left(1+\tfrac{APR_n}{n}\right)^n :: more frequent compounding, lower APR
 ify6t|G-spread :: YTM_{bond}-YTM_{gov} :: an interpolated government bond
 uc6eg|Z-spread :: PV=\sum\frac{CF_t}{(1+z_t+Z)^t} :: added to every spot rate
@@ -241,33 +38,6 @@ uc6eg|Z-spread :: PV=\sum\frac{CF_t}{(1+z_t+Z)^t} :: added to every spot rate
 hvc6r|G-spread :: the spread over a government bond of the same maturity
 x5or8|Z-spread :: a constant add-on to the whole spot curve
 perht|Option-adjusted spread :: a spread with the value of the embedded option removed
-9qcfp|> (1.04^0.5 − 1) × 4 = 7.92%. More frequent compounding means a lower APR.
-trsf3|> Part of the spread pays for call risk, so it is subtracted.
-w0epd|> Micro factors show in the spread, and it did not change.
-kyuhk|> G and I refer to one point of the curve.
-po23e|> The lowest of the possible outcomes.
-zvp1w|> 7 years: 3.0 + (2/5) × 1.0 = 3.4%. 5.6 − 3.4 = 2.2%.
-mezrs|> The investor's option lowers the Z-spread, and removing it brings the spread back.
-807cl|> An interpolated swap.
-kqvov|%% Quoted margin against required margin, and converting a discount rate into an add-on rate. A small but regular topic.
-b354q|## Floaters
-n538u|Coupon = **MRR + quoted margin (QM)**. The market requires a **discount margin (DM, required margin)**, which depends on credit risk today.
-7eh1p|| | Price on the reset date |
-5f58u|| QM > DM (credit improved) | premium |
-u9779|| QM < DM (credit worsened) | discount |
-q93jv|Valuation: discount each coupon of $\frac{(MRR+QM)FV}{m}$ at $\frac{MRR+DM}{m}$.
-c0acd|>> 2 years, semiannual payments, MRR 4%, QM 0.5%, DM 0.8%. Coupon 2.25; rate 2.4%. PV = 99.43.
-pz6hc|!! A floater has almost no price risk from changes in **interest rates**, but it does from changes in the **spread**. That is the whole point of the question.
-i61xt|## The money market
-p1bc9|Instruments up to one year, **simple** interest. Yields are quoted in two ways, on a 360- or 365-day basis.
-h2ecm|**Discount rate (DR)** is based on **face value** (T-bills, CP): $PV=FV\left(1-\frac{Days}{Year}DR\right)$.
-0ymby|**Add-on rate (AOR)** is based on the **amount invested** (deposits, CD, repo): $PV=\frac{FV}{1+\frac{Days}{Year}AOR}$.
-fr9m2|>> A T-bill, 91 days, FV 10 million, DR 2.25%, 360-day basis. PV = 10×(1 − 0.25278×0.0225) = 9.943 million.
-nceb1|**Bond equivalent yield** is an add-on rate on a 365-day basis, a common denominator for comparison:
-xu7e0|>> The same T-bill: BEY = (365/91)×(10 − 9.943125)/9.943125 = 2.294%.
-bxlsn|**How to compare**: compute the PV → convert everything to an AOR on 365 days.
-2sc68|!! A DR always **understates** the investor's return: it divides by face value, which is larger than the amount invested. With equal numbers an instrument quoted by DR yields more than one quoted by AOR.
-xjbm6|Converting to the other basis: 365 = 360 × 365/360.
 obm7w|Floater coupon :: \frac{(MRR+QM)\times FV}{m} :: QM is fixed
 mvjmh|Floater discount rate :: \frac{MRR+DM}{m} :: DM changes with credit risk
 v1kpm|Discount rate :: PV=FV\left(1-\tfrac{Days}{Year}DR\right) :: based on face value
@@ -277,36 +47,6 @@ t4w6o|Discount (required) margin :: the add-on the market requires today
 wj9jg|Add-on rate :: simple interest on the amount invested
 r6jpr|Discount rate basis :: a yield expressed as a share of face value
 1hfvx|Market reference rate (MRR) :: a base floating rate, such as SOFR
-ekwz8|> It pays more than the market requires.
-tyi1p|> 1 million × (1 − 0.5 × 0.04). 980,392 comes from an add-on rate.
-ckbb3|> (365/90) × 1.5/98.5 = 6.18%. 6.00% is the discount rate on 360.
-ilbhz|> The coupon catches up with the market. The quoted margin is what stays fixed.
-ra6q3|> The base of a DR is larger than the amount invested, so the true return is higher.
-uxs5v|> Only the MRR is reset; the margin is fixed.
-1f857|> 5 million × (1 + 0.03 × 120/360).
-0wawa|> This is the bond equivalent yield.
-e2qgh|%% Three curves describe the same thing. Being able to move from any one to any other gives guaranteed marks.
-i76y7|## Three curves
-fbl74|- **Spot (zero) curve**: yields on zero-coupon government bonds. Each payment has its own rate.
-yqo9l|- **Par curve**: the coupon at which a bond is worth exactly par.
-p9qbx|- **Forward curve**: rates for future periods built into spot rates.
-57pig|**No-arbitrage price**: discount each payment at its own spot rate.
-5b21t|>> Spot: 2%, 3%, 4%. A 3-year bond, coupon 5: 5/1.02 + 5/1.0609 + 105/1.124864 = 102.96. YTM = 3.93%.
-qvz8f|The YTM is a kind of average of spot rates, closer to the last one, where the main payment is.
-g7mak|## Spot → par
-dehaq|>> For the same rates: DF = 0.98039; 0.94260; 0.88900. Par rate = (1 − 0.88900)/2.81199 = 3.95%.
-7hrze|## Par → spot: bootstrapping
-mkz3s|Move from short to long. Given a 1-year par rate of 2% and a 2-year par rate of 3%: $100=\frac{3}{1.02}+\frac{103}{(1+z_2)^2}$ → z₂ = 3.015%.
-812kh|## Spot ↔ forward
-d0r2e|The notation **2y1y** is a rate for 1 year starting in 2 years.
-roivb|In the other direction: $(1+z_3)^3=(1+1y)(1+1y1y)(1+2y1y)$, so spot is the geometric mean of forwards.
-iu2em|>> Forwards 2%, 4%, 5% → z₃ = (1.02×1.04×1.05)^{1/3} − 1 = 3.66%.
-asuom|## How they are placed
-dtj49|| Spot curve | Order |
-a3ou3|| Upward | forward > spot > par |
-qzcfb|| Flat | all equal |
-2biav|| Downward | forward < spot < par |
-x7i6a|!! A forward rate is the **breakeven rate** between “invest for long” and “invest short and roll over”. If you expect the future rate to be **below** the forward, invest for long.
 47k37|Price from spot rates :: \sum\frac{CF_t}{(1+z_t)^t} :: the no-arbitrage price
 dh0y5|Par rate :: \frac{1-DF_N}{\sum DF_t} :: DF are discount factors
 3gzi1|Spot and forward :: (1+z_B)^B=(1+z_A)^A(1+IFR)^{B-A} :: 2y1y: A = 2, B = 3
@@ -315,344 +55,980 @@ z23i3|Spot curve :: rates on zero-coupon securities by maturity
 l3ngf|Par curve :: coupon rates of bonds priced at 100
 zqh45|Implied forward rate :: the future rate that follows from two spot rates
 vku2z|Bootstrapping :: deriving spot rates one after another from par rates
-drt2w|> 6/1.03 + 106/1.0816 = 103.83. 103.77 discounts both payments at 4%.
-2hca5|> Early coupons are discounted at low rates. forward > spot > par.
-jm9fv|> At this rate both routes give the same result.
-ba5ti|> The market promises more than the investor expects, so lock it in for the full term.
-sl8uz|> Almost all the weight is on the last payment.
-7zbho|%% What a bond's return is made of and why Macaulay duration is the balance point of two risks.
-xaa2v|## Three sources of return
-bhiv1|1. Coupons and principal. 2. **Reinvestment** of coupons. 3. A **gain or loss** on a sale before maturity.
-wfj14|$$\text{Horizon yield}=\left(\frac{\text{Coupons with reinvestment}+\text{Sale price}}{\text{Purchase price}}\right)^{1/T}-1$$
-vzo1g|| Investor | Yields did not change | Result |
-7fn0o|| to maturity, reinvests at the YTM | — | earns the YTM |
-844oe|| sells early, same YTM | the price is on the trajectory | earns the YTM |
-pgug7|| yields changed | depends on the horizon | more or less than the YTM |
-ky061|>> 10 years, coupon 8%, YTM 10.40%, price 85.50. Reinvesting at 10.40% to maturity gives exactly 10.40%. If yields rise at once to 11.40%, an investor who holds to maturity earns more (10.70%), and one who sells after 4 years earns less (9.67%).
-lkd6u|## Two risks pull in different directions
-zipba|| Yields rose | Reinvestment | Sale price |
-vmaao|| Effect | **better** | **worse** |
-dwltc|- **A short horizon** → the main risk is price. - **A long one** → the main risk is reinvestment.
-zm463|The weighted average time until the cash is received; the weights are the PV share of each payment:
-ljnvg|>> 3 years, coupon 6, YTM 6%, price 100. PV: 5.660; 5.340; 89.000. MacDur = 0.0566 + 0.1068 + 2.67 = 2.833 years.
-j3024|The key property: **when the horizon equals MacDur, price risk and reinvestment risk offset each other** (for one parallel shift).
-aqh1d|| Gap | What dominates | Bad if yields |
-4n0a9|| > 0 | price risk | **rise** |
-z45b3|| = 0 | they offset | — |
-0wb21|| < 0 | reinvestment risk | **fall** |
-n8784|!! For a zero-coupon bond MacDur = time to maturity: there is nothing to reinvest.
-xeb7l|The gain or loss on a sale is measured from the **carrying value** (the price on the constant-yield trajectory), not from the purchase price.
-5nnmn|Horizon yield :: \left(\frac{\text{FV of coupons}+\text{Sale}}{\text{Purchase}}\right)^{1/T}-1 :: the realized return
-7wq13|Macaulay duration :: \sum t\frac{PV(CF_t)}{PV^{Full}} :: in years
-qr6vi|Duration gap :: MacDur-\text{Horizon} :: a plus means we fear rising yields
-x5vb4|Reinvestment risk :: the risk of reinvesting coupons at a lower rate
-0equw|Horizon yield :: the actual annual return over the holding period
-yv3ci|Carrying value :: the price on the constant-yield trajectory
-zds3n|Duration gap :: the difference between Macaulay duration and the horizon
-byan0|> Gap of +3: price risk dominates.
-v1qk3|> Only the two interest rate effects offset each other.
-jeneg|> One payment means all the weight is on the last date.
-dafxp|> Coupons are reinvested at more, and the price at maturity is still 100.
-m1ibk|> There is no gain or loss relative to the trajectory.
-eimbq|> PV: 9.09 and 90.91 → (9.09 + 181.82)/100 = 1.909.
-5do3l|> Reinvestment at lower rates dominates.
-nvx62|> At maturity the price equals the carrying value, so there is no gain relative to the trajectory.
-vbgsn|%% How much the price changes when the yield moves. The most used number in the world of bonds.
-k4ywi|$r$ is the yield **per coupon period**.
-8jfd9|>> MacDur 2.833, YTM 6% with annual coupons → ModDur 2.673. Yields +0.5% → price ≈ −1.34%.
-cqfx6|Without a payment table: move the yield up and down and look at the prices.
-2ktc2|>> PV₀ = 100; at −0.1% the price is 100.45; at +0.1% it is 99.56. ApproxModDur = 0.89/(2×0.001×100) = 4.45.
-xwdlz|## Money duration and PVBP
-okv31|$$MoneyDur=ModDur\times PV^{Full},\qquad PVBP=\frac{PV_--PV_+}{2}\ \text{for a 1 bp move}$$
-vzxro|PVBP is how much **money** a move of 0.01% brings.
-xln83|>> A position of 10 million, ModDur 4.45: MoneyDur = 44.5 million; PVBP = 4,450. Yields +20 bps → a loss of ≈ 89,000.
-adrqk|## What it depends on
-92bx0|| What rises | Duration |
-0c3i5|| Time to maturity | **rises** (for deep-discount very long bonds it may fall) |
-qrl8p|| Coupon | **falls**: more money earlier |
-fx4an|| Yield | **falls**: distant payments lose more value |
-2fskz|| Share of the period since the coupon (t/T) | falls smoothly and jumps on the coupon date |
-sza7j|**Perpetuity**: MacDur = $\frac{1+r}{r}$. **Zero**: MacDur = maturity. **Floater**: MacDur ≈ the fraction of the period to the next reset, almost zero.
-c4zgc|>> A perpetual at 5%: 1.05/0.05 = 21 years.
-i4wpe|!! The sign: yields up means a minus. ModDur 7 and a rise of 1% → **−7%**. Percentages and basis points (100 bps = 1%) are confused more often than formulas.
-dk12w|Modified duration :: \frac{MacDur}{1+r} :: r is per coupon period
-ifn3b|Price change :: \%\Delta PV\approx-ModDur\times\Delta y :: a first approximation
-wg917|Approx. ModDur :: \frac{PV_--PV_+}{2\,\Delta y\,PV_0} :: PV₋ is after a fall in yield
-tgwej|Money duration :: ModDur\times PV^{Full} :: in currency
-v3lcb|PVBP :: MoneyDur\times0.0001 :: the price of one basis point
-cl17s|Perpetuity :: MacDur=\frac{1+r}{r} :: a perpetual bond
-c2ovk|Modified duration :: the percentage change in price for a 1% change in yield
-nirf1|Money duration :: the change in value in money
-bqx5d|Price value of a basis point :: the change in price for a move of 0.01%
-7nh42|> All three features raise duration.
-38q9a|> 8.40/1.025 = 8.195. Divide by the rate per period.
-9dxh9|> 20 million × 5 × 0.0001.
-277jo|> The share of distant payments in the price falls.
-osp8y|> There is a quarter until the next reset. Sensitivity to the spread remains.
-z8ehm|%% The second correction to the price forecast and how to compute a portfolio's duration.
-j5qbr|## Why convexity is needed
-bnlj7|Duration is a tangent to the price–yield curve. The real curve is convex, so the tangent always **understates** the price, and the error grows with the size of the move.
-5zpld|>> ModDur 8, convexity 90, yields +1%: −8% + 0.5×90×0.0001 = −8% + 0.45% = −7.55%. Yields −1%: +8.45%.
-rbzdb|!! The convexity adjustment for an ordinary bond is **always positive**: squaring removes the sign. Plug in Δy as a decimal (0.01), not as a percentage.
-kcyka|## What raises convexity
-ba2ep|A longer maturity, a lower coupon, a lower yield: the same things that raise duration. At **equal** duration, the bond whose payments are more **spread out** in time is more convex: a barbell is more convex than a bullet.
-ea5fo|Convexity has a price: other things equal, a more convex bond costs more and yields less. It is worth more when interest rates are **volatile**.
-drzmy|## A portfolio
-vto4z|| Approach | How | Pros and cons |
-74wlg|| By **aggregate cash flow** | add up all payments and compute | right in theory, inconvenient |
-mcoqy|| **Weighted average** of durations (weights by full price) | $\sum w_i ModDur_i$ | simple, but assumes a **parallel shift** of the curve |
-3t15y|>> 40 million with ModDur 3 and 60 million with ModDur 8: 0.4×3 + 0.6×8 = 6.0. A rise in yields of 0.25% ≈ −1.5 million.
-mpgkc|!! If long rates rise more than short ones, the weighted duration misleads: the shift is not parallel. Then you need key rate durations from the next module.
-30wls|Price with convexity :: -ModDur\,\Delta y+\tfrac12Con(\Delta y)^2 :: Δy as a decimal
-7il0n|Approx. convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta y)^2PV_0} :: a sum, not a difference
-kx7yt|Portfolio duration :: \sum w_i\,ModDur_i :: weights by market value
-oq6fv|Convexity :: the curvature of the price–yield relationship
-ru3f1|Money convexity :: convexity in money
-mdepd|Parallel shift :: all rates change by the same amount
-lwouu|Barbell :: a portfolio of short and long bonds
-4i1ci|> The tangent lies below the curve; the actual price is higher.
-p3s69|> It gains more when yields fall and loses less when they rise.
-9p8x6|> Otherwise every bond has its own Δy.
-weu2m|> That is why a barbell is more convex than a bullet.
-3zzo6|> The square of a change in yield is always above zero.
-o9wps|%% When a bond has an option, ordinary duration does not work. And why computed duration of HY lies in a crisis.
-hk5s3|## Effective duration and convexity
-i4xia|For callable and putable bonds and MBS the **payments change** with interest rates, so the YTM is not uniquely defined. Instead the **benchmark curve** is shifted, and prices come from an option model:
-drz6h|| Security | When rates fall | Duration | Convexity |
-z3qtf|| Option-free | the price rises freely | ordinary | positive |
-0ppuo|| **Callable** | the price runs into the call price | **lower** than an ordinary bond | can be **negative** |
-2s8p8|| **Putable** | — (when rates rise, the put supports the price) | lower than an ordinary bond at high rates | positive, above ordinary |
-y23z1|| **MBS** | borrowers repay early | shortens | negative |
-sohtb|>> A callable: PV₀ 101.0; curve −0.25% → 101.6; +0.25% → 99.9. EffDur = 1.7/(2×0.0025×101) = 3.37. EffCon = (101.6 + 99.9 − 202)/(0.00000625×101) = −792: convexity is negative.
-h0f9a|!! Negative convexity: when rates fall, the bond gains **less** than it loses when they rise by the same amount. That is the price of the option sold.
-pyptt|**Partial duration**: the reaction to a move in **one** point of the curve. The sum of all key rate durations = effective duration. It shows the risk of the curve's **shape**.
-zskbb|>> KRD: 2Y 0.5; 5Y 1.5; 10Y 4.0. The curve steepened: 2Y −0.2%, 5Y 0, 10Y +0.3%. ΔPV = +0.1% − 1.2% = −1.1%, although “on average” rates hardly changed.
-wgiul|## Analytical and empirical duration
-425b8|**Analytical** comes from formulas and assumes that the spread does not change. **Empirical** comes from a regression on actual prices. In a crisis government yields fall while spreads widen, so for credit securities **empirical < analytical**; for HY it can be close to zero. For government bonds the two are close.
-dyew1|Effective duration :: \frac{PV_--PV_+}{2\,\Delta Curve\,PV_0} :: a shift of the benchmark curve
-td5xg|Effective convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta Curve)^2PV_0} :: can be negative
-uqg1f|Key rate :: \%\Delta PV=-\sum KRD_i\Delta z_i :: the sum of KRD = EffDur
-y7xre|Effective duration :: sensitivity to a shift of the benchmark curve
-l1crt|Negative convexity :: price growth slows down when rates fall
-u01si|Key rate duration :: sensitivity to one point of the curve
-sbbni|Empirical duration :: duration estimated from actual data
-d9ruk|> The payments depend on rates, so the YTM does not work.
-b6jnd|> The price runs into the call price: negative convexity.
-yifdm|> For a parallel shift effective duration is enough.
-fiwnt|> The rate goes down, the spread goes up, and the effects offset.
-uuj1j|> Moving all points at once is a parallel shift.
-3yhyv|> Money comes back earlier, so price growth is limited.
-ixg5a|%% PD, LGD, expected loss: your everyday work. Here it is important to link them with the spread.
-cm7jp|## What it consists of
-506ko|In money: EL = PD × LGD × Exposure at default. The expected spread ≈ PD × LGD per year.
-8wdoy|>> PD 3%, recovery 40% → LGD 60%, EL = 1.8%. A spread of 2.5% > 1.8% pays more than the expected loss: the rest is for liquidity and risk aversion.
-wucv2|**5 C**: Capacity, Capital, Collateral, Covenants, Character. **Sources of repayment**: operating cash flow, then asset sales, refinancing, support.
-7zkk6|**Illiquidity** (able to pay, but not now) and **insolvency** (assets below debts) are different things.
-2jpy9|## Ratings
-hx81b|A rating is a **relative** assessment. The problem with relying on it alone: it **lags** the market; litigation risk, a debt-funded takeover or a disaster are hard to include; agencies make mistakes; the issuer pays.
-4019k|**Split rating**: agencies disagree.
-wdbty|!! The market usually changes the spread **before** an agency changes the rating.
-xi9la|## The spread
-k9d8l|What moves spreads: the **credit cycle**, the economy, **market conditions** (risk appetite, dealers), supply, the issuer's quality.
-yjhcw|| Phase | Spreads | HY against IG |
-la5ev|| Growth | narrow | the difference is small |
-d7ohu|| Decline | widen | HY widens much more |
-zcxip|Estimating the effect:
-3efju|>> Spread duration 6, convexity 50, spread +100 bps: −6% + 0.25% = −5.75%.
-calmm|Liquidity cost: (Ask − Bid) / Mid.
-fbt13|**HY** is closely linked to equities and the cycle, **IG** to interest rates.
-s8ofb|Effect of the spread :: -ModDur\,\Delta s+\tfrac12Con(\Delta s)^2 :: Δs as a decimal
-1lg79|Credit spread (approximate) :: \approx PD\times LGD :: per year, without premiums
-lp585|Probability of default :: the probability of default over a period
-kxikc|Loss given default :: the share lost in a default
-2ga5q|Recovery rate :: the share that can be recovered
-o2urz|Credit migration risk :: the risk of a downgrade
-l8rkb|Split rating :: different ratings from different agencies
-v67dg|> Weak issuers suffer more.
-p5mhu|> Spreads react earlier.
-8h3qq|> On Moody's scale it is Baa3.
-kv75x|> There is no money now, but assets are sufficient.
-c3gso|> Inflation and the real rate are already in the benchmark.
-hdulp|%% The ability and willingness to pay: five qualitative factors and four groups of figures.
-57m2a|## A sovereign
-2czl0|**Ability to pay** is the economy and reserves. **Willingness to pay** is politics: a sovereign cannot be forced (sovereign immunity), so the second is just as important.
-nkmmg|**Qualitative factors**
-sq6d5|| Factor | Good for the lender |
-0pp4y|| **Institutions and policy** | the rule of law, predictability, a culture of repaying debt |
-hd5ph|| **Fiscal flexibility** | collects taxes, controls spending |
-4tk2t|| **Monetary effectiveness** | an independent central bank, trust in the currency |
-4cs9c|| **Economic flexibility** | high income per person, diversification, growth |
-ecjyg|| **External status** | a reserve currency, low geopolitical risk |
-bz0s2|**Quantitative**
-onoa7|| Group | Measures |
-3ea4c|| **Economic growth and stability** | size of the economy, income per person, growth and its volatility |
-c5yyo|| **External stability** | reserves/GDP, reserves/external debt, current account, long-term external debt to GDP |
-ngyzh|>> Country A: debt 60% of GDP, 80% in dollars, reserves of 2 months of imports. Country B: debt 110% of GDP, almost all in its own reserve currency. A is more likely to default despite the smaller debt.
-v8q2s|!! Debt/GDP by itself says little. Look at the **currency** of the debt, reserves, and interest as a share of budget revenue.
-sw29v|## Non-sovereign issuers
-yoeqk|- **Agencies**: the rating is close to the sovereign's if there is a legal role and support.
-xhuaj|- **Banks and state-owned companies**: assessed on their own plus the probability of support.
-py7c8|- **Supranational**: the quality of member countries and their capital.
-yk700|- **Regional governments**: for **GO bonds** look at the tax base, the regional economy, the budget, debt, pensions. A region does not print money and is often **required** to balance its budget.
-4wrnw|- **Revenue bonds**: the project feeds itself. The key measure is **DSCR** = the project's net income / debt payments. There is no right to collect taxes, so the risk is higher than for GO.
-rdevi|>> An airport's net income is 90, debt payments are 60: DSCR 1.5.
-y0psr|Project DSCR :: \frac{\text{Net project revenue}}{\text{Debt service}} :: above 1 there is enough for the debt
-a9i54|Willingness to pay :: a sovereign's readiness to meet its obligations
-h2idd|Fiscal strength :: debt and interest relative to GDP and budget revenue
-07ftq|External stability :: a country's reserves and external debt
-j1ofu|Debt service coverage ratio :: project income relative to debt payments
-p56su|> A sovereign cannot be forced through a court the way a company can.
-d5e23|> But it can pay with inflated money, so that risk remains.
-73udl|> The others are fiscal strength and economic stability.
-bhuik|> The whole tax base against a single project.
-4u7ue|> A considerable part of taxes goes to creditors.
-20qjz|> So the deficit cannot be covered by printing money.
-kjchn|> Members provide the capital and guarantees.
-ei1t8|%% What you do every day, in exam format: factors, ratios, ranking, notching.
-27lhc|## Qualitative factors
-plutq|**Business model** is the stability of demand; then **industry competition**; **business risk** is deviations of revenue and margins; **corporate governance** is the attitude to creditors, covenants, aggressive accounting and tax.
-4jowa|## Quantitative factors
-yzucv|A forecast in three ways: top-down, bottom-up, hybrid; then a stress scenario.
-fzr9v|| Group | Ratios |
-g2eiy|**FFO** = NI from continuing operations + depreciation + deferred tax + other noncash items. **RCF** = CFO before changes in working capital − dividends.
-au58q|Lower leverage and higher coverage are better. What matters is not one year but the **trend** and swings over the cycle.
-a3qlg|>> A: EBIT 100, interest 20, debt 300, EBITDA 150. B: EBIT 90, interest 30, debt 500, EBITDA 140. Coverage: 5.0 and 3.0. Debt/EBITDA: 2.0 and 3.6. A is safer.
-boc7o|!! Among collateral and covenants it is easy to forget the main thing: first the **probability of default** (operating cash flow), then the **loss given default** (collateral and ranking).
-rxsz2|## Ranking
-j248z|| Rank | What it is |
-fa4qq|| 1. **First lien / senior secured** | specific collateral |
-vldxk|| 2. **Second lien secured** | the same collateral, second in line |
-scjwl|| 3. **Senior unsecured** | a general claim on assets |
-enl31|| 4. **Senior subordinated, subordinated** | after senior debt |
-treif|| 5. **Junior subordinated** | the last before preferred |
-wsu24|Within a rank claims are **pari passu**. In practice a restructuring breaks the order: to save time junior creditors get a piece, and recovery differs from theory.
-nttkr|**Recovery** is lower for companies without tangible assets and in a recession (more defaults mean lower asset prices).
-h2wt8|## Issuer and issue rating, notching
-iwkq8|The **issuer credit rating** (corporate family) is usually for senior unsecured debt. An **issue rating** is for a specific security and takes ranking into account. The adjustment up or down is **notching**. It is larger for HY: default is more likely, so losses matter more.
-rkrv6|**Structural subordination**: a **holding company's** debt is in effect junior to a subsidiary's debt, because money comes up as dividends after payments to the subsidiary's creditors.
-4uhz6|>> The holding borrowed from investors, while the plant and the cash are in a subsidiary that has its own banks with a covenant on dividends. The subsidiary's banks will be paid first.
-pjtlj|Debt/EBITDA :: \frac{\text{Total debt}}{EBITDA} :: lower is better
-sltkh|EBIT coverage :: \frac{EBIT}{Interest} :: higher is better
-6c7bq|RCF / Net debt :: \frac{RCF}{Debt-Cash} :: cash after dividends to net debt
-rvt7j|Notching :: moving an issue's rating relative to the issuer's rating
-aswjs|Structural subordination :: a holding's debt is junior to the subsidiary's debt
-4e5v0|Second lien :: collateral with second priority
-17kzi|Priority of claims :: the order of satisfying claims in a bankruptcy
-r3p2v|Retained cash flow :: operating cash flow after dividends
-x2fpm|> First in line and with collateral.
-3kgiq|> The subsidiary's creditors are closer to the cash flow.
-u7qv5|> P: 2.5× and 4.0×; Q: 3.2× and 3.1×.
-el1so|> A AAA issuer almost never gets to default.
-yutbk|> Debt grows faster than earnings.
-xb9yn|> On an equal footing.
-msrmd|> A long bankruptcy destroys more value.
-zk5sq|> How the company treated its creditors in the past.
-a4qvm|%% How a bond is made from thousands of loans and who takes part.
-ml7po|## The mechanics
-eyelq|1. A bank (**originator**) made the loans. 2. It sells the pool to a **special purpose entity (SPE)**, a **true sale**. 3. The SPE issues **ABS** and uses that money to pay the bank. 4. Borrowers' payments go to investors.
-fu960|| Participant | Role |
-epqiz|| **Seller / originator** | made and sold the loans |
-ewjws|| **SPE / issuer / trust** | owns the pool, issues the securities |
-0mh7l|| **Servicer** | collects payments, works with late payers |
-zlxpd|| **Trustee** | holds the assets, monitors the contract |
-yifkm|| Lawyers, auditor, rating agency, underwriter, guarantor | support |
-q0tot|**Bankruptcy remote**: if the bank fails, its creditors cannot reach the pool. So ABS can have a **higher** rating than the bank itself.
-uoyle|## Who benefits
-p0w6f|| Who | What they get |
-xhy98|| **The bank** | removes assets and frees capital, fees, new money for loans, a source of funding |
-wowlc|| **The investor** | access to assets without making loans, a choice of risk and maturity, liquidity |
-m0xeu|| **The economy** | cheaper credit, less dependence on banks, the market prices the risk |
-wmki7|Risks: **timing** (early repayments or delays) and **credit** (defaults in the pool). And a systemic one: in 2008 the risk was spread around, but nobody knew who had it.
-n3l2b|## Tranching
-ckj9x|**Subordination**: losses first hit the junior tranche (**equity / first loss**), then the mezzanine, and the senior last.
-2ja7v|>> Pool of 100: senior 80, mezzanine 12, equity 8. Losses of 11: equity loses 8 (everything), mezzanine 3, senior 0.
-9hfkc|**Time tranching** splits maturity risk, **credit tranching** splits default risk.
-sd10w|!! Securitization **redistributes** risk; it does not destroy it. The tranches' risks add up to the risk of the pool.
-37rod|Special purpose entity :: a separate company that owns the pool of assets
-ibp8z|True sale :: a full sale of assets that protects from the seller's bankruptcy
-p8xfq|Servicer :: collects payments from borrowers
-fyhtg|Credit tranching :: splitting default risk between tranches
-wjlhl|Bankruptcy remoteness :: the pool's independence from the seller's bankruptcy
-gp3fz|> The originator sold the loans and no longer owns them.
-swlpi|> The first 15 go to equity, the next 10 to the mezzanine.
-xi4ao|> It is often the bank itself, but in another role.
-zwyeb|> The risk has not gone anywhere; investors have it.
-xernt|> Time tranching is about early repayments.
-1dgan|> Tranches for different risk appetites and maturities.
-0p162|> A repo is a secured loan.
-vrnjz|%% Credit cards, car loans, solar panels, CLOs. What matters is the types of enhancement and how a covered bond differs from ABS.
-wumjp|Issued by a bank; the pool (mortgages) **stays on its balance sheet** but is ring-fenced.
-qkhlx|| Where the pool is | on the bank's balance sheet | with the SPE |
-kzizp|| Claim | **dual recourse**: to the pool **and** to the bank | to the pool only |
-y7nze|| Bad loans | the bank **replaces** them (dynamic pool) | no |
-h3zim|| Maturity | predictable | depends on early repayments |
-9lk0w|| Yield | lower | higher |
-vgjpu|If the bank defaults: **hard bullet** (payment on time or default), **soft bullet** (a deferral of up to a year), **conditional pass-through** (as cash comes in from the pool).
-5u2gc|## Credit enhancement (internal)
-kqe2h|- **Subordination**: junior tranches take the first hit.
-rv03r|- **Overcollateralization**: more assets than securities.
-fkwxk|- **Excess spread**: borrowers pay more than investors receive; the rest absorbs losses.
-n3wle|- **Reserve account**: money set aside.
-vx2jy|External: a guarantee, insurance, a letter of credit. Weaker, because it depends on the guarantor.
-uw9ej|>> A pool of 105 million, securities of 100 million: overcollateralization of 5 million, or 5%.
-3li9g|## Types of non-mortgage ABS
-k9zvt|| Amortization | **no** (revolving) | yes, monthly | yes |
-hkomj|| Lockout | yes: principal is reinvested in new balances and investors get only interest | no | there may be prefunding |
-hwj8g|| Maturity risk | after the lockout; early amortization if performance is poor | low: early repayment is rarer | — |
-d9gqu|**Early (rapid) amortization**: if defaults exceed a threshold, principal is returned at once to protect investors.
-kj9zb|Backed by debt: bonds (CBO), company loans (**CLO**), other ABS (structured finance CDO). There is a **collateral manager** who buys and sells assets, so the cash flow depends on their skill and not only on the pool.
-tcwzg|Income of the equity tranche = income of the pool − payments to seniors − fees. It works like leverage.
-xw1q4|**CLO tests**: coverage (are assets and interest sufficient) and diversity. If a test fails, cash is diverted to repay the senior tranche.
-ez1rc|>> A pool of 100 at 8%; senior 75 at 5%, mezzanine 15 at 7%, equity 10. Income 8 − 3.75 − 1.05 = 3.2 → 32% on equity before losses. Defaults of 3% bring it down almost to zero.
-f6l7b|!! ABS pays from borrowers' payments; a CDO also depends on the manager's decisions. That adds management risk.
-u3iqm|Covered bond :: a bank's bond with a collateral pool on its balance sheet
-dxwyq|Dual recourse :: a claim on both the pool and the issuer
-dop04|Overcollateralization :: the value of the pool is larger than the issue
-28eir|Excess spread :: the difference between the pool's interest and payments to investors
-hp8vr|Lockout period :: the period when principal is not returned to investors
-pjixg|Collateralized loan obligation :: a CDO made of corporate loans
-yk8tw|> Principal is used to buy new balances.
-d759r|> There are 40 million more assets.
-zfhh0|> The assets inside are bought and sold.
-3zqxo|> The risk is lower: the bank is liable and replaces bad loans.
-ejd4l|> Investors start getting principal back.
-hd762|> The first line of defense against losses.
-jd2sm|%% Early repayment is the central risk. CMO tranches split it but do not remove it.
-v7ei3|## Prepayment risk: two sides
-4mj7m|| | Rates fall | Rates rise |
-fvf2x|| Borrowers | refinance, repay earlier | keep the cheap mortgage |
-obb4l|| Risk | **Contraction risk**: money came early and is reinvested at less | **Extension risk**: money came late, high rates are missed |
-e1izy|| For the investor | the price rises less | the price falls more |
-e1rjl|Hence the **negative convexity**.
-3sapd|## Mortgages
-p9z85|**LTV** = loan / value of the home (lower is better, more own money). **DTI** = debt payments / income (lower is better). **Agency RMBS**: a government or quasi-government guarantee, loans meet standards. **Non-agency**: no guarantee, so subordination and other enhancements are needed.
-1hpm5|Rights: **recourse** (the bank can also claim other property) and **non-recourse** (only the home, an incentive to “hand over the keys” if its price falls below the debt).
-e00jq|>> A home worth 200, a loan of 160: LTV 80%. Income of 5 a month, debt payments of 1.5: DTI 30%.
-vjxke|Payments on the pool, less servicing and the guarantee, pass through to investors pro rata. **Pass-through rate** < **weighted average coupon (WAC)**. **Weighted average maturity (WAM)** is the average remaining term weighted by balances.
-2rlic|Speed of repayment: **SMM** is monthly, **CPR** is annual. **PSA 100** is the benchmark, 150 is 1.5 times faster.
-u9nch|## CMO: splitting maturity
-hwhby|| Structure | How it works |
-ad4kp|| **Sequential-pay** | all principal goes first to tranche A, then B, C. A is protected from extension, the last one from contraction |
-dvgux|| **PAC** (planned amortization class) | a stable schedule within a band of speeds |
-rkw9s|| **Support (companion)** | absorbs excess and shortfall for the PAC: the highest maturity risk, a higher yield |
-s4nr3|| **Z-tranche** | interest accrues until senior tranches are repaid |
-itm14|| **PO / IO** | principal only / interest only |
-68gh1|| **Floater / inverse floater** | a floating coupon and an inverse one |
-0pf5u|!! An **IO** loses value when rates **fall**: mortgages are repaid and there is no more interest. A **PO** does the opposite and gains.
-v5j14|Commercial real estate is analyzed by property: **DSCR** = NOI / debt service, **LTV**. There is **call protection**: prepayment lockout, defeasance, penalties. The key risk is **balloon risk**: a large balance at the end must be refinanced; if that fails, the term is extended.
-8ynqe|>> NOI 12, debt payments 8 → DSCR 1.5. Loan 100, value 160 → LTV 62.5%.
-2uxal|LTV :: \frac{\text{Loan}}{\text{Property value}} :: lower is safer
-azl54|DTI :: \frac{\text{Monthly debt payments}}{\text{Gross income}} :: lower is safer
-irjse|DSCR :: \frac{NOI}{\text{Debt service}} :: the main one for CMBS
-gagdw|Contraction risk :: money comes back earlier when rates fall
-huk6j|Extension risk :: money comes back later when rates rise
-cj0bm|Pass-through rate :: the investor's coupon: the pool's rate less costs
-4cc5w|PAC tranche :: a tranche with a stable schedule
-w5md4|Support tranche :: absorbs swings in early repayments
-73o3c|Balloon risk :: the risk of not refinancing the balance at the end of the term
-hjnry|> Refinancing speeds up the return of principal.
-mcuuh|> The support tranche pays more for that.
-g67q4|> It receives principal first even if repayments slow down.
-csz68|> Credit risk is covered by the guarantee; maturity risk remains.
-e5u1l|> No balance, no interest.
-ue77c|> Lockout, defeasance, penalties. There are few loans, so the property's income is analyzed.
+0bf6u|%% An exam question about a bond is a couple of lines with par value, coupon, maturity and covenants, and nobody explains what they mean. Here you will go through every one of these words on a single bond, and calculate how much it pays and what yield it gives.
+sqmb0|%+ name the features of a bond and explain what each one means for an investor
+nmhc5|%+ identify the type of issuer and the source it will repay the debt from
+q2wtq|%+ calculate a coupon payment, the current yield and the yield-to-maturity
+aeuwi|%+ explain the three conditions under which an investor earns exactly the YTM
+ayeee|%+ describe what a bond indenture contains and what a trustee does
+kvt1w|%+ tell an affirmative covenant from a negative covenant
+yds42|## A bond is a piece of a large debt
+r9ngh|Halvia Ferries, a ferry company, needs USD 200 million for new ships. It borrows the money not from one bank but from thousands of people: it splits the debt into 200,000 pieces of USD 1,000 each and sells them to anyone who wants one. Each piece is a **bond**. When you buy it, you lend money to Halvia, and Halvia must repay it with interest.
+4na04|Bonds and loans together are called **fixed income**: the contract says in advance who pays, when and how much, or by what rule the amount is calculated. The terms of a loan are negotiated with a bank. The bonds of one issue are all identical, so they can be resold.
+ctcwp|You cannot negotiate the terms of a bond. You can only read them and decide whether to buy. Here are Halvia's terms:
+gfy09|| Feature | The question it answers | Halvia |
+qzqgu|| **Issuer** | who borrowed the money and must repay it | Halvia Ferries |
+11gyg|| **Par value** | what amount will be repaid | USD 1,000 |
+1oxsb|| **Maturity** | when it will be repaid | 5 years, 4 of them left |
+vx8wu|| **Coupon** | how much interest is paid and how often | 5% a year in two payments |
+ze9mb|| **Currency** | what money the payments are made in | USD |
+00u83|| **Seniority** | who is paid first if there is not enough for everyone | senior debt without collateral |
+5tq1v|| **Contingency provisions** | what can change the payment schedule | none |
+3hx7t|## Who borrows and what they repay from
+87wvj|Halvia will repay its debt from the money its ferries earn. A government or a city has a different source, so the first thing to check is who the issuer is.
+4ely5|| Issuer | Who it is | What it pays from |
+ur5fl|| **Sovereign government** | the government of a country | taxes |
+hye7n|| **Local (non-sovereign) government** | a region or a city | local taxes or the income of a project, such as a toll road |
+w78e2|| **Quasi-government entity** | an organization the government set up for one task, such as helping people get mortgages | its own income, sometimes help from the government |
+9235s|| **Supranational organization** | an organization of many countries, such as the World Bank | repayments of the loans it has made and contributions from its member countries |
+uufyj|| **Corporate issuer** | a company: a bank, a factory, Halvia | **operating cash flow**, the money from its main business |
+bxnea|| **Special purpose entity (SPE)** | a company created for one deal: for example, a bank transfers car loans to it, and it issues bonds backed by them | payments on those loans |
+4rmdd|!! The source of repayment for a sovereign bond is **tax revenue**. A government usually does not pledge any property as collateral.
+3r88f|## How much is repaid and when
+ivmon|**Par value** is the amount of debt that the coupon is calculated on. Usually it is repaid in full on the last day. It is also called **face value**, **nominal value** and **principal**.
+qut8w|The day of the last payment is the **maturity date**. The time left until that day is the **tenor**: four years in our case. Securities are divided into groups by their maturity at issue, the **original maturity**:
+fkjsl|- **Money market security**: one year or less.
+1zm1i|- **Capital market security**: more than one year.
+olpbv|- **Perpetual bond**: there is no repayment date, only coupons are paid.
+ft9jx|?? A bond was issued for 10 years, and eight months are left until maturity. Is it a money market security?
+0uw2f|=> No. Its maturity at issue was more than a year, so it is a capital market security.
+q0bmd|The payment schedule can be changed by **contingency provisions**: the issuer's right to repay the debt early (**call**), or the investor's right to demand the money early (**put**) or to exchange the bond for shares (**conversion**). They are covered in detail in [[FI2]].
+6ijf3|## The coupon: how much and how often
+bvyy2|The **coupon rate** is an annual percentage of par value. One payment is the amount for the year divided by the number of payments a year, $m$:
+sq851|Every six months Halvia pays USD $0.05\times1000/2=25$, whatever the bond itself costs. The larger $m$ is, the smaller each payment, but the total for the year stays the same.
+4blbm|?? Par value is USD 1,000, the coupon is 8% and it is paid quarterly. How much do you receive each time?
+cgkms|=> There are four quarters in a year: USD $0.08\times1000/4=20$.
+4bunh|The coupon rate is set in one of three ways:
+29jf6|- **Fixed-rate bond**: the rate stays the same until maturity, as with Halvia.
+zhpz1|- **Floating-rate note (FRN)**: the rate is the sum of the **market reference rate (MRR)**, a rate set by the market, and the **quoted margin**, a constant addition written in the contract. In the US the MRR is usually SOFR, the rate on one-day loans secured by government bonds.
+8ido5|- **Zero-coupon bond**: there is no coupon. The bond is sold for less than par, and that difference is your whole income.
+o4suv|>> An FRN has a par value of USD 1,000 and pays MRR + 1.5% twice a year. At the start of the half-year MRR is 3.6%, so the rate is $3.6\%+1.5\%=5.1\%$. At the end the issuer pays USD 25.50.
+nzoxh|>> Six months later MRR is already 4.4%: the rate is 5.9%, and the next payment is USD 29.50.
+55wm7|Usually, as here, the rate is fixed at the start of the period. For SOFR-based securities it is often calculated day by day, and the coupon is known only at the end.
+ijte6|## The price changes, par value does not
+mkrh2|A year ago investors wanted 5% a year for this risk, and the bond sold for USD 1,000. Now they want 6%, but the coupon has not changed. Nobody will pay USD 1,000 anymore. The price has fallen to USD 964.90, and at this price a new buyer gets the 6% they want.
+ujyuy|Prices are quoted as a percentage of par: 96.49. Below 100 a bond trades **at a discount**. Above 100 it trades **at a premium**. At exactly 100 it trades **at par**.
+e6vhq|The simplest measure of yield is the **current yield**: the coupons for a year divided by the price.
+faurr|Halvia pays USD $2\times25=50$ a year, so the current yield is $50/964.90=5.18\%$. The lower the price, the higher the current yield: you pay less for the same coupons.
+ouwyd|!! The coupons for the whole year go on the top of the fraction, and the price goes on the bottom. If you take one payment instead of two, you get 2.59%. If you take par instead of the price, you get 5%.
+itnvn|## Yield-to-maturity: the yield over the whole life
+niycy|Current yield counts only the coupons. But at the end you will get back USD 1,000, which is USD 35.10 more than you paid. The **yield-to-maturity (YTM)** counts both the coupons and this difference.
+0rv3k|YTM is the rate at which all the promised payments together are worth today exactly what the bond costs. It is the IRR of the bond, just like the IRR of a project in [[CF5]].
+m4xjm|A period here is six months, and there are $4\times2=8$ of them. So $r$ is a six-month rate too. The last payment is a coupon together with par value. The lower the price on the left, the higher $r$ is. The calculator finds the rate for you.
+at6ai|KK Clear the old numbers: `2ND` `CLR TVM`. Set P/Y = 1: `2ND` `P/Y` `1` `ENTER` `2ND` `QUIT`. Then `8` `N`; `964.90` `+/-` `PV`; `25` `PMT`; `1000` `FV`; `CPT` `I/Y` → 3.0000. The price has a minus sign because you pay this money out.
+4yo4j|The result is 3% for six months. The bond market multiplies it by two: YTM = 6%.
+y0zck|!! This is an annual rate **with semiannual compounding**, also called a yield on a semiannual bond basis. The effective annual rate is higher, $1.03^2-1=6.09\%$, because the income of the first half-year earns income of its own in the second. Converting one into the other is covered in [[FI7]].
+np1qi|## How to read YTM
+h5uk2|YTM is calculated from promises. You will earn exactly this much if three conditions are met:
+i8a72|1. You hold the bond to maturity.
+c7k7w|2. The issuer pays everything in full and on time.
+94f63|3. You reinvest every coupon at the same rate: with Halvia, at 3% per six months.
+bjunx|?? Halvia paid everything on time and you held the bond to maturity, but the coupons sat in an account that paid no interest. What yield did you actually earn?
+c24jf|=> At the end you have USD $8\times25+1000=1200$, and you invested USD 964.90.
+gr6jp|=> Per six months this is $(1200/964.90)^{1/8}-1=2.763\%$. Double it, as you do with YTM: 5.53%. This is less than 6% because the coupons earned nothing.
+0b0j4|Compare Halvia's three numbers: coupon rate 5%, current yield 5.18%, YTM 6%. At a discount the order is always like this. At a premium it is the reverse, because at the end you get back less than you paid.
+meoli|Plot the YTMs of one issuer's bonds on a chart, with maturity on the horizontal axis and yield on the vertical axis. You get a **yield curve**. Usually it slopes upward: investors ask more for a longer term. Read about it in [[FI9]].
+v6vl9|## The contract and who watches over it
+6o5ll|Checking on Halvia would be too expensive for each bondholder on their own. So the terms are written in one contract, the **bond indenture**, and a **trustee**, usually a bank, watches over it. The issuer appoints the trustee, but the trustee protects the bondholders: it checks that the company keeps to the contract, holds the collateral and acts for the bondholders if the payments stop.
+5h2is|The indenture describes the features of the bond, the source of repayment and the protection for the lenders:
+nx3xw|- **Seniority**. In a bankruptcy **senior** debt is repaid before **subordinated** debt. Shareholders come last.
+7t85x|- **Collateral**. Behind a **secured bond** there is property that will be sold if the issuer does not pay. Behind an **unsecured bond** there is only the issuer's promise. Halvia's bond is senior unsecured.
+yhd6s|- **Credit enhancement**, which is extra protection. **Internal** enhancement is built into the deal: there is more collateral than debt (**overcollateralization**), or some of the holders take losses first (**subordination**). **External** enhancement comes from a third party, for example a bank with its guarantee.
+vwrpx|- **Covenants**: promises the issuer makes for the whole life of the debt. If the issuer breaks a promise and does not put it right, lenders may demand the whole debt at once. The decision belongs to the trustee or to a share of the bondholders set in the contract.
+i4rpd|!! The indenture is the whole contract. A covenant is one promise in it. A **prospectus** describes the issue for buyers.
+h3wxm|## Covenants: what the issuer must and must not do
+oxcsu|Imagine that Halvia has borrowed the money, sold its ferries and paid the proceeds out to its shareholders. There is nothing left to repay the debt from. Two types of covenants protect against this.
+fikok|| The issuer | **must** do something | **must not** do something, either at all or above a limit |
+787o9|| Examples | pay taxes, insure the ferries, stay in the same business, provide audited financial statements, spend the money on the stated purpose | borrow above a limit, pay dividends when profit is weak, sell the ferries, invest in risky projects |
+52e03|| Cost to the issuer | almost zero: a good company does this anyway | high: less freedom, but the coupon is usually lower |
+0t7fm|| Protection for the lender | weaker | stronger |
+wd1l1|Remember three clauses:
+kg8kh|- **Pari passu** (affirmative): the bond has the same place in line as the issuer's other debt of the same kind.
+rilmp|- **Cross-default** (affirmative): a default on the issuer's other debt counts as a default on this bond too. In the contract this clause is usually listed among the **events of default**.
+pmm35|- **Negative pledge** (negative): the issuer must not pledge its property as collateral to other lenders.
+tqgnk|An **incurrence test** checks the limit only when the company itself does something, for example takes on new debt. A **maintenance test** checks it regularly, say every quarter.
+iyczo|?? Under the contract, Debt/EBITDA must not be above 4.0 (EBITDA is profit before interest, taxes, depreciation and amortization). Halvia has debt of USD 240 million, of which USD 200 million is bonds and USD 40 million is owed to a bank. EBITDA has fallen from USD 80 million to USD 50 million. Is the covenant broken?
+c0on8|=> The ratio was $240/80=3.0$. Now it is $240/50=4.8$, above the limit.
+isgzi|=> Under a maintenance test, yes. Under an incurrence test, no: the company has not taken on new debt. But it is no longer allowed to take any.
+dl7sp|Current yield :: \frac{\text{Annual coupon}}{\text{Price}} :: coupons for a year; ignores the difference between price and par
+0grk1|FRN coupon :: MRR+\text{Quoted margin} :: an annual rate; usually fixed at the start of the period
+9bbvm|Coupon payment :: \frac{\text{Coupon rate}\times\text{Par value}}{m} :: m is the number of payments a year
+d5br0|Yield-to-maturity :: \text{Price}=\frac{PMT}{(1+r)^1}+\dots+\frac{PMT+\text{Par}}{(1+r)^N} :: r is the rate for one coupon period; with a semiannual coupon YTM = 2r
+j2nwj|Bond indenture :: the contract between the issuer and the bondholders, with all the terms of the issue
+5hk35|Trustee :: the party that watches over the contract in the interests of the bondholders
+vsyc5|Negative covenant :: a ban or a limit on what the issuer may do
+0f7zb|Pari passu :: an equal place in line with other debt of the same seniority
+w2eko|Cross-default :: a default on the issuer's other debt counts as a default on this bond too
+5arz0|Seniority :: a debt's place in line for repayment in a bankruptcy
+vaugo|Quasi-government entity :: an organization the government set up for one task; it borrows in its own name
+5n0tt|Money market security :: a debt security with a maturity at issue of no more than one year
+1ksz8|Floating-rate note (FRN) :: a bond whose coupon equals a market rate plus a constant margin
+az5z5|Current yield :: the coupons for a year divided by the bond's price
+hxnr6|Yield-to-maturity (YTM) :: the rate at which all the promised payments together are worth as much as the bond itself
+m6jf2|Yield curve :: a chart of the YTMs of one issuer's bonds for different maturities
+gzycx|Capital market security :: a debt security with a maturity at issue of more than one year
+7noss|Contingency provision :: a term of the contract that can change the payment schedule: call, put, conversion
+gw264|Credit enhancement :: extra protection for the lender, built into the deal or given by a third party
+8wyak|Negative pledge :: a ban on pledging property as collateral to other lenders
+r9msv|Incurrence test :: a check of the limit only when the issuer does something, for example takes on new debt
+f3pz6|Maintenance test :: a regular check of the limit, whatever the issuer does
+ai1yl|- Seven features describe a bond: issuer, par value, maturity, coupon, currency, seniority and contingency provisions.
+le3qx|- The coupon is calculated on par value and divided by the number of payments a year. The price does not affect it.
+5g1i8|- Current yield is the coupons for a year divided by the price. YTM also counts the repayment of par. It is the IRR of the bond.
+vzhx7|- You earn the YTM only if you hold the bond to maturity, receive every payment and reinvest the coupons at that same YTM.
+so2vk|- With a semiannual coupon the calculator gives a six-month rate. Double it and you get an annual rate with semiannual compounding, not the effective annual rate.
+76ur4|- A government pays from taxes, a company from operating cash flow, and an SPE from the payments on the loans transferred to it.
+mqmhl|- The bond indenture is the contract. The trustee watches over it in the interests of the bondholders.
+f2hfu|- An affirmative covenant requires something and costs the issuer almost nothing. A negative covenant forbids something: it limits the issuer more and protects the lender better.
+kvm5z|> A negative covenant limits the issuer: here it cannot borrow above a limit. Insuring property and paying taxes on time are duties, so they are affirmative covenants.
+6fj85|> Divide the annual coupon by the price: 6/96 = 6.25%. The coupon rate is 6.00%, and 5.76% is what you get if you multiply by the price instead of dividing.
+1r7ap|> The indenture is the whole contract: the features of the bond, the source of repayment and the protection for lenders. A covenant is one promise inside it, and a prospectus describes the issue for buyers.
+qdxzg|> Cross-default ties the debts together: a default on one counts as a default on the other. Pari passu is about an equal place in line with similar debt, and a negative pledge forbids pledging property to other lenders.
+88v8h|> A government repays its debt from taxes. Operating cash flow is the source for a company, and government bonds usually have no collateral.
+oiw54|> Look at the maturity at issue: one year or less means the money market. Securities with more than one year belong to the capital market, and a perpetual security has no repayment date at all.
+ovrmb|> YTM assumes that every coupon is reinvested at the YTM itself. If you reinvest at another rate, for example the coupon rate or the risk-free rate, a different amount builds up and your return is not the same.
+8e709|> They forbid things the company might want to do: borrow more, sell assets, pay out dividends. So they cost the issuer more and protect the bondholders better. It is affirmative covenants that are administrative in nature.
+0swvm|> `10` `N` `956.24` `+/-` `PV` `20` `PMT` `1000` `FV` `CPT` `I/Y` → 2.50% per six months, and the annual rate is twice that. The current yield is 4.18%, and if you forget to multiply by two you stop at 2.50%.
+d42qd|> The trustee watches over the contract in the interests of the bondholders. It does not have to pay for the issuer, and the coupon and the price are set by the issuer and the market when the bonds are sold.
+zthf9|%% Bonds of the same company can pay in very different ways: one repays the debt in parts, another has a coupon that grows with prices, and a third can be bought back by the issuer before maturity. Here you will learn to see who each of these terms helps and how it changes the price.
+7lafn|%+ write out the payments when a debt is repaid all at once, in parts or with a large final payment, and compare the risk
+srihp|%+ distinguish coupons that depend on the market, on the issuer's rating, on the issuer's target or on inflation
+bsisy|%+ say who holds the right embedded in a callable, putable or convertible bond, and why their prices differ
+bcfex|%+ calculate the conversion ratio, conversion value and conversion premium
+tkam4|%+ tell from the issuer and the place of sale whether a bond is domestic, foreign, global or a Eurobond
+7zic0|%+ explain how tax applies to a coupon and to a discount
+dw02j|## Three ways to repay the same debt
+0u4d7|Imagine that Halvia from [[FI1]] borrows USD 1,000 for three years at 6% a year. The interest is clear, but when should it repay the thousand itself, that is, the principal? This can be agreed in different ways. The payments are made once a year:
+vsllu|| Year | Bullet | Fully amortizing | Partially amortizing |
+ua7rw|| Debt after two payments (third payment ÷ 1.06) | 1,000 | 352.93 | 611.76 |
+r4cwn|- **Bullet bond**: the whole principal is repaid on the last day. Most bonds work this way.
+pt4h2|- **Fully amortizing**: all payments are equal, and each one contains interest and part of the principal. At the end no debt is left. Mortgages work this way.
+fffms|- **Partially amortizing**: part of the principal is repaid along the way, and the rest is paid in one large sum at the end. This is a **balloon payment**, here USD 400.
+9vc08|KK Equal payment: `2ND` `CLR TVM`; `3` `N`; `6` `I/Y`; `1000` `PV`; `0` `FV`; `CPT` `PMT` → −374.1098. With a balloon: `400` `+/-` `FV` `CPT` `PMT` → −248.4659.
+uz408|?? A loan of USD 50,000 for five years at 7% is repaid in equal annual payments. How much principal is in the first payment?
+ovkbt|=> The payment is USD $\frac{50000\times0.07}{1-1.07^{-5}}=12194.53$.
+83tlb|=> Interest for the first year is USD $50000\times0.07=3500$. The rest, USD 8,694.53, is principal. In later payments there is less and less interest and more and more principal.
+osx7x|!! In total, the borrower pays USD 1,122 on the fully amortizing debt and USD 1,180 on the bullet. That does not make the first one cheaper: the rate is the same 6%, the money is just used for less time.
+u01c1|For the lender a bullet is riskier: the full amount is owed until the last day. With amortizing debt the amount owed melts away, but **reinvestment risk** is higher: the money comes back earlier, and if rates have fallen, it has to be invested at a lower rate.
+854kn|## Repaying an issue in parts, and its average life
+7z3ax|On the last day Halvia must repay USD 200 million at once, and that much money is hard to find. To avoid this, other issuers put a **sinking fund** in the contract: a duty to repay part of the issue every year, for example USD 20 million a year starting in the third year. The trustee draws lots, and the owners of the chosen bonds receive par.
+nhylz|This lowers default risk: less debt is left at the end. But your bond may be drawn when rates have fallen. Then you get USD 1,000 for a bond that is worth USD 1,040 in the market, and you have to invest the money at a lower rate.
+mr99v|If the principal is repaid in parts, the last day no longer shows how long the money is at work. For this you calculate the **weighted average life (WAL)**, the average time until the principal is repaid:
+1spaa|Here $t$ is the year and $w_t$ is the share of the principal repaid in that year. The later the repayment, the longer the WAL. For a bullet it equals the maturity.
+wjk0w|>> A loan lasts four years. The principal is repaid like this: 20% at the end of the second year, 30% at the end of the third and 50% at the end of the fourth. $WAL=2\times0.2+3\times0.3+4\times0.5=3.3$ years.
+391ie|In some debts what matters is not the date but the place in line: senior holders are paid first, then junior ones. This is called a **waterfall**, and you will meet it in [[FI17]].
+qrwdm|## A coupon that changes
+no2sy|The coupon of a floating-rate note follows the market ([[FI1]]). The contract may set limits on it. A **cap** protects the issuer: the coupon cannot rise above it. A **floor** protects the investor: the coupon cannot fall below it.
+2zpzh|>> The rate is MRR + 1.5%, with a cap of 7% and a floor of 3%. If MRR is 6.2%, the sum is 7.7%, but the issuer pays only 7%. If MRR is 1%, the sum is 2.5%, but the issuer still pays 3%.
+xvuhi|In other bonds the coupon changes for different reasons:
+3od5c|| Bond | How it pays | What this means |
+ctq1v|| **Step-up bond** | the coupon rises on dates known in advance | a rise in market rates hurts the investor less |
+9mz8y|| **Credit-linked coupon bond** | the coupon rises when the issuer's rating is cut and falls when it is raised | the investor is paid more for the risk, but the debt gets more expensive for the issuer at a bad time |
+b7xib|| **Payment-in-kind (PIK)** | the issuer gives new bonds instead of cash | the issuer is short of cash, so investors ask for a higher yield |
+uesij|| **Deferred coupon bond** | pays nothing in the first years, then pays more | the project has no income yet; the bond is sold at a discount |
+jp07d|| **Sustainability-linked bond** | the coupon rises if the issuer misses a target, for example fails to cut emissions | a missed target costs the issuer money |
+qievd|!! A sustainability-linked bond ties the **coupon** to a target, and the borrowed money can be spent on anything. A **green bond** ties the **money** to a purpose (use of proceeds): it is spent only on environmental projects, and the coupon is an ordinary one.
+81vvc|## Coupons and par values that grow with prices
+djvcf|You have been promised USD 1,000 in ten years. If prices double by then, the money will buy only half as much. An **index-linked bond** protects you from this: its payments are tied to a price index. There are two ways to do it. Suppose par value is USD 1,000, the coupon is 2% paid once a year, and prices have risen by 5% over the year.
+z0096|- **Capital-indexed bond**: par value grows, and the coupon rate stays the same. Par becomes USD $1000\times1.05=1050$, and the coupon is USD $1050\times0.02=21$. US TIPS work this way.
+gcplq|- **Interest-indexed bond**: the coupon rate grows, and par value stays the same. The rate is $2\%+5\%=7\%$, the coupon is USD 70, and at the end you get back USD 1,000.
+8c561|If prices fall, the par value of TIPS goes down, but at maturity you get back no less than the original USD 1,000.
+mliwh|?? In the second year inflation is 3%. What do the par value and the coupon of the capital-indexed bond become?
+jl0kk|=> Index the par value that has already grown: USD $1050\times1.03=1081.50$.
+kvstv|=> The coupon is USD $1081.50\times0.02=21.63$.
+b3tw0|## The issuer's right: a callable bond
+vam12|Imagine that Halvia pays a 5% coupon, and two years later similar companies borrow at only 3%. Halvia would like to repay the old debt and borrow again. It can do so if it issued a **callable bond**: the issuer has the right to buy such a bond back before maturity at a price set in the contract, the **call price**.
+ct4en|>> The call price is USD 1,010. Halvia borrows this money at 3% and buys the bond back. Instead of USD 50 a year it pays USD $1010\times0.03=30.30$.
+2758l|The investor loses a good coupon just when new bonds pay little. And the price will hardly rise above USD 1,010: nobody will pay much more for something that can be bought back for USD 1,010. So a callable bond costs less than the same bond without a call, and its yield is higher.
+89dv3|The investor has some protection:
+2ux5l|- **Call protection**: the bond cannot be called in the first years.
+or5s6|- **Call premium**: the call price is above par, here by USD 10.
+dnx6v|- **Make-whole call**: the issuer pays what all the remaining payments are worth today. Calling the bond only because rates are low then brings the issuer almost no benefit.
+7cfpt|Some bonds can be called on any day after the call protection ends (**American**), others on one day only (**European**) or on several set dates (**Bermudan**).
+orhqr|## The investor's right: a putable bond
+8ra9a|Now suppose that rates have risen from 5% to 8%. The price of an ordinary bond has fallen, and you are stuck with a 5% coupon. A **putable bond** gives the right to you: you can sell it back to the issuer before maturity, usually at par, and invest the money at 8%. The same right helps if the issuer is getting weaker.
+x42k6|| Whose right it is | the issuer's | the investor's |
+coax0|| When it is used | rates have fallen | rates have risen |
+hnjld|| Price compared with an ordinary bond | lower | higher |
+zmuva|| Yield compared with an ordinary bond | higher | lower |
+9v5q4|Whoever has the right pays for it. The investor pays for a put with a higher price. The issuer pays for a call with a higher yield. This test works for any embedded option, even one you have never seen before.
+acufm|?? An ordinary bond yields 6%. The same bond, but callable, is offered at a yield of 5.7%. Should you buy it?
+a3ham|=> No. The right belongs to the issuer, so you must be paid extra for the inconvenience: the yield should be above 6%.
+6hi9p|## The right to exchange for shares: a convertible bond
+4oci3|A **convertible bond** can be exchanged for the issuer's shares. Suppose par value is USD 1,000, and each share counts as USD 40 in the exchange. This is the **conversion price**. For one bond you get $1000/40=25$ shares, and this is the **conversion ratio**.
+3vb11|The **conversion value** shows what these shares are worth now. The higher the share price, the larger it is.
+e6bxm|>> The share price is USD 36, so the conversion value is USD $25\times36=900$. The bond itself costs USD 1,030, which is USD 130 more. This difference is the **conversion premium**. It is too early to convert.
+010x8|>> The share price rises to USD 48, so the conversion value is USD $25\times48=1200$. Now the bond is worth at least USD 1,200 as well: on any day you can exchange it for these shares.
+tmetr|If the shares fall, the investor still has the coupons and par value. If they rise, the investor takes part in the growth. In return the investor accepts a lower coupon. After the exchange the debt disappears, but the old shareholders own a smaller part of the company.
+ydbhg|Similar instruments:
+ackon|- **Warrant**: the right to buy shares at a set price. It is issued together with a bond but traded separately.
+xav1i|- **Contingent convertible (CoCo)**: a bank's bond that turns into shares by itself when the bank's capital falls below a set level. The exchange comes at the worst time for the investor, so the yield is higher.
+c3yt2|## Where it is sold and whose rules apply
+a06vx|The requirements for an issue depend on who sells the bond and where.
+8hujz|| Type | Who issues it | Where it is sold |
+peaku|| **Domestic bond** | a local company | in its own market, under local rules |
+5vel2|| **Foreign bond** | a foreign company | in another country's market, under that country's rules |
+7plsc|| **Eurobond** | any company | outside the country whose currency the bond is in |
+5vdx5|| **Global bond** | any company | as a Eurobond and in at least one domestic market at the same time |
+3m2wd|A Japanese company sells dollar bonds in London. US rules do not apply to this issue, so it is a Eurobond. It usually needs less disclosure than a domestic issue, so the money can be borrowed faster.
+gi1mh|In the past Eurobonds were often issued as **bearer bonds**: the owner was not recorded anywhere, and whoever held the paper was paid. Today bonds are usually **registered bonds**: their owners are listed in a register.
+0jgvx|!! Eurobond does not mean “in euros” or “in Europe.” Look at something else: the currency belongs to one country, and the bond is sold outside that country.
+0mhwo|**Sukuk** are issued under Islamic law, which forbids interest. Instead, the investor receives a share of the income from a real asset, for example rent from a building.
+hr98i|## What tax takes away
+exhlr|A coupon is usually taxed as **ordinary income**, at the same rate as a salary. The profit from selling a bond, a **capital gain**, is often taxed less. Some coupons are **tax-exempt**, as with many **municipal bonds**, which are the bonds of US cities and states. Investors then accept a lower yield.
+bdxal|?? A corporate bond pays 5%, and a city bond pays 3.5% with no tax. Your tax rate is 35%. Which one leaves you with more?
+0412e|=> The first leaves $5\%\times(1-0.35)=3.25\%$. The city bond leaves more: 3.5%.
+8n1ff|An **original issue discount (OID)** is a discount at issue: a zero-coupon bond with a par value of USD 1,000 is sold for USD 800 from the start. In some countries, for example the US, part of this USD 200 is taxed every year, although the investor receives the money only at the end. So these bonds are more often held in pension plans and other accounts that pay no current tax. At maturity the discount is not taxed again: the tax on it has already been paid.
+ydkg2|With a premium it is the other way around: in some countries, if you paid more than par for a bond, you can deduct part of the extra amount from your taxable income every year.
+wftez|Conversion premium :: P_{bond}-\text{Conversion value} :: how much more the bond costs than the shares you get for it
+nuva4|Weighted average life :: \sum t\times w_t :: w is the share of the principal repaid in year t; interest is not counted
+uthrv|Sinking fund :: a duty to repay part of the issue every year before maturity
+by8zs|Capital-indexed bond :: par value grows with inflation, the coupon rate is constant
+ydzhv|Contingent convertible (CoCo) :: turns into shares when the bank's capital falls below a set level
+toq29|Eurobond :: an issue sold outside the country whose currency it is in
+5433k|Credit-linked coupon bond :: the coupon rises when the issuer's rating is cut
+ubfs0|Putable bond :: the investor has the right to sell it back to the issuer before maturity
+tx5gy|Original issue discount (OID) :: the difference between par value and a lower price at issue
+rsaor|Weighted average life (WAL) :: the average time until the principal is repaid
+21kvz|Callable bond :: the issuer has the right to buy it back before maturity at a price set in the contract
+4otba|Convertible bond :: the investor has the right to exchange it for the issuer's shares
+xrnwm|Bullet bond :: the whole principal is repaid on the last day
+ly3fm|Payment-in-kind (PIK) :: the coupon is paid in new bonds, not in cash
+v1rvt|Sustainability-linked bond :: the coupon depends on whether the issuer has met its environmental or social target
+nhx9u|Green bond :: the borrowed money can be spent only on environmental projects
+kuwvo|Foreign bond :: a foreign company's issue in a local market, under that country's rules
+tfcl4|Warrant :: a right to buy shares, issued together with a bond but traded separately
+3s1wg|- A bullet repays the whole principal at the end, so credit risk is higher. Amortizing debt repays it in parts, so reinvestment risk is higher.
+ocx7w|- WAL is the average time until the principal is repaid. The weights are the parts of the principal repaid each year.
+0j96z|- A cap helps the issuer, a floor helps the investor.
+dj3l4|- In a capital-indexed bond the par value grows, in an interest-indexed bond the coupon rate grows.
+owyix|- A call is the issuer's right: the price is lower and the yield is higher. A put is the investor's right: the price is higher and the yield is lower.
+3qrbz|- Conversion value is the number of shares per bond times the share price. The conversion premium is how much more the bond costs.
+toi47|- In a green bond the condition is about the money, in a sustainability-linked bond it is about the coupon.
+oxn9a|- A Eurobond is sold outside the country whose currency it is in. In some countries, for example the US, a discount at issue (OID) is taxed every year.
+my327|> When rates have fallen, the issuer buys back the old, expensive debt and borrows again at a lower cost. If rates have risen, new debt would cost more, so there is no reason to call.
+n2nda|> The investor has the right to give the bond back and pays for it: the price is higher and the yield is lower. A low price and a high yield belong to a callable bond. A high price together with a high yield is impossible: the payments are the same.
+ngkna|> Par value has grown by 4% to 1,040, and the rate is the same: 1,040 × 3% = 31.2. The coupon without indexing is 30. The coupon of an interest-indexed bond, where inflation is added to the rate, is 70: 1,000 × 7%.
+7cjj8|> With a bullet the whole principal is still owed on the last day. With an amortizing bond or a sinking fund part of the debt has been repaid by then, so there is less left to lose.
+p54cu|> One bond gives 1,000/25 = 40 shares, and now they are worth 40 × 28 = 1,120. At the conversion price they are worth 1,000, and you get 893 if you mix up the two prices: 1,000 × 25/28.
+s3owg|> A floor keeps the coupon from falling below a limit, so it helps the investor when rates fall. The issuer is protected by a cap: it limits the coupon when rates rise.
+o66q7|> The issue is in dollars and is sold outside the US, so it is a Eurobond. It would be a foreign bond if the company had sold it in the US itself under US rules.
+taujl|> Issuers choose payment-in-kind when they do not have enough free cash for the coupon. An issuer with a strong rating would pay in cash, because that way the debt does not grow.
+8ige9|> A green bond limits what the money can be spent on, and its coupon is an ordinary one. A credit-linked coupon depends on the rating, not on a target.
+4skut|> The conversion ratio is 1,000/40 = 25, the conversion value is 25 × 38 = 950, and the premium is 1,085 − 950 = 135. The difference from par is 85, and par minus the conversion value is 50.
+12rlq|> The discount is spread over the years and taxed, although the investor has not received any money yet. The tax does not wait until maturity, but it is not charged on the whole discount at once either.
+bcqoy|%% You can buy a share of a large company on your phone in a second, but to get its bond you often have to look for a dealer. Here you will see who issues debt and who buys it, why a bond index is built differently from an equity index, and how issuing bonds differs from trading them.
+pia8j|%+ divide the bond market into segments and name the usual buyers in each one
+9rhnt|%+ explain what happens to a bond when its issuer loses its investment-grade rating
+ekcj4|%+ explain how a bond index differs from an equity index, and name the types of bond indexes
+nba8d|%+ compare the bond offerings of a safe and a risky company with an offering of shares
+earfu|%+ tell from the bid and ask how easy it is to sell a bond, and compare bond trading with the stock market
+9anp4|## One company, dozens of bonds
+iz92b|A large bank has one or two kinds of shares and hundreds of bonds: for 3 years, for 10 years, in dollars, in euros, callable and not callable. Halvia is small and has only one issue so far. One common share is the same as another, but two bonds of one company can differ in maturity, coupon and place in line for repayment.
+tthv5|So the bond market is divided into segments, and each investor looks only in their own. The segments are based on these features:
+ususf|- **Who borrowed**: a government, a company or a special purpose entity with a pool of loans.
+brjcz|- **Credit quality**: a high rating or a low one.
+mxyjr|- **Maturity**: short, medium and long.
+2o8ec|- **Currency and country**: developed or emerging markets.
+rafj2|- **ESG**: for example green bonds, where the money goes to environmental projects.
+hfht3|Agencies rate credit quality with letters. The main dividing line runs through the middle of the scale:
+9h2bk|| | S&P and Fitch | Moody's |
+9n1m0|| **Investment grade** | AAA to BBB− | Aaa to Baa3 |
+knfpr|| **High yield** | BB+ and below | Ba1 and below |
+x6nd1|Bonds below the line are riskier, so their yields are higher. That is where the name high yield comes from.
+z8m38|## What happens when a rating falls
+dc9e4|Suppose Halvia was rated BBB−, right on the line. Its profit fell, and the agency cut the rating to BB+. It is only one step, but Halvia has moved from investment grade to high yield. Such an issuer and its bonds are called a **fallen angel**.
+k43sm|Many pension funds and insurers have rules that allow only investment grade. After the downgrade they must sell. They all sell at once, and there are fewer buyers of high yield, so the price falls by more than the extra risk explains. For other investors this can be a chance to buy cheaply.
+60wo7|!! A fallen angel still pays its debts and may never default. Do not confuse it with distressed debt.
+76nwk|## Who needs which bonds
+72jh5|Investors choose a maturity that matches their liabilities. If you need the money in a month, a long bond is dangerous: its price may fall just when you have to sell. If you have to pay in 25 years, short securities are dangerous: you will have to reinvest dozens of times, and nobody knows at what rate.
+wcput|| Bonds | Who borrows | Who buys | Why |
+3i1oj|| short and safe | governments, banks, large companies | money market funds, corporate treasurers, central banks | they will need the money soon |
+ul0z0|| medium-term, investment grade | governments, companies, SPEs with a pool of loans | banks, bond funds, central banks | more income at a moderate risk |
+wnrcf|| long, investment grade | governments, the safest companies | life insurers, pension funds | they will be paying clients for decades |
+vh4fa|| high yield | companies and countries rated BB+ and below | high-yield funds, hedge funds | they accept risk for the sake of income |
+ouk6r|A **money market fund** holds only short and safe securities. A **hedge fund** is a fund for large investors that is allowed to use risky strategies.
+qezof|?? A life insurer will be paying its clients in 20–30 years. Why is a three-month deposit wrong for it, even though the deposit is safe?
+ntkxh|=> The deposit would have to be renewed about a hundred times. If rates fall, the income will be lower than what the clients were promised.
+hin2c|=> A long bond fixes the yield for almost the whole life of the liabilities.
+c7g61|## Why a bond index is more complicated
+wd06e|An equity index of 500 companies has about 500 securities, and the list rarely changes. A broad bond index has thousands of securities, and the list is updated every month. There are four differences:
+0pziy|1. **There are more securities.** One issuer has dozens of them.
+vv5ua|2. **The list changes more often.** Old bonds mature and new ones are issued. This is called high **turnover**.
+y6qog|3. **Whoever borrows more weighs more.** The weights are based on the market value of the debt.
+q8an8|4. **The index is hard to replicate.** Many of the bonds hardly ever trade, so a fund buys not all of them but a similar sample.
+zti8u|>> An index has three countries with debt of USD 600 billion, USD 300 billion and USD 100 billion. The first one weighs 60%. It borrows another USD 200 billion, and its weight rises to $800/1200=67\%$. That has not made it any safer.
+z6u6t|Indexes come in two types, broad and narrow. An **aggregate index** is broad: it covers government bonds, corporate bonds and bonds backed by loans from many issuers at once. A narrow index takes one segment: one country, industry, rating or maturity, or only ESG.
+tllvz|## The primary market: how bonds are sold for the first time
+nkfag|Halvia and its bank choose who to sell to. A **public offering** is open to all investors, with full disclosure of information. A **private placement** goes to a small group of professionals: it is faster, but such a bond is harder to resell.
+wuhe3|It also matters what the bank promises, just as when shares are sold ([[EQ3]]):
+63x9u|- **Underwritten offering**: the bank guarantees the price and buys whatever is not sold. The bank carries the risk.
+ek3aa|- **Best-efforts offering**: the bank only tries to sell the bonds and charges a fee. The risk stays with the issuer.
+mhci0|After that everything depends on the issuer. A well-known investment-grade company borrows often, and the market knows it. A few hours or days are enough: the price is set as a spread over the yield on a government bond. A newcomer with a high-yield rating spends weeks: it visits investors and negotiates covenants.
+zsi9c|Two techniques help regular issuers:
+z01sm|- **Shelf registration**: the documents are registered once, and the bonds are sold in parts under them whenever it is convenient.
+zyhjq|- **Reopening**: instead of launching a new issue, the issuer makes an old one bigger. The terms are the same, the price is today's. More bonds are in circulation, and they are easier to trade.
+7oi36|Governments sell their bonds at auctions, which you will study in [[FI5]].
+x2w9k|## The secondary market: calling a dealer
+4ow9w|Shares trade on an exchange, where everyone can see the orders. For tens of thousands of bonds one common order book does not work: many of them do not trade for weeks. So almost all trading is **over-the-counter (OTC)**, through dealers. A dealer keeps an inventory of bonds and quotes two prices: the bid, at which the dealer buys, and the ask, at which the dealer sells ([[ST9]]).
+dg8gj|The difference between them, the bid–ask spread, shows how easy it is to sell the bond:
+oifwa|| Bond | Bid / ask | Loss if you buy USD 1,000 of par and sell it at once |
+7z2vt|| new government bond | 99.98 / 100.00 | USD 0.20 |
+yk9rb|| Halvia's bond | 96.24 / 96.74 | USD 5.00 |
+ccv7n|| old issue of a small company | 90.00 / 92.00 | USD 20.00 |
+a2v8j|The newest government issue of each maturity is called **on-the-run**. It trades the most, and other bonds are compared with it. Earlier issues are **off-the-run**. Investors pay for being able to sell easily, so the price of an on-the-run bond is a little higher and its yield a little lower.
+ipk6q|The bond and the money change hands not on the day of the trade but on the **settlement date**. **T+1** means one business day after the trade. This is how US government bonds settle, and since May 2024 corporate bonds as well. In the EU the usual period is T+2 until October 2027. Money market securities often settle on the day of the trade.
+hw7wh|?? Two government bonds have almost the same maturity: one was issued yesterday, the other five years ago. The yields are 4.02% and 3.98%. Which is which?
+b502l|=> Yesterday's bond is on-the-run and easier to sell. Investors pay more for that, so its yield is lower: 3.98%.
+lbe96|=> The old bond yields 4.02%: investors are paid extra because it is harder to sell.
+cdrrb|## Bonds and shares side by side
+n9vku|| | Shares | Bonds |
+qa4do|| Securities of one issuer | usually one or two | often dozens |
+n997c|| How often they are issued | one IPO, new issues are rare | all the time: new debt repays old debt |
+1iiz8|| How fast they are placed | an IPO takes months to prepare | investment grade in hours or days |
+b04f3|| Where they trade | mostly on an exchange | mostly through dealers, OTC |
+mm4hu|| Are they easy to sell? | yes, for large companies | only new and large issues |
+brrzv|| Can you see the prices? | yes, at once | not so well, often you have to ask a dealer |
+ydudz|The industry association SIFMA estimates that in 2025 the world had USD 161 trillion of bonds, and all the shares on exchanges were worth USD 158 trillion. The two markets are almost equal, but bonds are split into a great number of small issues. So the average bond trades less often than the average share.
+rzb6q|?? A company has already issued shares and bonds. Why does it come to the bond market for new money more often?
+rpbrj|=> Shares have no maturity, so there is nothing to repay. Bonds mature, and old debt is usually replaced with new debt.
+dqmrw|=> A new bond issue does not make the current shareholders' part of the company smaller.
+yt0bb|High yield :: a rating below BBB−/Baa3: more risk, a higher yield
+2mho0|Aggregate index :: a broad bond index: many issuers, countries and sectors at once
+0wnr0|Shelf registration :: one registration under which bonds are sold in parts at a convenient time
+qepln|- The bond market is divided by issuer, rating, maturity, currency and ESG. Buyers choose a maturity that matches their liabilities.
+9mbd5|- The lower limit of investment grade is BBB− or Baa3. A fallen angel has dropped below it, and some funds must sell.
+vs3zh|- A bond index has more securities, changes more often, gives more weight to those who borrow more, and is hard to replicate.
+5ignj|- Investment-grade bonds are placed in hours or days. High yield takes longer because covenants are negotiated.
+9q7zi|- In an underwritten offering the bank carries the risk of unsold bonds, in a best-efforts offering the issuer does.
+009ia|- Bonds trade through dealers. The narrower the bid–ask spread, the easier it is to sell. On-the-run bonds are the easiest to sell.
+plpl2|> Bonds mature and new ones take their place, so the list is updated every month. Such an index has more securities, not fewer, and it is harder to replicate because many of them hardly trade.
+0j4ky|> BBB− is the last step of investment grade, and BB+ is already high yield. An issuer that has crossed this line downward is a fallen angel. A distressed bond is the debt of a company on the edge of default, but here the rating fell by only one step.
+m14dw|> There are tens of thousands of bonds, and most of them trade rarely, so one common order book does not work. A dealer quotes the prices. An exchange that matches orders is the market for shares.
+ymbgt|> A life insurer pays its clients decades from now, and long bonds match that period. A money market fund or a treasurer may need the money on any day, so they want short securities.
+w2rbq|> The weight is the issuer's share of the market value of all the debt, so whoever borrows more weighs more. Rating and yield do not affect the weight. This is a weakness of such indexes: they hold a lot of debt of the most indebted issuers.
+spllf|> A reopening adds to a bond that already trades, with the same terms but at today's price. A refinancing replaces old debt with new debt, and a private placement is a sale to a small circle of investors.
+qxbfz|> The newest issue is the easiest to sell. Investors pay a higher price for that, and so the yield is lower. Its bid–ask spread is the narrowest, not a wide one.
+5foga|> Below BBB− high yield begins, and the rules of such funds do not allow them to hold it. A fall in rates or a reopening does not change the rating, so nobody has to sell.
+whug9|> An aggregate index covers many sectors and countries at once. A credit-quality index picks bonds of one rating level, and on-the-run means only the newest government issues.
+4sjf0|> The market does not know a newcomer: it meets investors and agrees on covenants, and that takes weeks. A well-known investment-grade company places an issue in hours or days. Auctions are held by governments.
+dx9gb|> You buy at the ask, 955, sell at the bid, 940, and lose 15. The spread as a percentage of par is 1.50, but the question is about money. Half the spread, 7.50, is what you lose in one trade. The wider the spread, the harder the bond is to sell.
+dr17t|%% A company borrows for a month from some lenders and for ten years from others, and a bank itself lives on other people's money. Here you will compare these ways of borrowing, calculate a repo and see why a risky company has to accept more conditions.
+b7ztz|%+ compare a company's sources of short-term money: bank lines, factoring and commercial paper
+xzrtp|%+ name the places where banks themselves get short-term money
+vpj2d|%+ calculate the repurchase price in a repo, the initial margin, the haircut and the variation margin
+bhvgw|%+ explain what a repo is for, what its rate depends on and what risks it has
+ojwax|%+ compare the long-term debt of investment-grade and high-yield companies
+xqtia|## How long to borrow for
+lzond|Halvia needs money for two things. In spring it repairs its ferries and buys fuel for USD 10 million, and in summer it sells tickets and can repay everything. It also needs USD 200 million for new ferries, which will take many years to pay for themselves.
+epd56|For the repairs, a loan of a few months is enough. Short-term debt is usually cheaper, and there is no reason to pay for extra time.
+qe2bk|What if Halvia also buys the ferries with money borrowed for 60 days? Every 60 days it will have to find someone who will lend again. In a bad month nobody will, and there will be nothing to repay the debt with: the money is already in the ferries. This is **rollover risk**, the risk that short-term debt cannot be renewed. So the term of a loan is chosen to match the time the money is needed for.
+zjf8i|## Short-term money from a bank
+4qev6|Halvia does not know exactly how much it will need. Instead of a loan for the whole amount, it arranges a line of credit: the bank sets a limit, and the company takes as much as it needs. The three types of lines from [[CF4]] differ in what the bank promises:
+3kfpv|| Line | What the bank promises | How reliable it is for the company |
+n4myu|| **Uncommitted line of credit** | is ready to lend but may refuse on any day | not very; you pay only for what you take |
+23g3r|| **Committed line of credit** | must lend, usually for up to a year | more reliable; you also pay for the unused part |
+rg0he|| **Revolving credit agreement** | must lend for several years: borrow, repay, borrow again | the most reliable; the bank requires covenants |
+veg6z|The charge for the unused part is called a **commitment fee**: the bank keeps the money ready for you.
+fo4w9|>> The limit is USD 10 million, the company takes USD 6 million at 8%, and the commitment fee is 0.5%. The cost for a year is USD $6\times0.08+4\times0.005=0.50$ million.
+z5e3p|A weak company can get a **secured loan** from a bank: a loan against collateral, for example goods in a warehouse. There is also **factoring**: the company sells the invoices its customers have not paid yet, at a discount. The money comes at once, and the buyer collects the debts.
+q7tkp|If the amount is too large for one bank, several banks lend it under one contract. This is a **syndicated loan**: one borrower, many lenders.
+h8eko|## Short-term money from the market: commercial paper
+e2mti|The market lends to a large, safe company more cheaply than a bank does. **Commercial paper (CP)** is a short-term security without collateral: most often for up to three months, and in the US usually for no more than 270 days. It is bought by money market funds and other investors who will need their money soon. Sometimes CP is issued to cover the time until long-term bonds are sold, and this is called **bridge financing**.
+hpacv|>> Kestrel Media, a large company, sells CP with a par value of USD 5,000,000 for USD 4,937,500. In 90 days it will repay USD 5,000,000. The difference, USD 62,500, is the price of the money.
+guk3x|When the paper matures, the company usually issues new CP and uses that money to repay the old one. If the market is scared and nobody buys the new paper, rollover risk becomes real. So rating agencies and investors expect the issuer to have a **backup line of credit**: a bank has committed to lend if the CP cannot be renewed.
+rglhp|!! CP is cheap, but not everyone can use it. A small company or a company with a weak rating is left with banks, collateral and factoring.
+rbca8|## Where banks themselves borrow
+aw4f1|A bank makes loans for years, but the money for them is borrowed for a short time and from many sources at once:
+3ucl7|- **Deposits**. The money in checking accounts, **demand deposits**, is the cheapest, but it can be taken out on any day.
+twoax|- **Certificate of deposit (CD)**: a deposit for an agreed term at an agreed rate. A large **negotiable CD** can be resold to another investor.
+u723h|- **Interbank market**: banks borrow from each other for one day to one year, usually without collateral. The rate at which US banks lend each other money from their accounts at the central bank for one day is the **federal funds rate**. In a crisis banks stop trusting each other, and this source is the first to disappear.
+x5un4|- **Central bank**: lends when nobody else will. It usually costs more than the market.
+ls96r|- CP, just as companies do. There is also **asset-backed commercial paper (ABCP)**: the bank transfers loans to a separate company, and that company issues short-term paper backed by them. The backup line, in case nobody buys the paper, usually comes from the bank itself.
+gbdah|- Repo, which is the subject of the next section.
+bhpwr|The more of a bank's money can leave in a day, the higher its rollover risk.
+ae7yo|## Repo: sell a bond and buy it back
+htlkn|A dealer has government bonds worth USD 10.3 million and needs cash for 30 days. The dealer does not want to sell the bonds for good. A money market fund has USD 10 million of free cash.
+yqay9|Today the dealer sells the bonds to the fund for USD 10 million and commits to buying them back in 30 days for USD 10.04 million. The difference, USD 40,000, is interest. This is a **repurchase agreement (repo)**. In form it is a sale followed by a purchase, in substance it is a loan with the bonds as collateral.
+wjfsf|Here $\text{Cash}$ is the money received, $r$ is the **repo rate**, an annual rate, and $t$ is the number of days. This is simple interest. The higher the rate and the longer the term, the more expensive it is to buy the bonds back.
+6tuuk|KK The rate is 4.8%, and amounts are in USD million: `10` `×` `(` `1` `+` `0.048` `×` `30` `÷` `360` `)` `=` → 10.0400
+lkroh|!! Interest is calculated on the money received, USD 10 million, not on the value of the bonds, USD 10.3 million.
+yvczj|The same deal has two names:
+i2yo6|| Who it is | the dealer: borrows cash, gives the bond | the fund: lends cash, receives the bond |
+rjo5l|| Why | to borrow more cheaply than without collateral | to invest cash against collateral or to get a bond it needs |
+avykp|## Extra collateral: haircut and margin
+6c9s3|The fund lent USD 10 million and took bonds worth USD 10.3 million. The extra USD 0.3 million is its safety cushion. If the dealer does not return the cash, the fund will sell the bonds, and by that day their price may have fallen. There are two ways to measure the cushion:
+hkqku|>> **Initial margin**: $10.3/10=103\%$. **Haircut**: $0.3/10.3=2.91\%$. This is how much less cash is lent than the collateral is worth.
+x79kq|The riskier the bond and the weaker the borrower, the larger both numbers are.
+k1tph|!! For the haircut, divide by the value of the bond. If you divide by the cash, you get 3%, and that is the wrong answer.
+kb2o1|Prices change, and the cushion may disappear. Then the lender asks for more collateral, the **variation margin**:
+g55qu|Here $\text{Cash}_t$ is the debt with interest as of today, and $\text{Security value}_t$ is today's price of the collateral. If the result is negative, the extra collateral goes back to the borrower.
+ctnfl|>> After 10 days the bonds are worth USD 10.05 million. The debt has grown to $10\times(1+0.048\times10/360)=10.0133$. The collateral must be worth $1.03\times10.0133=10.3137$, so USD 0.2637 million is missing.
+ghonp|?? Bonds worth USD 2,040,000 are used as collateral for USD 2,000,000 of cash. Find the initial margin and the haircut.
+9s6rb|## What the repo rate depends on and what can go wrong
+7nziy|The repo rate moves together with other short-term rates. All else equal, it is lower if:
+nd5kw|- the collateral is safe and easy to sell;
+ygpej|- everyone is looking for this particular bond: then the lender accepts low interest just to get it, and the bond is said to be **on special**;
+ky5ye|- the term is shorter;
+f82f2|- the collateral is handed over to the lender and does not stay with the borrower.
+h56gi|Collateral does not remove all the risk:
+aqfpr|- **Default risk**: the dealer does not buy the bond back, or the fund does not return it.
+qew7a|- **Collateral risk**: the collateral has fallen in price or is hard to sell.
+jphxi|- **Margining risk**: the variation margin is late or calculated wrongly.
+k6eee|- **Legal risk**: a court does not recognize the lender's right to the collateral.
+cd8fg|- **Settlement risk**: the cash or the bonds do not arrive on time.
+8k188|In a **triparty repo** a third party, usually a large bank, holds and values the collateral. There are fewer mistakes, but the risk that the borrower does not pay is still there. A deal without a third party is called a bilateral repo.
+0v67r|## Long-term debt: a safe company and a risky one
+ja1bk|The USD 200 million for the ferries is borrowed for years. The terms depend on the rating.
+e7u54|| What worries the investor | whether the rating will fall | whether there will be enough money to pay, and how much will come back in a default |
+9apt6|| Collateral | usually none | often required |
+9odq0|| Maturity | up to 30 years | usually up to 10 years |
+11spp|| Right to call | less common | often callable |
+bfdq3|| The price moves together with | government bonds | the company's shares |
+bhgib|The last row follows from the risk. A safe company is almost certain to pay, so the price of its bonds is driven by interest rates. For a risky company everything depends on profit, just as it does for the shares.
+rlfhh|A risky company wants the call in case things go well: if its rating rises, the old debt can be replaced with new debt at a smaller spread.
+ws3fi|Instead of bonds, such a company can take a **leveraged loan**: a loan with collateral and a floating rate. It can usually be repaid early at any time.
+losj7|?? A company rated BB expects to be rated BBB in two years. An investor offers a slightly lower rate if the company gives up the call. Should it agree?
+rpnz9|=> With a BBB rating it will borrow much more cheaply. Without the call the old, expensive debt will stay until maturity.
+2xeqm|=> If a higher rating is likely, the right to call is probably worth more than a small cut in the rate.
+z00kq|Variation margin :: \text{Initial margin}\times Cash_t-V_t :: Cash_t is the debt with interest as of today; if negative, the extra collateral goes back
+etq41|Haircut :: how much less cash is lent than the collateral is worth, in percent
+x1mev|Commitment fee :: a charge the bank takes for the unused part of a line
+cm30g|Syndicated loan :: one loan made by several banks together
+kip03|Certificate of deposit (CD) :: a bank deposit for an agreed term at an agreed rate
+y5pdt|Interbank market :: the market where banks borrow from each other for a short time
+ak9ms|Reverse repo :: the same deal from the side that lends cash and receives the bond
+r7uym|Triparty repo :: a repo in which a third party holds and values the collateral
+v2j8n|Leveraged loan :: a loan to a risky company with a floating rate and collateral
+vkyip|- The term of a loan should match the time the money is needed for. Otherwise there is rollover risk.
+1gwpc|- Under an uncommitted line the bank may refuse to lend, under a revolver it must lend for several years. A commitment fee is paid for the unused part.
+9cthw|- CP is cheaper than a bank, but only large, safe companies can issue it, and it needs a backup line.
+6hktv|- A repo is a loan with a bond as collateral. The side that borrows cash has a repo, the side that lends it has a reverse repo.
+dukra|- The repurchase price is calculated on the cash, the haircut on the value of the bond.
+bdcw7|- The repo rate is lower if the collateral is safe, in demand and handed over to the lender, and the term is short.
+oqzh9|- High-yield debt has more covenants, more often has collateral and a call, and has a shorter maturity. Its price behaves more like shares.
+h4603|> Divide the cushion of 20 by the value of the security: 20/520 = 3.85%. You get 4.00% if you divide by the cash, and 104% is the initial margin, 520/500.
+km08h|> Safe collateral lowers the risk, and the lender accepts less interest to get a bond that is in demand. A long term and collateral that stays with the borrower add risk, so the rate rises.
+mqh9u|> Old CP is usually repaid with the money from new CP. If nobody buys the new paper, a bank lends under the backup line. Such a line does not protect against changes in interest rates or exchange rates.
+ohnb6|> Default risk is higher, so lenders demand more protection. Such bonds usually have a shorter maturity, up to 10 years, and the price behaves more like the issuer's shares than like government bonds.
+q25vj|> A reverse repo is the side that lends cash against a security. The side that borrows cash and gives the security enters into a repo. A security is lent without an exchange of cash in a different deal, securities lending.
+glh7b|> 2,000,000 × (1 + 0.05 × 90/360) = 2,025,000. You get 2,100,000 with interest for a whole year, and 2,008,333 with 30 days instead of 90.
+nf4pk|> Under a revolver the bank must lend for several years, up to the limit. With an uncommitted line or an overdraft it can refuse, and it usually does so when the money is needed most.
+nt1qw|> If the rating rises, the company can borrow at a smaller spread and buy back the old, expensive debt. A call does not extend the maturity or turn debt into shares: that would take a convertible bond.
+j1qpa|> The collateral must be worth 1.04 × 5,012,500 = 5,213,000, so 113,000 is missing. You get 100,000 if you forget the interest on the 5,000,000, and 200,500 is the whole cushion, although 87,500 of it is already there.
+zly2i|> Only banks borrow from each other in the interbank market. Large, safe companies also issue commercial paper, and factoring is for companies whose customers owe them money for goods.
+vifi4|%% The government is the largest borrower in a country, and everyone else's rate is measured from its rate. Here you will see why its debt is called almost risk-free and when that is not true, run an auction with real numbers and compare government bonds with corporate ones.
+vmnto|%+ explain why debt in a country's own currency is safer than debt in a foreign one
+f5ia4|%+ compare short-term and long-term government debt and name the types of US Treasury securities
+cjba4|%+ allocate bonds in an auction and find the cut-off yield
+n5xan|%+ tell a single-price auction from a multiple-price auction
+klm3g|%+ say what money repays the bonds of a city, a government agency and an international organization
+5niv6|%+ compare how government and corporate bonds are issued and traded
+nea8m|## Why everyone is measured against the government
+f9fla|Halvia will repay its debt from the money its ferries earn. If the ferries stop sailing, the lenders will go to court and take them. A government is different: there is no collateral, and you cannot sell a country for its debts. Why does it still borrow more cheaply than anyone else?
+d7aur|Because it pays from taxes, and taxes come from the whole economy. If there is not enough money, a government can raise taxes, cut spending or borrow again. The bonds that a national government issues are called **sovereign bonds**.
+yjjtv|In large developed countries the risk of default is almost zero. So the yield on their bonds is taken as the starting point: everyone else pays that yield plus a spread for their own risk. If a four-year government bond yields 3.7% and Halvia's bond yields 6%, the spread is 2.3 percentage points.
+8r65w|But not every government is almost risk-free. It all depends on the currency it has borrowed in.
+09t87|## Debt in your own currency and in a foreign one
+e8huc|A developed country borrows in its own currency: the US in dollars, Japan in yen. Its economy is diverse, taxes are collected reliably, and foreigners are glad to hold its currency. It almost always has the money to pay its debt.
+7eeio|Lenders are unwilling to lend to an **emerging market** country for a long time in its local currency: the currency may lose value. So such a country takes part of its debt in dollars or euros. Taxes come in the local currency, but the debt has to be repaid in dollars. The country cannot print dollars. It can only earn them from exports or take them from its reserves.
+tgiqe|>> A country owes USD 1 billion. The exchange rate was 10 local units per dollar, and now it is 15. In local money the debt has grown from 10 billion to 15 billion, but tax income is the same.
+0pity|Debt in a foreign currency is riskier, so a country has two ratings, and the rating of this debt is often lower than the rating of debt in its own currency.
+7ob46|?? A country exports only oil, and its debt is in dollars. The price of oil falls by half. What happens to the risk of default?
+pzzhz|=> Fewer dollars come in and the reserves melt away, but the payments are the same. The risk rises.
+84g1f|=> Debt in the country's own currency would suffer less: taxes are collected in the same money.
+omjrp|## How long should a government borrow for?
+d5n6z|Short-term debt is usually cheaper, but it has to be renewed all the time. This is rollover risk ([[FI4]]): in a bad year investors will buy a new bond only at a high rate. Long-term debt costs more, but the rate is known for decades.
+48k74|The largest market is the one for US Treasury securities:
+kbatz|| Security | Maturity at issue | How it pays |
+xywtq|| **Treasury bill (T-bill)** | up to one year | no coupon, sold below par |
+65ts7|| **Treasury note (T-note)** | 2–10 years | a coupon every six months |
+1w3to|| **Treasury bond (T-bond)** | 20 and 30 years | a coupon every six months |
+mv2ur|There are also TIPS, whose par value grows with inflation ([[FI2]]), and floating-rate securities.
+dnmn1|According to the theory of Ricardian equivalence ([[EC3]]), it does not matter for the economy whether a government raises money through taxes or debt, or how long it borrows for: people will save in advance for the future taxes. For this to be true, everyone would have to look far ahead, borrow without limits at the same rate as the government, and care about the taxes their children will pay. In real life this is not so, and countries borrow for different terms at once:
+jx2fa|- the market holds short-term securities almost like cash and accepts them as collateral in repos;
+l1mna|- long-term ones reduce rollover risk;
+bgx70|- yields for all maturities serve as a benchmark for corporate bonds;
+nk2j0|- the central bank buys and sells these securities to manage interest rates, and other countries keep their reserves in them.
+eqzfs|## The auction: who gets the bonds
+dvdpy|The finance ministry is selling five-year bonds with a 4% coupon, USD 100 million in total. Buyers send in two kinds of bids:
+p4s7v|- **Non-competitive bid**: I will take this amount at whatever price comes out. The buyer is sure to get the amount, but it is limited.
+k5w3i|- **Competitive bid**: I will take this amount if the yield is not lower than the one I state. If you ask for too high a yield, you get nothing.
+p137b|Non-competitive bids are filled first. Suppose they total USD 10 million. The remaining USD 90 million is given out starting with the lowest yield, because it is the best one for the government.
+ypxaf|| Yield | Price | Amount bid, million | Amount received, million |
+u1exm|The bonds run out in the 4.10% row: 20 million is left, but buyers asked for 40. Each of them gets half of their bid. So 4.10% is the **cut-off yield**. The higher the yield, the lower the price, so this yield goes with the lowest price accepted, 99.55.
+vcpzp|?? Suppose the non-competitive bids are not 10 million but 30 million. What does the cut-off yield become?
+1yttn|=> That leaves 70 million for the competitive bids.
+0uopk|=> The first two rows take all of it: $40+30=70$. The cut-off yield is 4.05%, and bids at 4.10% get nothing.
+b9pyt|## One price for all or a different price for each
+hd6qi|The winners are known. How much will they pay? Countries choose one of two rules:
+ttrr6|- **Single-price auction**: everyone pays the cut-off price, 99.55. This includes those who accepted 4.00% and would have paid 100.
+9a1f3|- **Multiple-price auction**: each buyer pays the price from their own bid: 100.00, 99.78 or 99.55.
+4ufa8|>> For the same 90 million of par, the first rule brings in USD 89.60 million and the second USD 89.84 million.
+l2vbu|The second rule seems better for the government. But the bids would be different: afraid of paying more than others, buyers would ask for a higher yield. With a single price nobody can overpay, so there are usually more bidders, and borrowing costs no more.
+ylgc0|A **primary dealer** is a large bank or dealer that must take part in the auctions and then trades these securities with other investors.
+7mrg2|## A city, an agency and an international bank
+98018|Besides the national government itself, there are other borrowers: cities and regions (non-sovereign governments), agencies set up by the government (quasi-government entities) and international organizations. The names differ, but the question is the same: what will they pay from?
+lb4p7|| Bond | Who issues it | What it is repaid from |
+2x50x|| **General obligation bond** | a city or a region | taxes |
+5y4ie|| **Revenue bond** | a city or a region | the income of one project: a toll road, an airport |
+vzub4|| **Agency bond** | an agency set up by the government, for example for mortgages | its own income, sometimes with government support |
+9faqy|| **Supranational bond** | an organization of many countries, such as the World Bank | repayments of the loans it has made, contributions from its member countries |
+nsq3q|The bonds of US cities and states are called municipal bonds. All else equal, a revenue bond is riskier: everyone pays taxes, but drivers may stay away from one particular road.
+glgpq|Support for an agency can take different forms. If the government has directly promised to pay (an **explicit guarantee**), the risk is almost the same as its own. If the market only hopes that the government will help in trouble (an **implicit guarantee**), the risk is higher.
+49t83|Large supranational organizations are usually rated AAA: dozens of countries stand behind them. They borrow in different currencies, often for development and the environment.
+x5ce8|?? A city is building a bridge and can issue a GO bond or a revenue bond that will be repaid from tolls. On which one will investors demand a higher yield?
+pw9ch|=> On the revenue bond: the money will come only from the cars on this bridge.
+lxt0d|=> The GO bond is repaid from all the city's taxes, so its risk is lower.
+ff847|## Government and corporate debt side by side
+0hxpi|| | Government | Company |
+bex8l|| How bonds are placed | regular auctions on a schedule | through banks, when money is needed |
+izw72|| Price at issue | set by the bids at the auction | a spread over the yield on a government bond |
+rmcqe|| How bonds trade | OTC, easily, especially on-the-run | OTC, many issues only rarely |
+a5ypb|| How risk is judged | debt to GDP, reserves, politics | debt to EBITDA, cash flow |
+158t8|| If the issuer does not pay | it is almost impossible to sue | a court case, bankruptcy, sale of property |
+jcha9|The last row explains the main difference. A government's property is protected by **sovereign immunity**: it is almost impossible to sue a government without its consent. So a lender looks not only at whether a country can pay but also at whether it wants to pay. With a company this question does not come up: if the money is there, a court will make it pay.
+2zf4d|!! A country can default even when it has the money: for example, a new government may refuse to recognize an old debt. Ratios will not show you this risk.
+vvwjz|Sovereign bond :: a bond issued by a national government and repaid from taxes
+kwabx|Emerging market :: a developing country; it usually takes part of its debt in a foreign currency
+x9uar|Treasury bill (T-bill) :: a government security for up to one year, without a coupon, sold below par
+tw13p|Competitive bid :: a bid that states a yield; it may not be filled
+35iwi|Non-competitive bid :: a bid with no condition on the price; the amount is guaranteed but limited
+y9zs7|Cut-off yield :: the highest yield accepted at the auction
+1u54m|Multiple-price auction :: each winner pays the price from their own bid
+g6vmj|Agency bond :: a bond of an organization the government set up for one task
+ge436|- A government pays from taxes and gives no collateral. Its yield is the starting point for everyone else.
+b3hw0|- Debt in a foreign currency is riskier: the country cannot print that currency and needs exports and reserves.
+4mcqz|- Short-term debt is cheaper but creates rollover risk. A T-bill pays no coupon and is sold below par.
+qt4z0|- At an auction the non-competitive bids are filled first, then the competitive ones, starting with the lowest yield.
+yml6r|- Single-price: everyone pays the cut-off price. Multiple-price: everyone pays their own price.
+vh73a|- A GO bond is repaid from taxes, a revenue bond from the income of a project.
+kuzst|- With a government both the ability and the willingness to pay matter: it can hardly be forced to pay.
+9ab24|> All the winners pay the cut-off price. It is the lowest of the prices accepted, which means the highest of the yields accepted. Each buyer pays their own price in a multiple-price auction.
+7pn90|> The money comes from one project, the toll road, so this is a revenue bond. A general obligation bond is repaid from taxes, and a supranational bond is issued by an organization of many countries.
+0b5jh|> A government cannot print a foreign currency or collect it in taxes: it comes from exports and reserves. That is why this debt often has a lower rating, although the borrower is the same.
+q6nx0|> A non-competitive bid is filled first, at whatever price comes out. A competitive bid may not be filled, and the higher its yield, the smaller the chance.
+ktlgi|> The World Bank was created and is financed by many countries, so its bonds are supranational. A sovereign bond is issued by one government, and an agency bond by an organization that one government set up.
+j5i5z|> Short-term debt has to be borrowed again and again, and the rate may have risen by then. Call risk and prepayment risk are the lender's risks: the money may be returned before maturity.
+nmtew|> A court will force a company that has money to pay, but a government can hardly be forced: it is protected by sovereign immunity. The size of the debt and the growth of the economy matter for both.
+34r5h|> A T-bill is issued for up to one year without a coupon, and the income is the difference between par and the purchase price. A coupon every six months is paid by T-notes and T-bonds.
+x86hr|> After the non-competitive bids 180 million is left. The bids at 3.00% and 3.10% take 150, and another 30 comes from the 3.20% bids, so this is the cut-off. The weighted average of the three is 3.07%, but in a single-price auction everyone gets the cut-off yield.
+hj2x2|> The agency itself pays, and help from the government is only expected, so investors ask for a little extra for the risk. The yields would come closest to each other with an explicit guarantee.
+c2mgc|> Developed countries sell bonds at regular auctions, and the new issues are the most liquid ones in the market. It is companies that sell through banks, and their yield is quoted as a spread over the government yield, not the other way around.
+qmo41|%% A year ago Halvia's bond cost USD 1,000, and now it costs USD 964.90. Here you will calculate this price yourself, including between two coupon dates, and see why some bonds lose only a little when rates rise and others lose a lot.
+du4hv|%+ calculate the price of a bond on a coupon date from its yield-to-maturity
+o8h5j|%+ find the accrued interest, full price and flat price between coupon dates
+48r6c|%+ explain how the price depends on the yield, the coupon and the maturity
+6enud|%+ describe how the price changes as maturity gets closer
+10tcv|%+ use matrix pricing to value a bond that does not trade
+r3tsa|## What future payments are worth
+iteqs|Halvia will pay USD 2.5 on every USD 100 of par eight more times, and in four years it will repay the 100 itself. For this risk the market wants 6% a year. How much should you pay for all this today?
+dooof|Discount each payment to today ([[ST7]]) and add them up:
+wk925|Here $PMT$ is one coupon, $FV$ is par value, $N$ is the number of coupons left, and $r$ is the yield the market requires for one coupon period (the **market discount rate**). The larger $r$ is, the cheaper the bond.
+qydi9|The coupon is paid every six months, so you count in half-years:
+wpfhz|| | Per year | Per half-year |
+cvgg0|| Coupon | 5 | 2.5 |
+leowv|| Yield | 6% | 3% |
+1aiwz|| Periods | 4 | 8 |
+rg3lh|The price is 96.49, that is, USD 964.90 for a bond with a par value of USD 1,000. The minus sign means that you pay this money out.
+p18u6|!! All three numbers change at once: divide the coupon and the rate by two, and multiply the years by two.
+q73mh|?? Three years are left, the coupon is 6%, and the market wants 8%. Find the price if the coupon is paid once a year and if it is paid every six months.
+dbkpf|=> Once a year: `3` `N`; `8` `I/Y`; `6` `PMT`; `100` `FV`; `CPT` `PV` → −94.8458.
+31qgw|=> Every six months: `6` `N`; `4` `I/Y`; `3` `PMT`; `100` `FV`; `CPT` `PV` → −94.7579.
+32w4f|## Where the discount comes from
+j31zc|Every six months the market wants USD 3 on each USD 100, but Halvia pays 2.5. Each time 0.5 is missing. What are eight such shortfalls worth today?
+zg4xh|This is exactly how far the price is below par: $100-3.51=96.49$. A discount is not a gift, it is compensation for a coupon that is too low. If the coupon is higher than the market wants, it is the other way around: the investor pays extra for the extra money.
+2ciw3|| The market wants | The 5% coupon is | Price | The bond trades at |
+4vpqk|| 4% | higher | 103.66 | a premium |
+1vujm|| 5% | the same | 100.00 | par |
+eg650|| 6% | lower | 96.49 | a discount |
+bvsji|| 7% | lower still | 93.13 | a discount |
+57r1b|It works in reverse too. If the price is above 100, YTM is below the coupon rate, and there is nothing to calculate.
+0guuk|## The seller wants their share of the coupon
+m0wng|Halvia pays coupons on March 15 and September 15. The price of 96.49 is for March 15, but you are buying on May 15. In September you will receive the whole coupon, 2.5, although the seller owned the bond for two of the six months. You pay the seller's share right away, when you buy. This is **accrued interest (AI)**:
+qtriu|Here $t$ is the number of days since the last coupon, and $T$ is the number of days between coupons. The more days have passed, the larger AI is. Count up to the settlement date ([[FI3]]), not up to the day of the trade.
+en86r|The terms of the bond say how to count the days. This is the **day count convention**. Two conventions are the most common:
+ltqhg|| Rule | How days are counted | March 15 → May 15 | AI |
+oshad|| **30/360**, usual for companies | every month has 30 days | 60 of 180 | 0.8333 |
+u8l6e|| **Actual/actual**, usual for governments | by the calendar | 61 of 184 | 0.8288 |
+2wzct|## Full price and flat price
+g5rjv|How much will you pay in total on May 15? Take the price on March 15 and let it grow for two months at the same rate, 3% per six months. You get the **full price** (or dirty price):
+ut5os|Here $PV$ is the price on the last coupon date, and $r$ is the yield per period. The more days have passed, the higher the full price.
+4o1dp|The seller's share of the coupon is inside this amount. Take it out, and what remains is the **flat price** (or clean price):
+52aku|The dealer will quote 96.61, but you will pay 97.45. Why are there two prices? The full price rises every day and then drops by the size of the coupon on the day it is paid, although nothing has happened in the market. The flat price does not jump like this, so that is the price dealers quote.
+jnkkk|!! The full price uses a power. AI is just a share of the coupon, counted by days, without discounting.
+t13gv|?? A dealer quotes a bond at 101.30. The coupon is 4%, paid once a year, and 90 days out of 360 have passed. How much will the buyer pay?
+i7j9b|=> $AI=4\times90/360=1$. The flat price is quoted, the full price is paid: $101.30+1=102.30$.
+uge2k|## Yield up, price down
+dbeqm|Halvia's bond costs 96.49 at a yield of 6%. In one day the market changes its mind:
+kapac|| Yield | Price | Change |
+ghrm9|| falls to 5% | 100.00 | +3.64% |
+pgdqk|| rises to 7% | 93.13 | −3.49% |
+5yjfq|This shows two relationships:
+s8ead|- **Inverse effect**: when the yield rises, the price falls, and the other way around. The payments are fixed in the contract, and only what people will pay for them changes.
+gmgt6|- **Convexity effect**: a fall in the yield raises the price more than an equal rise lowers it. Here it is 3.64% against 3.49%.
+nvh8a|The reason for the second one is that the price graph is not a straight line but a curve. The lower the yield, the more steeply it climbs. This is good for the investor: the gain is a little larger than the loss.
+d18n0|## Which bond will fall the most
+zfyrc|Suppose the yield rises from 6% to 7% on all of these bonds:
+9pt0k|| Bond | Before | After | Change |
+h3p6b|| Halvia: 4 years, 5% coupon | 96.49 | 93.13 | −3.49% |
+t8xou|| 4 years, zero-coupon | 78.94 | 75.94 | −3.80% |
+h584z|| 10 years, 5% coupon | 92.56 | 85.79 | −7.32% |
+9ws66|Here are two more relationships:
+nct0u|- **Coupon effect**: the lower the coupon, the more the price changes.
+qtoqa|- **Maturity effect**: the longer the maturity, the more the price changes. This is almost always true: there are exceptions among very long bonds with a small coupon.
+glknc|Both have the same cause. A distant payment is divided by $1+r$ many times, so a new rate changes it more than a near one. A high coupon returns part of the money early. A zero-coupon bond pays all the money at the very end.
+qr7iw|So a long-term zero-coupon bond reacts the most.
+a4rgd|On the chart, set the coupon to 0% and the maturity to 30 years, and then the coupon to 9% and the maturity to 3 years. Compare how much the price changes when the yield moves by one percentage point.
+2c1z1|## The price goes to par by itself
+c88nl|Now the yield does not change: for all four years the market wants 6%. The price of Halvia's bond still rises. Next to it is the same bond in a market that wants 4%:
+opggy|| Years left | At 6% | At 4% |
+he34z|With every coupon paid, fewer shortfalls are left, and the discount melts away. A premium melts away in the same way. This movement toward par is called the **pull to par**, and the path of the price at a constant yield is called the **constant-yield price trajectory**.
+krlax|!! The rise from 96.49 to 97.29 is not luck and not good news about Halvia. It is part of the promised 6%: the coupons give 5 a year, and the price adds the rest. Only a price above or below this path is news.
+6w4pg|## When there is no price: matrix pricing
+bwyxq|No bond of Orvel Cranes has traded for two months. The bond has four years left and a 4% coupon paid semiannually. There is no price, but there are similar bonds with the same rating: the 3-year ones yield 5.4% and 5.6%, on average 5.5%, and the 5-year one yields 6.2%.
+brgsc|Four years is exactly halfway between three and five, so you take the yield halfway between as well. This is called **linear interpolation**:
+sd29r|Valuing a bond from the yields of similar bonds is called **matrix pricing**.
+jjqqf|The rate for a new issue is found in the same way, but you interpolate the spread over a government bond, the **required yield spread**. For companies like Halvia it is 2.1 percentage points for 3 years and 2.5 for 5 years, so for 4 years it is 2.3. The four-year government bond yields 3.7%, and investors will ask Halvia for $3.7\%+2.3\%=6\%$.
+69zwp|?? Similar bonds yield 4.0% for 5 years and 4.9% for 8 years. Estimate the yield on a six-year bond.
+nao90|=> Six years is $(6-5)/(8-5)=1/3$ of the way, so take a third of the difference.
+v9kn9|Interpolation :: y=y_1+\frac{N-N_1}{N_2-N_1}(y_2-y_1) :: N is the maturity you need, N₁ and N₂ are the maturities on either side, y stands for the yields or spreads
+qvlvq|Convexity effect :: a fall in the yield raises the price more than an equal rise lowers it
+64ii7|Maturity effect :: the longer the maturity, the more the price reacts to the yield; exceptions are rare
+im3we|Coupon effect :: the lower the coupon, the more the price reacts to the yield
+k1cjx|Day count convention :: the rule for counting the days of accrued interest: 30/360 or actual/actual
+87ndc|Constant-yield price trajectory :: the path of the price to par if the yield does not change
+p3g3m|Required yield spread :: the extra yield over a government bond that the market requires for a bond's risk
+o247n|- The price is today's value of all the payments. With a semiannual coupon, divide the coupon and the rate by two and multiply the years by two.
+y9tz1|- If the coupon rate is below YTM, the price is below par. If it is above YTM, the price is above par.
+z9s7z|- Full price = PV on the last coupon date × $(1+r)^{t/T}$. The flat price is quoted, the full price is paid.
+u21kj|- AI is a share of the coupon, counted by days, without discounting.
+6uidr|- The price changes the most for long bonds with a low coupon. A fall in the yield helps more than an equal rise hurts.
+7bsdk|- If the yield does not change, the price reaches par by maturity.
+jf06m|- Matrix pricing: take the yields of similar bonds and interpolate by maturity.
+zboij|> The flat price is quoted, but the full price is paid: 98.40 + 1.10 = 99.50. The price without the seller's share is 98.40, and you get 97.30 if you subtract the accrued interest.
+otb9o|> A long bond with a low coupon reacts the most: almost all of its money comes at the very end. A 6% coupon returns part of the money earlier, and for the five-year bond even the repayment of par is near.
+ng0r9|> This is the convexity effect: the price graph is a curve, and it goes up more steeply than it goes down. For example, for Halvia's 4-year bond it is +3.64% against −3.49%. The changes would be equal if the graph were a straight line.
+70daz|> `20` `N`; `2.5` `I/Y`; `2` `PMT`; `100` `FV`; `CPT` `PV` → −92.2054. You get 92.28 if you treat the coupon as annual, and 108.18 if you mix up the coupon and the yield: the price is above par only when the coupon rate is higher than YTM.
+nii5s|> At the end only par is repaid, so the premium melts away with every coupon. The price of a discount bond rises toward par, and it stays the same only for a bond that costs exactly 100.
+5jl3p|> Five years is a third of the way from 4 to 7, so take a third of the difference: 3.6% + 0.9%/3 = 3.9%. A simple average gives 4.05%, and you get 4.20% if you count the third from the wrong end.
+tgpk2|> The seller owned the bond for a third of the period: 120/360 × 6 = 2. The buyer's share for the remaining 240 days is 4.00, and 3.00 is simply half of the coupon.
+jduuo|> This jump looks like news, although the market has not changed: a coupon has simply been paid. You can calculate the full price on any day, and the rate is part of it: $PV\times(1+r)^{t/T}$.
+mppp1|> The price on the coupon date is 102.7232. The full price is 102.7232 × 1.05^(90/360) = 103.98. Subtract AI of 1.50, and 102.48 remains. The price on the last coupon date is 102.72, and 103.98 is the full price with the accrued interest still in it.
+1pzt0|> Six years is a third of the way from 5 to 8, so the spread is 150 + 30/3 = 160 bps, and the yield is 3.50% + 1.60% = 5.10%. You get 5.00% with the five-year spread and 5.15% with a simple average of the two spreads.
+32vzg|> An investor pays more than par only if the coupon is higher than the market wants. So YTM is below 5%: the extra 2 will not be returned at the end and eats up part of the coupons. YTM would be above 5% if the price were below 100.
+kxikz|%% Two bonds both yield 6%, but one compounds interest every six months and the other every month, so you will earn different amounts. Here you will learn to compare such yields. Then you will split Halvia's 6% into two parts: the rate at which the country borrows and the payment for the company's own risk.
+demso|%+ convert an annual yield from one compounding frequency to another
+datlp|%+ tell apart the current yield, simple yield, street convention and true yield
+cx0z7|%+ calculate the yield-to-call and find the yield-to-worst
+lslbh|%+ split a yield into a benchmark and a spread and see which of them has changed
+rmqfj|%+ calculate the G-spread and I-spread and explain what the Z-spread shows
+jakfd|%+ find the option-adjusted spread and compare it with the Z-spread
+wy1k1|## Two bonds at 6%
+gckbj|Halvia yields 6% with semiannual compounding: 3% every six months. Another company pays every month and also states 6%: 0.5% a month. Which one will earn you more? See what USD 100 becomes in a year:
+lxm8b|- the other company: $100\times1.005^{12}=106.17$.
+q1voq|The other company is better, although the number is the same. The number of times a year that interest is compounded is called the **periodicity**. You can compare yields only when they have the same periodicity.
+24qf5|To convert one into the other, find how much the money grows in a year. That does not depend on how the yield is written.
+wnmnr|Here $APR_m$ is the annual yield when interest is compounded $m$ times a year, and $APR_n$ is the same yield when it is compounded $n$ times.
+ag22h|KK Halvia with quarterly compounding: `1.03` `yˣ` `2` `=` → 1.0609. The fourth root: `yˣ` `0.25` `=` → 1.0149. For a year: `−` `1` `=` `×` `4` `=` → 0.0596
+r57z0|| Interest is compounded | Halvia's yield |
+ks6t7|| once a year | 6.09% |
+7h1vm|| every six months | 6.00% |
+jsvqm|| every quarter | 5.96% |
+syxbb|| every month | 5.93% |
+87w1m|The money is the same in every row. The more often interest is compounded, the smaller the number itself.
+j0sdw|A yield that is a six-month rate multiplied by two is called a **bond equivalent yield**, or a yield on a semiannual bond basis. The YTM of bonds with a semiannual coupon is usually stated this way.
+1kblp|?? A yield is 4.8% with monthly compounding. Convert it to a bond equivalent yield.
+45poo|=> This is 0.4% a month, and for six months $1.004^6-1=2.4241\%$.
+7n20u|=> Multiply by two: 4.85%. Interest is compounded less often, so the number is larger.
+015zq|## One bond, different yields
+rsoqk|A bond of Kestrel Media costs 104. It has five years left and a 6% coupon paid once a year.
+0ycfl|- **Current yield**: $6/104=5.77\%$. It does not see that at the end you will get back 100 and not 104.
+go0c3|- **Simple yield**: the loss of 4 is spread evenly over the five years and subtracted from the coupon, $(6-4/5)/104=5.00\%$. Interest on interest is not counted. You will meet it mostly with Japanese government bonds.
+b73tb|YTM itself can be calculated on two calendars:
+nn4bj|- **Street convention**: every payment arrives exactly on its date, even if that is a Sunday.
+pc8fm|- **True yield**: a payment due on a weekend or holiday moves to a business day, as it does in real life.
+rs327|In the second case the money comes a little later. So the true yield is never higher than the street convention yield, and the difference is usually tiny.
+fuljo|One more detail is the day count. Companies mostly use 30/360, governments use actual/actual ([[FI6]]). The **government equivalent yield** is a company's YTM restated on an actual/actual basis, to compare it fairly with a government yield.
+6hoaz|## If the issuer can call the bond early
+co74i|Kestrel has the right to call its bond in two years at 101. If it does so, you will receive 101 instead of par, and three years earlier.
+r653r|The **yield-to-call** is calculated like YTM, but $N$ is the time to the call and $FV$ is the call price.
+xhxg9|The result is lower than 5.07%: you lose USD 3 over two years, not 4 over five.
+t5vwq|The **yield-to-worst** is the lowest of the YTM and all the yields-to-call, if there are several call dates. Here it is 4.36%. A cautious investor expects to earn this one.
+adpmo|For a putable bond, the yield-to-put is calculated in the same way: you use the date and the price at which the bond can be sold back. But here the right belongs to the investor, and nobody can force the worst choice on them.
+0a5k0|!! For the yield-to-call you change both the time and the last payment. A common mistake is to leave `100` in `FV`.
+s94ng|?? A bond with a 4% coupon costs 97 and matures in five years. The issuer can call it at 100 in one year or in three. Which of the yields is the lowest?
+iiasr|=> You will receive the discount of 3 in any case. The sooner it comes, the higher the yield.
+xv8zn|=> The lowest one is the YTM, because the wait until maturity is the longest. So it is the yield-to-worst.
+255se|## What Halvia's 6% is made of
+nxh09|A year ago the market wanted 5% from Halvia, and now it wants 6%. What is the reason: the company itself or interest rates in the country?
+35upr|A yield is divided into two parts. The **benchmark** is the yield on a government bond with the same maturity. The **yield spread** is everything above it.
+2c4hn|| | A year ago | Now | Change |
+zqxbc|| Spread | 1.9% | 2.3% | +0.4 |
+88z7y|| YTM of Halvia's bond | 5.0% | 6.0% | +1.0 |
+wnjc2|The two parts move for different reasons:
+o3736|- **Benchmark**: reasons shared by everyone, such as inflation, central bank decisions and economic growth. They are called macroeconomic factors.
+rneqi|- **Spread**: reasons of one particular bond, such as default risk, how easy the bond is to sell and how it is taxed.
+pougw|So 0.6 of this rise comes from rates in the country, and 0.4 comes from Halvia itself: the market is more worried about it than a year ago, or its bond has become harder to sell.
+oc8iq|?? A bond's yield has not changed. But over the same time the benchmark has fallen by 0.8 percentage points. Is all well with the issuer?
+y5h80|=> The sum is the same, so the spread has risen by the same 0.8.
+cyg7a|=> All is not well: the bond has become riskier or harder to sell. You cannot see this from the YTM alone.
+kyy4j|## G-spread and I-spread
+bss0m|Where does the 3.7% come from? There is no government bond with exactly four years left in the market. There is a three-year one at 3.5% and a five-year one at 3.9%. Halfway between them is 3.7%: this is the interpolation from [[FI6]].
+x3mvc|The **G-spread** is the YTM of a bond minus the yield on a government bond with the same maturity:
+g7htb|The **I-spread** is the same, but you subtract the **swap rate** for the same maturity and currency. This is a fixed rate that can be exchanged for a floating rate in the market, and [[DE7]] shows how it works. If the four-year swap rate is 3.95%, the I-spread is $6.0\%-3.95\%=2.05\%$, that is, 205 bps. It is used most often for bonds in euros.
+lg0nm|!! Interpolate first, then subtract. If you take the five-year rate instead of the four-year one, you get 210 instead of 230.
+n0k5f|?? A six-year bond yields 5.7%. Government bonds yield 3.6% for five years and 4.2% for eight. Find the G-spread.
+yvoww|=> For six years: $3.6\%+\frac{1}{3}\times0.6\%=3.8\%$.
+lr1ka|=> G-spread: $5.7\%-3.8\%=1.9\%$, that is, 190 bps.
+871tl|## Z-spread: one spread for every maturity
+jso6q|The G-spread has a weak point. The coupons come in one year and in two years, but everything is compared with one rate. A government, however, pays different rates for one year and for two.
+n26mb|The yield on a zero-coupon government bond for a given maturity is called the **spot rate**, and [[FI9]] covers it in detail. Suppose it is 3% for one year and 4% for two years. A company has issued a two-year bond with a 5% coupon paid once a year. If it were a government bond, it would cost:
+9vh6k|But it is riskier, and the market pays 98.21. The **Z-spread** is a spread $Z$, the same for every spot rate, that makes the sum equal to the price:
+dyslq|Here $CF_t$ is the payment in $t$ years, and $z_t$ is the spot rate for that time. The lower the price, the larger $Z$ is.
+fe06r|Software finds it by trial and error, but you can check the answer yourself. Try $Z=2\%$: $5/1.05+105/1.06^2=98.21$. It matches, so the Z-spread is 200 bps.
+27bo0|## OAS: the spread without the option
+z6yb8|Imagine that Halvia has three identical bonds, except that one is ordinary, the second is callable and the third is putable. The company is the same and the risk is the same, but the Z-spread is different:
+wgcti|| Bond | Z-spread, bps | Why | OAS, bps |
+5o9yg|| Ordinary | 230 | there is no option | 230 |
+gztdb|| Callable | 290 | +60: the investor wants to be paid for the issuer's right | 230 |
+ionx4|| Putable | 200 | −30: the investor accepts less in return for their own right | 230 |
+t4r6v|The **option-adjusted spread (OAS)** is the Z-spread with the value of the option taken out. What is left is the payment for the risk of the company itself and for how easy the bond is to sell.
+f8pto|The value of the option is measured in basis points. For a callable bond you subtract it, so the OAS is smaller than the Z-spread. For a putable bond you add it, and the OAS is larger.
+paxe0|There is also the **option-adjusted yield**: the YTM this bond would have without the option.
+zjd9y|?? Callable bond A has a Z-spread of 250 bps, and the call is worth 70 bps. Ordinary bond B has a Z-spread of 200 bps. Does A pay more for the issuer's risk?
+nb9it|=> For A, $OAS=250-70=180$ bps. B has no option, so its OAS is 200 bps.
+7yfy5|=> No, B pays more. The Z-spread of A is higher only because of the call.
+4mpwm|Yield-to-call :: P=\frac{PMT}{(1+r)^1}+\dots+\frac{PMT+\text{Call price}}{(1+r)^{N}} :: N is the number of coupons until the call date
+acd2v|I-spread :: YTM_{bond}-\text{Swap rate} :: the swap rate for the same maturity and currency
+hmbge|Simple yield :: \frac{\text{Annual coupon}+(100-P)/\text{Years}}{P} :: P is the price; for a premium bond the part in parentheses is negative
+61eon|Periodicity :: how many times a year interest is compounded
+w5gtf|True yield :: YTM on the real calendar, where a payment due on a weekend or holiday moves to a business day
+xnr1d|Street convention :: YTM calculated as if every payment arrived exactly on its date
+hp5mg|Simple yield :: the coupon plus one year's part of the discount (or minus one year's part of the premium), divided by the price
+oe6mp|Yield-to-call :: the yield if the issuer calls the bond on the first or another call date
+nte5e|Yield spread :: the part of a yield above the benchmark: payment for the risk and inconvenience of this bond
+gl3c0|I-spread :: the spread over the swap rate for the same maturity and currency
+ijpcr|Option-adjusted yield :: the YTM a bond would have without its embedded option
+erej4|Government equivalent yield :: YTM restated from 30/360 to actual/actual to compare it with a government bond
+xp4xb|- Compare yields only when they have the same periodicity. The more often interest is compounded, the smaller the number.
+kmxsa|- The current yield does not see the difference between the price and par. The true yield is not higher than the street convention yield.
+9favb|- Yield-to-call: use the time to the call and the call price. The yield-to-worst is the lowest of all.
+xi1jr|- The economy moves the benchmark. The issuer and its bond move the spread.
+02qgl|- The G-spread is measured from a government yield and the I-spread from a swap rate, both at one point. The Z-spread is added to all the spot rates at once.
+k1r72|- Callable: the OAS is smaller than the Z-spread. Putable: it is larger. Compare bonds with options by OAS.
+6jnx9|> The rate is 4% for six months and 1.04^0.5 − 1 = 1.98% for a quarter, and × 4 gives 7.92% for a year. Interest is compounded more often, so the number is smaller. The yield with annual compounding is 8.16%: 1.04² − 1.
+uhvzu|> The investor receives 40 of the 180 for the call and not for the issuer's risk. Subtract it: 180 − 40 = 140. The value of the option is added for a putable bond, and 180 would be the OAS of a bond without an option.
+6bmwn|> A yield is the benchmark plus the spread. The spread is the same, so it is the benchmark that has risen by 50 bps, and the benchmark depends on the whole economy. Problems with the issuer or poor liquidity would have made the spread wider.
+6vdn7|> The Z-spread is added to the rate for every maturity, and each payment has a rate of its own. The G-spread and I-spread compare the yield with only one point: the government yield or the swap rate for the bond's maturity.
+va9fw|> The issuer decides when to call the bond and will choose what is best for itself. The yield-to-worst is the lowest of the YTM and all the yields-to-call. The YTM alone assumes that there will be no call, and the current yield ignores the amount repaid at the end.
+t4oba|> Seven years is 2/5 of the way from 5 to 10: 3.0% + 0.4 × 1.0% = 3.4%, and the spread is 5.6% − 3.4% = 2.2%. You get 260 if you subtract the five-year rate, and 210 if you take the simple average, 3.5%.
+ojj7x|> For the right to sell the bond back, the investor accepts a smaller spread. Take this right away, and the spread becomes larger. The OAS is smaller than the Z-spread for a callable bond and equal to it for a bond without an option.
+gdscq|> The I-spread is the YTM minus the swap rate for the same maturity. The G-spread is measured from a government bond, and the Z-spread from the whole spot curve at once.
+j05te|> To the call: `3` `N`; `106` `+/-` `PV`; `7` `PMT`; `102` `FV`; `CPT` `I/Y` → 5.4116. The YTM is higher, 5.79%, so the worst one is the yield-to-call. The current yield is 6.60%, 7/106, and it does not see the loss of the premium.
+lb8y5|> The spread was 5.2 − 3.0 = 2.2 and is now 5.6 − 3.7 = 1.9. The market asks for less to bear the risk of this bond. The yield rose only because rates in the country went up.
+1nmfm|> The true yield takes into account that a payment due on a weekend or holiday arrives on the next business day. The same money comes a little later, so the yield is slightly lower. If no payment falls on such a day, the two numbers are the same.
+eibe2|%% If the coupon changes every six months, nobody knows the future payments, and you cannot calculate the usual YTM. Three-month securities, on the other hand, state their yields by rules of their own, and there are two sets of rules. Here you will learn to value the first kind and to compare the second kind fairly.
+f3ow1|%+ explain when a floating-rate bond costs more than par and when it costs less
+6j2t4|%+ calculate its price and find the discount margin
+gcboh|%+ say which of its risks is close to zero and which one remains
+eqoey|%+ calculate the price and yield of a money market security from a discount rate and an add-on rate
+pgafy|%+ use the bond equivalent yield to compare securities quoted under different rules
+rrnxi|## A coupon that keeps up with the market
+y1nbi|Imagine that Halvia has issued a different bond: it has two and a half years to maturity and a floating coupon of MRR + 1.50%, paid every six months. Such a bond is called a floating-rate note, or FRN ([[FI1]]). How much will you receive for the next six months if the market rate is now 4%?
+amcow|- $MRR$ is the **market reference rate**, a market interest rate such as SOFR. It changes.
+t1mln|- $QM$ is the **quoted margin**, the margin written in the contract. It does not change until maturity.
+2h05t|- $m$ is the number of payments a year, and $FV$ is par value.
+ywif2|The rate for each half-year is usually set at its start, and the money is paid at the end. Then a new MRR is taken, and everything repeats. If interest rates in the country have gone up, the next coupon will go up too.
+y1se3|?? An FRN pays MRR + 0.8% quarterly and has a par value of USD 1,000,000. At the start of the quarter MRR went up from 3.0% to 3.6%. How much will you receive at the end of this quarter?
+9iz3b|=> The new rate applies: $(3.6\%+0.8\%)/4=1.1\%$, that is, USD 11,000.
+l4uk2|## When an FRN does not cost 100
+8tjo9|Six months have passed, and the market is more worried about Halvia. For this risk it now wants MRR + 2.00%, but the contract still says 1.50%. The bond pays half a percentage point a year too little, so nobody will pay 100 for it.
+hx7p0|The margin that the market requires today is called the **discount margin (DM)**, or required margin. On the day when the coupon is updated (the **reset date**), the price depends only on which margin is larger:
+gvkgg|| | What has happened | Price |
+75n1f|| QM = DM | the risk is the same as at issue | 100 |
+st1et|| QM < DM | the risk has risen, the margin is too small | below 100 |
+reqlj|| QM > DM | the risk has fallen, the margin is generous | above 100 |
+boa1b|MRR is not in the table. It is part of both the coupon and the rate the market wants, so it has almost no effect on the price. “Almost,” because until the next reset date the coupon is already set and does not react to new rates. And if the contract has a cap ([[FI2]]), at some point the coupon will stop rising, and interest rate risk will return.
+yzsr8|!! “An FRN has no risk” is wrong. It has almost no interest rate risk, because the coupon keeps up with rates. Credit risk remains: QM is fixed in the contract and does not keep up with the market's fears.
+vp7rl|?? An FRN has a quoted margin of 0.9%. The issuer's rating has been raised, and the market is now satisfied with a margin of 0.6%. Over the same time MRR has gone up from 3% to 5%. What has happened to the price?
+1e4ou|=> QM is larger than DM, so the price is above 100.
+7l6vt|=> The rise in MRR does not matter: it raised the coupon and the rate the market wants by the same amount.
+gnqhh|## How to calculate the price
+xa0pl|Nobody knows what MRR will be in a year. So you assume that it stays at today's level forever. Then the FRN turns into an ordinary bond from [[FI6]]:
+10xav|- the coupon per period is $\frac{(MRR+QM)\times FV}{m}$;
+l79fn|- the rate per period is $\frac{MRR+DM}{m}$: the higher it is, the lower the price.
+jea12|Two years are left to maturity, MRR is still 4%, and $DM=2\%$. The coupon is 2.75, and the rate is $(4\%+2\%)/2=3\%$.
+gbz8p|Now test what you have read about risk. For comparison, take a bond with the same maturity and risk but with a fixed coupon of 5.5%:
+spriv|| What has changed | Fixed coupon | FRN |
+w02u1|| nothing | 99.07 | 99.07 |
+jte3s|| rates in the country have gone up by 1% | 97.25 | 99.08 |
+t4ckz|| the margin for risk has gone up by 1% | 97.25 | 97.25 |
+e55um|Higher rates hurt only the first bond. The issuer's higher risk hurt both of them equally.
+h58py|The interest rate risk has not disappeared, though. The issuer has taken it on: when rates rise, its payments rise too. A weak company will find it harder to pay, so your credit risk may even grow.
+hqpdu|## What margin the market wants
+g4zsq|Sometimes it is the other way around: you know the price, 98.50, and need to find the margin.
+umg57|This is the rate for six months, that is, $(MRR+DM)/2$. Two steps are left:
+q0zz7|1. For a year: $3.1550\%\times2=6.31\%$.
+asn48|2. Subtract MRR: $6.31\%-4\%=2.31\%$. This is DM.
+1cn37|DM is larger than QM (1.5%), and the price is below 100. Everything fits.
+cf9qd|!! Do not forget to subtract MRR. The 6.31% is the whole yield, including the market rate, and not the margin.
+amsoq|## Securities for a few months: rules of their own
+enn1u|T-bills, commercial paper, deposits, CDs and repos all belong to the **money market**: their maturity at issue is up to one year. Their yields are not calculated like YTM:
+qdu4w|1. Interest is simple. There is only one payment, so there is no interest on interest.
+zqy9z|2. A year has 360 or 365 days, depending on the market. In the US, 360 is usual for these securities.
+o2xmp|3. The rate is stated in one of two ways: as a percentage of the money invested or as a percentage of par. The same number means different things.
+su9wf|So 4% on a deposit, 4% on a T-bill and a YTM of 4% are three different yields. To compare them, you need to put them all on the same basis.
+nhdso|## Add-on rate: based on the money invested
+9k65s|You have deposited USD 2,000,000 for 60 days at 4.5%, and the year has 360 days. Interest is calculated on what you put in:
+qvap9|A rate like this is called an **add-on rate (AOR)**: interest is added to the amount. Rates on deposits, CDs and repos are stated this way. If you know both amounts, you can work back to the rate:
+w9p5f|Here $PV$ is what you invested, $FV$ is what you received, $Days$ is the term in days, and $Year$ is 360 or 365. What you earned is divided by what you invested, so the add-on rate gives a fair picture of the investor's return.
+9ip7s|Sometimes you know the amount at the end and need the amount today. Then you divide:
+x4yxj|>> A CD will pay USD 500,000 in 90 days, the add-on rate is 4%, and the year has 360 days. Today it costs USD $500000/1.01=495050$.
+22oyb|## Discount rate: based on par
+0n3da|T-bills and commercial paper are sold below par, and the rate tells you how big the discount is. The rate for a year as a percentage of par is called the discount rate, and this way of quoting is called a **discount rate basis**:
+411jb|Here $DR$ is the discount rate. The higher it is, the bigger the discount and the lower the price.
+enjvr|>> A T-bill has a par value of USD 10,000,000, 91 days to maturity and $DR=2.25\%$. The year has 360 days.
+up0y2|KK In USD million: `10` `×` `(` `1` `−` `91` `÷` `360` `×` `0.0225` `)` `=` → 9.9431
+vo6v2|You pay USD 9,943,125, and in 91 days you receive 10 million. You earn USD 56,875, but you have invested less than 10 million. So your true return is higher than 2.25%: the add-on rate here is $\frac{360}{91}\times\frac{56875}{9943125}=2.26\%$.
+rudg5|If you know both amounts, you can work back to the discount rate. What you earned is divided by par, not by what you invested:
+9cxrs|>> The same T-bill: $\frac{360}{91}\times\frac{56875}{10000000}=2.25\%$.
+pqbcz|!! The discount rate here is not the discount rate from [[ST7]]. You do not divide by $1+r$: the discount is simply subtracted from par.
+e5r64|## Which one pays more: the same basis for both
+e1dl0|Commercial paper (CP) for 180 days has a discount rate of 4.00% and a 360-day year. A CD for the same 180 days has an add-on rate of 4.05% and a 360-day year. Which one is better for you?
+xnoc8|Convert both yields to a **bond equivalent yield (BEY)**, an add-on rate for a 365-day year.
+qzuw0|1. CP: the price is $100\times(1-0.04\times180/360)=98$.
+xl6nb|3. The CD already has an add-on rate, so you change only the year: $4.05\%\times\frac{365}{360}=4.11\%$.
+bewvl|The CP is better, although its number is smaller. And if the numbers, the terms and the years are the same, the security with a discount rate is always better: the discount is calculated on the whole par value, but you invest less.
+2ziel|!! “Bond equivalent yield” has two meanings. For bonds it is the six-month yield multiplied by two ([[FI7]]). For securities of up to one year it is a simple rate for 365 days.
+9kdxu|To compare a security of up to one year with a bond, turn the simple rate into an effective one: imagine that you invest again and again on the same terms. This CP turns 98 into 100 in 180 days, and a year has 365/180 such periods, which is its periodicity ([[FI7]]). You get $(100/98)^{365/180}-1=4.18\%$ a year. The YTM of bonds is stated with semiannual compounding, so convert once more: $2\times(1.0418^{1/2}-1)=4.14\%$. Now you can compare this number with a YTM.
+5wu3m|?? A 180-day T-bill has a discount rate of 3.6%, and the year has 360 days. Find the BEY.
+vb5ja|=> Price: $100\times(1-0.036\times0.5)=98.20$.
+c454a|Bond equivalent yield :: BEY=\tfrac{365}{Days}\cdot\tfrac{FV-PV}{PV} :: for securities of up to one year; multiply a 360-day add-on rate by 365/360
+rdg49|Discount rate from the price :: DR=\tfrac{Year}{Days}\cdot\tfrac{FV-PV}{FV} :: the amount earned is divided by par, not by the amount invested
+arnqd|Reset date :: the day when a new market rate is put into the coupon
+7wgat|- The coupon of an FRN is MRR plus the quoted margin. QM is fixed in the contract and does not change.
+ixdx9|- If QM is larger than DM, the price is above 100. If it is smaller, the price is below 100.
+ctu6s|- An FRN has almost no interest rate risk, but it does have credit risk.
+6c8wa|- Price of an FRN: assume a constant MRR, a coupon of $(MRR+QM)/m$ and a rate of $(MRR+DM)/m$.
+mlcxt|- An add-on rate is based on the money invested, a discount rate on par.
+5d6n2|- To compare securities of up to one year, find PV and convert everything to an add-on rate for 365 days.
+dznda|- When the numbers are the same, a discount rate is better for the investor than an add-on rate.
+6pds4|> The bond pays a margin of 1.20%, but the market would be satisfied with 0.90% for this risk. Investors pay extra for the additional 0.30% a year, so the price is above 100. It would be below par if the market required more than the contract gives.
+3k27n|> The discount is calculated on par: 1,000,000 × (1 − 0.04 × 180/360) = 980,000. You get 980,392 if you treat the 4% as an add-on rate and divide by 1.02, and 960,000 if you subtract the discount for a whole year.
+r6xae|> What you earn is divided by what you invest: 1.5/98.5 × 365/90 = 6.18%. If you divide by par, you get 6.08%, and with a 360-day year 6.00%. That last one is the discount rate, and it understates the return.
+mnxu8|> If rates have gone up, the next coupon will go up too, so the price stays close to 100. The quoted margin is fixed in the contract and does not change, and an FRN can have any maturity.
+uesfs|> A discount rate is based on par, but you have invested less. For example, 4% for 180 days is a discount of 2 on the 98 invested, or 4.08% a year, while an add-on rate gives exactly 4%.
+df7f8|> The market now wants more for the risk, but the margin in the contract is the same, so the price falls. When the coupon is reset, only MRR is updated, and this does not make up for the higher risk.
+5gkw3|> Interest for 120 days is 5,000,000 × 0.03 × 120/360 = 50,000. You get 5,150,000 if you add interest for a whole year, and 5,049,315 if you use a year of 365 days instead of 360.
+frkxw|> An add-on rate divides what you earn by the money invested, and 365 days is a real year. This is the bond equivalent yield. A discount rate divides by par and understates the return, and the current yield does not work for securities without a coupon.
+v0gxa|> The coupon is (3% + 1.2%)/2 = 2.10, and the rate is (3% + 1.6%)/2 = 2.3%: `6` `N`; `2.3` `I/Y`; `2.1` `PMT`; `100` `FV`; `CPT` `PV` → −98.8910. You get 101.12 if you mix up the two margins, and the price would be 100 if they were equal.
+7b0po|> CP: the price is 100 × (1 − 0.05 × 90/360) = 98.75, and BEY = 1.25/98.75 × 365/90 = 5.13%. CD: 5.05% × 365/360 = 5.12%, slightly less. You cannot compare 5.00 and 5.05 directly: the first rate is based on par, the second on the money invested.
+qreej|> `4` `N`; `99` `+/-` `PV`; `1.75` `PMT`; `100` `FV`; `CPT` `I/Y` → 2.0127. For a year it is 4.03%, and after you subtract MRR of 2.50%, 1.53% is left. The 4.03% is the margin together with MRR, and 1.00% is the quoted margin: with it the price would be 100.
+kt2qp|%% The market pays different rates for one year, for two and for three, and YTM hides all of this in one number. Here you will calculate the price of a bond more precisely, get the rate for a future year out of today's rates, and see when to invest for the whole time at once and when to do it in parts.
+8rlwe|%+ calculate the price of a bond from spot rates
+f1x21|%+ find the par rate and explain what it means
+erlhl|%+ find spot rates from par rates by bootstrapping
+r9r9s|%+ calculate a forward rate from spot rates and a spot rate from forward rates
+vkv95|%+ calculate the price of a bond from forward rates
+uzbkj|%+ compare the spot, par and forward curves
+ensx2|## Every maturity has its own rate
+7jfrm|In [[FI6]] all the payments of a bond were discounted at one yield. But the market pays 2% for one year and 4% for three years. Why, then, should you use the same rate for a coupon in one year and for par value in three years? It is more precise to give each payment its own rate.
+cxirv|Zero-coupon government bonds give you such rates. Each one will pay back 100, but their prices today are different:
+975wo|| Maturity | Price | Yield per year |
+pzyot|| 1 year | 98.04 | 2% |
+sipon|| 2 years | 94.26 | 3% |
+noa09|| 3 years | 88.90 | 4% |
+mufqw|The yield on a zero-coupon bond for a given maturity is called the **spot rate** (or zero rate). It is written as $z$ with the number of the year: $z_1=2\%$, $z_2=3\%$, $z_3=4\%$. Mark these rates on a chart by maturity and connect the points, and you get the **spot curve**. Government bonds are used so that the rates contain no payment for default risk.
+te7v1|Why do the bonds have to be zero-coupon? Such a bond has a single payment, so its rate belongs to exactly one maturity. A coupon bond has many payments, and its YTM mixes all the maturities together.
+1qqmh|Another useful number is the **discount factor**: the value today of USD 1 that you will receive in $t$ years.
+3tczd|Here they are 0.98039, 0.94260 and 0.88900. The longer the time and the higher the rate, the smaller the discount factor.
+0z1js|## The price of a bond from spot rates
+svg8k|A three-year government bond pays a 5% coupon once a year. How much is it worth? Multiply each payment by the discount factor for its year:
+yluib|| Year | Payment | Discount factor | Worth today |
+n4o9o|| Total | | | 102.96 |
+edpr9|If you add up the rows of the table, you get 102.95, because the numbers in them are already rounded.
+yld6e|This is the **no-arbitrage price** ([[QM4]]). If the bond cost 102, a dealer would buy it and sell each payment separately, as a zero-coupon bond. The dealer would receive 102.96 and make a profit without risk. For a company's bond, a spread for risk is added to each spot rate, and this is the Z-spread from [[FI7]].
+up38d|Now find the YTM of the same bond.
+okl5k|YTM is a kind of average of 2%, 3% and 4%, but it is almost equal to the last one, because 105 of the 115 paid in total comes in the third year.
+bmjn5|## Par rate: the coupon that makes the price exactly 100
+zn10z|A government is issuing a new three-year bond and wants to sell it for exactly 100. What coupon should it set? This coupon is called the **par rate**, and the chart of such coupons by maturity is called the **par curve**.
+47scb|Let the coupon be $c$. The three coupons are worth $c\times(DF_1+DF_2+DF_3)$, par value is worth $100\times DF_3$, and together they must equal 100. This gives:
+1wu37|The coupon is 3.95%. This is slightly less than the three-year spot rate of 4%, because the first two coupons are discounted at lower rates, 2% and 3%.
+up68b|!! You add up the discount factors only in the denominator. The numerator has just the last one, because par is repaid once.
+67j9i|?? Find the two-year par rate from the same spot rates.
+sb9xt|## The way back: bootstrapping
+joxyi|There are few long-term zero-coupon bonds, and coupon bonds trade more often. So the par rates are known, and you get the spot rates out of them. Suppose the par rate is 2% for one year and 2.985% for two. Go from the short maturity to the long one:
+ra423|1. For one year there is a single payment, so $z_1=2\%$.
+5rd21|2. The two-year bond costs 100 and pays 2.985, then 102.985. The first coupon is worth $2.985/1.02=2.9265$.
+dzln2|3. This leaves $100-2.9265=97.0735$ for the last payment.
+2ypeb|4. So $(1+z_2)^2=102.985/97.0735=1.0609$, and $z_2=3\%$.
+teszg|The third year is found in the same way, because $z_1$ and $z_2$ are already known. Every new step builds on the earlier ones, and this is called **bootstrapping**.
+f0tsy|!! Do not discount the first coupon at $z_2$. It has its own rate, the one for one year.
+an0uu|## Forward rate: the rate for a future year
+enrki|You have USD 100 for two years. There are two ways to invest it:
+0wqfd|- for two years at once at 3%: $100\times1.03^2=106.09$;
+s51be|- for one year at 2%, so that you receive 102 and then invest it for another year.
+5x1hd|What rate in the second year would make the results equal? $106.09/102=1.0401$, that is, 4.01%.
+497gc|It is already hidden in today's two rates. This is the **implied forward rate (IFR)**, which you met in [[QM4]]. The general rule is:
+sr53v|Here $A$ is the number of years until the investment starts, $B$ is the number of years until it ends, and $z_A$ and $z_B$ are the spot rates for these maturities. The more the long rate exceeds the short one, the higher the forward rate.
+safos|It is written with two numbers. **0y1y** starts today and lasts one year, so it is simply $z_1$. **1y1y** starts in one year and lasts one year. **2y1y** starts in two years and lasts one year: $1.04^3/1.03^2-1=6.03\%$.
+4c9la|!! The first number tells you when to start, the second for how long. 2y1y is not the same as 1y2y.
+m7uan|?? Find 1y2y: the rate that starts in one year and lasts two years.
+kc0id|=> $A=1$, $B=3$, take the square root: $(1.04^3/1.02)^{1/2}-1=5.01\%$ a year.
+ves6w|## Back from forward rates
+an1vb|Now you know only the forward rates: 2% for the first year, 4.01% for the second and 6.03% for the third. In three years USD 1 will grow to:
+7byic|The three-year spot rate gives the same result, so $z_3=1.12487^{1/3}-1=4\%$. This is a geometric mean ([[QM1]]), not the sum divided by three.
+jt7vm|The price is calculated in the same way: you divide each payment by all the rates that come before it. The bond is the same, with a 5% coupon:
+7h1rz|The result is the same as with spot rates. It could not be different: these are the same rates, only written in another way.
+u508d|!! If the rates are compounded semiannually, count in half-years. With spot rates of 3% for two years and 4% for three, you get $(1.02^6/1.015^4)^{1/2}-1=3.0074\%$ per half-year, and the forward rate is 6.01% a year.
+lz5lw|## All at once or in parts
+b2k29|Halvia is saving for a ferry. It will need the money in three years, and now it has USD 10 million. It can buy a three-year security at 4% and have 11.25 million at the end. Or it can invest for two years at 3% and then for another year at the rate that the market offers at that time:
+1kvob|| Rate in two years | Result of investing in parts, million | Better choice |
+41eht|| 5% | 11.14 | three years at once |
+152t1|| 6.03% | 11.25 | no difference |
+r2s37|| 7% | 11.35 | in parts |
+bqkze|So the forward rate is a dividing line, the **breakeven rate**. If you expect a rate below it, invest for the whole time at once. If you expect a rate above it, invest for a short time and then reinvest.
+lep49|!! The forward rate does not promise that the rate in two years will be 6.03%, and it is not a forecast from the central bank. It only follows from today's prices.
+56bbq|## Three curves side by side
+zal4q|| Maturity | Par | Spot | Forward for the last year |
+f2986|| 1 year | 2.00% | 2.00% | 2.00% |
+zpl85|| 2 years | 2.99% | 3.00% | 4.01% |
+ogft2|| 3 years | 3.95% | 4.00% | 6.03% |
+xyc0j|The spot curve slopes upward, so:
+03yal|- The **forward curve** is above the spot curve. The third year raised the average from 3% to 4%, so that year alone must give much more than 4%.
+tkq0g|- The par curve is slightly below the spot curve, because early coupons are discounted at lower rates.
+16q9q|| Spot curve | Order |
+g6fh7|| slopes upward | forward > spot > par |
+hh3yf|| flat | all equal |
+36hvr|| slopes downward | forward < spot < par |
+w23qq|Usually the curve slopes upward. When the market expects rates to fall, it can also slope downward.
+krdes|Switch the chart to a downward-sloping curve and check that the order is reversed.
+6hljv|?? Spot rates are 5% for one year and 4% for two years. Will 1y1y be above or below 4%?
+06gvg|=> $1.04^2/1.05-1=3.01\%$, below: for the average to fall from 5% to 4%, the second year must give less than 4%.
+bn9q5|Discount factor :: DF_t=\frac{1}{(1+z_t)^t} :: today's price of USD 1 that comes in t years
+wtrie|Price from forward rates :: \frac{PMT}{1+f_1}+\frac{PMT}{(1+f_1)(1+f_2)}+\dots+\frac{PMT+FV}{(1+f_1)\cdots(1+f_N)} :: f are the rates for the first, second and every later year
+gl1sp|Spot rate :: the yield on a zero-coupon government bond for a given maturity
+nlmxv|Discount factor :: the value today of USD 1 that comes after a given time
+8fsh4|Par rate :: the coupon with which a bond costs exactly 100
+5szxo|Breakeven rate :: the rate at which investing for the whole time and investing in parts give the same result
+qp8bu|Forward curve :: forward rates for the same length of time with different start dates
+fjwia|- The spot rate is the yield on a zero-coupon bond. Discount each payment at the rate for its own maturity.
+jbxux|- The par rate is the coupon that makes the price exactly 100: $(1-DF_N)/\sum DF_t$.
+59ic7|- Bootstrapping: go from the short maturity to the long one and discount early coupons at the spot rates you have already found.
+xwibn|- 2y1y starts in two years and lasts one year. A spot rate is the geometric mean of forward rates.
+ih8nb|- The forward rate is a dividing line. If you expect a lower rate, invest for the whole time at once. If you expect a higher one, invest in parts.
+t5ub7|- When the curve slopes upward, forward > spot > par. When it slopes downward, the order is reversed.
+rr597|> Each payment has its own rate: 6/1.03 + 106/1.04² = 103.83. You get 103.77 if you discount the first coupon at 4% as well, and 104.75 if you use the average rate of 3.5% for both payments.
+bmihd|> The rate starts in three years and lasts two: (1.05⁵/1.04³)^(1/2) − 1 = 6.52%. The average of the two rates is 4.50%, but the forward rate is above both of them when the curve slopes upward. You get 6.00% if you simply continue the rise by one more percentage point.
+9mpzs|> A coupon bond pays part of the money early, when rates are lower, so its coupon can be slightly below the last spot rate. The curve above the spot curve in this case is the forward curve, and the curves are identical only when the rate is the same for all maturities.
+ie3ew|> Multiply and take the cube root: (1.03 × 1.035 × 1.046)^(1/3) − 1 = 3.70%. The growth over all three years, without the root, is 11.51%, and 4.60% is the rate for the third year alone.
+3ae3d|> At this rate, investing for the whole time at once gives the same result as investing for a short time and then reinvesting. Nobody guarantees it: in a year the rate can turn out to be anything.
+wg185|> (1 − 0.88)/(0.97 + 0.93 + 0.88) = 0.12/2.78 = 4.32%. The three-year spot rate is 4.35%, and it is slightly higher because the curve slopes upward. You get 12.00% if you forget the denominator.
+ppwye|> The three-year bond already includes the forward rate for the third year. The investor expects less than that, so reinvesting would bring less. Investing in parts would make sense if the investor expected a rate above the forward rate.
+yhmln|> YTM replaces the different rates with one, and the rate for the last payment, which includes par, has the most weight. So YTM is close to the longest spot rate, not to the rate for the first coupon.
+5ytcd|> The third payment is divided by all three rates: 4/1.02 + 4/(1.02 × 1.03) + 104/(1.02 × 1.03 × 1.04) = 102.91. You get 100.15 if you treat these rates as spot rates, and 100 if you decide that the rate is 4% for every year.
+bfb4x|> The first coupon is worth 4/1.03 = 3.8835, so 96.1165 is left for the second payment. (104/96.1165)^(1/2) − 1 = 4.02%. The par rate itself is 4.00%, and on an upward-sloping curve it is below the spot rate. The forward rate for the second year is 5.05%.
+d701e|If an issuer is close to default or has already stopped paying, its debt is called **distressed debt**. It costs far less than par. The usual buyers are hedge funds, described a little further down. They expect to get more back after a court case or a restructuring, which means changing the terms of the debt.
+bb35e|A bond may be needed for a short sale ([[EQ3]]): a dealer receives it in a reverse repo, sells it, then buys it back in time and returns it. All this time the dealer is paid the repo rate on the cash it handed over. So it makes a profit if the bond's price has risen by less than this interest (we ignore other costs here). A central bank uses repos to give banks money or to take extra money away.
+rdp33|!! If the coupon is paid twice a year, count in half-years: divide the spot rate and $Z$ by two. Payment number $i$ is divided by $\left(1+\frac{z_i+Z}{2}\right)^i$.

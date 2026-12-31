@@ -9,7 +9,7 @@
 * consider phase.
 - identify phase.
 - decide and act phase.
-> Situational influences оценивают на фазе consider, вместе с дополнительными источниками совета и альтернативами.
+> Премия, срок и уговоры коллеги — это situational influences, давление обстановки. Его оценивают на фазе consider, вместе с советом со стороны и другими вариантами. На фазе identify собирают факты и выясняют, кого заденет решение.
 ? A manager asks a junior analyst to round reported returns upward, adding that "everyone here does it." The analyst complies without question. Her behavior is *most likely* explained by:
 * situational influences such as authority and peer behavior.
 - a lack of written rules that prohibit inaccurate reporting.
@@ -19,7 +19,7 @@
 * give too much weight to immediate rewards over long-term consequences.
 - give too much weight to the interests of distant stakeholders.
 - overestimate the importance of money in their own decisions.
-> Деньги и престиж сейчас затмевают последствия потом. Своё влияние денег на решения люди как раз недооценивают.
+> Деньги и престиж сейчас заслоняют последствия, которые наступят потом. О тех, кто далеко, люди при этом как раз забывают, а влияние денег на свои решения недооценивают.
 ? An employee breaches a confidentiality law to expose a scheme that is harming thousands of clients. Her action is *best described* as:
 * possibly ethical although illegal.
 - necessarily unethical because it is illegal.
@@ -34,25 +34,25 @@
 * minimum acceptable behaviors expected of members.
 - general principles that express shared values.
 - legal requirements enforced by the courts.
-> Кодекс — ценности и принципы, стандарты — конкретное поведение, ниже которого нельзя.
+> Кодекс — ценности и принципы, стандарты — конкретное поведение, ниже которого нельзя. Это не закон: стандарты пишет сама группа.
 
 @@ ET2
 == quiz
 ? Which statement is a component of the Code of Ethics rather than one of the Standards of Professional Conduct?
-* Practice and encourage others to practice in a professional and ethical manner.
-- Deal fairly and objectively with all clients when making recommendations.
-- Obtain written consent from all parties to additional compensation arrangements.
-> Кодекс — шесть общих принципов. Fair Dealing — Standard III(B), Additional Compensation — Standard IV(B).
+* Set an ethical example and encourage colleagues to follow it.
+- Treat all clients fairly when a recommendation changes.
+- Get written consent from all parties before taking outside pay.
+> Кодекс — шесть общих принципов, личный пример — один из них. Честное отношение ко всем клиентам — стандарт III(B), согласие на плату со стороны — IV(B): там названы действие и условие.
 ? The provision on misconduct, which covers dishonesty and fraud that reflect on professional integrity, is part of the Standard on:
 * Professionalism.
 - Duties to Employers.
 - Integrity of Capital Markets.
-> Standard I: Knowledge of the Law, Independence and Objectivity, Misrepresentation, Misconduct, Competence.
+> Misconduct — это I(D). Стандарт I спрашивает, можно ли верить самому специалисту. Стандарт IV — об обязанностях перед фирмой, стандарт II — о честности рынка.
 ? Under which Standard do the responsibilities of supervisors fall?
 * Duties to Employers.
 - Professionalism.
 - Investment Analysis, Recommendations, and Actions.
-> Standard IV(C). В том же стандарте Loyalty и Additional Compensation Arrangements.
+> Обязанности руководителя — это IV(C), рядом с Loyalty и Additional Compensation Arrangements. Стандарт I — о самом специалисте, а не о его подчинённых.
 ? The provision that requires a member to consider a client's objectives before making a recommendation is part of the Standard on:
 * Duties to Clients.
 - Conflicts of Interest.
@@ -72,7 +72,7 @@
 * faces sanctions that may include suspension from the CFA Program.
 - must pay a fine set in proportion to the number of questions shared.
 - is referred to the local securities regulator for prosecution.
-> Санкции — порицание, приостановка, отзыв права на звание или участие в программе. Денежных штрафов нет.
+> Кандидата могут отстранить от программы CFA на время или навсегда. Денежных штрафов CFA Institute не назначает, а вопросы экзамена — не дело регулятора рынка ценных бумаг.
 
 @@ ET3
 == quiz
@@ -96,21 +96,21 @@
 - acted properly if the manager is hired on merit.
 - acted properly if the gift is reported after the selection.
 > Подарок такого размера во время отбора ставит объективность под сомнение, даже если выбор окажется честным.
-? An adviser tells a client that a bank deposit within the government insurance limit is guaranteed as to principal and interest. This statement is:
+? An adviser tells a client that the principal of a bank deposit is guaranteed up to the government insurance limit. This statement is:
 * not a violation, because it accurately describes the product.
 - a violation, because members may never use the word "guaranteed."
 - a violation unless the adviser also guarantees the client's other investments.
-> Запрещено гарантировать доход там, где гарантии нет. Если она действительно есть, об этом можно сказать.
+> Запрещено гарантировать доход там, где гарантии нет. Вклад в пределах страховки действительно защищён, и сказать об этом — правда. Само слово «guaranteed» не запрещено.
 ? Which use of others' work *most likely* requires no attribution?
 * GDP figures taken from a recognized statistical reporting service.
 - A summary of another firm's industry report in the member's own words.
 - A valuation chart copied from a blog that is open to the public.
 > Факты из признанных статистических источников можно приводить без ссылки. Чужие мысли и графики — нельзя, даже пересказанные.
 ? Which event is *least likely* a violation of the Standard on misconduct?
-* Declaring personal bankruptcy after large medical bills.
+* Paying a fine for speeding on the way to a family event.
 - Drinking alcohol at lunch and then trading for clients.
-- Submitting false travel expenses to an employer.
-> Банкротство само по себе не говорит о нечестности. Если причина — обман, дело другое.
+- Claiming pay from an employer for hours that were never worked.
+> Штраф за скорость ничего не говорит о профессиональной честности. Плата за неотработанные часы — обман работодателя, а торговля после алкоголя ставит под удар деньги клиентов.
 ? A member is asked to value a complex insurance liability, a subject he has never studied. The *most appropriate* action is to:
 * obtain help from a qualified specialist before delivering the work.
 - complete the valuation and state that he lacks experience.
@@ -119,7 +119,7 @@
 
 @@ ET4
 == quiz
-? The finance director of a supplier privately tells an analyst that its largest customer, a listed company, has cancelled 40% of its orders. The news has not been released. Selling the customer's shares on this information would be:
+? The finance director of a supplier privately tells an analyst that its largest customer, a listed company, has canceled 40% of its orders. The news has not been released. Selling the customer's shares on this information would be:
 * a violation, because the information is material and nonpublic.
 - acceptable under the mosaic theory, because it came from a supplier.
 - acceptable, because the listed company did not provide the information.
@@ -133,7 +133,7 @@
 * treat the information as nonpublic and not trade on it.
 - treat the information as public because it was posted online.
 - trade only if the group has more than a few hundred members.
-> Интернет не равен «публично». Доступ ограничен, рынок не знает.
+> «В интернете» ещё не значит «публично»: в группу пускают по приглашению, и рынок о продаже активов не знает. Сколько в ней участников, не важно.
 ? While reviewing a loan application, a bank's credit analyst learns that a listed borrower will miss its earnings forecast. She should:
 * use the information for the loan decision and keep it from the bank's traders.
 - share the information with the bank's traders to protect the bank.
@@ -146,14 +146,14 @@
 > Манипуляция — это ложь или сделки ради искажения цены. Честный отчёт с раскрытием позиции к ней не относится.
 ? Which activity is *least likely* market manipulation?
 * Buying put options to hedge an existing stock position.
-- Placing and cancelling large orders to suggest strong demand.
+- Placing and canceling large orders to suggest strong demand.
 - Paying bloggers to exaggerate a small company's prospects.
-> Хедж имеет экономический смысл и никого не обманывает. Второе — ложные сигналы сделками, третье — ложная информация.
+> Хедж уменьшает риск своей позиции и никого не обманывает. Заявки, которые ставят и тут же снимают, изображают ложный спрос, а оплаченные похвалы блогеров распространяют ложную информацию.
 ? A firm's investment banking department begins advising a listed company on a confidential takeover. To prevent misuse of the information, the firm should *most appropriately*:
 * place the company on a restricted or watch list and monitor trading.
 - inform all employees so that none trades by accident.
 - ask analysts to change their recommendation on the company to neutral.
-> Список с контролем сделок и информационный барьер. Чем больше людей знает, тем выше риск, а внезапная смена рекомендации сама станет сигналом.
+> Компанию вносят в список и следят за сделками с её бумагами. Чем больше людей знает о секрете, тем выше риск, а внезапная смена рекомендации сама станет сигналом.
 ? An unnamed junior employee tells an analyst that "something big" may happen at his company. The information is *most likely* not material because:
 * its source and its effect on the share price are both unclear.
 - it was provided by an employee rather than by a director.
@@ -191,7 +191,7 @@
 * acceptable, because the basis of the returns is disclosed.
 - a violation, because returns must always be shown net of fees.
 - a violation unless the presentation complies with GIPS.
-> Главное — точно, честно и полно. Стандарт рекомендует GIPS, но не обязывает; gross-of-fees можно, если это сказано.
+> III(D) требует, чтобы доходность была показана честно, точно и полно. Доходность до комиссий показывать можно, если это написано. GIPS — совет CFA Institute, стандарт их не требует.
 ? A prospective client shares detailed financial information but decides not to hire the adviser. The adviser must:
 * keep the information confidential.
 - return the information and may then discuss it.
@@ -210,41 +210,41 @@
 
 @@ ET6
 == quiz
-? A member plans to start her own firm. While still employed, she may *most appropriately*:
-* register the new company outside working hours.
-- invite her current clients to join the new firm.
-- copy her employer's client database for later use.
-> Готовиться можно, если это не мешает работе и не вредит работодателю. Переманивать клиентов и уносить данные — нет.
+? A member has accepted a job at a competitor and will start next month. While still employed at her present firm, she may *most appropriately*:
+* finish her projects and say nothing to clients about the move.
+- tell clients that her new firm charges lower fees.
+- save copies of the firm's report templates for use in the new job.
+> До ухода IV(A) требует работать в интересах прежней фирмы. Рассказ о дешёвой новой фирме уже переманивает клиентов, а шаблоны отчётов принадлежат работодателю. Просто сказать клиентам об уходе можно, но только когда о нём знает фирма и по её правилам.
 ? After changing jobs, a manager finds that his personal phone still holds his former employer's client list. He does not have permission to use it. Using the list to win clients would be:
 * a violation of his duty of loyalty to the former employer.
 - acceptable, because the list is stored on his own phone.
 - acceptable, because his employment has ended.
-> Важно, чьи данные, а не чьё устройство. Общеизвестные контакты или то, что помнишь сам, — другое дело.
+> Важно, чьи это данные, а не на чьём они телефоне: IV(A) действует и после ухода. Помнить имена клиентов можно, но их номера ищут в открытых источниках, а не в записях прежней фирмы.
 ? A manager is offered a paid seat on the board of a company held in client portfolios. Before accepting, she should:
 * obtain written consent from her employer.
 - sell the company's shares from all client portfolios.
 - tell her employer after the first board meeting.
-> Additional Compensation Arrangements: письменное согласие **всех сторон** и заранее, потому что вознаграждение может конкурировать с интересами работодателя.
+> Плата со стороны может столкнуться с интересами фирмы, поэтому IV(B) требует письменного согласия **всех сторон** и заранее. После первого заседания уже поздно. Продавать акции клиентов ради своей должности нельзя: решают их цели, а не её удобство.
 ? A firm has a detailed compliance manual, but its supervisors never check whether employees follow it. The supervisors have *most likely*:
 * violated the Standard, because procedures must be enforced.
-- met the Standard, because written procedures exist.
+- met the Standard, because detailed written procedures exist.
 - met the Standard unless a client suffers a loss.
-> Нужны разумные усилия по **обеспечению** соблюдения: обучение, контроль, реакция. Папка на полке не считается.
-? An employee assures his supervisor that a suspicious trade "was an honest mistake." The supervisor should *next*:
-* start an investigation and limit the employee's activities.
-- accept the explanation and note it in the employee's file.
-- report the employee to CFA Institute.
-> Слов сотрудника мало. Сначала выяснить масштаб, на это время ограничить или усилить контроль.
+> IV(C) требует разумных усилий: обучать людей, **проверять** их и отвечать на нарушения. Инструкция, за которой никто не следит, — папка на полке. Ждать, пока пострадает клиент, не нужно: нарушение уже есть.
+? A client complains that her adviser opened a second account in her name without asking. The adviser calls it a misunderstanding. His supervisor should *next*:
+* investigate the complaint and review the adviser's other accounts.
+- accept the explanation, because the client lost no money.
+- ask the client to discuss the matter with the adviser.
+> По IV(C) слов сотрудника мало: надо понять, один ли это случай, и проверить другие его счета. То, что клиентка не потеряла денег, ничего не доказывает, а разговор с самим советником расследования не заменит.
 ? A recommended practice for compliance procedures is to:
 * keep the code of ethics separate from the detailed procedures.
 - combine all ethical principles and procedures in one legal document.
 - distribute the procedures only to employees who ask for them.
-> Кодекс — коротко и понятно, что мы ценим. Процедуры — отдельно и подробно. Вместе их никто не читает.
+> Кодекс коротко говорит, что фирма ценит, а инструкции подробно объясняют, что делать. Вместе выйдет длинный документ, который никто не дочитает. Раздают инструкции всем, а не только тем, кто попросил.
 ? A firm pays its advisers only on the number of trades their clients make. From an ethics viewpoint, a supervisor should *most appropriately*:
 * recommend changing the incentive structure.
 - ask advisers to trade less often in volatile markets.
 - take no action, because pay is outside a supervisor's duties.
-> Система оплаты, которая поощряет лишние сделки, сама создаёт нарушения. Стандарт советует, чтобы стимулы не толкали к неэтичному поведению.
+> Плата за число сделок толкает советовать и те, которые клиенту не нужны. Просьба торговать реже не поможет, пока платят за обратное. Следить, к чему людей подталкивает оплата, — тоже дело руководителя, IV(C).
 
 @@ ET7
 == quiz
@@ -252,22 +252,22 @@
 * assumptions, rigor, timeliness, and objectivity.
 - length, format, and number of citations.
 - agreement with his firm's existing recommendation.
-> Чужой анализ можно использовать, но проверив, на чём он стоит. Согласие с нашим мнением — не критерий качества.
+> Чужим исследованием можно пользоваться, если проверить его допущения, тщательность, дату и независимость автора: этого требует V(A). Ни объём отчёта, ни совпадение с мнением фирмы о его качестве не говорят.
 ? A quantitative strategy was tested only on two years of rising markets. Before recommending it to clients, the member should:
 * test it under different market conditions, including downturns.
 - disclose that past performance does not guarantee future results.
 - wait until the strategy has been used by a competitor.
-> Reasonable basis требует понимать, как модель ведёт себя в плохих условиях. Стандартная оговорка этого не заменяет.
+> V(A) требует понимать, как модель ведёт себя в плохие времена, а её проверили только на хороших. Оговорка о прошлой доходности такой проверки не заменяет, чужой опыт тоже.
 ? The only portfolio manager of a concentrated fund leaves the firm. The firm should:
 * inform clients promptly, because the change may affect the investment process.
-- inform clients in the next annual report.
-- inform clients only if performance deteriorates.
-> Communication with Clients: о существенных изменениях процесса и ключевых людей сообщают сразу.
+- inform clients in the next annual report, together with the fund's results.
+- inform clients only if performance deteriorates under the new manager.
+> Клиенты выбирали фонд ради этого управляющего, а теперь решения будет принимать другой человек. V(B) велит сообщать о такой перемене сразу. К годовому отчёту или к первым убыткам будет поздно: клиент мог бы уйти раньше.
 ? To keep a report brief, an analyst leaves out that the company depends on a single customer for 70% of its sales. This is:
 * a violation, because a significant risk was not communicated.
 - acceptable, because brief reports are permitted.
 - acceptable if the full report will be ready within a year.
-> Короткий формат разрешён, но важнейшие факторы и риски в нём должны быть.
+> Короткий формат разрешён, но главный риск V(B) велит назвать и в нём. Полный отчёт через год не поможет: клиент решает сейчас.
 ? Which statement in a research report is *best described* as fact rather than opinion?
 * "Net debt fell from 420 to 350 during the year."
 - "The company will reduce net debt again next year."
@@ -277,7 +277,7 @@
 * the member's role and the type of investment.
 - the size of the commission the member receives.
 - the number of clients who will read the recommendation.
-> Для индексного фонда и для стартапа глубина разная. Важны роль, стратегия и сложность инструмента.
+> Для фонда на индекс и для молодой компании глубина разная. Важны роль участника, сложность вложения и подход фирмы, а не комиссия и не число читателей.
 ? A member keeps handwritten notes of client meetings and the calculations behind her recommendations. For record retention, these are:
 * relevant records that should be kept.
 - personal papers that may be destroyed after the meeting.
@@ -295,70 +295,70 @@
 * her employer to reassign coverage of the company.
 - her to continue coverage and never discuss work at home.
 - her to change the rating on the company to neutral.
-> Конфликт такой силы лучше **избежать**. Если избежать нельзя, полностью раскрыть. Обещание «дома не обсуждаем» никто не проверит.
+> Такого сильного конфликта лучше **избежать**, а если не выйдет — полностью его раскрыть, VI(A). Обещание «дома не обсуждаем» никто не проверит, а рейтинг без анализа менять нельзя.
 ? Two days before publishing a "sell" report, an analyst sells her own shares in the company. She has *most likely* violated the Standard on:
 * priority of transactions.
 - referral fees.
-- record retention.
-> Клиенты должны успеть действовать раньше аналитика. Собственная сделка до рекомендации — классический front-running.
-? A member receives a fee for referring clients to a tax consultant. The member should disclose the arrangement to clients:
-* before they enter into an agreement for the services.
-- at the end of the year in which the fee is received.
-- only if the client asks about it.
-> До решения клиента, с указанием сути и размера: он должен понимать, сколько стоит совет и насколько он беспристрастен.
+- additional compensation arrangements.
+> Клиенты должны успеть продать раньше аналитика, а она воспользовалась своим советом первой. Это front-running, VI(B). Платы со стороны ей никто не обещал.
+? Before a client signs with a tax consultant, a member tells her that he "may receive some benefit" for the referral. In fact, he gets 10% of the first year's fees. His disclosure is *most likely*:
+* inadequate, because it does not describe the nature and value of the fee.
+- adequate, because it was made before the client signed the agreement.
+- adequate, because the fee is paid by the consultant and not by the client.
+> VI(C) требует назвать суть и размер платы, иначе клиент не поймёт, насколько беспристрастен совет. Время выбрано верно, но слова «some benefit» ничего не объясняют. Кто платит, не важно: плата может войти в цену услуги.
 ? Employees of a bank receive an internal bonus for sending clients to the bank's own brokerage unit. The bonus:
 * must be disclosed, even though the referral stays within the group.
 - need not be disclosed, because no outside party is involved.
 - need not be disclosed if the bonus is not paid in cash.
-> Referral Fees касается и внутренних вознаграждений, и неденежных: клиент должен знать, почему его отправили именно туда.
-? A manager begins advising a start-up that competes with her employer. She should *first* disclose this to:
+> VI(C) касается и неденежной платы, и премий внутри своей группы: клиент должен знать, почему его отправили именно туда.
+? A manager is asked to advise a start-up that competes with her employer. She should *first* disclose this to:
 * her employer.
 - her clients.
 - CFA Institute.
-> Конфликт с интересами работодателя раскрывают работодателю. Клиентам — то, что может повлиять на совет им.
+> Мешает это прежде всего фирме, поэтому ей говорят первой и до начала работы: по IV(A) нужно её согласие. Клиентам раскрывают то, что может повлиять на совет им.
 ? Personal investing by a member is acceptable if:
 * clients are not disadvantaged and the member does not benefit from their trades.
 - the member trades in different securities from those held by clients.
-- the member's trades are smaller than those made for clients.
-> Стандарт не запрещает личные сделки, в том числе в тех же бумагах. Важны очередь, отсутствие вреда и соблюдение правил.
+- the member's trades are smaller than those made for clients in the same securities.
+> VI(B) не запрещает личные сделки, даже с теми же бумагами и любого размера. Важно, чтобы клиент не пострадал, участник не нажился на его сделке, а закон и правила фирмы были соблюдены.
 ? A firm discloses a conflict of interest in technical language on page 60 of a legal document. This disclosure is *most likely*:
 * inadequate, because it is neither prominent nor in plain language.
 - adequate, because it was made in writing before the investment.
 - adequate, because the client signed the document.
-> Раскрытие должно быть заметным и понятным. Формально «написали» — недостаточно.
+> VI(A) требует, чтобы клиент увидел и понял раскрытие. На 60-й странице среди юридических слов он его не заметит, и подпись под договором этого не исправит.
 
 @@ ET9
 == quiz
-? Which résumé entry is *least appropriate* for someone who has passed Level II and is registered for Level III?
-* "Rustam Aliev, CFA (expected 2029)."
-- "Passed Level II of the CFA Program."
-- "Level III candidate in the CFA Program."
-> Частичного или «ожидаемого» звания не бывает. Писать CFA после имени можно только с действующим charter.
-? A charterholder writes on social media under the name "CFA_Trader." This use of the designation is:
+? A person has passed Level III but does not yet have enough work experience for the charter. Which description is *least appropriate*?
+* "Anna Novak, CFA."
+- "I have passed all three levels of the CFA Program."
+- "I am completing the work experience for the charter."
+> Сдать три экзамена мало: звание дают после опыта работы и вступления в CFA Institute. До этого писать CFA после имени нельзя, VII(B). Об экзаменах и опыте можно говорить, потому что это правда.
+? A charterholder posts market comments under the name "CFA_Trader" and does not reveal who she is. This use of the designation is:
 * improper, because it may not be part of a pseudonym.
 - proper, because she holds the charter.
-- proper if her profile also gives her real name.
-> Знак CFA нельзя включать в псевдоним, скрывающий личность.
+- proper, as long as she does not name her employer.
+> Буквы CFA ставят после имени, чтобы было видно, кто носит звание. За псевдонимом этого не видно, поэтому VII(B) не разрешает включать их в него, даже если charter есть. Назван ли работодатель, не важно.
 ? "Our team includes two CFAs with a combined 30 years of experience." The reference to the designation is:
 * improper, because CFA is used as a noun.
 - proper, because the statement is factual.
 - improper, because experience may not be combined.
 > CFA — прилагательное: CFA charterholder. «Two CFA charterholders» было бы правильно.
-? When the proctor announces the end of the session, a candidate continues to mark answers for a few more seconds. The candidate has:
+? Because of a software error, the screen stays open after the exam time has expired. A candidate answers one more question and tells no one. The candidate has:
 * violated the Standard on conduct in the CFA Program.
-- not violated the Standard, because the time was very short.
-- not violated the Standard if the answers were already known.
-> Правила экзамена одинаковы для всех, даже если речь о секундах.
-? In a public speech, a member criticizes CFA Institute's policy on exam fees. The member has:
-* not violated the Standards, because expressing such an opinion is permitted.
-- violated the Standard on conduct as a participant in CFA Institute programs.
-- violated the Standard on misconduct.
-> Спорить с политикой института можно. Нельзя раскрывать содержание экзамена и подрывать его честность.
+- not violated the Standard, because the error was not his fault.
+- not violated the Standard if he already knew the answer.
+> Время вышло для всех, и лишний ответ даёт ему преимущество перед другими. VII(A) требует соблюдать правила экзамена, даже когда их никто не проверяет, а о сбое сказать сотруднику центра.
+? A volunteer on a CFA Institute committee writes in his blog that the CFA Program should cover more accounting. He reveals nothing about the committee's work. He has:
+* not violated the Standards, because he shares only his opinion.
+- violated the Standards, because volunteers may not discuss the program.
+- violated the Standards, because he suggests what the exam will test.
+> Высказывать мнение о программе можно всем, и добровольцам тоже. VII(A) нарушила бы утечка: какие темы выбрал комитет или какие вопросы он готовит. Пожелание изменить программу об экзамене ничего не сообщает.
 ? A member omits a regulatory investigation from her annual Professional Conduct Statement. This omission *most likely* violates the Standard on:
 * conduct as a participant in CFA Institute programs.
 - reference to CFA Institute and the CFA designation.
 - preservation of confidentiality.
-> VII(A) охватывает и ложные сведения в заявлении о профессиональном поведении.
+> VII(A) охватывает и декларацию: промолчать о расследовании — значит обмануть CFA Institute. VII(B) — о том, как пишут о звании, III(E) — о тайне клиентов.
 ? After the exam, a candidate posts: "The formula for modified duration was tested twice." This post is:
 * a violation, because it reveals specific exam content.
 - acceptable, because the formula is in the published curriculum.
@@ -369,19 +369,19 @@
 == quiz
 ? A bank's loan officer learns that a listed borrower is about to default and tells her brother, who sells his shares. The loan officer has *most likely* violated the Standards on material nonpublic information and:
 * preservation of confidentiality.
-- suitability.
-- referral fees.
-> Информация клиента передана без права, и на её основе прошла сделка. Нарушены оба стандарта, хотя сама она не торговала.
+- diligence and reasonable basis.
+- additional compensation arrangements.
+> О беде клиента она узнала на работе и рассказала брату, это III(E). Брат продал акции на закрытой информации, поэтому нарушен и II(A), хотя сама она не торговала. Анализа она не готовила и платы со стороны не брала.
 ? A manager supports company management in a proxy vote in return for the company's pension mandate. The manager has *most likely*:
 * violated the duty of loyalty to his clients.
 - acted properly, because the mandate benefits his employer.
 - acted properly if the vote did not change the outcome.
-> Голос принадлежит клиенту и должен служить ему, а не сделке управляющего.
+> Голос по акциям клиента должен служить клиенту, а управляющий обменял его на новый договор для фирмы. Это III(A). Ни выгода фирмы, ни исход голосования ничего не меняют.
 ? A company pays an analyst a flat fee for a research report. The analyst reaches her own conclusions but does not mention the payment. She has:
 * violated the Standards, because the compensation was not disclosed.
 - not violated the Standards, because the fee did not depend on the rating.
 - violated the Standards, because issuer-paid research is prohibited.
-> Фиксированная оплата эмитентом допустима, но читатель должен о ней знать.
+> Твёрдую плату от компании брать можно, но читатель должен знать, кто заказал отчёт. Умолчание нарушает стандарты, хотя вывод она сделала сама.
 ? The manager of a government bond fund buys speculative corporate bonds to improve weak returns. The bonds rise in price. The manager has *most likely*:
 * violated the Standard on suitability by departing from the fund's mandate.
 - not violated the Standards, because investors earned a profit.
@@ -391,12 +391,12 @@
 * misrepresentation.
 - fair dealing.
 - additional compensation arrangements.
-> Он знал, что цифры завышены, и пропустил. Поведение конкурентов не оправдание.
+> Он знал, что цифры завышены, и всё равно одобрил брошюру: это ложь, I(C), а заодно и нечестный показ доходности, III(D). «Так делают все» — не оправдание.
 ? A finance director threatens to stop inviting an analyst to company meetings unless she removes a critical paragraph. She removes it. The analyst has:
 * violated the Standard on independence and objectivity.
 - acted properly, because access to management benefits her clients.
 - acted properly if the rating itself did not change.
-> Давление может идти и от эмитента. Менять выводы ради доступа нельзя.
+> Давить на аналитика может и сама компания. Убрать критику ради приглашений на встречи — значит потерять независимость, I(B), даже если рейтинг остался прежним.
 ? To meet a redemption, a manager sells illiquid bonds from one client's account to another client's account at an inflated price. The manager has *most likely* violated the Standards on loyalty and:
 * fair dealing.
 - competence.
@@ -406,4 +406,4 @@
 * not violated the Standards.
 - violated the Standard on misrepresentation.
 - violated the Standard on reasonable basis.
-> Источник назван, данные свои, метод понятен. Так и надо.
+> Автор метода назван, поэтому это не плагиат и I(C) не нарушен. Метод она понимает и подставила в него свои данные, значит, есть и разумная основа по V(A).

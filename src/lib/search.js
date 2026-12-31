@@ -1,5 +1,5 @@
-// Поиск по урокам, терминам, формулам, видео и разборам
-import { MODULES, ORDER, BANK, topicOf } from "./content.js";
+// Поиск по урокам, их разделам, терминам, формулам, видео и разборам
+import { MODULES, COURSE, BANK, topicOf } from "./content.js";
 import { VIDEOS } from "./videos.js";
 import { stepsOf } from "./steps.js";
 
@@ -9,11 +9,13 @@ export const fold = (s) => s.toLowerCase().replace(/ё/g, /* raw */ "е");
 let INDEX = null;
 function build() {
   const out = [];
-  for (const id of ORDER) {
+  for (const id of COURSE) {
     const m = MODULES[id];
-    out.push({ k: "m", t: m.ru, x: m.en, sub: `${topicOf(id).ru}, ${id}`, href: `#/m/${id}/0`, w: 4 });
-    const sum = `#/m/${id}/${stepsOf(id).findIndex((s) => s.kind === "sum")}`; // шаг «Формулы и термины»
-    for (const t of m.terms) out.push({ k: "t", t: t.en, x: t.ru, sub: t.ru, href: sum, w: 3 });
+    out.push({ k: "m", t: m.ru, x: [m.en, id, ...m.goals].join(" "), sub: `${topicOf(id).ru}, ${id}`, href: `#/m/${id}/0`, w: 4 });
+    const steps = stepsOf(id);
+    const sum = `#/m/${id}/${steps.findIndex((s) => s.kind === "sum")}`; // шаг «Итоги урока»
+    steps.forEach((s, i) => s.kind === "sec" && out.push({ k: "s", t: s.title.replace(/[*$`]/g, ""), sub: m.ru, href: `#/m/${id}/${i}`, w: 2 }));
+    for (const t of m.terms) out.push({ k: "t", t: t.en, x: t.ru, sub: t.ru.replace(/\$/g, ""), href: sum, w: 3 });
     for (const f of m.formulas) out.push({ k: "f", t: f.name, x: f.note, sub: m.ru, href: sum, w: 2 });
     for (const v of VIDEOS[id] || []) out.push({ k: "v", t: v.title || m.en, x: v.by, sub: `${v.by}, ${m.ru}`, href: `#/videos/${id}/${v.id}`, w: 1 });
   }
@@ -24,7 +26,7 @@ function build() {
   }
   return out;
 }
-export const KINDS = { m: "Урок", t: "Термин", f: "Формула", v: "Видео", b: "Разбор сделки" };
+export const KINDS = { m: "Урок", s: "Раздел", t: "Термин", f: "Формула", v: "Видео", b: "Разбор сделки" };
 
 export function find(q, max = 40) {
   const words = fold(q).split(/\s+/).filter(Boolean);

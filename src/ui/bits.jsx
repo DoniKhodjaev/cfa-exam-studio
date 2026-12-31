@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { Building2, FileText, Gem, GitBranch, Globe, Landmark, Percent, PieChart, Scale, TrendingUp, Check, ChevronLeft, ChevronRight } from "lucide-react";
-import { MODULES, TOPICS } from "../lib/content.js";
+import { Building2, ClipboardCheck, FileText, Gem, GitBranch, Globe, Landmark, Percent, PieChart, Scale, Sprout, TrendingUp, Check, ChevronLeft, ChevronRight } from "lucide-react";
+import { MODULES, TOPIC, placeOf } from "../lib/content.js";
 import { EN, LOCALE } from "../lib/t.js";
 import { useStore, moduleState } from "../lib/store.js";
 
@@ -21,7 +21,7 @@ export const mmss = (s) => {
   const x = String(t % 60).padStart(2, "0");
   return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`;
 };
-export const ruDate = (d, opt = { day: "numeric", month: "long" }) => new Date(d).toLocaleDateString(LOCALE, opt).replace(/\s?г\.$/, "");
+export const ruDate = (d, opt = { day: "numeric", month: "long" }) => new Date(d).toLocaleDateString(LOCALE, opt).replace(/\sг\.$/, "");
 export const dec = (x, d = 1) => (EN ? x.toFixed(d) : x.toFixed(d).replace(".", ","));
 // Английское название под русским; в английской версии оно не нужно
 export const Sub = ({ m, as: As = "small" }) => (EN ? null : <As>{m.en}</As>);
@@ -50,6 +50,7 @@ export function Ring({ value, size = 104, children }) {
 }
 
 const LOOK = {
+  ST: [Sprout, 100],
   QM: [Percent, 24],
   EC: [Globe, 158],
   FS: [FileText, 212],
@@ -60,6 +61,7 @@ const LOOK = {
   AL: [Gem, 44],
   PC: [PieChart, 234],
   ET: [Scale, 128],
+  EX: [ClipboardCheck, 12],
 };
 export function TopicIcon({ code, size = 20 }) {
   const [I, h] = LOOK[code];
@@ -97,16 +99,15 @@ export const State = ({ st, n }) => (
   </span>
 );
 
-// Модули темы: номер загорается после сданного теста
+// Уроки темы: номер загорается после сданного теста
 export function Keys({ code }) {
   const s = useStore();
-  const t = TOPICS.find((x) => x.code === code);
   return (
     <div className="keys">
-      {t.ids.map((id) => {
+      {TOPIC[code].ids.map((id) => {
         const st = moduleState(s, id);
         return (
-          <a key={id} href={`#/m/${id}`} className={`key k-${st}`} title={MODULES[id].ru} aria-label={`${t.ru}, модуль ${id.slice(2)}: ${MODULES[id].ru}, ${STATE_TXT[st]}`}>
+          <a key={id} href={`#/m/${id}`} className={`key k-${st}`} title={MODULES[id].ru} aria-label={`${placeOf(id)}: ${MODULES[id].ru}, ${STATE_TXT[st]}`}>
             {id.slice(2)}
           </a>
         );
@@ -117,9 +118,11 @@ export function Keys({ code }) {
 
 export const KeysLegend = () => (
   <p className="legend">
-    <span className="key k-new" aria-hidden="true" /> не начат
-    <span className="key k-read" aria-hidden="true" /> прочитан
-    <span className="key k-passed" aria-hidden="true" /> тест сдан
+    {Object.keys(STATE_TXT).map((st) => (
+      <span key={st}>
+        <i className={`key k-${st}`} aria-hidden="true" /> {STATE_TXT[st]}
+      </span>
+    ))}
   </p>
 );
 

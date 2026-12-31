@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { MODULES, TOPICS, ORDER, topicOf, getQ, optionOrder, COUNTS, BANK, caseContext } from "../lib/content.js";
+import { MODULES, TOPICS, BASICS, ORDER, COURSE, topicOf, getQ, optionOrder, COUNTS, BANK, caseContext } from "../lib/content.js";
 import { Block } from "./Lesson.jsx";
-import { useStore, setTag, TAGS, errKey, set, PASS } from "../lib/store.js";
+import { useStore, setTag, TAGS, errKey, set, setSettings, PASS } from "../lib/store.js";
+import { skipBasics } from "../lib/plan.js";
 import { startTraining, startExam, startNumeric, startMini, weakTopics, answerNum, numPlaces, pick, goTo, finishRun, tickRun, leftOf, runTitle, startModuleTest } from "../lib/session.js";
 import { Calculator, Clock, Scale, Shuffle, TrendingDown, FileText } from "lucide-react";
 import { VIDEOS } from "../lib/videos.js";
@@ -10,12 +11,12 @@ import { Options, Explain } from "../ui/Question.jsx";
 import { T } from "../lib/inline.jsx";
 import { Head, pct, mmss, plural, useClock, useKeys, ruDate } from "../ui/bits.jsx";
 
+const SKIP = 0.8; // с таким результатом общего теста основы можно пропустить
+
 export function Practice() {
   const s = useStore();
-  const [codes, setCodes] = useState(() => {
-    const done = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
-    return done.length ? done : ["QM"];
-  });
+  const read = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
+  const [codes, setCodes] = useState(read.length ? read : ["QM"]);
   const [n, setN] = useState(20);
   const [timed, setTimed] = useState(false);
   const [filter, setFilter] = useState("all");
@@ -29,12 +30,14 @@ export function Practice() {
       setMsg(filter === "wrong" ? "В этих темах нет ошибок в журнале. Выбери другой набор вопросов." : "Для такого выбора вопросов нет. Добавь тему.");
   };
   const resume = s.run && !s.run.done && Object.keys(s.run.picks).length > 0;
-  const weak = weakTopics(s);
   const all = TOPICS.map((t) => t.code);
+  // пока курс не прочитан, быстрые тренировки берут пройденное
+  const known = read.length > 0 && ORDER.some((id) => !s.lessons[id]?.read), from = known ? read : all;
+  const weak = weakTopics(s, from);
   const quick = [
-    [Calculator, "Расчёты без вариантов", "10 задач, ответ вводишь числом", () => startNumeric({ codes: all, n: 10 })],
-    [Shuffle, "Смешанная", "20 вопросов из всех тем", () => startTraining({ codes: all, n: 20, timed: false, filter: "all" })],
-    [TrendingDown, "Слабые темы", `20 вопросов: ${weak.map((t) => t.ru.toLowerCase()).join(", ")}`, () => startTraining({ codes: weak.map((t) => t.code), n: 20, timed: false, filter: "all" })],
+    [Calculator, "Расчёты без вариантов", "10 задач, ответ вводишь числом", () => startNumeric({ codes: from, n: 10, known })],
+    [Shuffle, "Смешанная", known ? "20 вопросов из прочитанных тем" : "20 вопросов из всех тем", () => startTraining({ codes: from, n: 20, timed: false, filter: "all", known })],
+    [TrendingDown, "Слабые темы", `20 вопросов: ${weak.map((t) => t.ru.toLowerCase()).join(", ")}`, () => startTraining({ codes: weak.map((t) => t.code), n: 20, timed: false, filter: "all", known })],
     [Clock, "Мини-пробный", "30 вопросов за 45 минут, веса как на экзамене", () => startMini(30)],
     [Scale, "Этика", "20 вопросов-ситуаций", () => startTraining({ codes: ["ET"], n: 20, timed: false, filter: "all" })],
     [FileText, "Отчётность", "20 вопросов по МСФО и US GAAP", () => startTraining({ codes: ["FS"], n: 20, timed: false, filter: "all" })],
@@ -43,6 +46,14 @@ export function Practice() {
   return (
     <div className="page">
       <Head title="Практика" sub={`${COUNTS.questions} вопросов с разбором и ${COUNTS.gens} видов расчётных задач, в которых числа каждый раз новые.`} />
+      {!skipBasics(s) && BASICS.ids.some((id) => !s.lessons[id]?.passed) && (
+        <p className="note">
+          Вопросы на этой странице уровня экзамена и на английском. Пока проходишь основы, решай вопросы из них:{" "}
+          <button type="button" className="link" onClick={() => startTraining({ codes: ["ST"], n: 10, timed: false, filter: "all", known: true })}>
+            Тренировка по основам
+          </button>
+        </p>
+      )}
       {resume && (
         <p className="note">
           Не закончено: {runTitle(s.run)}, {Object.keys(s.run.picks).length} из {s.run.ids.length}. <a href="#/run">Продолжить</a>
@@ -311,7 +322,7 @@ function NumAnswer({ q, i, cur }) {
   return (
     <form className="num-form" onSubmit={send}>
       <label className="field">
-        {right.includes("%") ? "Ответ в процентах" : right.includes("bps") ? "Ответ в базисных пунктах" : "Ответ"}
+        {right.includes("%") ? "Ответ в процентах" : right.includes("bps") ? "Ответ в базисных пунктах" : right.includes("USD") ? "Ответ в USD" : "Ответ"}
         <input ref={box} inputMode="text" autoComplete="off" value={v} onChange={(e) => (setV(e.target.value), setMsg(""))} />
         <small>{d ? `Округли до ${d} ${plural(d, "знака", "знаков", "знаков")} после запятой` : "Округли до целого"}</small>
       </label>
@@ -355,7 +366,8 @@ function Summary({ run, s }) {
   const list = run.ids.map((id, i) => ({ q: getQ(id), i, p: run.picks[i] }));
   const ok = list.filter((x) => x.p?.ok).length;
   const pass = run.score >= PASS;
-  const next = run.kind === "module" ? ORDER[ORDER.indexOf(run.m) + 1] : null;
+  const next = run.kind === "module" ? COURSE[COURSE.indexOf(run.m) + 1] : null;
+  const basics = run.topic === "ST";
   const wrong = list.filter((x) => !x.p?.ok);
   return (
     <div className="page quiz">
@@ -367,7 +379,17 @@ function Summary({ run, s }) {
             : "До зачёта нужно 70%. Прочитай разбор ниже, вернись к уроку и попробуй ещё раз: расчётные задачи будут с новыми числами."}
         </p>
       )}
-      {run.kind === "topic" && <p>{pass ? "Тему можно считать закрытой. Ошибки вернутся на повторение завтра." : "Ниже 70%. Начни с модулей, где ошибок больше всего, и повтори тест через неделю."}</p>}
+      {basics && (
+        <>
+          <p>{run.score >= SKIP ? "Основы ты знаешь: можно сразу переходить к программе экзамена. Ошибки из теста посмотри ниже." : "До 80% не хватило. Пройди основы по порядку или хотя бы уроки, в которых были ошибки."}</p>
+          {run.score >= SKIP && !skipBasics(s) && (
+            <button className="btn main" onClick={() => (setSettings({ basics: false }), (location.hash = "#/learn"))}>
+              Пропустить основы
+            </button>
+          )}
+        </>
+      )}
+      {run.kind === "topic" && !basics && <p>{pass ? "Тему можно считать закрытой. Ошибки вернутся на повторение завтра." : "Ниже 70%. Начни с модулей, где ошибок больше всего, и повтори тест через неделю."}</p>}
       <div className="btns">
         {run.kind === "module" && pass && next && (
           <a className="btn main" href={`#/m/${next}`}>
@@ -383,7 +405,7 @@ function Summary({ run, s }) {
           {run.kind === "module" ? "К уроку" : run.kind === "topic" ? "К теме" : "Готово"}
         </a>
       </div>
-      {run.kind === "module" && !pass && (
+      {run.kind === "module" && !pass && VIDEOS[run.m] && (
         <section className="card">
           <h2>Посмотри ещё раз</h2>
           <VideoRows m={run.m} list={VIDEOS[run.m]} />

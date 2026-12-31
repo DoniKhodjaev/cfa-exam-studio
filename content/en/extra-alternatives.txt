@@ -1,13 +1,13 @@
-anueo|> The base is committed capital, not the money called.
-k7e2f|> Fees are lower or absent, but it is a single deal and the decision must be quick.
-ox8iv|> This is the J-curve: costs first, gains from exits later.
-6wkzu|> 9% + 0.6 × (9% − 5%). The 14.4% choice forgets interest on the debt.
-945ng|> 2^(1/5) − 1. An MOIC of 2.0 shows how much was earned but not how fast.
-j82a4|> A start-up has no profit or collateral, so the lender also takes a share of the upside.
-wvh7z|> 2.4/0.06. A rise in the cap rate to 7% would cut the value to 34.3 million.
-1zz4a|> The asset is already built and operating, and its income history is known.
-s81ab|> A positive roll yield means backwardation. Add all three: 6 + 2 + 3.
-gzxic|> Food prices rise with inflation. The liquidity of land is low.
-83i4i|> 3/47. The gain is small because the price would fall much more if the deal failed.
-ax42g|> Only successful funds show their history, so index returns are overstated. Survivorship bias is about failures that disappeared.
-qajp7|> It is convenient and there are no keys to store, but there is a fee and an intermediary.
+fpgn8|> The base is the whole amount committed: 2% × 10 million = 200,000. The 120,000 is 2% of the 6 million already called, and the 80,000 comes from the 4 million not called yet.
+6ad0z|> The fund usually charges less, or nothing at all, on money invested in a single deal. Diversification is lower, not higher: there is only one deal. The investor has to check it alone and quickly, so due diligence is needed.
+40fwo|> The investors paid in 40 and have 37 left: −3/40 = −7.5%. The company did not lose value. Fees and costs caused the loss, and this is how a J-curve begins. You get 0% if you forget about them, and −8.1% if you divide 3 by the 37 invested instead of the 40 paid in.
+y8gm5|> For 80 of its own money, the fund has 120 of debt, a ratio of 1.5: 3% + 1.5 × (3% − 6%) = −1.5%. The debt costs more than the assets earn, so there is a loss instead of a profit. You get 7.5% if you reverse the sign of the difference, and 3% is the return on the assets without debt.
+lijrg|> The money doubled in five years: $2^{1/5}-1=14.9\%$ a year. You get 20% if you simply divide the profit of 100% by 5 years and forget about compound interest, and 40% if you divide the multiple of 2 by 5.
+kim9r|> A new company has no profit or collateral yet, so the lender takes warrants, a right to a share of the growth. This is venture debt. Direct lending to a mature company usually does without them, and distressed debt is the debt of a company that is already close to default.
+yorz6|> NOI is rent minus the building's expenses: 3.4 − 1.0 = 2.4, and the value is 2.4/0.06 = 40 million. You get 30.0 if you subtract the interest as well, but interest depends on the owner, not on the building. You get 56.7 if you forget about the expenses.
+0ua1r|> Brownfield is already built and working, so its past income is known. Construction risk and higher expected growth are features of greenfield: there the money will come later, and so far there is only a forecast.
+8xi48|> The roll yield is positive, which means that futures cost less than spot: this is backwardation. Add all three parts: 6 + 2 + 3 = 11%. You get 8% if you forget the collateral return.
+dcf8a|> Food is part of inflation: when prices rise, crops, rent and the land itself all get more expensive. You cannot sell a field in a day, so liquidity is low. Farmland does not follow the returns of technology stocks.
+nevk4|> Divide the gain, 50 − 47 = 3, by the purchase price: 3/47 = 6.4%. You get 6.0% if you divide by 50, and 3.0% if you read the USD 3 as a percentage.
+qtock|> A fund adds its past years when they were good, so the index return is overstated: this is backfill bias. With survivorship bias, funds that closed have disappeared from the database. With look-ahead bias, the calculation uses data that did not exist at the time.
+xzile|> ETP shares trade on an exchange, so an ordinary brokerage account is enough. The keys are held by the fund, not by the investor, and the fund charges a fee for its management.

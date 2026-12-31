@@ -3,9 +3,10 @@ import react from "@vitejs/plugin-react";
 import { fileURLToPath } from "node:url";
 import i18n from "./scripts/i18n-plugin.mjs";
 import offline from "./scripts/offline-plugin.mjs";
+import content from "./scripts/content-plugin.mjs";
 
 export default defineConfig({
-  plugins: [react({ babel: { plugins: [i18n()] } }), offline()],
+  plugins: [content(), react({ babel: { plugins: [i18n()] } }), offline()],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
   base: "/cfa-exam-studio/",
   build: {
@@ -14,6 +15,7 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
+          if (id.endsWith("?theory")) return; // отдельный файл на каждую тему
           if (id.includes("/content/en/")) return "content-en";
           if (id.includes("/content/")) return "content";
           if (id.includes("katex")) return "katex";

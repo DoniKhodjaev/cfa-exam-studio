@@ -1,42 +1,51 @@
 @@ PC1
 == quiz
-? The risk-free rate is 3%. The optimal risky portfolio has an expected return of 11% and a standard deviation of 20%. An investor who wants a standard deviation of 8% should expect a return *closest* to:
-* 6.2%
-- 4.4%
-- 7.0%
-> Доля рискового портфеля 8/20 = 40%. 3% + 0,4 × (11% − 3%).
-#= 3+8/20*(11-3) ~ 6.2
+? The risk-free rate is 3%. The optimal risky portfolio has an expected return of 11% and a standard deviation of 20%. An investor chooses a portfolio on the CAL with an expected return of 9%. Its standard deviation is *closest* to:
+* 15.0%
+- 16.4%
+- 10.9%
+> В рисковом портфеле (9% − 3%)/(11% − 3%) = 75% денег, риск 0,75 × 20% = 15%. 16,4% выходит из доли 9/11, где забыта безрисковая ставка, 10,9% — из 6/11, где её вычли только сверху.
+#= (9-3)/(11-3) ~ 0.75
+#= 0.75*20 ~ 15.0
+#= 9/11*20 ~ 16.4
+#= 6/11*20 ~ 10.9
 ? On a graph of expected return against standard deviation, the indifference curves of a risk-neutral investor are:
 * horizontal.
 - upward sloping.
 - downward sloping.
-> Ему важна только доходность. Вверх идут кривые того, кто риск не любит.
-? Two assets each have a standard deviation of 20% and a correlation of −1. The combination that removes all risk puts a weight in the first asset *closest* to:
-* 50%
-- 20%
-- 100%
-> При ρ = −1 вес равен σ₂/(σ₁ + σ₂) = 20/40.
-#= 20/(20+20)*100 ~ 50
+> Инвестору, нейтральному к риску, важна только доходность. Портфели с одной доходностью для него равны при любой σ, поэтому линия горизонтальна. Вверх идут кривые того, кто за риск хочет доплату.
+? Fund A has a standard deviation of 10% and fund B has a standard deviation of 40%. The correlation between their returns is −1. A portfolio with 50% in each fund has a standard deviation *closest* to:
+* 15%
+- 25%
+- 0%
+> При корреляции −1 риски вычитаются: 0,5 × 40% − 0,5 × 10% = 15%. 25% — взвешенная средняя, она верна при корреляции +1. Ноль получился бы при 80% в более спокойном фонде A.
+#= 0.5*40-0.5*10 ~ 15
+#= 0.5*40+0.5*10 ~ 25
+#= 40/(10+40) ~ 0.80
 
 @@ PC2
 == quiz
-? A portfolio has 30% in a stock with a beta of 1.4, 50% in a stock with a beta of 0.9, and 20% in the risk-free asset. Its beta is *closest* to:
-* 0.87
-- 1.15
-- 0.77
-> 0,3 × 1,4 + 0,5 × 0,9 + 0,2 × 0. У безрискового актива бета ноль.
-#= 0.3*1.4+0.5*0.9 ~ 0.87
+? An investor wants a portfolio beta of 0.9. She combines a stock fund with a beta of 1.5 and the risk-free asset. The weight of the stock fund should be *closest* to:
+* 60%
+- 40%
+- 90%
+> У безрискового актива бета ноль, поэтому доля фонда × 1,5 = 0,9, и доля равна 60%. 40% — это доля безрискового актива, 90% подошло бы для фонда с бетой 1.
+#= 0.9/1.5 ~ 0.60
+#= 1-0.9/1.5 ~ 0.40
 ? A stock has a beta of 1.2 and a standard deviation of 30%. The market's standard deviation is 15%. The share of the stock's variance that is systematic is *closest* to:
 * 36%
 - 60%
 - 64%
-> β²σ_m² = 0,0324 из 0,0900. Остальные 64% можно убрать диверсификацией.
-#= (1.2*15)**2/30**2*100 ~ 36
-? An investor holds only one actively managed fund as her whole portfolio. The *most appropriate* measure of its performance is the:
-* Sharpe ratio.
-- Treynor ratio.
-- beta of the fund.
-> Других активов нет, поэтому важен весь риск, а не только систематический.
+> Систематическая часть дисперсии 1,2² × 0,15² = 0,0324, вся дисперсия 0,30² = 0,09, доля 36%. 60% выходит, если делить σ, а не дисперсии, 64% — доля риска самой компании.
+#= 1.2**2*0.15**2 ~ 0.0324
+#= 0.0324/0.3**2 ~ 0.36
+#= 1.2*0.15/0.3 ~ 0.60
+#= 1-0.36 ~ 0.64
+? An investor with a large, well-diversified portfolio adds a small position in an actively managed fund. The *most appropriate* measure of the fund's performance is the:
+* Treynor ratio.
+- Sharpe ratio.
+- M-squared.
+> В большом портфеле собственный риск фонда почти погашен другими бумагами, остаётся его бета. Treynor делит доплату именно на неё. Sharpe и M² считают весь риск: они для фонда, в котором все деньги инвестора.
 
 @@ PC3
 == quiz
@@ -44,13 +53,14 @@
 * discount of 8.0%.
 - discount of 8.7%.
 - premium of 8.0%.
-> 23/25 − 1. Считаем относительно NAV, а не цены.
+> Скидку считают от NAV: 23/25 − 1 = −8,0%. 8,7% выходит, если ту же разницу делить на цену: 2/23. Цена ниже NAV, поэтому это discount, а не premium.
 #= (23/25-1)*100 ~ -8.0
-? Compared with a life insurer, a property and casualty insurer *most likely* has:
-* a shorter investment horizon.
-- lower liquidity needs.
-- more predictable claims.
-> Аварии и пожары не предскажешь, деньги могут понадобиться сразу.
+#= 2/23*100 ~ 8.7
+? In a defined benefit pension plan, the cost of retirees living longer than expected is borne primarily by:
+* the employer.
+- the retirees.
+- the fund manager.
+> План DB обещает пенсию до конца жизни. Если люди живут дольше, платить нужно дольше, и недостающее вносит работодатель. В плане DC этот риск на самом работнике: его счёт может закончиться раньше.
 
 @@ PC4
 == quiz
@@ -58,36 +68,37 @@
 * sell equities, which are now about 65%.
 - do nothing, as equities are about 63%.
 - buy equities to follow the trend.
-> 75/115 = 65,2%: вышли за границу 65%. Ребалансировка продаёт подорожавшее.
+> Было 60 и 40, стало 75 и 40. Доля акций 75/115 = 65,2%, это выше границы 65%, поэтому подорожавшие акции продают. Ничего не делать можно, только пока доля внутри коридора 55–65%.
+#= 60*1.25 ~ 75
 #= 75/115*100 ~ 65.2
 ? A client says she can accept losses but will need the entire portfolio for a house in 18 months. Her overall risk tolerance is *best* described as:
 * low, because her ability to take risk is low.
-- high, because her willingness is high.
+- high, because her willingness to take risk is high.
 - moderate, as the average of the two.
-> Берут меньшее из способности и готовности. Через полтора года убыток не успеет отыграться.
+> Через полтора года понадобятся все деньги, и убыток не успеет отыграться. Способность низкая, а берут меньшее из двух. Высокая готовность этого не меняет, и среднее не считают.
 ? An IPS states that the portfolio may not hold bonds rated below BBB−. This statement is *best* classified as:
 * a constraint.
 - a return objective.
 - a capital market expectation.
-> Ограничение задаёт рамки, внутри которых ищут доходность.
+> Запрет задаёт рамки, внутри которых ищут доходность: это ограничение. Цель назвала бы число, например 5% в год. Capital market expectation — прогноз рынка, а не правило для управляющего.
 
 @@ PC5
 == quiz
-? An investor estimates the chance of a market crash from the headlines she read this week. She *most likely* exhibits:
+? An investor compares only the two fund companies whose advertisements she saw last week and does not look for cheaper funds. She *most likely* exhibits:
 * availability bias.
 - anchoring bias.
 - loss aversion bias.
-> Что легко вспомнить, то и кажется вероятным.
+> Выбор свёлся к тому, что первым пришло в голову, то есть к недавней рекламе. Это availability. Числа, к которому привязалась бы мысль, здесь нет, страха убытка тоже.
 ? A client sees a stock as a bargain at 40 only because it once traded at 90. The client *most likely* exhibits:
-* anchoring and adjustment bias.
+* anchoring bias.
 - endowment bias.
 - status quo bias.
-> Якорь — старая цена. Стоимость зависит от будущих денег, а не от прошлого максимума.
+> Клиент сравнивает с ценой 90 из прошлого, хотя стоимость зависит от будущих денег компании. Старая цена стала якорем. Endowment и status quo — о том, чем уже владеют, а эту акцию он только присматривает.
 ? Which bias is *most likely* corrected by giving the investor better information and training?
 * Conservatism bias
 - Loss aversion bias
 - Regret-aversion bias
-> Это cognitive error: ошибка в обработке данных. Эмоциональные смещения не исправляют, а учитывают в портфеле.
+> Conservatism — это cognitive error: новым данным верят слишком мало. Такую ошибку исправляют расчёт и обучение. Loss aversion и regret aversion идут от чувств: объяснения помогают слабо, поэтому их учитывают в портфеле.
 
 @@ PC6
 == quiz
@@ -95,10 +106,11 @@
 * 10
 - 5
 - 20
-> 200 × 5%. Насколько больше 600 000 будет убыток, VaR не говорит.
+> Убытка не меньше VaR ждут в 5% дней: 200 × 0,05 = 10. 20 дней было бы при 10% VaR. Размер портфеля здесь не нужен, а насколько убыток превысит 600 000, VaR не говорит.
 #= 200*0.05 ~ 10
-? A bank uses derivatives to pass currency risk to another party. This way of managing risk is *best* described as:
+#= 200*0.10 ~ 20
+? A bank uses currency forwards to change the range of outcomes that exchange rate movements could cause. This way of managing risk is *best* described as:
 * risk shifting.
 - risk avoidance.
 - self-insurance.
-> Shifting — через деривативы, transfer — через страховку, avoidance — не браться за дело вовсе.
+> Дериватив меняет набор возможных исходов: убыток от курса уходит другой стороне, часто вместе с возможным выигрышем. При self-insurance банк оставил бы риск себе, при avoidance не работал бы с валютой.

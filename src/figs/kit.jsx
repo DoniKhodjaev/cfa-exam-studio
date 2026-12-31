@@ -1,7 +1,7 @@
 // Основа для интерактивных графиков: ЖК-экран, оси, ползунки.
 import { createContext, useContext, useLayoutEffect, useRef, useState, useId } from "react";
 
-import { EN } from "../lib/t.js";
+import { EN, nb } from "../lib/t.js";
 
 export const f = (x, d = 1) => {
   const s = Math.abs(x).toFixed(d);
@@ -28,7 +28,7 @@ export function Fig({ title, out, children, controls, note }) {
         {children}
       </div>
       {controls && <div className="fig-controls">{controls}</div>}
-      {note && <p className="fig-note">{note}</p>}
+      {note && <p className="fig-note">{typeof note === "string" ? nb(note) : note}</p>}
     </figure>
   );
 }

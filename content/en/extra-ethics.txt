@@ -1,75 +1,76 @@
 9et4l|> Identify: facts, stakeholders and the duties owed to them, conflicts. Consider: what is pushing the decision and which options exist. Reflect: what you learned afterward.
-u31tn|> Situational influences are assessed in the consider phase, along with additional guidance and alternative actions.
 990n8|> People underestimate the power of the setting: the boss asked, colleagues do the same. Rules usually exist, and it is not only a “bad person” who breaks them.
-6mmgq|> Money and prestige now overshadow consequences later. People in fact underestimate how much money influences their decisions.
 p4k9c|> Law and ethics overlap but are not the same: some acts are legal and unethical, some the other way round. A good cause does not cancel the law.
 3125s|> The quality of advice cannot be touched, and the manager knows more than the client. All that is left is trust.
-uhouz|> The Code is values and principles; the Standards are specific conduct below which you may not fall.
-yym16|> The Code has six general principles. Fair Dealing is Standard III(B), Additional Compensation is Standard IV(B).
-x6qgd|> Standard IV(C). The same standard contains Loyalty and Additional Compensation Arrangements.
 erb0z|> Suitability is III(C). It is easy to confuse with V(A) Diligence and Reasonable Basis, which is about the support for the analysis, not about the client.
 sp93u|> Complaints, lawsuits and investigations related to professional conduct are self-reported, without waiting for a decision.
 2hor4|> A firm may adopt the Code as its own. For members and candidates it is mandatory in any case.
-lh2am|> The sanctions are censure, suspension, and loss of the right to the designation or to take part in the program. There are no fines.
 b1qte|> The strictest of the applicable rules prevails: law A, law B, or the Code. Here law A is stricter than the others.
 wfwy4|> The duty is to dissociate: remove your name, ask for another assignment. Resigning is a last resort, and reporting to a regulator is required only if the law says so.
 7wtin|> Independence and Objectivity applies even when the issuer pays. Disclosing the pressure does not make a wrong rating right.
 8pjcl|> A gift of this size during a selection process casts doubt on objectivity, even if the choice turns out to be honest.
-hoqbl|> It is forbidden to guarantee a return where there is no guarantee. If one really exists, you may say so.
-zxl5k|> Facts from recognized statistical sources may be used without attribution. Other people's ideas and charts may not, even when paraphrased.
-ttrbn|> Bankruptcy by itself says nothing about dishonesty. If the cause was fraud, that is a different matter.
+zxl5k|> Facts from recognized statistical sources may be used without attribution. Other people's ideas and charts need a citation, even when paraphrased.
 7enno|> Standard I(E) Competence: you need the knowledge and skills for this particular job. You can acquire them, bring in a specialist, or hand the task over.
 6ztga|> A mosaic is built from public and **nonmaterial** nonpublic information. A cancellation of 40% of orders is material, and the source does not matter.
 mxiaq|> Once widely disseminated, information is public. There is no need to wait until everyone has thought it over.
-19i4q|> Internet does not equal “public”. Access is restricted, and the market does not know.
-j59mq|> For the credit decision the information was obtained legitimately. Passing it to the trading desk is a violation, which is why a firewall should stand between departments.
+j59mq|> For the credit decision, she got the information legally. Passing it on to the trading department is a violation, and that is why there is a firewall between the departments.
 o1vmr|> Manipulation is false statements or trades meant to distort prices. An honest report with the position disclosed is not manipulation.
-cw3av|> A hedge has an economic purpose and deceives no one. The second creates false signals through trades, the third spreads false information.
-r0tif|> A restricted or watch list with trade monitoring, and an information barrier. The more people know, the greater the risk, and a sudden change of recommendation would itself become a signal.
 i5z4w|> Materiality depends on both the content and the reliability of the source. The vaguer it is, the less reason to treat it as material.
 wyvl3|> Soft dollars belong to the client. Research that benefits the client is allowed; office rent or travel is not.
 52cav|> A proxy vote has value and belongs to the client. Voting “without looking” neglects the client's interest.
 1pvxe|> Fair Dealing: the client is acting on an outdated recommendation. Warn the client, and then the decision is theirs.
 7933v|> Pro rata by order size and at one average price. The allocation rule is written down in advance.
 ebo3o|> Suitability is judged in the context of the whole portfolio: an asset that is risky on its own can lower the total risk.
-1kruh|> What matters is accurate, fair and complete. The standard recommends GIPS but does not require them; gross-of-fees is allowed if it is stated.
 wc9xf|> Confidentiality covers former, current and **prospective** clients. It has no expiry date.
-m3ewl|> Without the client's consent, nobody, family included. The exceptions are the law and illegal activities of the client.
+m3ewl|> Without the client's consent, nobody may be told, not even family. The exceptions are the law and the client's illegal activities.
 uau7u|> Cooperating with the Professional Conduct Program is not a breach of confidentiality if the law allows it.
-7djz5|> You may prepare if it does not interfere with your work or harm the employer. Soliciting clients and taking data is not allowed.
-82cv4|> What matters is whose data it is, not whose device. Publicly known contacts, or what you remember yourself, are a different matter.
-rmvy4|> Additional Compensation Arrangements: written consent from **all parties**, in advance, because the compensation may compete with the employer's interests.
-rywjw|> Reasonable efforts to **ensure** compliance are required: training, monitoring, response. A binder on a shelf does not count.
-xo4ua|> The employee's word is not enough. First find out the extent, and meanwhile limit the activity or increase supervision.
-tvp1u|> A code should say briefly and clearly what we value. Procedures belong in a separate detailed document. Nobody reads the two combined.
-xf52c|> A pay system that rewards excessive trading creates violations by itself. The standard advises that incentives should not push people toward unethical behavior.
-3epnu|> You may use someone else's analysis, but only after checking what it rests on. Agreement with our view is not a measure of quality.
-6pw18|> A reasonable basis requires understanding how the model behaves in bad conditions. A standard disclaimer does not replace that.
-ks0l8|> Communication with Clients: significant changes in the process and key people are disclosed promptly.
-phptm|> A short format is allowed, but the most important factors and risks must be in it.
-d69ki|> A fact can be checked against the statements. A forecast and a valuation are opinions and must be marked with words such as “we expect” or “in our estimate”.
-f3au1|> An index fund and a start-up call for different depth. Your role, the strategy and the complexity of the instrument all matter.
+d69ki|> A fact can be checked in the financial statements. A forecast and a valuation are opinions and must be marked with words like “we expect” or “in our view.”
 5bkv6|> The format does not matter: paper, a file, a call recording. If they support a recommendation, they are kept.
-jnaek|> If there is reason for doubt, you may not rely on the report. Naming its author does not remove your responsibility.
-3lclh|> A conflict this strong is best **avoided**. If it cannot be avoided, disclose it fully. Nobody can verify a promise that “we do not discuss it at home”.
-ktl7m|> Clients must have time to act before the analyst does. A personal trade ahead of the recommendation is classic front-running.
-sh80o|> Before the client decides, stating the nature and the amount: the client must understand what the advice costs and how impartial it is.
-qqymn|> Referral Fees also covers internal and noncash rewards: the client must know why they were sent to that particular place.
-n7jiy|> A conflict with the employer's interests is disclosed to the employer. Clients are told whatever could affect the advice they receive.
-o55bt|> The standard does not forbid personal trades, even in the same securities. What matters is the order, the absence of harm, and following the rules.
-9yh5m|> Disclosure must be prominent and clear. “We did mention it” is not enough.
-efevs|> There is no partial or “expected” designation. You may write CFA after your name only with an active charter.
-re07y|> The CFA mark may not be part of a pseudonym that hides a person's identity.
+jnaek|> If there is reason for doubt, you must not rely on the report. Naming its author does not remove your responsibility.
 l2x23|> CFA is an adjective: CFA charterholder. “Two CFA charterholders” would be correct.
-udhfd|> Exam rules are the same for everyone, even when it is a matter of seconds.
-tdlgl|> You may disagree with the institute's policies. You may not reveal exam content or undermine the integrity of the exam.
-r2dvv|> VII(A) also covers false information in the professional conduct statement.
-kbpyb|> You may not reveal questions, formulas, or topics that did or did not appear. You may discuss the public curriculum, but without linking it to the exam.
-cdhoj|> Client information was passed on without permission, and a trade was made on it. Both standards were violated, although she did not trade herself.
-i8hdt|> The vote belongs to the client and must serve the client, not the manager's deal.
-dqca1|> A flat fee paid by the issuer is acceptable, but the reader must know about it.
+kbpyb|> You must not reveal questions, formulas or topics that did or did not come up. You may talk about the public curriculum, but without linking it to the exam.
 awqun|> For a fund, suitability means following the stated mandate. A good result does not cancel the violation.
-kky0j|> He knew the figures were inflated and let them through. What competitors do is no excuse.
-031nk|> Pressure can also come from an issuer. You may not change your conclusions to keep access.
 u5jxi|> One client was helped at another's expense. A cross trade between accounts is acceptable at the market price and in the interest of both.
-00p0f|> The source is named, the data are the author's own, the method is clear. That is how it should be.
+zk8sa|> A bonus, a deadline and a persuasive colleague are situational influences, the pressure of the situation. They are weighed in the consider phase, together with outside advice and other options. In the identify phase, people collect the facts and find out whom the decision will affect.
+gxltm|> Money and prestige now hide the consequences that will come later. This is when people forget those who are far away, and they underestimate how much money affects their own decisions.
+nz5sg|> A code is values and principles, and standards are specific behavior that nobody may fall below. They are not law: the group writes the standards itself.
+ustid|> The Code is six general principles, and setting an example is one of them. Fair treatment of all clients is Standard III(B), and consent for outside pay is IV(B): they name an action and a condition.
+cpphl|> Misconduct is I(D). Standard I asks whether the professional can be trusted. Standard IV is about duties to the firm, and Standard II is about the integrity of the market.
+hwagh|> The responsibilities of supervisors are IV(C), next to Loyalty and Additional Compensation Arrangements. Standard I is about professionals themselves, not about their subordinates.
+w4hpj|> A candidate can be suspended from the CFA Program for a time or removed from it forever. CFA Institute does not impose fines, and exam questions are not a matter for the securities regulator.
+263gh|> It is prohibited to guarantee a return where there is no guarantee. A deposit within the insurance limit really is protected, and it is honest to say so. The word “guaranteed” itself is not prohibited.
+0a0y7|> A speeding fine says nothing about professional honesty. Taking pay for hours that were never worked deceives the employer, and trading after drinking alcohol puts clients' money at risk.
+9bpa7|> “Online” does not mean “public”: people join the group by invitation, and the market does not know about the asset sale. It does not matter how many members the group has.
+pl1vv|> A hedge reduces the risk of one's own position and deceives nobody. Orders that are placed and canceled right away imitate false demand, and paid praise from bloggers spreads false information.
+8t42e|> The company is put on a list, and trades in its securities are monitored. The more people know the secret, the higher the risk, and a sudden change of recommendation will itself become a signal.
+zk26n|> Until she leaves, IV(A) requires her to work in the interests of her present firm. Telling clients about a cheaper new firm is already an attempt to take them away, and the report templates belong to the employer. She may simply tell clients that she is leaving, but only when the firm knows about it and only by its rules.
+0zc4z|> What matters is whose data it is, not whose phone it is on: IV(A) still applies after he leaves. He may remember clients' names, but he must look up their numbers in public sources, not in the former firm's records.
+zr4da|> Outside pay may conflict with the firm's interests, so IV(B) requires the written consent of **all parties** in advance. After the first meeting it is already too late. She must not sell clients' shares for the sake of her own position: what matters is their goals, not her convenience.
+yrzgw|> IV(C) requires reasonable efforts: training people, **checking** on them and responding to violations. Procedures that nobody enforces are a folder on a shelf. There is no need to wait until a client is harmed: the violation is already there.
+s1jp0|> Under IV(C), the employee's word is not enough: the supervisor must find out whether this is the only case and check his other accounts. The fact that the client lost no money proves nothing, and a talk with the adviser himself does not replace an investigation.
+dbm6a|> The code says briefly what the firm values, and the procedures explain in detail what to do. Together they would make a long document that nobody would read to the end. The procedures are given to everyone, not only to those who ask.
+bnjv1|> Pay for the number of trades pushes advisers to recommend even trades that the client does not need. Asking them to trade less often will not help while they are paid for the opposite. Watching what pay pushes people toward is part of a supervisor's job too, IV(C).
+yl18u|> Other people's research may be used if you check its assumptions, thoroughness and date and the author's independence: V(A) requires this. Neither the length of the report nor its agreement with the firm's opinion says anything about its quality.
+gev26|> V(A) requires the member to understand how a model behaves in bad times, but this one was tested only in good times. The phrase about past performance does not replace this check, and neither does someone else's experience.
+1uy8d|> Clients chose the fund because of this manager, and now another person will make the decisions. V(B) requires the firm to tell them about such a change right away. The annual report or the first losses would be too late: a client could have left earlier.
+6ltb4|> A short format is allowed, but V(B) requires the main risk to be named even there. A full report in a year will not help: the client is deciding now.
+y380v|> The depth is different for an index fund and for a young company. What matters is the member's role, the complexity of the investment and the firm's approach, not the commission and not the number of readers.
+va0xq|> It is better to **avoid** such a strong conflict and, if that is not possible, to disclose it fully, VI(A). Nobody can check a promise like “we do not discuss this at home,” and a rating must not be changed without analysis.
+63e1m|> Clients must have a chance to sell before the analyst does, but she was the first to use her own recommendation. This is front-running, VI(B). Nobody promised her any outside pay.
+ws20u|> VI(C) requires the member to say what the fee is and how much it is, or the client will not understand how impartial the advice is. The timing was right, but the words “some benefit” explain nothing. It does not matter who pays: the fee may be part of the price of the service.
+ewvil|> VI(C) also covers fees that are not money and bonuses inside the same group: a client must know the reason for being sent to this unit.
+u39eh|> This gets in the way of the firm first of all, so the firm is told first, before the work begins: under IV(A), its consent is needed. Clients are told about anything that may affect the advice they get.
+91xkl|> VI(B) does not prohibit personal trades, even in the same securities and of any size. What matters is that the client is not harmed, the member does not gain from the client's trade, and the law and the firm's rules are followed.
+32aki|> VI(A) requires a disclosure that the client will see and understand. On page 60, among legal terms, the client will not notice it, and a signature on the contract does not fix this.
+xpcog|> Passing three exams is not enough: the designation comes after work experience and joining CFA Institute. Before that, she must not write CFA after her name, VII(B). She may talk about the exams and the experience, because this is true.
+3o5wg|> The letters CFA are written after a name to show who holds the designation. A pseudonym hides this, so VII(B) does not allow the letters in a pseudonym, even if the person has the charter. It does not matter whether the employer is named.
+q8kmk|> Time was up for everyone, and an extra answer gives him an advantage over the others. VII(A) requires him to follow the exam rules even when nobody is checking, and to tell the test center staff about the error.
+njj6f|> Everyone may give an opinion about the program, including volunteers. A leak would violate VII(A): which topics the committee chose or which questions it is preparing. A wish to change the program says nothing about the exam.
+nv1eb|> VII(A) covers the statement too: keeping silent about an investigation means deceiving CFA Institute. VII(B) is about how people write about the designation, and III(E) is about clients' secrets.
+uqesj|> She learned about the client's trouble at work and told her brother: this is III(E). Her brother sold shares on nonpublic information, so II(A) was violated too, although she did not trade herself. She did not prepare any analysis and took no outside pay.
+nz1kb|> A vote on a client's shares must serve the client, but the manager traded it for a new contract for the firm. This is III(A). Neither the firm's gain nor the result of the vote changes anything.
+64h8w|> She may take a flat fee from the company, but the reader must know who ordered the report. Keeping silent violates the Standards, although she reached the conclusion herself.
+hm8ri|> He knew that the figures were overstated and still approved the brochure: this is a lie, I(C), and also a dishonest presentation of returns, III(D). “Everyone does it” is no excuse.
+q552a|> A company can put pressure on an analyst too. Removing criticism to keep getting invited to meetings means losing independence, I(B), even if the rating stayed the same.
+1kjzt|> The author of the method is named, so this is not plagiarism, and I(C) was not violated. She understands the method and put her own data into it, so there is also a reasonable basis under V(A).
+i8vgf|> III(D) requires returns to be presented fairly, accurately and completely. Returns before fees are allowed if this is stated. GIPS are advice from CFA Institute, and the Standard does not require them.

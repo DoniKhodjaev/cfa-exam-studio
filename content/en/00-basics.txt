@@ -1,0 +1,1442 @@
+0lo48|%% Before you learn any formulas, find out what you are preparing for: what is tested, how long it takes, and what you get at the end.
+kfkmf|%+ explain what CFA is and how passing Level I differs from the full qualification
+jc7s0|%+ name the ten exam topics and see which ones need more of your time
+ylli2|%+ describe how the exam works and what it takes to pass
+2kt03|%+ check whether you can register
+cj1lr|%+ estimate how many hours a week you need to study
+vgl43|## What CFA is
+eopft|**CFA** stands for Chartered Financial Analyst. It is an international professional qualification for people who value companies and manage money. It is awarded by **CFA Institute**, a nonprofit organization based in the United States. The program and the exam are the same in every country.
+x8ujs|There are three exams on the way: Level I, Level II and Level III. You take them in order, and you cannot skip one. The full qualification is called the **CFA charter**, and a person who has it is a **charterholder**. The exams alone are not enough for the charter. You need three things:
+qd9bb|- all three levels passed;
+mhojc|- 4,000 hours of suitable work, built up over at least three years;
+8ig8o|- membership in CFA Institute.
+9uxpx|This course prepares you for Level I. Once you pass it, you can put that on your résumé as a fact. But there is no such title as “CFA Level I”: until you have the full charter, you may not add the letters CFA to your name.
+9u3hi|## Who needs it
+t943j|The people who take the exam are analysts at investment firms, bank employees, finance staff in other companies, risk specialists, and students who want a job like that. The charter is not a license: the law usually does not require it to work as an analyst. What an employer sees is something else: a person who knows the foundations of the profession and has finished a long piece of work on their own.
+n5ixj|The levels differ in the kind of task you are given.
+g0fgp|| Level | What it tests |
+1sgdt|| Level I | whether you know the terms, the links between them and the main calculations |
+kyq9f|| Level II | whether you can value a share, a bond or a company from a long description |
+b7xgm|| Level III | whether you can build a portfolio around a client's goals and explain your decision |
+t8ch1|At Level I you do not have to come up with anything of your own. You need to know the rules and apply them quickly to short problems.
+tnrxm|## Ten topics and their weights
+hn93i|Level I questions are divided into ten topics. A **topic weight** is the share of the exam questions that comes from one topic. The weights are given as ranges because the share changes a little from one version of the exam to another.
+7onz4|| Topic | Weight in 2027 | What it is about |
+82sf2|| Ethics | 10–15% | how to deal honestly with clients, the market and your employer |
+eune6|| Quantitative Methods | 11–14% | interest rates, statistics, hypothesis testing |
+a5t99|| Financial Statement Analysis | 11–14% | how to read a company's financial statements |
+gxszl|| Equities | 11–14% | shares: trading, industry analysis, valuation |
+f8ogo|| Fixed Income | 11–14% | bonds: price, yield, risk |
+sojbh|| Portfolio Construction | 8–12% | how to put a portfolio together and manage its risk |
+qtmfu|| Economics | 6–9% | markets, business cycles, government policy, currencies |
+zz703|| Corporate Finance | 6–9% | where a company puts its money and where it gets it |
+q2nar|| Derivatives | 6–9% | forwards, futures, swaps, options |
+5l2mb|| Alternative Investments | 6–9% | real estate, private companies, hedge funds, digital assets |
+1rwa9|A weight of 11–14% out of 180 questions is roughly 20–25 questions. The first five topics in the table make up more than half of the exam. Do not skip the easy topics because their weight is small: every question is worth the same.
+yxiib|?? Ethics has a weight of 10–15%, and derivatives 6–9%. How many questions can come from each topic?
+8j7h4|=> Ethics: from $0.10\times180=18$ to $0.15\times180=27$ questions.
+biyxv|=> Derivatives: from $0.06\times180\approx11$ to $0.09\times180\approx16$ questions. On average, an hour spent on ethics helps you with more questions.
+ixz61|## How the exam works
+4qdqq|You take the exam on a computer at a test center, in English. The day has two parts, and each part is called a **session**.
+6azl0|- Each session has 90 questions and lasts 135 minutes. That is 180 questions and 4.5 hours in total.
+h0kyn|- You have 90 seconds per question on average.
+ybzh8|- Every question has three answer choices, and only one is correct.
+c8582|- All questions are worth the same. You do not lose points for a wrong answer.
+hbzdv|- Between the sessions you can take a break of about 30 minutes.
+dkq10|- You do not get a formula sheet. Only calculators from an approved list are allowed. The lesson [[ST6]] covers this in detail.
+2j5xu|The first session covers ethics, quantitative methods, economics, financial statement analysis and corporate finance. The second covers equities, fixed income, derivatives, alternative investments and portfolio construction.
+x646n|!! There is no penalty for a mistake, so do not leave any question blank. If you do not know the answer, rule out the option that is clearly wrong and choose from the rest.
+zvl8a|## What it takes to pass
+53f3c|There are only two results: pass or fail. The line between them is called the **minimum passing score**, or MPS for short. Results are placed on a scale from 1000 to 1900, and the line is at 1600. CFA Institute does not say how many correct answers this takes: versions of the exam differ in difficulty, and the number depends on the version. So “you need 70%” is not a rule but a safety margin that people advise you to reach while you prepare. This course uses the same mark.
+gzcbb|Your result is compared with that line, not with other people's results. You do not have to beat anyone: everyone who scores enough passes.
+chx20|In August 2026, 43% of the people who took Level I passed. The average for all the years since 1963 is 41%. The exam is hard and you need to prepare seriously, but four people out of ten pass it.
+d11jx|## Who can register
+4eq5l|Under the rules published on the CFA Institute website in December 2026, you need to meet just one of three conditions:
+c5vpk|- **A degree.** A completed bachelor's degree or its equivalent.
+t0b2u|- **Studies.** You are studying for a bachelor's degree, and your exam window starts no more than 23 months before the month you graduate.
+rlep6|- **Experience.** 4,000 hours of work, university study or both, built up over at least three years in a row. A year at university counts as 1,000 hours. The work must be paid, but it does not have to be in finance.
+5dky7|You also need a valid international passport and good enough English: the exam is not offered in any other language.
+0gay1|>> A student will graduate in June 2029 and wants to take the exam in August 2027. From August 2027 to June 2029 is 22 months. That is not more than 23, so she can.
+b5q8x|?? Someone studied at university for two years, left, and then worked full-time as a shop assistant for a year, about 2,000 hours. They have no degree. Can they register?
+v1jcp|=> Two years of study give $2\times1000=2000$ hours, and the work gives another 2,000. Together that is 4,000.
+rguuf|=> This took three years in a row, and the work was paid. The experience condition is met, even though the work had nothing to do with finance.
+cfw0v|## How much time and money you need
+f2mnu|CFA Institute says that successful candidates spend more than 300 hours on each level on average. That is not only reading. Reading takes about a third of the time, and the rest goes to problems, review and mock exams.
+buy6j|>> The exam is 30 weeks away. You need $300/30=10$ hours a week: one hour on each weekday and five hours over the weekend.
+qilln|Registration for August 2027 costs USD 1,140 if you catch the early price, and USD 1,490 later. You will also need a calculator and a passport. Besides the exam, there is a required Practical Skills Module that takes 10–20 hours. The dates and documents are explained in the lesson [[EX1]]. It is worth reading in your very first week.
+lbgvx|CFA charter :: the full professional qualification: three exams, work experience and membership in the organization
+s8he3|Charterholder :: a person who has earned the full qualification
+5xbs1|CFA Institute :: the organization that writes the curriculum, runs the exams and awards the qualification
+elqea|Topic weight :: the share of the exam questions that comes from one subject
+suia9|Session :: one of the two parts of exam day: 90 questions in 135 minutes
+gira0|Minimum passing score :: the lowest result that counts as a pass; how many correct answers it takes is not made public
+n97xk|Candidate :: a person who is registered for the exam or is waiting for the result
+0sfg8|- The CFA charter takes three exams, 4,000 hours of experience and membership. Level I is the first step and does not give you a title of its own.
+f8316|- Level I has 180 questions with three choices each: two sessions of 135 minutes, 90 seconds per question on average.
+3fmm4|- You do not lose points for a mistake, so answer every question.
+i4e31|- Most questions come from ethics, quantitative methods, financial statement analysis, equities and fixed income.
+qoitf|- You can register with a degree, within 23 months of graduation, or with 4,000 hours of work and study.
+sp14m|- Set aside about 300 hours for preparation: that is 10 hours a week for 30 weeks.
+g9v93|? Someone has passed Level I. What can they honestly write on their résumé?
+51wog|* Passed the CFA Level I exam
+ws6se|- CFA Level I after their name
+mqg4l|- Holds partial CFA status
+a7x38|> You may state that you passed the exam. There is no such thing as partial status, and only a person who holds the charter writes CFA after their name.
+mb3rm|? How much time do you have for one exam question on average?
+nz3nu|* 90 seconds
+gwyju|- 60 seconds
+xp1zd|- 135 seconds
+266tq|> 135 minutes is 8,100 seconds. With 90 questions, that is 90 seconds each.
+lk49m|? One minute is left in the session, and there are five questions you have no time to read. What is the best thing to do?
+pi8qf|* Mark any option in each of the five
+coexc|- Leave them blank so as not to lose points
+qnthx|- Pick one question and solve it properly
+if2up|> You do not lose points for a wrong answer. A random choice out of three options gives, on average, one or two correct answers out of five. A blank gives nothing.
+e47x5|? Which of these topics usually brings the most questions?
+coads|> Fixed Income has a weight of 11–14%, while Derivatives and Economics have 6–9% each.
+gqjk3|? A student will finish a bachelor's degree in May 2030. Can they take Level I in August 2027?
+p5krz|* No, graduation is more than 23 months away
+l5767|- Yes, they are already studying for a degree
+huhep|- No, students are not allowed to take it
+9r6rf|> From August 2027 to May 2030 is 33 months. The exam window must start no more than 23 months before graduation. The earliest month that fits is June 2028, so the nearest window is in August 2028.
+safay|? The exam is 25 weeks away, and you want to put in 300 hours. How many hours a week do you need?
+m4yvi|> 300 / 25 = 12 hours a week.
+03ewh|%% It is easy to waste three hundred hours if all you do is read. This lesson shows you how to study so that what you read stays in your memory until the exam.
+59896|%+ choose which lesson to start with
+iv7dg|%+ go through a lesson so that you remember it, not just understand it
+qb65l|%+ use the cards and the error log
+cmi3g|%+ plan a week of study that fits into your life
+u18zz|%+ decide what to do if you get stuck on a lesson or fall behind the plan
+n2xro|## What order to go in
+8ht3x|The course has three parts, and they come in order.
+qo77p|- **The basics**, 15 lessons. They explain what the CFA curriculum assumes you already know: percentages, powers, graphs, the balance sheet, the language of the exam.
+uh8kb|- **The exam curriculum**, 102 lessons on ten topics. The order of the topics is chosen so that each one builds on the ones before it: first interest rates and statistics, then economics and financial statements, then shares, bonds and the rest.
+6dkgm|- **The exam**, 6 lessons: registration, answering technique, the last weeks, and exam day itself.
+fm425|If you have already worked in finance, you can skip the basics. Check yourself with the basics test: 30 questions from all the introductory lessons. To take it, press “Start the basics test” on the “Basics from scratch” page. If you score 80% or more, press “Skip the basics”, and your plan will begin with the curriculum. You can bring them back at any time on the “Lessons” page.
+n8u7m|Do you know only some of it? Open a lesson and go straight to its test. If you score 70% without reading, move on. If you score less, read the lesson.
+4wrx1|You do not have to leave the lessons about the exam until the end. Read the one on registration in your first week: registration has its own deadlines.
+6ob04|## How a lesson is built
+9l0ns|A lesson is split into short steps. You can stop at any of them and come back later.
+0vtwq|1. The introduction: why you need the lesson, what you will be able to do after it, and which lessons to study first.
+q5iut|2. The sections. Each has one main idea: first a situation with simple numbers, then the rule, then the formula and an example.
+mlfh8|3. Questions to check yourself, right in the text. The solution is hidden until you open it.
+rwyfs|4. The summary: the key points, the formulas and the terms.
+b59ek|5. The test. A lesson counts as passed if at least 70% of your answers are correct.
+xaec5|In the basics, the questions are in plain, everyday English. In the curriculum lessons, they are written in the style of the exam. The lesson [[ST15]] will prepare you for that style.
+bhx86|The video at the bottom of a lesson is an extra. The text is enough to pass the test. A video is useful if you want to hear the same thing in other words or get used to spoken English.
+w1q0t|## Reading and remembering
+o1acd|Rereading is pleasant, but it does not give you much. A familiar text seems clear, yet you cannot repeat it without looking. **Active recall** works far better: close the text, give the answer yourself, and then compare.
+jgnen|- Before you open a solution, solve the problem on paper. Even a wrong attempt helps: you will see exactly where you went wrong.
+5sef0|- After a section, say out loud in one sentence what it was about.
+n3iet|- After a lesson, write down the formulas from memory and check them against the summary.
+7k4am|- Work through the numbers in the examples on your own calculator, even though the answer is already there.
+12c70|?? You have read a lesson twice, and everything looks familiar. How can you find out in two minutes what has stayed in your memory?
+enx1m|=> Close the lesson and write three things on a sheet of paper: what problem it solves, its main formula, and what each letter in the formula means.
+gv7jw|=> Whatever you could not write down, you do not know yet. Go back only to that place, not to the whole lesson.
+6kkha|## Reviewing at growing intervals
+awahk|You quickly forget what you read, but every time you recall something, the memory gets stronger. So it pays to review not several times in a row but at growing intervals. This is called **spaced repetition**. The site keeps track of the intervals for you.
+wp2ve|- **Cards.** Terms and formulas from the lessons you have finished come back after 1, 3, 7, 14, 30 and 60 days. If you do not remember a card, its intervals start again from the beginning.
+wy7la|- **Error log.** Every question you get wrong comes back the next day, then after 3, 7 and 21 days. It leaves the log after four correct answers.
+wyoau|After a mistake, mark the reason: you did not know the topic, mixed up the formula, misread the question, made a calculation slip, or guessed. In a month you will see what gets in your way most often. Then you have one cause to fix, not everything at once.
+38pfp|Review takes 10–20 minutes. Do it every day, even if you have no time for a new lesson.
+e35dk|## One topic first, then a mix
+jr8qo|In a lesson test you know in advance what the questions will be about. On the exam, a question on derivatives can stand next to one on financial statements, and first you have to see which rule to use. You learn this through **interleaving**, which means mixing topics.
+wml2b|!! A high score right after reading says little about how ready you are. Look at your score a week later and in mixed sets.
+a2itr|## An ordinary week
+rv7qp|| Days | What to do | Hours |
+eodha|| Monday to Thursday | each day, review and one lesson with its test | 6 |
+83j65|| Friday | a mixed set, then going over your mistakes | 1 |
+creg2|| Saturday | two lessons and calculations without choices | 3 |
+zwvj7|| Sunday | review and your weakest topic | 1 |
+pxze7|Over 28 weeks that makes 308 hours. An hour and a half on five days in a row does more for you than seven hours on a single Sunday: between study sessions, your memory has time to store the material.
+iivzq|?? You are free only on Tuesday, Thursday and Sunday. How can you spread out 10 hours?
+ek8z2|=> For example, spend 2.5 hours on Tuesday and the same on Thursday: review, a lesson, its test. On Sunday, study for 5 hours with breaks: two lessons, a mixed set, going over your mistakes.
+282dh|=> On the other days, keep 10 minutes for the cards on your phone. Without them, the review intervals fall apart.
+ru4ah|## If something is not working
+kxpoy|- **You do not understand a word.** Look it up in the search box at the top of the page: it finds terms, formulas, lessons and the sections inside them.
+sq1y6|- **You do not understand a section.** See which lessons you need to study first: they are listed in the introduction. Most often, that is where the gap is.
+fvm6c|- **Your test score is below 70%.** Read the explanations of your mistakes, go back to the sections they point to, and take the test again tomorrow. The calculation problems will have new numbers.
+niueb|- **You are behind the plan.** Change the dates in Settings, and the plan will be recalculated. Do not try to catch up by reading instead of doing problems and review: without practice, you will forget what you read anyway.
+rzkm7|- **You are tired of it.** Do the shortest thing: the cards and five questions. The habit of studying every day matters more than one long session.
+hht8c|Active recall :: remembering without help: first give the answer yourself, then check it against the text
+k1nd2|Spaced repetition :: going over the same material again at growing intervals of time
+hkt3i|Interleaving :: mixing different topics in one practice session
+eu1m9|Question bank :: a set of practice problems with the answers explained
+55jj2|Error log :: a list of the questions you got wrong and the reasons why
+2d1dm|Mock exam :: a trial run with the same format and the same time limit as the real thing
+h6jt1|- Go in order: the basics, the curriculum, the exam. Read the lesson on registration right away.
+glisk|- First solve it yourself, then open the solution. Recalling is more useful than rereading.
+f32jm|- Open the cards and the error log every day. It takes 10–20 minutes.
+aavcd|- Once a week, answer questions from different topics mixed together.
+xl954|- If you fall behind, move the plan, but do not give up problems and review.
+zidw9|? You have read a lesson and want to remember it. What is the most useful thing to do right after reading?
+779i5|* Close the text and write the main points from memory
+0a5rl|- Read the lesson again from the beginning to the end
+yekt2|- Underline the most important sentences in the text
+opkst|> Recalling without help strengthens your memory and shows the gaps at once. Rereading and underlining make the material feel familiar, but they do not let you test whether you know it.
+0gap4|? Today you answered a question incorrectly. When will it come back for review?
+8hedh|* The next day
+icg2f|- A month later
+z902m|- After a mock exam
+wgsp3|> The question goes into the error log and comes back after 1, 3, 7 and 21 days, until you have answered it correctly four times.
+3q0gv|? You score 90% in a lesson test but 65% in a mixed set. What does this most likely mean?
+wlvow|* You know the rules but do not always see which one to use
+y9y5p|- You read the lessons badly and should start the course again
+hn76w|- The mixed set has questions from a different curriculum
+poy5f|> In a lesson test, you know the topic in advance. In a mixed set, you also have to work out what is being asked. That skill comes with practice, so there is no need to start again.
+fzmpy|? You are two weeks behind the plan. What is the best thing to do?
+7wskx|* Move the dates of the plan and keep the problems and review
+saur8|- Only read for a while, until you have caught up with the plan
+ky4xr|- Skip the topics that have a small weight on the exam
+3asz9|> Without problems and review, you will forget what you read, and the time will be lost. Together, the topics with a weight of 6–9% make up about a third of the exam, so skipping them costs you a lot.
+y3ziu|? Why is it better to review after 1, 3 and 7 days than three times in a row in one evening?
+humqv|* Recalling what you have begun to forget makes memory stronger
+0893m|- You cannot read more than one lesson in a single evening
+v7ue5|- The questions have time to change and become easier
+w4yy6|> Three reviews in a row come while everything is still fresh, and they add almost nothing. Growing intervals make you recall the material, and the memory becomes stronger.
+l36we|%% Almost every problem on the exam starts with percentages. A mistake at this step ruins the whole calculation, even if the formula is right.
+tzeld|%+ turn percentages into decimals and back
+r04mf|%+ work out by what percentage a number has changed
+iiqvy|%+ tell percentages from percentage points and basis points
+d1xut|%+ find weights and a weighted average
+fn7vd|%+ read numbers the way they are written on the exam
+erx45|## Percentage, decimal and fraction
+usg8d|One percent is one hundredth. 25% of something is 25 parts out of 100. The same number can be written as the decimal 0.25 or as the fraction 1/4.
+28hb2|To turn a percentage into a decimal, divide it by 100, that is, move the decimal point two places to the left. To go back, multiply by 100.
+qojc2|| Percentage | Decimal | Fraction |
+tx50g|In formulas, a rate is a decimal. If the question says 7%, then $1+r$ in the formula becomes $1+0.07=1.07$.
+vg5y9|!! 0.5% is 0.005, not 0.5. Losing the zeros after the decimal point is the most common slip, and it makes the answer a hundred times too big or too small.
+dp0om|## Part, whole and share
+qpihx|Three questions look alike, but you solve them in different ways. Suppose a shop has 2,500 items, and 18% of them are books.
+gamlz|- How many books are there? Multiply: $0.18\times2500=450$.
+xd71b|- There are 450 books, and that is 18% of all the items. How many items are there in total? Divide by the share: $450/0.18=2500$.
+vq08j|- What share of the 2,500 items are the 450 books? Divide the part by the whole: $450/2500=0.18=18\%$.
+9wxcb|>> The price with 12% tax is USD 1,120. What is the price without tax? The tax was added to the price without tax, so we divide: $1120/1.12=1000$.
+bhon1|>> You cannot just take 12% off 1,120: that gives $1120\times0.88=985.60$. The percentage was taken from a different base.
+wqjxs|## By what percentage a number has changed
+klzs8|A percentage change is always measured from the old value:
+d8as3|Here $V_0$ is the old value and $V_1$ is the new one. A price rose from USD 80 to USD 92: $92/80-1=0.15$, or 15%. If it goes back from 92 to 80, the change is $80/92-1=-13.04\%$. The difference in money is the same, USD 12, but the percentages differ because the base is different.
+ibg65|This gives you a useful trick. Growing by 15% means multiplying by 1.15. Falling by 20% means multiplying by 0.80. When several changes come one after another, multiply them instead of adding them.
+on4xi|>> A price rose by 10% and then fell by 10%. $1.10\times0.90=0.99$, so the result is minus 1%, not zero.
+19yf8|?? A stock fell by 50%. By what percentage must it rise to return to its old price?
+tvkms|=> Suppose it was 100 and is now 50. To turn 50 back into 100, you have to multiply by 2.
+cn0vx|=> $100/50-1=1$, which is a rise of 100%.
+wg8c3|## Percentage points and basis points
+30oc3|The interest rate on a loan was 4%, and now it is 5%. By how much did it rise? There are two correct answers, and they mean different things.
+rz8s3|- By 1 **percentage point**: simply the difference between the two percentages, $5\%-4\%$.
+iif2a|- By 25%: compared with the old rate, $5/4-1=0.25$.
+ox2cr|In finance, rates change in small steps, so there is a smaller unit. A **basis point** is one hundredth of a percentage point, or 0.01%. The short form is bp, or bps for more than one, and people say “bips.” So 100 bps is 1 percentage point, and 25 bps is 0.25%.
+l9js3|>> The yield on a bond, that is, its annual return, was 6.40% and is now 5.95%. It fell by 0.45 percentage points, or by 45 bps.
+zgoiy|?? A bank charges a fee of 150 bps a year on a deposit of USD 20,000. How much money is that?
+ibhi8|=> 150 bps is 1.50%, or 0.015 as a decimal.
+okg0v|=> USD $0.015\times20000=300$ a year.
+hqzvz|## Weights and the weighted average
+cqusg|You have USD 10,000: USD 6,000 in stocks and USD 4,000 in bonds. A **weight** shows how big a part is compared with the whole. The weight of the stocks is $6000/10000=60\%$, and the weight of the bonds is 40%. Weights always add up to 100%.
+qsn8m|Over a year, the stocks returned 10% and the bonds 5%. What is the return on all the money? A simple average would give 7.5%, but there is more money in the stocks, so their result matters more. That is why you multiply each number by its weight and add up the results. This is the **weighted average**:
+z9aez|Check this with money. The stocks earned USD 600 and the bonds USD 200, which makes USD 800 on USD 10,000. That is 8%.
+ypivx|?? Three quarters of the money is in a fund with a return of 4%, and the rest is in a fund with a return of 12%. What is the return on the whole amount?
+7yc6m|=> The weights are 0.75 and 0.25. $0.75\times4\%+0.25\times12\%=3\%+3\%=6\%$.
+873kj|=> The answer is closer to 4% than to 12%, because there is more money in the first fund. This is how you check that you have not mixed up the weights.
+ax6lx|## How numbers are written on the exam
+774vf|In many countries, a comma comes before the decimals and a space separates the thousands. The exam does it the American way.
+lr5yo|| In many countries | On the exam | How to read it |
+lad2j|| 1 250,75 | 1,250.75 | the comma separates thousands, and the point comes before the decimals |
+si2vc|| 0,5 | 0.5 or .5 | the zero before the point may be left out |
+h7oec|| 3 mln | 3 million, 3m, 3mn | one million has six zeros |
+1j8bc|| 3 mlrd | 3 billion, 3bn | one **billion** is a thousand million, with nine zeros |
+7tz8q|| 3 trln | 3 trillion, 3tn | one trillion is a thousand billion, with twelve zeros |
+m95ny|| −350 | (350) | in financial statements, parentheses mean a minus |
+y264a|The line above a table tells you the units: *USD thousands* means the numbers are in thousands, and *USD millions* means they are in millions. If a table in millions shows revenue of 1,250, the company sold goods for USD 1.25 billion.
+nehvf|!! In some languages, the word that looks like billion means a million million. On the exam, a billion is always a thousand million, a number that many languages call a milliard.
+ug8g8|## When to round
+9x9o1|Round only the final answer. If you round along the way, the error grows with every step.
+7e5us|>> You deposit USD 100,000 at 7% a year, and interest is added every month. The monthly rate is 7%/12 = 0.58333…%. With the full number, you have USD 107,229 after a year.
+gfffl|>> If you round the rate to 0.58%, you get USD 107,186. That one rounding cost you USD 43.
+zi64r|The calculator's memory helps you keep the full numbers. The lesson [[ST6]] shows how. The numbers in the answer choices are usually rounded, so the question says *closest to*: choose the option that is nearest to your result.
+ayy5t|Percentage change :: \frac{V_1}{V_0}-1 :: always divide by the old value $V_0$
+08ol4|Weighted average :: \sum_{i=1}^{n} w_i x_i,\qquad \sum_{i=1}^{n} w_i=1 :: multiply each number by its weight and add up the results
+nlvcq|Weight :: w_i=\frac{V_i}{\sum V_i} :: the value of the part divided by the value of the whole
+spwsi|Percentage point :: the difference between two values that are both given in percent
+4wi0y|Basis point :: one hundredth of a percentage point, 0.01%
+ikmbr|Weight :: the size of a part compared with the whole; all of them together make 100%
+ulznj|Weighted average :: the sum of the values, each multiplied by its share of the whole
+cdct4|Billion :: a thousand million, a one with nine zeros
+s6y98|- A rate goes into a formula as a decimal: 7% is 0.07, and 0.5% is 0.005.
+5z4x5|- For a percentage change, divide the new value by the old one and subtract one.
+iv1hw|- Changes that follow one another are multiplied: +10% and −10% together give −1%.
+k0ra5|- 1 percentage point is 100 basis points.
+41fan|- The return on the whole amount is a weighted average, not a simple one.
+r5ekp|- A billion is a thousand million, and a comma in a number separates thousands.
+a3mdr|- Round only the final answer.
+vu3dl|? The central bank's rate rose from 5.00% to 5.75%. By how many basis points did it rise?
+4j0h7|> 0.75 percentage points is 75 bps. 15% is the rise compared with the old rate: 5.75 / 5 − 1.
+78w9c|? A stock price rose by 20% and then fell by 25%. What is the overall result?
+5hohs|> 1.20 × 0.75 = 0.90, which is minus 10%. You cannot add the percentages: the second one is taken from a different price.
+va2g2|? A portfolio has 30% in bonds with a return of 4% and 70% in stocks with a return of 9%. What is the return on the portfolio?
+k7one|> 0.3 × 4% + 0.7 × 9% = 1.2% + 6.3% = 7.5%. The simple average, 6.5%, ignores the fact that there is more money in stocks. You get 5.5% if you mix up the weights.
+8j5bu|? Revenue this year is USD 460 million, which is 15% more than last year. What was last year's revenue?
+55pf5|* USD 400 million
+4htwr|- USD 391 million
+h8wwv|- USD 445 million
+g1e39|> 460 / 1.15 = 400. If you take 15% off 460, you get 391: the percentage is taken from the wrong base.
+ar2yt|? A company's report says: revenue 2,340 (USD millions). What is the revenue?
+tcusf|* USD 2.34 billion
+31rfl|- USD 2.34 million
+lfj95|- USD 234 million
+ju309|> The comma separates thousands: 2,340 million is USD 2.34 billion.
+cn5tm|? How much is 0.0035 in percent and in basis points?
+1hu54|* 0.35%, or 35 bps
+4o7sz|- 3.5%, or 350 bps
+z6kfj|- 0.035%, or 3.5 bps
+hxi16|> 0.0035 × 100 = 0.35%. One percent is 100 bps, so 0.35% is 35 bps.
+7e7gd|%% Money grows by multiplication, so there is always a power behind several years of growth. Roots and logarithms let you ask the reverse question: at what rate, and in how many years.
+pmxv8|%+ explain what a power means, including negative and fractional ones
+w6ijq|%+ find the average annual rate from the growth over several years
+oygii|%+ understand where the number e comes from and what continuous compounding is
+qdtbd|%+ find a logarithm and explain what it shows
+h9kjg|%+ work out how many years an amount needs to reach a target
+4da3o|## A power is repeated multiplication
+3uptm|A deposit earns 10% a year. In one year the amount is multiplied by 1.1. In three years it is multiplied by 1.1 three times in a row:
+wtfvl|The small number at the top is called the **exponent**. In finance it is usually the number of years. In three years, USD 1,000 turns into USD 1,331.
+yd23z|Why not 1,300? Because in the second year you already earned interest on 1,100, and in the third year on 1,210. The extra USD 31 is interest on interest.
+9l8za|Powers of the same number follow three rules:
+wpplb|| Rule | Example | Meaning |
+d6xa0|| $a^m\times a^n=a^{m+n}$ | $1.1^2\times1.1^3=1.1^5$ | two years and three more make five years |
+ie2s5|| $a^m/a^n=a^{m-n}$ | $1.1^5/1.1^3=1.1^2$ | three years are taken away from five |
+2fl9b|| $a^0=1$ | $1.1^0=1$ | zero years have passed, so nothing has changed |
+b54q6|## Negative powers
+87u2d|A negative exponent means division:
+42pur|If the power 3 moves money three years forward, the power −3 brings it three years back. USD 1,331 that you will get in three years is worth USD $1331\times1.1^{-3}=1000$ today.
+13ae9|So for a payment CF, the forms $\frac{CF}{(1+r)^n}$ and $CF(1+r)^{-n}$ mean the same thing. You will see both in formulas.
+vaoht|## Roots and fractional powers
+4ia7y|Now the reverse problem. In five years, a fund grew from 100 to 150. What growth per year would give the same result?
+phrnj|You need a number that gives 1.5 when you multiply five copies of it together. This is the fifth **root**. It can also be written as a fractional power, which is easier to enter on a calculator:
+v2q20|So the fund grew by 8.45% a year on average.
+056wa|KK `1.5` `yˣ` `0.2` `=` → 1.0845. The exponent 0.2 is 1/5.
+9v1xn|!! You cannot divide 50% by 5 and answer 10%. At 10% a year, five years give $1.1^5=1.6105$, and that is growth of 61%, not 50%.
+d4tdp|You turn an annual rate into a monthly one in the same way: a year has 12 months, so you take the twelfth root. For 12% a year, this is $1.12^{1/12}-1=0.95\%$ a month, a little less than one percent.
+ldeyf|?? An amount grew from USD 2,000 to USD 2,662 in three years. What was the annual rate?
+kcyge|=> How many times larger did it become? $2662/2000=1.331$.
+tj0gi|=> Take the third root: $1.331^{1/3}=1.10$. The rate is 10% a year.
+85nrz|## Where the number e comes from
+5fx58|A bank promises 100% a year. Put in USD 1 and see what happens if interest is added more often.
+orxdm|| How often interest is added | Calculation | After one year |
+lki44|| once a year | $2^1$ | 2.0000 |
+vor2t|| twice a year | $1.5^2$ | 2.2500 |
+sed6n|| every month | $(1+1/12)^{12}$ | 2.6130 |
+rcrrc|| every day | $(1+1/365)^{365}$ | 2.7146 |
+xymjk|The more often interest is added, the larger the amount, but each step up is smaller than the last. There is a limit it will never pass: 2.71828… This number is written as the letter $e$.
+teo3v|Adding interest at every instant is called **continuous compounding**. At a rate of $r$, the amount is multiplied by $e^{rt}$ over $t$ years.
+jn4wo|>> USD 1,000 at 5% with continuous compounding for two years: USD $1000\times e^{0.05\times2}=1105.17$. If interest were added once a year, it would be USD 1,102.50.
+kf7r7|## The natural logarithm
+yvia9|A logarithm asks the reverse question. A power asks: what do you get if you raise $e$ to the power 0.1? A logarithm asks: to what power must you raise $e$ to get 1.1052? The answer is 0.1:
+sxran|The letters ln are read as **natural logarithm**, and on the calculator this is the `LN` key. Remember three things:
+nv934|- $\ln 1=0$: nothing has changed;
+5pgi3|- the logarithm is positive if the number is greater than one, and negative if it is less than one;
+qqz22|- zero and negative numbers have no logarithm, so the calculator will show an error.
+u6ift|Finance uses it for the **continuously compounded return**: $\ln(P_1/P_0)$. A price rose from 100 to 110: $\ln 1.1=9.53\%$, a little less than the ordinary 10%. The good thing about such returns is that you can add them. A rise from 100 to 110 and a fall back to 100 give $9.53\%-9.53\%=0$. With ordinary percentages, $+10\%$ and $-9.09\%$, this does not work.
+hp8re|?? A price fell from USD 50 to USD 45. Find the ordinary return and the continuously compounded return.
+w14my|=> Ordinary: $45/50-1=-10\%$.
+mgnp3|=> Continuously compounded: $\ln(45/50)=\ln0.9=-10.54\%$. When a price falls, this return is negative, and its size is larger than that of the ordinary one.
+cs3k3|## How many years growth takes
+xtkz4|How long does it take for money to double at 7% a year? You need to find $n$ in the equation $1.07^n=2$. A logarithm brings the exponent down:
+n93i8|That is about ten years and three months.
+9fn8d|The **rule of 72** helps you check the answer in your head: divide 72 by the rate in percent. $72/7=10.3$ years, almost the same.
+xyre4|Growth over n years :: (1+r)^n :: how many times larger the amount becomes
+15221|Average growth per year :: r=\left(\frac{V_n}{V_0}\right)^{1/n}-1 :: take a root, do not divide by the number of years
+65n4m|Continuous compounding :: FV=PV\,e^{rt} :: $e\approx2.71828$
+ho9u7|Continuously compounded return :: r_{cc}=\ln\frac{P_1}{P_0} :: you can add such returns for different periods
+arq3w|Years needed to reach an amount :: n=\frac{\ln(FV/PV)}{\ln(1+r)} :: a check for doubling: divide 72 by the rate in percent
+00zdh|Exponent :: the small number at the top that shows how many copies of a number are multiplied together
+ve2yw|Root :: a number that gives the original number when you raise it to a given power
+fa6i4|Continuous compounding :: adding interest at every instant, the limit of adding it more and more often
+igwwb|Natural logarithm :: the power to which you must raise e to get a given number
+3424q|Continuously compounded return :: the logarithm of the new price divided by the old one
+pao6j|Rule of 72 :: a quick estimate of the time to double: divide 72 by the rate in percent
+d7vbq|- Growth over several years is multiplication, that is, a power: $(1+r)^n$.
+l8n8f|- A negative power means division: it brings future money back to today.
+r285e|- To find average annual growth, take a root. Do not divide the total growth by the number of years.
+9323c|- The number $e$ is the limit you get closer to as interest is added more and more often.
+zuedg|- A logarithm finds the exponent: the rate with continuous compounding, or the number of years.
+tu8t8|? A fund grew by 60% in 4 years. What was its average annual return, counting interest on interest?
+yipe7|> 1.60 to the power 1/4 minus 1 is 12.47%. You get 15% if you divide 60% by 4, but at that rate the fund would have grown by 75%.
+7eau0|? What is $1.05^{-2}$ equal to?
+s9xx1|> A negative power means division: 1 / 1.05² = 1 / 1.1025 = 0.9070. It does not make the result negative.
+vpo76|? A stock price rose from USD 40 to USD 50. What is the continuously compounded return?
+xf6n7|> ln(50/40) = ln 1.25 = 22.31%. The ordinary return is 25%, and 20% is the fall from 50 back to 40.
+x7tzn|? A bank adds interest every day instead of once a year. The annual rate in the contract is the same. The amount after one year:
+reyfw|* will be slightly larger
+mpgzq|- will grow without limit
+86ugp|- will not change
+rmlqf|> Interest starts earning interest sooner, so the amount is larger. But it cannot go above the limit set by continuous compounding.
+ho2aq|? How many years does it take to turn USD 1,000 into USD 3,000 at 8% a year?
+o1zx8|* 14.3 years
+c3ud6|- 25.0 years
+r2uzk|- 9.0 years
+g3pg8|> n = ln 3 / ln 1.08 = 14.3 years. You get 25 years if you leave out interest on interest: 200% / 8%. Nine years are only enough to double the money.
+jjett|%% This course has more than two hundred formulas. There is no need to be afraid of them: each one is a short way to write an ordinary sentence. You just have to learn how to read it.
+tlrkq|%+ read a formula in words and say what each letter means
+1wyix|%+ understand subscripts, Greek letters and the summation sign
+syge1|%+ do a calculation in the right order
+td8ea|%+ rearrange a formula to find the unknown
+huuzn|%+ check an answer without calculating it again
+7bt3f|## A formula instead of a sentence
+bkkgo|Here is a sentence: “To find out how much money you will have in a few years, take today's amount and multiply it by one plus the rate as many times as there are years.” Here is the same idea as a formula:
+g9r5n|The letters are names for quantities, and they are called **variables**: $FV$ is the future amount, $PV$ is today's amount, $r$ is the rate, and $n$ is the number of years. A name can have two letters. $FV$ is not $F$ times $V$. It is short for future value.
+6dy7p|The multiplication sign between quantities is usually left out. $PV(1+r)^n$ means “raise the part in parentheses to the power $n$ and multiply it by $PV$.”
+p02w9|When you meet a new formula, read it out loud in words. If you cannot, look up what each letter means, and only then calculate.
+3ykt6|## Small letters and numbers at the bottom
+9pmas|A small sign at the bottom is called a **subscript**. You do not calculate with it. It tells you what the letter refers to.
+0kjzo|- **Time.** $P_0$ is the price now, $P_1$ is the price in one year, and $D_1$ is the dividend in one year. Zero always means “today.”
+2m90q|- **Whose it is.** $R_p$ is the return on the portfolio, $R_m$ is the return on the market, and $r_f$ is the risk-free rate.
+midof|- **Place in a list.** $w_1,w_2,w_3$ are the weights of the first, second and third investment. When any place in the list will do, we write $w_i$.
+y3q60|A small sign at the top is called a **superscript**. If it is a number, it is usually a power. But a letter may be just a label: $\pi^e$ is expected inflation, from the word expected, not $\pi$ to the power $e$. The note next to the formula tells you which one is meant.
+e6ehu|A bar on top means an average: $\bar{R}$ is the average return. $E(R)$ is an expected value, where E stands for expected.
+t8wgf|?? Read this in words: $R=\frac{P_1-P_0+D_1}{P_0}$.
+6xnow|=> The return equals the price in one year, minus today's price, plus the dividend for the year, all divided by today's price.
+46gzn|=> In other words, it is how much you earned on every dollar you put in.
+g66i0|## Greek letters
+y4gsp|Greek letters are names too, just like ordinary letters. Each one has a usual meaning.
+a4yv4|| Letter | Name | What it usually means in this course |
+ud70q|| $\mu$ | mu | the average of a whole population |
+sdftz|| $\sigma$ | sigma | standard deviation: how spread out the values are |
+wc4id|| $\rho$ | rho | correlation: how closely two quantities move together |
+sfcq4|| $\beta$ | beta | how strongly a stock reacts to the market |
+2uiek|| $\alpha$ | alpha | the return above the reward for risk; in statistics, the significance level |
+rwa8i|| $\pi$ | pi | inflation; in derivatives, a probability |
+ggzjz|| $\Delta$ | delta | a change: $\Delta P$ is how much the price has changed |
+m39no|| $\epsilon$ | epsilon | a random error |
+ern9q|The same letter can mean different things in different topics, as $\pi$ and $\alpha$ do. The meaning is always written next to the formula.
+1rr3e|## The summation sign
+l9cbk|The big Greek sigma $\Sigma$ is the **summation sign**. It says “add up everything on the right, for every number in the list.” Under it is the number to start from, and above it is the number to stop at:
+8ipwq|>> A portfolio has three investments with weights of 50%, 30% and 20%. Their returns are 8%, 4% and −2%.
+tfgjh|This is the weighted average you already know from the lesson [[ST3]]. The summation sign only saves you from writing a long line.
+vbrpg|?? What does $\frac{1}{n}\sum_{t=1}^{n}R_t$ mean if $R_t$ is the return in year $t$?
+4lvfq|=> Add up the returns for all the years from the first one to year $n$ and divide by the number of years. This is an ordinary average, the one written as $\bar{R}$.
+qwj43|## The order of operations
+b9nkf|First do what is in parentheses, then powers, then multiplication and division, and last of all addition and subtraction. A fraction bar works like two pairs of parentheses: one around the top and one around the bottom.
+ophez|>> $\frac{54-50+1}{50}=\frac{5}{50}=0.10$. If you key in 54 − 50 + 1 ÷ 50 just like that, the calculator first divides 1 by 50 and shows 4.02.
+4cz8q|So if the **numerator** (the top) or the **denominator** (the bottom) has several numbers, put it in parentheses or work it out separately. The same goes for an exponent: in $e^{0.05\times2}$, first multiply 0.05 by 2.
+euxy2|!! A minus sign with a power is easy to get wrong: $-1.1^2=-1.21$, but $(-1.1)^2=1.21$. If the whole negative number is raised to a power, it must be in parentheses.
+wyxh2|## How to find the unknown
+oiyk4|You learn a formula in one form, but the question needs another. There is one rule: whatever you do to the left side, do to the right side too. Undo the operations in reverse order.
+gh6qh|From $FV=PV(1+r)^n$ you can get:
+g6tg8|- $PV$: divide both sides by $(1+r)^n$, and you get $PV=\frac{FV}{(1+r)^n}$;
+b5pxy|- $r$: divide by $PV$, take the $n$-th root and subtract one: $r=\left(\frac{FV}{PV}\right)^{1/n}-1$.
+dcw7t|>> The required return on a stock is calculated like this: $r=r_f+\beta(R_m-r_f)$. You know that $r=11\%$, $r_f=3\%$ and $R_m-r_f=5\%$. Let us find $\beta$.
+2awgy|>> Put in the numbers: $11=3+\beta\times5$. Subtract 3 from both sides: $8=\beta\times5$. Divide by 5: $\beta=1.6$.
+x803r|Put in the numbers first, and only then rearrange. It is harder to slip up with numbers than with letters.
+vcmja|?? The price of a stock is found with the formula $P=\frac{D}{r-g}$. The price is USD 40, the dividend is USD 2, and $r=8\%$. Find $g$.
+h0vy4|=> Multiply both sides by $(r-g)$: $40(r-g)=2$. Divide by 40: $r-g=0.05$.
+uyniy|=> $0.08-g=0.05$, so $g=0.03$, which is 3%.
+smv0i|## How to check your answer
+5f280|Before you mark an option, spend five seconds on a check.
+3u8jd|- **Units.** You were asked for a percentage and got 0.08? That is 8%. You were asked for thousands, but the table is in millions?
+1fnhm|- **Direction.** If the denominator gets larger, the fraction gets smaller. In the formula $PV=\frac{FV}{(1+r)^n}$, a higher rate must make $PV$ smaller.
+p57v5|- **Extreme case.** Put in zero. With $r=0$ you should get $FV=PV$: without interest, the amount does not change.
+b03r1|- **Common sense.** A stock that costs USD 40 cannot pay USD 200 a year in dividends, and one of the two investments in a portfolio cannot have a weight of 340%.
+z6e63|Weighted average with the summation sign :: \sum_{i=1}^{n}w_iR_i=w_1R_1+w_2R_2+\dots+w_nR_n :: add up the products for all the numbers from 1 to $n$
+hauz0|Average :: \bar{R}=\frac{1}{n}\sum_{t=1}^{n}R_t :: add up all the values and divide by how many there are
+x62e7|Variable :: a letter that stands for a quantity that can change
+i56xi|Subscript :: a sign at the bottom that shows the time, the owner or the place in a list; you do not calculate with it
+xiri3|Superscript :: a sign at the top: a power or a label
+3db9r|Summation sign :: the big sigma: add up the expression for every number in the list
+2vnpc|Numerator :: the top part of a fraction
+qlj32|Denominator :: the bottom part of a fraction; when it grows, the fraction gets smaller
+1hh8z|- Read a formula in words before you calculate.
+unhoj|- A subscript tells you what a letter refers to: $P_0$ is today's price, $R_p$ is the return on the portfolio.
+em3gj|- $\Sigma$ simply means “add it all up.”
+kqz5d|- If the top or the bottom of a fraction has several numbers, put it in parentheses.
+dw71x|- Find the unknown step by step: do the same thing to both sides of the equation.
+zgzh8|- Before you answer, check the units, the direction and common sense.
+9ipcy|? What does $P_0$ mean in a price formula?
+kmrja|* Today's price
+9ayj5|- A price of zero
+t15t9|- The original issue price
+kfe01|> The subscript 0 means the present moment. The price itself can be anything.
+xz64e|? What is the sum $\sum_{i=1}^{3}w_ix_i$ if the weights are 0.2, 0.3 and 0.5 and the values are 10, 20 and 4?
+f7m83|> 0.2 × 10 + 0.3 × 20 + 0.5 × 4 = 2 + 6 + 2 = 10. You get 11.3 if you take an ordinary average without weights, and 34 if you just add up the values.
+j9ft9|? In the formula $P=\frac{D}{r-g}$, the rate $r$ has gone up, and everything else is the same. The price $P$:
+kr1zy|* will fall
+cvwuf|- will rise
+4qf0b|> The denominator is larger, and the numerator is the same. So the fraction gets smaller.
+asdn5|? You know that $r=r_f+\beta\times6\%$, $r=12\%$ and $r_f=3\%$. What is $\beta$?
+orsn1|> 12 − 3 = 9, then 9 / 6 = 1.5. You get 2.0 if you forget to subtract $r_f$: 12 / 6.
+pe6wy|? What will a calculator with the correct order of operations show if you key in 100 + 20 ÷ 40 =?
+k1z2c|> Division comes before addition: 20 / 40 = 0.5, then 100 + 0.5. To get (100 + 20) / 40 = 3, you need parentheses.
+o2lkf|%% You cannot take a phone or an Excel spreadsheet into the exam, only one of the approved calculators. It works out loans, deposits and bonds for you, as long as you know what to press.
+oef03|%+ choose a calculator and set it up once
+hq3mc|%+ calculate with parentheses, powers, roots and logarithms
+znmy3|%+ store numbers in the memory as you go
+ngrw3|%+ solve deposit and loan problems with the five TVM keys
+0y46h|%+ find NPV and IRR when the payments are not all the same size
+lj95k|%+ see why an answer looks strange and fix the mistake
+91hmg|## Which calculator to buy
+gpw1a|Only two families of calculators are allowed on the exam: the **Texas Instruments BA II Plus** (including the Professional version) and the **Hewlett Packard 12C** (including the Platinum version). All other models are banned. If you use one, your result will be canceled.
+im19z|In this course, all the keys are shown for the BA II Plus. It is cheaper and easier to learn. The standard version is enough. The Professional adds a few functions that you can do without.
+pi42e|Buy the calculator before you start the course, not a month before the exam. Your fingers need to learn the keys, and that takes weeks. A phone app will do only while you are waiting for delivery. You can check your answers on the “Calculator” page in the site menu.
+ecjxg|The latest rules are on the CFA Institute website. Check them before you buy.
+mxzzp|## How the keys work
+et5ar|Each key has one label on it and another, smaller one above it. You get the upper function with `2ND`. For example, `2ND` `P/Y` means: press `2ND`, then press the `I/Y` key, which has P/Y written above it. You do not need to hold `2ND` down.
+qz7fs|| Key | What it does |
+383j6|| `CPT` | computes the answer |
+hgnwi|| `ENTER` | saves the number in the line you see on the screen |
+y4pc7|| `↑` `↓` | moves to the line above or below inside a menu |
+mk9tp|| `CE|C` | clears the number you have typed |
+hmq5h|| `+/-` | changes the sign of the number on the screen |
+iabt2|| `2ND` `QUIT` | leaves the menu and returns to ordinary calculation |
+pyi8o|The `+/-` key and the `−` key are different. The minus key subtracts, and `+/-` makes a number negative. Type the number first, then change its sign.
+ul3ek|KK Five times minus three: `5` `×` `3` `+/-` `=` → −15
+7xc7w|## Setting it up on the first day
+6egyz|You do this once, and the calculator remembers it. If a setting gets changed by accident, do it again.
+esm7t|1. Four digits after the decimal point: `2ND` `FORMAT` `4` `ENTER`. With two digits, a rate of 0.0453 looks like 0.05.
+dgoex|2. The correct order of operations. Stay in the same menu and press `↓` until you see Chn, then press `2ND` `SET`. AOS will appear. Now multiplication is done before addition.
+gx3eu|3. One payment a year: `2ND` `P/Y` `1` `ENTER`. Some calculators come from the factory with 12 here, and then almost every answer about loans and deposits is wrong.
+92noh|4. Payments at the end of the period: `2ND` `BGN`. The screen should say END. If it says BGN, press `2ND` `SET`.
+dv5e1|5. Leave the menu: `2ND` `QUIT`.
+r7ma8|KK Check the order of operations: `2` `+` `3` `×` `4` `=` → 14. If you get 20, the calculator is in Chn mode.
+88xfv|## Parentheses, powers and logarithms
+9lzm0|If the top or the bottom of a fraction has several numbers, put it in parentheses. For example, take the return on a stock, $\frac{54-50+1}{50}$:
+ncj2k|Here are the other keys you will need in every topic:
+epmzr|| What to calculate | Keys | Answer |
+x71zv|The `1/x` key turns 5 into 0.2, so it lets you take a root of any degree.
+3z7bx|Store the numbers you will need again in the memory, not on paper: press `STO` and a digit from 0 to 9. To get a number back, press `RCL` and the same digit. This way you do not lose any decimals.
+akqt2|KK $(1+0.07/12)^{12}$: `0.07` `÷` `12` `+` `1` `=` `STO` `1`, then `RCL` `1` `yˣ` `12` `=` → 1.0723
+055eo|?? Work out $\frac{100}{1.06^3}$ on your calculator.
+ulx6e|=> `1.06` `yˣ` `3` `=` gives 1.1910. Press `1/x`, then `×` `100` `=`. The answer is 83.9619.
+vriq7|=> A shorter way: `100` `÷` `1.06` `yˣ` `3` `=`. In AOS mode, the power is worked out before the division.
+v8q52|## Five keys for deposits and loans
+1dr52|The third row from the top, `N` `I/Y` `PV` `PMT` `FV`, is called the **TVM worksheet**, short for time value of money. It links five numbers: if you know four of them, the calculator finds the fifth.
+x0haw|| Key | What to enter |
+6gx7r|| `N` | how many periods: years, months or half-years |
+wi7iy|| `I/Y` | the rate for one period, in percent, not as a decimal |
+09ske|| `PV` | the amount today |
+ohxme|| `PMT` | the same payment every period; 0 if there are no payments |
+41isp|| `FV` | the amount at the end |
+ke48p|Three rules:
+sv4se|- Before each problem, clear the old numbers: `2ND` `CLR TVM`.
+59324|- Enter money you pay out with a minus and money you receive with a plus.
+wqwbw|- The number of periods and the rate must match. If you pay every month, `N` is in months and the rate is for one month.
+t2l1v|>> You put USD 1,000 in a deposit for five years at 6% a year. How much will you have at the end? The money leaves you now, so `PV` has a minus.
+h4xtx|>> You invested USD 1,000 and received USD 1,331 three years later. What was the rate?
+4es1d|>> You take out a loan of USD 10,000 for 24 months at 1% a month. What is the payment? The bank gives you the money, so `PV` has a plus, and the payment comes out with a minus.
+x751u|?? You save USD 200 at the end of every month for ten years. The rate is 6% a year, and interest is added every month. How much will you have?
+v3n9e|=> There are $10\times12=120$ periods, and the rate for one month is $6\%/12=0.5\%$. You put in nothing today, so `PV` = 0.
+r7tfy|=> `120` `N` `0.5` `I/Y` `0` `PV` `200` `+/-` `PMT` `CPT` `FV` → USD 32,775.87. Of this, USD 24,000 is your own money.
+0hcb3|## If the payments are different
+c01rn|When a different amount comes in every year, the `PMT` key will not help. For this you use the `CF` worksheet. CF is short for cash flow, the movement of money in or out.
+8c8sr|>> A project costs USD 1,000 today and will bring in USD 400, USD 500 and USD 400 after one, two and three years. The rate is 10%.
+5vwe8|KK Keys: `CF` `2ND` `CLR WORK` `1000` `+/-` `ENTER` `↓` `400` `ENTER` `↓` `↓` `500` `ENTER` `↓` `↓` `400` `ENTER`
+f3ubd|The second down arrow skips the F line. This line shows how many times in a row the payment repeats, and it stays at one unless you change it. Now you can ask for two numbers.
+g9pst|**NPV** is today's value of all the project's money, including what you put in. **IRR** is the rate at which NPV is zero. The lesson [[CF5]] explains what they mean for a decision. For now, what matters is learning the keys.
+8hc6i|## If the answer looks strange
+yvcgk|| What you see | Why | What to do |
+n17c2|| Error 5 | `PV` and `FV` have the same sign, so there is no solution | enter what you pay with a minus |
+rjhj9|| the payment or the amount is far too big or too small | P/Y = 12 is set | `2ND` `P/Y` `1` `ENTER` |
+ygmru|| the amount is a little bigger than in the answer | payments are counted at the start of the period | BGN is lit at the top of the screen: `2ND` `BGN` `2ND` `SET` |
+luyk4|| numbers from the last problem | the worksheet was not cleared | `2ND` `CLR TVM` or `CF` `2ND` `CLR WORK` |
+c6fuo|| the money has hardly grown | the rate was entered as a decimal, 0.07 instead of 7 | `I/Y` always takes a percentage |
+2vkpn|!! The settings can be lost when you change the battery or reset the calculator by accident. Learn to set it up again from memory in one minute.
+oykdw|TVM worksheet :: the five calculator keys that link the time, the rate, the amount today, the payment and the amount at the end
+opc2y|AOS :: the mode in which the calculator follows the order of operations by itself
+qxz80|P/Y :: the “payments per year” setting, always 1 in this course
+svt0r|BGN mode :: the setting for payments that come at the start of each period
+3roze|NPV function :: the key that finds today's value of payments of different sizes
+o3aqy|IRR function :: the key that finds the rate at which today's value of all the payments is zero
+t11px|- Only the BA II Plus and the HP 12C are allowed. Buy a calculator before you start the course.
+rpkkc|- Set it up once: 4 decimals, AOS, P/Y = 1, END mode.
+t1c78|- Clear the worksheet before each problem: `2ND` `CLR TVM`.
+iaygh|- Money going out is a minus, and money coming in is a plus.
+0os26|- `N` and `I/Y` must be for the same period, and the rate is entered in percent.
+o9wpi|- For equal payments use the TVM worksheet, and for different ones use the `CF` worksheet.
+p3z4k|? You are working out the monthly payment on a 5-year loan at 12% a year. What do you enter in `N` and `I/Y`?
+3jmha|* 60 and 1
+o7w2y|- 5 and 12
+2jvap|- 60 and 12
+aprfi|> Payments are monthly, so there are 5 × 12 = 60 periods, and the rate is 12% / 12 = 1% per period.
+6ulne|? The calculator shows Error 5 when you look for `I/Y` with PV = 1,000 and FV = 1,500. What is the reason?
+0556u|* Both amounts have the same sign
+vuih8|- The number of years is wrong
+whqho|- The display is not set to four decimals
+pe1s4|> You pay one amount and receive the other, so their signs must be different. Enter 1000 `+/-` `PV`.
+zj47b|? For 2 + 3 × 4, the calculator gives 20. What do you need to change?
+gbqbs|* Switch from Chn mode to AOS mode
+prlya|- Set payments per year to P/Y = 1
+j1nn7|- Switch from BGN mode to END mode
+2dnk5|> You get 20 if you work from left to right: (2 + 3) × 4. In AOS mode, multiplication is done first, and the answer is 14.
+0newv|? You deposit USD 2,000 at 5% a year for 8 years. How much will you have at the end?
+tv4co|> `8` `N` `5` `I/Y` `2000` `+/-` `PV` `0` `PMT` `CPT` `FV` → 2,954.91. You get 2,800 if you leave out interest on interest.
+8ewht|? A project needs USD 500 today and brings in USD 300 after one year and USD 350 after two years. The rate is 8%. What is the NPV?
+l71hk|> −500 + 300 / 1.08 + 350 / 1.08² = 77.85. You get 150 if you add up the amounts without discounting. And 577.85 is the value of the money coming in, before you subtract the 500 you put in.
+j2tye|%% Here is the main idea of the whole program: a sum of money today and the same sum a year from now are not worth the same. The valuation of bonds, stocks, projects and loans is built on this idea.
+3hs8n|%+ explain why money today is worth more than money in the future
+9q2cw|%+ tell simple interest from compound interest
+9327r|%+ find future value and present value with a formula and on the calculator
+1iznw|%+ draw a timeline and add up payments from different years
+45kk2|%+ adjust the rate when interest is added more than once a year
+gmrki|## Today or a year from now
+y7bnp|You are offered a choice: USD 1,000 today or USD 1,000 in a year. Take the money today. You can deposit it at 5%, and in a year you will have USD 1,050. So USD 1,000 today is worth the same as USD 1,050 in a year, not USD 1,000.
+lp70y|This gives us a rule that works everywhere in the program: **you can add and compare only amounts that belong to the same date**. If the dates are different, first use the interest rate to move the money in time.
+ecv7x|Moving money forward is called compounding. Moving it back, from the future to today, is called **discounting**.
+6itsy|## Simple and compound interest
+sewvd|You deposit USD 1,000 at 8% for five years. There are two ways to calculate the interest.
+4e37k|- **Simple interest**. Every year you are paid 8% of the original amount, which is USD 80. That is USD 400 over five years, or USD 1,400 in all.
+wf75p|- **Compound interest**. The interest is added to the deposit, and the next year it earns interest too. After five years you have USD $1000\times1.08^5=1469.33$.
+xdvkv|Over five years, the difference is USD 69. Over thirty years, simple interest gives USD 3,400 and compound interest gives USD 10,063, almost three times as much.
+xh7lq|In finance, interest is nearly always compound. You meet simple interest where the term is shorter than a year: short-term bills, deposits for a few months. The question will tell you.
+s5ovu|## Future value
+8s62i|**Future value** (FV) is the amount that today's money will grow into:
+ouyfx|$PV$ is the amount today, $r$ is the rate for one period, and $n$ is the number of periods. The higher the rate and the longer the time, the larger $FV$ is.
+3zcqh|>> USD 3,000 at 6% for four years: USD $3000\times1.06^4=3787.43$.
+egl8f|## Present value
+f2mlo|The reverse question matters more. You will receive an amount later: how much is it worth today? This is its **present value** (PV):
+p5f9d|The rate here is called the **discount rate**. It shows how much you could earn somewhere else in the same time.
+i1q64|>> In four years you will be paid USD 5,000, and the rate is 6%. Today this is worth USD $5000/1.06^4=3960.47$.
+h9b1b|>> Let us check. Deposit USD 3,960.47 at 6%, and in four years you will have exactly 5,000.
+2xnxf|The higher the rate and the further away the payment, the less it is worth today. This rule explains why bond and stock prices fall when rates rise: their future payments are discounted more heavily.
+qehgu|?? The rate is 7%. Which is worth more today: USD 900 now or USD 1,100 in three years?
+t9mez|=> Move the 1,100 back to today: USD $1100/1.07^3=897.93$.
+uptgl|=> USD 900 now is worth a little more. You cannot compare 900 and 1,100 directly, because the amounts belong to different years.
+z8rtb|## The timeline
+j0nhc|If there are several payments, draw them on a line. Point 0 is today, point 1 is the end of the first year, and point 2 is the end of the second. Write money you receive with a plus and money you pay with a minus.
+wpruh|>> You will be paid USD 500 in one year and USD 700 in three years. The rate is 5%. How much is this worth today?
+hwffs|| Point | 0 | 1 | 2 | 3 |
+6ym3w|| Payment | none | 500 | none | 700 |
+toz10|| Worth today | 1,080.88 in total | 476.19 | 0 | 604.69 |
+nyqur|We move each payment to point 0 separately: we divide by 1.05 once for the first payment and three times for the second. Now both amounts belong to the same date, so we can add them.
+bw486|!! The end of the first year and the start of the second are the same point, point 1. A payment “at the start of the third year” is at point 2, not 3.
+rd8sv|## Equal payments in a row
+57e3l|People often pay the same amount many times: a loan, rent, the coupon on a bond. A series like this is called an **annuity**. You do not have to calculate each payment separately. The `PMT` key is enough.
+z381d|>> USD 100 at the end of each year for three years, and the rate is 10%. One by one: USD $90.91+82.64+75.13\approx248.69$.
+ocpe8|If you got all USD 300 at once, it would be worth 300. But the payments are spread over three years, so today it makes sense to pay no more than USD 248.69 for them. The formulas for series like this are in the lesson [[QM4]].
+uhle2|## If interest is added more often
+balyk|The contract gives a rate for the year, but interest may be added every month. Then you divide the annual rate by $m$, the number of times interest is added in a year, and multiply the number of years by $m$:
+ft2t3|>> USD 2,000 at 8% for three years, with interest added every quarter. That is 2% a quarter for 12 quarters: USD $2000\times1.02^{12}=2536.48$.
+a587i|The rate in the contract is called the **stated annual rate**. What you really earn in a year is the **effective annual rate** (EAR). For 12% with interest added every month, it is $1.01^{12}-1=12.68\%$: the interest from the first months has time to earn some interest of its own.
+b5qez|?? Bank A offers 10% with interest added once a year, and Bank B offers 9.8% with interest added every month. Which deposit is better?
+14bw4|=> At Bank A, the effective rate is the same as the stated rate, 10%.
+44hsn|=> At Bank B, it is $(1+0.098/12)^{12}-1=10.25\%$. Bank B is better, although the number in its contract is smaller.
+dm4mv|Future value :: FV=PV(1+r)^n :: moves money $n$ periods forward
+dg1xo|Present value :: PV=\frac{FV}{(1+r)^n} :: moves money from the future back to today
+cskc8|Interest added m times a year :: FV=PV\left(1+\frac{r}{m}\right)^{mn} :: divide the rate, multiply the number of periods
+rikwl|Effective annual rate :: EAR=\left(1+\frac{r}{m}\right)^m-1 :: how much you really earn in a year
+5i5vm|Simple interest :: a return that is always calculated on the original amount only
+beo3e|Compound interest :: a return that is calculated on the original amount and on everything added to it before
+kafvr|Future value :: the amount that today's money will grow into
+hlmpa|Present value :: how much a later amount is worth today
+m7nsd|Discounting :: moving money from the future back to today
+rp4y6|Discount rate :: the percentage used to bring later amounts down to what they are worth today
+vjzga|Annuity :: a series of equal payments at equal intervals of time
+5se4q|Effective annual rate :: the percentage you really earn over twelve months, with interest on interest included
+8fxzq|- You cannot add or compare amounts from different years. First move them to the same date.
+7ftzk|- To move forward, multiply by $(1+r)^n$. To move back, divide.
+3f395|- The higher the rate and the further away the payment, the less it is worth today.
+wo5tt|- Draw a timeline: 0 is today, and 1 is the end of the first year.
+n2ixl|- If interest is added $m$ times a year, divide the rate by $m$ and multiply the number of years by $m$.
+js7vb|? You will be paid USD 2,000 in 5 years, and the rate is 9%. How much is this worth today?
+h0v0n|> 2000 / 1.09⁵ = 1,299.86. You get 3,077.25 if you move the money forward instead of back, and 1,100 if you take 5 × 9% off the amount.
+xgn7h|? The discount rate has risen. The present value of a future payment:
+6ym7s|* has become smaller
+nueke|- has become larger
+zy0gj|- has stayed the same
+l9s94|> The rate is in the denominator: the larger it is, the smaller the result.
+2vxzn|? You deposit USD 1,000 for 10 years at 6%. How much more does compound interest bring than simple interest?
+4ur8v|* USD 190.85 more
+e8o0h|- USD 600.00 more
+f86xk|- USD 790.85 more
+4vd3x|> Compound: 1000 × 1.06¹⁰ = 1,790.85. Simple: 1,600. The difference is 190.85.
+63b1c|? A loan costs 18% a year, and interest is added every month. What is the effective annual rate?
+a55cd|> For one month: 18% / 12 = 1.5%. For a year: 1.015¹² − 1 = 19.56%.
+5urfh|? A payment comes at the start of the fourth year. At which point of the timeline is it?
+gbvbg|> The start of the fourth year is the end of the third. A payment like this must be discounted for three years.
+k243l|? You will be paid USD 400 in one year and another USD 400 in two years. The rate is 10%. How much is this worth today?
+4x22t|> 400 / 1.1 + 400 / 1.1² = 363.64 + 330.58 ≈ 694.21. You get 727.27 if you move both amounts back by only one year.
+jujro|%% The program has dozens of graphs: supply and demand, the yield curve, the price of a bond, the payoff of an option. You read all of them by the same rules.
+ko77i|%+ read a graph: what is on the axes and what a point means
+40les|%+ find the slope of a straight line and say what it means
+k6rh3|%+ tell a movement along a curve from a shift of the curve itself
+tj2sq|%+ describe the shape of a curve in the words the exam uses
+o6eld|%+ notice when a graph is misleading
+0jpsz|## The axes and a point
+zzel6|A graph shows how two quantities are linked. It has two axes:
+0pun5|- the horizontal axis, or x-axis, usually shows the cause or the time;
+qmkzj|- the vertical axis, or y-axis, usually shows the result.
+wg0z5|First read the labels and the units: are these percentages, years or money? Then choose a point and say in words what it means. On a graph with years to maturity along the bottom and the yield up the side, the point (10, 4%) says: a bond that runs for ten years gives 4% a year.
+9alr2|If a graph has several lines, each one answers its own question. Find the label of each line before you compare how high they are.
+96tde|!! In economics, the axes are not where you would expect: price is on the vertical axis and quantity is on the horizontal one, although price is seen as the cause. This is a convention, and you just have to remember it.
+54evp|## A straight line and its slope
+t242t|A taxi has a starting fare of USD 2 and charges USD 0.50 per kilometer. A 10 km ride costs USD $2+0.5\times10=7$. If you put kilometers on the horizontal axis and the price on the vertical one, you get a straight line:
+id7p6|- $a$ is the **intercept**, the point on the vertical axis. This is the value of $y$ when $x$ is zero: the starting fare of USD 2.
+4m1rr|- $b$ is the **slope**. It is how much $y$ changes when $x$ goes up by one: USD 0.50 for each kilometer.
+xx635|You can find the slope from any two points: divide the vertical change by the horizontal change.
+yae8z|>> A 4 km ride costs USD 4, and a 12 km ride costs USD 8. The slope is USD $\frac{8-4}{12-4}=0.5$ per kilometer.
+y4t0o|A positive slope means the line goes up: when one thing grows, the other grows too. A negative slope means it goes down: when one grows, the other falls. A zero slope means the line is horizontal, and there is no link.
+bd2v8|?? A straight line on a graph goes through the points (0, 3) and (5, 13). Write its equation and find $y$ when $x=8$.
+185i2|=> When $x=0$, the value is 3, so $a=3$. The slope is $b=\frac{13-3}{5-0}=2$.
+k1r9t|=> $y=3+2x$. When $x=8$, this gives $3+2\times8=19$.
+nupff|## A curve: the slope changes
+7zpx4|A straight line has the same slope everywhere. A curve has a different slope at every point. So for a curve, we say not only that it rises or falls, but also how fast.
+kkcu5|| How it is described | What you see on the graph | Example |
+cav6a|| increasing at an increasing rate | goes up more and more steeply | a deposit with compound interest |
+3vxkp|| increasing at a decreasing rate | goes up but flattens out | how much you learn in a day: each extra hour adds less |
+obdda|| decreasing at a decreasing rate | goes down and flattens out | the price of a bond as the rate rises |
+wa9qt|| flat | horizontal | a fixed fee |
+vubig|A curve that sags in the middle, like a bowl, is called **convex**. A curve like an upside-down bowl is called **concave**. For bonds, this word will become important: a convex shape helps the owner.
+bkta1|The slope of a curve at one point is the slope of the straight line that just touches it there. This lets you treat a curve like a straight line if the change is small. The larger the change, the bigger the error of this estimate.
+p9t5j|## Movement along the curve and shift of the curve
+jterm|This difference is tested in every topic of economics. Take coffee. The graph shows how many cups people want to buy at each price.
+t4sp6|- A café raised its price from USD 2 to USD 3. People buy fewer cups. The curve stayed where it was, and we moved to another point on it. This is a **movement along the curve**.
+i7v7x|- Wages in the city rose. At the same price of USD 2, people want more coffee. Now the whole curve is further to the right. This is a **shift of the curve**.
+4d88o|The rule is simple. If the thing that changed is on one of the axes, it is a movement along the curve. If something else changed, something that is not on the axes, it is a shift.
+eyrql|?? The price of tea went up, and some people switched to coffee. What happened to the demand curve for coffee?
+94b52|=> The price of tea is not on either axis of the coffee graph. So this is a shift.
+2ivqd|=> At the same price of coffee, people buy more of it, so the demand curve shifted to the right.
+r4ghh|## Crossing points and areas
+e25td|The point where two lines cross is called the intersection. It means that two quantities are equal. Demand crosses supply where buyers want to buy exactly as much as sellers want to sell. The lines of two projects cross at the rate where both are equally good.
+cq7xb|The area under a line can also mean something. You will see this most often in statistics: the area under a distribution curve is a probability, and the whole area adds up to 100%.
+fgy2d|## When a graph fools you
+zz72c|Look at the vertical axis: does it start at zero? If it starts at 98, a rise from 100 to 102 looks huge, although it is only 2%. An axis that is cut off is not a mistake if it is labeled. But draw your conclusion from the numbers, not from the height of a bar.
+fu298|Three more things that lead people to wrong conclusions:
+bhkwj|- a short period of time: a rise over one year, but a fall over ten;
+ttguk|- two lines with different scales: the point where they cross means nothing;
+9hm00|- two quantities that move together, although one does not cause the other.
+wsox7|Equation of a straight line :: y=a+bx :: $a$ is the value when $x=0$, $b$ is the slope
+vnvhd|Slope from two points :: b=\frac{y_2-y_1}{x_2-x_1} :: the vertical change divided by the horizontal change
+931zk|Intercept :: the point where a line crosses the vertical axis
+tu8nr|Slope :: how much the vertical quantity changes when the horizontal one goes up by one
+e3wwe|Convex :: shaped like a bowl: sagging in the middle
+yqh6g|Concave :: shaped like an upside-down bowl
+vtyy8|Movement along the curve :: going to another point on the same line because a quantity on an axis has changed
+tk8wv|Shift of the curve :: the whole line changes its place because of something that is not on the axes
+wy0ol|- First read the labels and units on the axes, then say in words what a point means.
+gw03k|- The slope is how much $y$ changes if $x$ goes up by one.
+1k9nz|- The slope of a curve changes, so we describe both its direction and its speed.
+2jnl9|- If a quantity on an axis changed, it is a movement along the curve. If something else changed, it is a shift of the curve.
+ojc6d|- Check whether the axis starts at zero.
+gepkc|? A straight line goes through the points (2, 10) and (6, 4). What is its slope?
+oalnk|> (4 − 10) / (6 − 2) = −6 / 4 = −1.5. The line goes down, so the sign is a minus. You get −0.67 if you divide the other way around.
+00m0f|? The price of movie tickets fell, and people started to go more often. On the demand graph, this is:
+22msw|* a movement along the curve
+z2vtw|- a shift of the curve to the right
+i8gj7|- a shift of the curve to the left
+jlq0l|> The price of the ticket itself changed, and it is on an axis. So we moved to another point on the same curve.
+tslln|? People's incomes rose, and at the same prices they buy more cars. On the graph of demand for cars, this is:
+yqej9|* a shift of the curve to the right
+kcbad|- a movement down the curve
+3e74v|- a movement up the curve
+zs5bb|> Income is not on the axes. They show only the price and the number of cars. So the whole curve shifts.
+b8q8k|? A curve goes up, but each further step to the right adds less and less. How do you describe it?
+22vwf|> It goes up, so it is increasing. But it goes up more and more slowly, so the rate is decreasing.
+nrgxy|? On a bar chart, the profit bar for 2026 is three times as tall as the bar for 2025. The vertical axis starts at 95. Profit was 100 in 2025 and 110 in 2026. By what percentage did profit grow?
+0c46e|* By 10%
+crh5i|- By 200%
+87ew0|- By 15%
+7ojbq|> The bars rise 5 and 15 above the start of the axis, so it looks as if profit tripled. By the numbers, 110 / 100 − 1 = 10%.
+hn8po|%% Exam problems are full of people and organizations: a dealer, an issuer, a manager, a regulator. If you do not know what each of them wants, you will not understand the question.
+9xcp3|%+ explain why financial markets exist
+1qb21|%+ tell apart an issuer, an investor and an intermediary
+38ry4|%+ tell a broker from a dealer and read bid and ask prices
+kmnhi|%+ explain the difference between the primary and the secondary market
+b4piw|%+ say who manages other people's money and who watches over it
+5cuby|## Why we need a market
+qy7zr|Some people have spare money. Others have an idea but no money. A teacher is saving for her retirement. A factory wants to build a new workshop and can pay the money back only in ten years. They will not find each other on their own: she has little money and no time to check the factory, and the factory needs thousands of people like her.
+72x12|A **financial market** brings them together. It does three things:
+fz925|- it moves money from people who save to people who put it to work;
+2em9s|- it shows prices: how much a company is worth and at what rate people lend;
+q289n|- it lets you pass a risk to someone who is ready to take it for a fee.
+a2a7a|What people trade on such a market is called a **security**. It is a right to future money: to a share of the profit, or to the repayment of a debt with interest.
+ukzxg|## Who raises money
+swxnm|An **issuer** creates and sells securities to get money. There are three big groups of issuers.
+nht7w|- **Companies.** They issue stocks and bonds to build factories, buy other companies and pay off old debts.
+kvq79|- **Governments.** They issue bonds when the budget spends more than it takes in. The debt of large countries is seen as the safest.
+d8nyl|- **Cities, regions and public agencies.** They borrow for roads, hospitals and water supply.
+dwdu5|An issuer wants to get money cheaply: the more people trust it, the lower the rate it pays.
+jnvfl|## Who invests money
+stbxk|Investors can be retail or institutional.
+6mj7a|A **retail investor** is a private person who invests their own money, usually not very much. An **institutional investor** manages large sums as a profession. Each of them has its own goals.
+zm7ij|| Who | Whose money | What matters |
+sju9l|| Pension fund | workers' savings for their future pensions | paying pensions 20–40 years from now |
+i230p|| Insurance company | payments from customers | having the money ready when a customer has a loss |
+6fe8g|| University endowment | donations | spending a little at a time without shrinking the capital |
+f9kkl|| Bank | customers' deposits | being able to return a deposit on any day |
+wqjmr|| Sovereign wealth fund | a government's income | saving it for the next generations |
+n54ft|Different goals mean different purchases. A bank needs securities that are easy to sell tomorrow. A pension fund can buy something that will grow in twenty years.
+vfrvp|## In the middle: the broker and the dealer
+bkj3r|It is hard to buy a share directly from a stranger, so an intermediary stands between the buyer and the seller.
+xn754|- A **broker** carries out the client's order and finds someone to buy from or sell to. Brokers do not own the security. They charge a commission.
+vke2i|- A **dealer** trades with you directly, from their own supply of securities. Dealers are ready to buy or sell at once, and they earn the difference between the buying price and the selling price.
+wr1yt|A dealer names two prices. The **bid price**, or simply the bid, is the price at which the dealer buys from you. The **ask price** (the ask, or offer) is the price at which the dealer sells to you. The ask is always higher. The difference is called the **bid–ask spread**.
+we8bo|>> A dealer quotes 99.50 / 100.50. You can buy from the dealer at 100.50 and sell to the dealer at 99.50. If you buy and sell again right away, you lose 1.00 on each security.
+yzyuw|The more often a security is bought and sold, the narrower the spread. That is why the spread shows how liquid a security is, in other words, how easy it is to sell.
+t8sg6|!! The client always gets the worse price: buys at the higher one and sells at the lower one. In a problem, first ask yourself whose side you are on.
+cyrak|?? A dealer quotes a bond at 101.20 / 101.60. An investor bought 10 of these bonds, then changed their mind and sold them at the same quote. How much did the investor lose?
+cs3fv|=> Bought at the ask: $10\times101.60=1016$. Sold at the bid: $10\times101.20=1012$.
+dobf1|=> The loss is 4, which is 10 bonds with a difference of 0.40 on each.
+bfaq6|An **exchange** is a place where the orders of many buyers and sellers are matched under common rules. Trades made outside an exchange, directly with a dealer, are called **over-the-counter** (OTC). Most stocks trade on an exchange, and most bonds trade over the counter.
+o2oln|## The primary and the secondary market
+i3162|A company sells its shares to the public for the first time. This is an **initial public offering** (IPO). The buyers' money goes to the company. New securities like these are sold on the **primary market**. An **investment bank** helps to organize the sale: it advises on the price and finds the first buyers.
+bjg4q|The next day, these buyers sell the shares to one another. This is the **secondary market**. The company gets nothing from these trades: the money goes from the new owner to the old one.
+a1od2|Then why does the company need a secondary market? It lets people sell a security at any moment. Without it, the first buyers would want a big discount, and the money would cost the company more.
+j714y|?? A share was first sold at USD 20 and now trades at USD 35. Today a million of the old shares were sold. How much money did the company get?
+k09rw|=> Zero. This is the secondary market: USD 35 million went from the buyers to the previous owners.
+wlvyy|=> Even so, a higher price is good for the company: it can sell its next shares for more.
+qpzkd|## Who manages other people's money
+jgtrj|An **asset manager** invests clients' money for a fee. The fee is usually a percentage of the amount, for example 0.8% a year. The best-known kind is a **mutual fund**: thousands of people put their money together, and each owns a share of the common portfolio.
+f4dit|A manager's result is compared with a **benchmark**. Most often this is an index, which means the average price of a group of securities. Some managers try to beat the index: this is active management. Others simply copy what is in it and charge less: this is passive management.
+cnuel|A **financial analyst** studies companies and says whether a security is expensive or cheap. An analyst on the broker's side (sell-side) writes reports for clients. An analyst on the investor's side (buy-side) helps to decide what their own fund should buy.
+bzw7x|## Who keeps order
+9bmxq|- A **regulator** is a government body. It requires companies to tell the truth and intermediaries to be honest with their clients.
+1edwi|- A **central bank** manages interest rates and keeps an eye on how stable the banks are. The lesson [[ST11]] is about it.
+608u2|- An **auditor** is an independent firm that checks a company's financial statements and says in writing whether you can trust them.
+vi7lv|- A **credit rating agency** judges how likely a borrower is to pay back a debt. The highest rating is usually written as AAA, and the weak ones start at BB.
+gpoh8|Neither the auditor nor the agency promises that a security will go up. They answer a narrow question: are the statements correct, and will the debt be paid back?
+ra1p0|Security :: a right to a share of the profit or to the repayment of a debt with interest
+exy1g|Issuer :: the one who creates and sells stocks or bonds to get money
+3pvpj|Institutional investor :: an organization that puts large sums to work as a profession
+ko52m|Broker :: an intermediary who carries out a client's order for a commission
+1yrwi|Dealer :: an intermediary who buys and sells from their own supply of securities
+rebmh|Bid price :: what a dealer pays when buying from a client
+jrm5j|Ask price :: what a client pays when buying from a dealer
+usxk7|Primary market :: where new securities are sold by the issuer itself
+wwe02|Secondary market :: where investors sell securities to one another
+rn3bg|Initial public offering :: the first sale of a company's shares to everyone who wants to buy
+ll8ts|Benchmark :: the standard that a manager's result is compared with
+32esd|Regulator :: a government body that enforces the rules of the market
+zlzto|- A market moves money from people who save to people who build a business.
+gxhu8|- A broker looks for the other side of the trade for a commission. A dealer trades with you directly and earns the difference between the prices.
+e3m17|- You buy at the ask and sell at the bid.
+akg5w|- A company gets money only on the primary market.
+qk166|- A pension fund, a bank and an insurance company have different goals, so they buy different things.
+yii8r|- An auditor checks the financial statements, and a credit rating agency checks the ability to pay back debt.
+cloar|? A dealer quotes 48.20 / 48.50. At what price does a client buy the security?
+hse78|> A client buys at the ask, which is the higher price. 48.35 is the middle, and the dealer does not trade at it.
+l0hlw|? How is a dealer different from a broker?
+0lf32|* A dealer trades from their own supply of securities
+7bumo|- A dealer works only on an exchange
+dfm7e|- A dealer charges the client a commission for finding a buyer
+1s3g3|> A dealer becomes the other side of the trade and earns the difference between the prices. It is the broker who charges a commission for the search.
+705kb|? In which case does the company that issued the shares get money?
+c3jiz|* When the new shares are first sold
+4w1oz|- When one fund sells the shares to another
+c7u2w|- When the share price rises on the exchange
+dpx4a|> The company itself sells the new shares, and this is the primary market. On the secondary market, money moves between investors.
+wb4lo|? For whom is it especially important to be able to sell securities on any day?
+o2qpr|* A bank whose clients can withdraw at any time
+wswhg|- A pension fund for young workers
+pk6mt|- A sovereign wealth fund for future generations
+mkh70|> A depositor may come for the money tomorrow. The other two investors will have to pay only decades from now.
+v073l|? A credit rating agency has given a bond its highest rating. What does this mean?
+hjc3b|* The chance that the debt will not be repaid is very small
+lfb5b|- The price of the bond is going to rise soon
+yshg9|- The yield on the bond is higher than average
+nou9j|> A rating tells you how reliable the borrower is. Reliable securities usually pay less, not more, and a rating does not predict the price.
+6eiz2|%% Almost the whole program is about four kinds of investments. Here you will see how they differ, where the income in each one comes from, and what can go wrong.
+e3q81|%+ explain the difference between owning a part of a company and lending to it
+x0f6r|%+ say where the income from a stock and from a bond comes from
+hxjer|%+ explain why the price and the yield of a bond move in opposite directions
+vv7oq|%+ understand why people invest through a fund
+pp840|%+ explain with an example what a derivative is and what long and short mean
+xdgyi|## Two ways to give money to a business
+qrp4v|The owner of a bakery needs USD 10,000 for a second oven. You can help her in two ways.
+mu81o|- **Lend the money.** She will return USD 10,000 in three years and will pay you USD 600 a year. How well the bakery does is not your concern. You will not get more, but you will not get less either, unless the bakery goes bankrupt.
+g83p0|- **Buy a part of it.** For USD 10,000 you get 20% of the bakery. Nothing is promised. If profits grow, your payments and the value of your part grow too. If there are losses, you can lose everything.
+xhv2t|The first way is a bond, and the second is a stock. All the other differences follow from this.
+2nb3y|| | Bond | Stock |
+gahl6|| Who you are to the company | a lender | a co-owner |
+29bti|| What is promised | interest, and the debt repaid on time | nothing |
+vwjmx|| Term | known in advance | no end date |
+lgpnu|| A vote at the meeting | no | usually yes |
+l6rbt|| Place in line in a bankruptcy | ahead of the shareholders | last |
+7xwo5|| The best that can happen | you are paid everything that was promised | there is no limit to what you can earn |
+acq7y|## Stocks
+gwwsg|A **share** (or stock) is a small piece of ownership. If a company has a million shares, one share is one millionth of the company.
+t2b0j|You can earn in two ways:
+vtr7f|- A **dividend** is the part of the profit that a company pays out to its owners. It does not have to pay one.
+da38z|- The price goes up. You bought at USD 40 and sold at USD 46.
+bs7d4|>> You bought a share for USD 40 and received a dividend of USD 2, and after a year the price is USD 46. You earned USD $46-40+2=8$, which is $8/40=20\%$.
+nq1s1|A shareholder gets what is left after everyone else has been paid: suppliers, workers, banks, taxes. In a good year a lot is left, and in a bad year nothing. But shareholders can lose only what they put in: their personal property is safe from the company's debts. This is called **limited liability**.
+ps0hb|## Bonds
+zc2pu|A **bond** is a debt divided into identical securities. It has three main numbers:
+6s1k9|- **Par value** (or face value): how much will be paid back at the end, for example USD 1,000.
+vt009|- **Coupon**: the interest paid along the way. A coupon of 5% on a par value of 1,000 is USD 50 a year.
+d6wks|- **Maturity**: when the par value will be paid back.
+9ko3u|>> A bond with a par value of USD 1,000, a coupon of 5% paid once a year and a maturity of three years will pay USD 50, USD 50 and USD 1,050.
+yxng7|The coupon and the par value are written in the contract and do not change. The only thing that changes is the price at which investors sell the bond to one another.
+ku0ws|The main risk is **default**: the borrower does not pay. The more likely it is, the more interest investors want.
+k9hzx|## Why the price falls when rates rise
+9ch2p|You bought the bond from the example for USD 1,000. It pays USD 50 a year, which is 5%. The next day, interest rates in the country rise, and new bonds that are just as safe pay 6%, which is USD 60 a year. Nobody will buy your bond for USD 1,000: why get 50 if you can get 60? To sell it, you will have to lower the price.
+qsld5|By how much? To the point where the buyer also gets 6%. To find it, discount all the payments at the new rate:
+jbvlw|The buyer pays less but receives the same USD 50, USD 50 and USD 1,050. The buyer earns the coupons plus the difference between 973.27 and 1,000. Together, this makes 6% a year. This rate is called the **yield**, or, in full, the yield to maturity.
+qbhlq|If rates fall to 4% instead, everyone will want your bond with its 5% coupon, and its price will rise to USD 1,027.75. That is why **the price and the yield of a bond always move in opposite directions**.
+6xlsj|!! A fall in price does not mean that the borrower has become weaker. If you hold the bond to maturity and there is no default, you will get everything that was promised. The one who loses is the one who sells early.
+9nuxv|?? A bond with a coupon of 7% sells for exactly its par value. What will happen to the price if the market yield on such bonds drops to 5%?
+j2q22|=> The 7% coupon is now more than new bonds pay. Everyone wants a bond like this, so its price will rise above par value.
+8wuv0|=> Check with the formula: the payments are the same, but the denominator is smaller. So the sum is larger.
+bd4ya|## Funds
+j8zo6|Buying one share in each of two hundred companies is expensive and takes a lot of effort. A **fund** collects money from many people and buys a large portfolio. You own a part of the whole portfolio at once.
+rlrpm|The main benefit is **diversification**. One company can go bankrupt, but two hundred at once almost never do. The success of some makes up for the failures of others, and the overall result is steadier. You pay a fee for this.
+0ifw8|A fund whose shares trade on an exchange like ordinary stocks is called an **exchange-traded fund**, or ETF for short. Most often it copies an index. Hedge funds and private equity funds work differently, and the topic “Alternative Investments” is about them.
+d1fto|## Derivatives
+l5oiy|A **derivative** is a contract whose value depends on something else: the price of grain, a stock, an interest rate, an exchange rate. This “something else” is called the **underlying**.
+jbo4f|>> A farmer is afraid that wheat will be cheaper in autumn, and a mill is afraid that it will be more expensive. In spring they make an agreement: in autumn the farmer will sell the mill 100 tons at USD 200 a ton, whatever the market price is. This is a **forward**.
+257qs|>> In autumn a ton costs USD 170. The farmer still gets 200. The contract brought the farmer USD $100\times30=3000$, and the mill overpaid by the same amount. But both sides knew their price in advance.
+kmsjo|In a forward, both sides must carry out the contract. In an **option**, the buyer pays a small amount up front and later decides whether to use the contract or not. It is a right, not an obligation.
+hetnn|Derivatives are used to get rid of risk, as in the example, or for the opposite: to take it on in the hope of making money. They are explained in detail in the lesson [[DE2]].
+7j2bp|## Long and short
+vzq91|You will meet two words in every topic.
+wtypv|- **Long position**: you own the security, and you gain when the price rises.
+fcqoe|- **Short position**: you gain when the price falls. To do this, you borrow the security and sell it now. Later you buy it back for less and return it.
+nl15b|>> You borrowed a share and sold it for USD 50. The price fell to USD 42, so you bought a share and returned it. You kept USD 8. If the price had risen to USD 65, you would have lost 15.
+zfun0|If you buy, you can lose only what you put in: a price cannot fall below zero. If you sell something you borrowed, there is no limit to your loss, because the price can rise as high as it likes.
+w8xer|?? An investor expects interest rates to rise. Which position in bonds should the investor take?
+y4rzj|=> When rates rise, bond prices fall.
+vp2bq|=> The one with a short position will gain. The owner of the bonds, who is long, will lose money when the price falls.
+h8jf8|Return on a stock over one year :: R=\frac{P_1-P_0+D_1}{P_0} :: the rise in price plus the dividend, divided by the price you paid
+qup65|Price of a bond :: P=\frac{C}{1+r}+\frac{C}{(1+r)^2}+\dots+\frac{C+Par}{(1+r)^n} :: $C$ is the coupon, $r$ is the yield that the market wants
+sysr7|Share :: a small piece of ownership in a company
+zulxf|Dividend :: the part of the profit that a company pays out to its owners
+s7492|Limited liability :: owners risk only the money they put in
+2fmvb|Bond :: a debt divided into identical securities
+lv9bk|Par value :: the amount that is paid back at the end of the term
+nenl0|Coupon :: an interest payment on a debt security
+zwb2t|Yield :: the return per year that a buyer gets at today's price
+f9xfy|Default :: the borrower refuses to pay or cannot pay
+whiuz|Diversification :: spreading money over different investments so that the failure of one hurts the whole less
+slexd|Derivative :: a contract whose value depends on another asset
+pyuj0|Underlying :: the asset that the value of a contract depends on
+bd7el|Short position :: a situation in which you gain when the price falls
+5anas|- A bond is a debt with promised payments, and a stock is a part of a company with no promises.
+trb0l|- A shareholder gets what is left after everyone else, so both the risk and the possible return are higher.
+be557|- The price of a bond is the sum of its future payments, discounted at the market rate.
+mzytn|- When rates rise, bond prices fall. When rates fall, bond prices rise.
+oadxb|- A fund gives you diversification for a fee.
+kforz|- A derivative is a contract about a future trade. A forward binds both sides, and an option gives the buyer the right to choose.
+s4sq6|- A long position gains when the price rises, and a short position gains when it falls.
+a6t8r|? A company has gone bankrupt. Who is the last to get its money?
+l2vvl|* The shareholders
+7v3ab|- The bondholders
+1ahtp|- The bank that made a loan
+6vvif|> Lenders are paid first. Shareholders get what is left, if there is anything.
+chewt|? The market yield on bonds rose from 4% to 5%. The price of an existing bond with a 4% coupon:
+wbatn|* will fall below par value
+j5lqw|- will rise above par value
+s4oup|- will stay equal to par value
+b3m5h|> New bonds pay more, so people will buy the old one only at a discount.
+roz7r|? You bought a share for USD 80 and received USD 3 in dividends over the year, and the price is now USD 75. What is your return?
+uodep|> (75 − 80 + 3) / 80 = −2 / 80 = −2.5%. The answer −6.3% leaves out the dividend, and 3.8% leaves out the fall in price.
+5rd62|? An airline is afraid that fuel will become more expensive, so it agrees on the purchase price in advance. What has it done?
+0yyrk|* Reduced its risk with a derivative
+7pgzq|- Increased its profit at the supplier's expense
+786a1|- Bought a stake in an oil company
+bsw5y|> The value of the contract depends on the price of fuel, so it is a derivative. Nobody knows in advance whether the airline will gain, but there is less uncertainty.
+poiwc|? An investor sold a borrowed share for USD 30. Now the share costs USD 36. What is the investor's result?
+ctdfc|* A loss of USD 6
+xkglc|- A gain of USD 6
+f3tje|- A loss of USD 36
+0jgw2|> To return the share, the investor has to buy it for 36 but received only 30 for it. For a short position, a rise in price is a loss.
+ny2ke|? How is an option different from a forward for the buyer?
+ncxqx|* The buyer of an option can walk away from the trade
+cmuc1|- The buyer of an option pays nothing in advance
+j4o0u|- The buyer of an option must buy the asset on the set date
+nxgmj|> The buyer pays up front for the right to refuse. In a forward, there is usually nothing to pay up front, but both sides must carry it out.
+ihclg|%% The price of any security depends on whether the economy is growing, how fast goods are getting more expensive, and what rate the central bank has set. You will meet these words in almost every topic.
+q0u3h|%+ explain what GDP is and tell a rise in prices from a rise in output
+8gmpw|%+ say what inflation is and who loses from it
+2737b|%+ predict where the price and the quantity will go if demand or supply changes
+2vz1q|%+ explain how the central bank's rate affects people, companies and markets
+u9aur|%+ read an exchange rate and say which currency has become more expensive
+59006|## GDP: how much a country has produced
+ee5yx|**Gross domestic product** (GDP) is the value of all the final goods and services that a country has produced in a period, usually a year or a quarter. The word “final” matters. Flour that went into bread is not counted separately, because then it would be in the total twice.
+awgze|You can work out GDP from who bought what was produced:
+ouzmd|$C$ is what people buy, $I$ is what companies invest in equipment, buildings and inventory, $G$ is what the government buys, $X$ is exports, and $M$ is imports. Imports are subtracted because they were made in another country.
+prdn7|The total in money goes up when more goods are made, but also when the same goods simply get more expensive. So there are two kinds of GDP:
+cy5pw|- **nominal GDP** uses this year's prices;
+l77k3|- **real GDP** uses constant prices, so it shows only the growth in output.
+mxe17|>> A country bakes nothing but bread. Last year it made 100 loaves at USD 2.00 each, which is USD 200. This year it made 102 loaves at USD 2.20 each, which is USD 224.40.
+nqhzv|>> Nominal GDP grew by 12.2%. But there is only 2% more bread, and that is the real growth. The rest is a 10% rise in prices.
+bgwt5|When people say “the economy grew by 2%,” they mean real GDP. If it falls for several quarters in a row, this is a **recession**.
+qmugr|## Inflation: how fast life gets more expensive
+vjvki|**Inflation** is a general rise in prices. To measure it, take a basket of things that a family usually buys and see how much its price has changed. This measure is called the **consumer price index** (CPI).
+gkf5s|>> The basket cost USD 500, and a year later it costs USD 525. Inflation is $525/500-1=5\%$.
+oxpmu|Inflation of 5% does not mean that every product costs 5% more. Some things may even have become cheaper.
+yvprf|You lose from inflation if you keep cash or have lent money at a fixed rate: you get the same money back, but it buys less. You gain if you have borrowed at a fixed rate.
+47n42|?? Inflation was 10% and is now 6%. Have prices gone down?
+09cy7|=> No. They are still rising, only more slowly. This is called disinflation.
+xbv3h|=> Prices go down when inflation is negative. This is called **deflation**.
+qz28g|## Demand and supply
+8k043|**Demand** is how much people want to buy at each price. The higher the price, the less they buy. **Supply** is how much sellers are ready to sell. The higher the price, the more they want to sell.
+i3cgu|The place where the two lines cross is the **equilibrium**: buyers want to buy as much as sellers want to sell. If the price is lower, there are not enough goods, and sellers raise the price. If it is higher, goods stay on the shelf, and sellers cut the price.
+jk87j|Now let something change. Frost has destroyed the coffee harvest, so sellers can offer less at every price. The supply line shifts to the left, the price rises, and people buy less. Here are all four cases:
+zwnyr|| What happened | Price | Quantity |
+8unmm|| demand rose | rises | rises |
+lagyx|| demand fell | falls | falls |
+rjrac|| supply rose | falls | rises |
+1o296|| supply fell | rises | falls |
+34yy7|You do not need to learn this table by heart. Draw two lines that cross, shift one of them and see where the crossing point goes. You can see this on the graph in the lesson [[ST8]].
+1vpoa|?? Coffee prices went up, and people started to buy more coffee. What changed: demand or supply?
+sr33e|=> If supply had fallen, the price would have gone up and the quantity down.
+7pelz|=> Here both the price and the quantity went up. So demand rose.
+oz5bm|## The central bank and its rate
+14h4e|A **central bank** manages a country's money. Its main tool is the **policy rate**. At this rate it lends money to ordinary banks. They add something on top for themselves and lend to people and companies.
+obss6|Here is what happens when prices are rising too fast and the central bank raises its rate:
+ahc96|1. Loans become more expensive, and deposits pay more.
+bk07v|2. People put off buying a home or a car, and companies put off building a new workshop.
+5to9a|3. Demand falls, and it is harder for sellers to raise prices.
+cxe9i|4. Inflation slows down. This usually takes a year or two.
+x5cwm|This medicine has a price: the economy grows more slowly, and some people lose their jobs. When business is bad and inflation is low, the central bank does the opposite. It cuts the rate so that people and companies borrow and spend more.
+0gjjx|## The government budget
+ozvtf|The government affects the economy in a different way: it collects taxes and spends money. If it spends more or takes less in taxes, demand rises. This is called **fiscal policy**. The central bank's decisions are called **monetary policy**.
+lpdr8|When the government spends more in a year than it takes in, there is a **budget deficit**. It borrows the missing money by issuing bonds. All the borrowing that has built up over the years is the government debt.
+542tg|>> A country has a debt of USD 500 billion. This year the government takes in 200 and spends 240. The deficit is 40, and the debt will grow to USD 540 billion.
+69lle|!! A deficit is for one year. The debt is for all the years together. The deficit can get smaller, and the debt will still grow.
+pjpxp|## Exchange rates
+shhn3|An exchange rate is the price of one currency in another. The exam writes it with a slash: USD/EUR = 1.10 means that **one euro costs 1.10 dollars**. The currency after the slash is the thing you buy, and the currency before it is the money you pay with.
+xudd5|>> The USD/EUR rate was 1.10 and is now 1.21. You get more dollars for a euro, so the euro has become more expensive: $1.21/1.10-1=10\%$. This is **appreciation**. The dollar has become cheaper, and this is **depreciation**.
+2ci6s|Who is better off? A German company sells a machine to the United States for EUR 100,000. The American buyer used to need USD 110,000 and now needs USD 121,000. The machine costs the buyer more, so it is harder to sell. A strong currency hurts exporters, but it makes imported goods cheaper for people in the country.
+lwf3z|## How it all fits together
+ycyo1|The central bank has raised its rate, and nobody expected it. Here is what usually happens:
+4izxe|- bond prices fall at once: the market yield has gone up, but the coupons are the same;
+skj96|- stocks often get cheaper: future profits are discounted more heavily, and the profits themselves may shrink;
+l5pwe|- the country's currency usually gets stronger: foreign money comes in for the higher rate;
+58hrd|- after a few quarters, lending, GDP growth and inflation slow down.
+xb9at|The word “usually” matters here. The market looks ahead. If people expected the rise, prices may have changed in advance, and on the day of the decision they may not move at all.
+zvq9q|GDP by spending :: GDP=C+I+G+(X-M) :: people, companies, government, exports minus imports
+czdev|Inflation :: \pi=\frac{CPI_1}{CPI_0}-1 :: how much more the same basket costs
+jdcg2|Gross domestic product :: the value of all the final goods and services produced in a country in a period
+5zm4a|Real GDP :: a country's output at constant prices
+2i6yu|Nominal GDP :: a country's output at this year's prices
+mf4cf|Recession :: a long fall in a country's output
+hudwl|Inflation :: a general rise in prices
+txqid|Consumer price index :: what a basket of an ordinary family's shopping costs
+5fwge|Demand :: how much buyers want to buy at each price
+j1dh8|Supply :: how much sellers are ready to sell at each price
+1v422|Equilibrium :: the point where buyers and sellers agree on both the price and the quantity
+yqqlj|Policy rate :: the tool a central bank uses to speed up or slow down the economy
+6dgrk|Budget deficit :: a government spends more in a year than it takes in
+yf1k0|Appreciation :: a rise in the value of one currency against another
+rgtnu|Depreciation :: a fall in the value of one currency against another
+21ymv|- Real GDP shows the growth in output, and nominal GDP mixes it with the rise in prices.
+fp1px|- If inflation has gone down, prices are rising more slowly. They are not falling.
+8pdaj|- To see what will happen to the price and the quantity, make a drawing and shift the right line.
+g3xou|- A high rate cools demand and inflation, and a low rate pushes them up.
+hdcuq|- The government manages the budget (fiscal policy), and the central bank manages the rate (monetary policy).
+r8dyk|- USD/EUR = 1.10 means that one euro costs 1.10 dollars. If the number goes up, the euro has become more expensive.
+xpmfh|? Nominal GDP grew by 9%, and prices rose by 6%. What is the real growth, approximately?
+281ja|> 1.09 / 1.06 − 1 = 2.8%. As a rough estimate, 9% − 6% = 3%. Real growth is lower than nominal growth when prices are rising.
+8f6tj|? Inflation has slowed from 8% to 3%. What is happening to prices?
+z4lzp|* They are rising, but more slowly
+c2wm3|- They are falling by 5% a year
+m2h2s|- They are staying at the same level
+jzvu3|> With inflation of 3%, prices are still rising. They fall only when inflation is negative.
+c7t4k|? The government gave families money to buy bicycles. What will happen in the bicycle market?
+hh2na|* The price and the quantity will both rise
+km8j4|- The price will rise, and the quantity will fall
+sqxqc|- The price will fall, and the quantity will rise
+id4j5|> Demand has risen, so the demand line has shifted to the right. The crossing point moves up and to the right.
+q4jrs|? The central bank wants to slow down the rise in prices. What will it most likely do?
+n80iy|* Raise the policy rate
+0wn09|- Cut the policy rate
+7jzvh|- Spend more from the budget
+tx7k2|> A high rate makes loans more expensive and lowers demand. Spending from the budget is the government's job.
+m8ral|? The USD/GBP rate moved from 1.25 to 1.20. What happened?
+e0vfz|* The pound fell against the dollar
+b2wul|- The pound rose against the dollar
+iq2m4|- The dollar fell against the pound
+2w7hw|> A pound now costs 1.20 dollars instead of 1.25. The pound has lost 4%, and the dollar has become more expensive.
+uf91l|? A country has a debt of USD 300 billion. This year the government spends 90 and takes in 75. What will the debt be?
+djbpz|* USD 315 billion
+zc7ha|- USD 285 billion
+26dv9|- USD 390 billion
+yv72y|> The deficit is 90 − 75 = 15 billion. The government borrows it, and the debt grows from 300 to 315.
+f0b4e|%% Financial statements make up 11–14% of the exam, and you also need them for stocks, bonds and corporate finance. Let us start with the simplest statement and one small bakery.
+i2vz2|%+ explain why the two sides of a balance sheet are always equal
+6c2tq|%+ tell apart assets, liabilities and equity
+i8fg3|%+ say how each purchase or loan changes the balance sheet
+u1p1r|%+ separate current items from non-current ones
+fwv0u|%+ see from a balance sheet how much debt and how much spare money a company has
+k6wql|## One list, two sides
+x1hey|Imagine an apartment worth USD 100,000. You put in 30,000 of your own money, and the bank lent you the rest. You can describe the same apartment in two ways:
+5shg4|- what you own: an apartment, 100,000;
+vjdsi|- where the money came from: 70,000 from the bank and 30,000 from you.
+qdah2|Both sides are about the same thing, so the totals are always equal. A company's **balance sheet** works the same way:
+p5304|**Assets** are what the company owns. **Liabilities** are what it owes to others. **Equity** is the owners' part, which means everything that is left after the debts are paid: $100000-70000=30000$.
+a034v|A balance sheet is like a photo taken on one date, for example on December 31. The next day it is already different.
+efuuy|## Assets: what works for the company
+b9hle|An asset is something that the company controls and that will be useful to it in the future. Assets are divided by time.
+zt6pe|**Current assets** will turn into money within about a year.
+sl170|- **Cash** is the money in the cash register and in the bank.
+1a6ei|- **Accounts receivable** is the money that customers owe. They have already received the goods.
+3dyj5|- **Inventory** is the flour in the storeroom and the bread on the shelf.
+aijf9|**Non-current assets** are used for longer than a year.
+os7wx|- **Property, plant and equipment** (PP&E) means buildings, ovens and vehicles.
+avmg6|- **Intangible assets** are things that you cannot touch: patents, software, trademarks.
+t12zk|This division shows whether the company has enough money for the near future. An oven is worth a lot, but you cannot pay wages with it.
+zhtyh|## Liabilities and equity
+acivk|Liabilities are divided by time too.
+qqe5g|- **Current liabilities** must be paid within a year. The most common one is **accounts payable**, the money owed to suppliers for goods already received.
+dbm4t|- **Non-current liabilities** are for the long term: a bank loan for five years, bonds that the company has issued.
+sjpxv|Equity has two parts: what the owners put in themselves, and **retained earnings**, the profit that the company made and kept in the business.
+to7yz|!! Equity is not money in the bank. A bakery can have equity of USD 60,000 and an empty cash register if everything has gone into the oven and the flour.
+i88n4|?? A company has assets of USD 500,000 and debts of USD 420,000. What is its equity? What will happen to it if a fire destroys goods worth USD 100,000 and there is no insurance?
+enzhv|=> Equity is USD $500000-420000=80000$.
+ypk41|=> Assets will be 400,000, but the debts will not get smaller. Equity will be USD $400000-420000=-20000$: the company owes more than it owns. The owners take the loss.
+tywsw|## How transactions change the balance sheet
+u5ck5|The Lola bakery is opening. Every transaction changes the balance sheet in at least two places, and the two sides stay equal.
+v2br4|| What happened | Assets | Liabilities | Equity |
+f0qfz|| The owner put in 60,000 | cash +60,000 | 0 | +60,000 |
+6s0wu|| The bank lent 40,000 | cash +40,000 | +40,000 | 0 |
+cz8iu|| The bakery bought an oven for 50,000 | oven +50,000, cash −50,000 | 0 | 0 |
+qibiz|| It bought flour for 20,000, a quarter of it on credit | flour +20,000, cash −15,000 | +5,000 | 0 |
+323q0|Look at the third row. Buying an oven does not mean spending equity. One asset turned into another, and the bakery became neither richer nor poorer.
+xowzy|After these four transactions, the balance sheet looks like this:
+3h7ak|| Assets | USD | Liabilities and equity | USD |
+fhrqh|| Cash | 35,000 | Owed to the supplier | 5,000 |
+tgf81|| Flour | 20,000 | Bank loan | 40,000 |
+ezvgv|| Oven | 50,000 | Equity | 60,000 |
+h99uf|| **Total** | 105,000 | **Total** | 105,000 |
+kiuul|?? The bakery paid its supplier the USD 5,000 that it owed. How does the balance sheet change?
+ag4xz|=> Cash goes down by 5,000, and the debt to the supplier also goes down by 5,000.
+hf3az|=> Both sides are now 100,000. Equity has not changed: you do not get poorer when you pay a debt.
+azg8b|## What you can learn from a balance sheet
+kaxtj|Even these few lines tell you three things.
+8a44h|- **The share of debt.** Liabilities of 45,000 against assets of 105,000 are 43%. The higher this share, the more dangerous a bad year is.
+bzy24|- **Money for the near future.** Current assets are 55,000, and current liabilities are 5,000. The difference is called **working capital**: 50,000.
+33oyu|- **The owners' part.** 60,000 is the **book value** of the company.
+uizd4|A buyer may pay not 60,000 but USD 90,000 for the bakery, because the buyer expects future profits. Market price and book value answer different questions. Comparing them is one way to look for cheap stocks.
+ru5a5|## What is not on the balance sheet
+p07un|The oven is recorded at the price the bakery paid, not at the price someone would pay for it today. Regular customers, a good location and a skilled baker are not listed at all. They help the bakery earn money, but nobody can say reliably what they are worth.
+mvnte|So companies with very different futures can have identical balance sheets. And a balance sheet does not tell you whether the bakery makes a profit. That question is answered by the income statement, and the lesson [[ST13]] is about it.
+jlnzf|The balance sheet equation :: Assets=Liabilities+Equity :: always true, after every transaction
+hr2pa|Working capital :: WC=CA-CL :: current assets minus current liabilities
+mxz37|Balance sheet :: a statement of what a company owns and what it owes on a certain date
+7psr8|Assets :: what a company controls and will benefit from
+yok3s|Liabilities :: debts to banks, suppliers, workers and the government
+bzbip|Equity :: the owners' part: what is left after all the debts are paid
+7idrk|Accounts receivable :: money that customers owe to the company
+5wnzv|Inventory :: goods and raw materials in the storeroom
+onr28|Accounts payable :: money that the company owes to suppliers for goods already received
+6v4h7|Property, plant and equipment :: buildings, machines, vehicles
+wkzhh|Retained earnings :: profit that was not paid out to the owners but was kept in the business
+lqsx2|Working capital :: the difference between current assets and current liabilities
+8vzvp|Book value :: what a company is worth in its financial statements, not on the market
+983vf|- Assets = liabilities + equity. The two sides are never out of balance.
+avazd|- Every transaction changes the balance sheet in at least two places.
+3zxz0|- Current assets turn into money within a year, and non-current assets are used for longer.
+j5xop|- Equity is not cash in the register. It is the owners' share of everything the company has.
+9wlfu|- A balance sheet shows a single day, and most items are recorded at the price that was paid.
+ng6vh|? A company has assets of USD 800,000 and liabilities of USD 550,000. What is its equity?
+2fkw8|> Equity = assets − liabilities = 800,000 − 550,000.
+9vkq6|? A company bought a machine for USD 30,000 and paid for it at once. What happened to its total assets?
+h0ph2|* They did not change
+sarhr|- They rose by USD 30,000
+0yw7f|- They fell by USD 30,000
+w4p9m|> The machine was added, and cash went down by the same amount. One asset turned into another.
+c3eyl|? A company took out a loan of USD 100,000 and left the money in its account. How did its equity change?
+d3n2d|* It did not change
+es14e|- It rose by USD 100,000
+9khb8|- It fell by USD 100,000
+ad8a4|> Assets and liabilities both rose by 100,000. Borrowed money does not make the owners richer.
+qk7xp|? Which of these is accounts receivable?
+jn6v2|* What a shop owes the bakery for bread it already has
+ds0kl|- What the bakery owes for the flour it received
+26wjx|- What the bakery has paid in rent for its shop
+mvwpx|> Receivable means what others owe to the company. The debt for flour is accounts payable: the company itself owes it.
+77dj3|? Current assets are USD 90,000, non-current assets are USD 210,000, and current liabilities are USD 60,000. What is working capital?
+rqjnq|> 90,000 − 60,000 = 30,000. Non-current assets are not part of this calculation. You get 150,000 if you add instead of subtracting.
+0d7o2|%% A company can report a profit and still run out of money. If you understand why, you can read financial statements. If you do not, you just believe the bottom line.
+grgxz|%+ read an income statement from top to bottom
+aamm6|%+ explain when revenue and expenses are recognized
+mkcka|%+ understand what depreciation is
+daxhq|%+ split a company's money into three flows
+6j54t|%+ explain why profit and cash are different and link the three statements
+58fbn|## A year at the bakery
+mdwmh|The Lola bakery from the lesson [[ST12]] has been working for a year. Here is what it did:
+zcf67|- sold bread for USD 90,000. Cafés still owe it 10,000 of this amount, and the rest has been paid;
+cwugq|- used flour worth USD 15,000 out of the 20,000 it had bought;
+niqfo|- paid USD 40,000 in wages and rent;
+7ntdg|- paid the bank 10% on the loan of 40,000, which is USD 4,000;
+38mmi|- paid what it owed to the flour supplier: USD 5,000;
+x5b9t|- bought a mixer for USD 8,000, paid back USD 10,000 to the bank and paid out USD 5,000 to the owner.
+vs8cv|How much did the bakery earn, and how much more cash does it have? These are two different questions, and two different statements answer them.
+a9l9r|## The income statement
+22lg1|You read an **income statement** from top to bottom. It starts with **revenue**, which is the value of everything that was sold. Then the expenses are subtracted one by one.
+ziv9e|| Line | USD |
+r1gfl|| Revenue | 90,000 |
+drvhp|| Cost of goods sold: the flour in the bread that was sold | (15,000) |
+uvg05|| Operating expenses: wages and rent | (40,000) |
+6t15a|| Depreciation: the wear of the oven | (10,000) |
+ggx1o|| **EBIT**: profit before interest and taxes | 25,000 |
+iec5x|| Interest paid to the bank | (4,000) |
+ay3d9|| Profit before tax | 21,000 |
+mqawj|| Tax of 20% | (4,200) |
+9c4pv|| **Net income** | 16,800 |
+blql9|Numbers in parentheses are subtracted: this is how financial statements are written. EBIT tells you whether the business itself works well. Net income is what is left for the owner after the bank and the government have been paid.
+8tx8t|The mixer, the loan repayment and the payment to the owner are not in this statement. The mixer became an asset. The loan repayment reduced both cash and debt. The payment to the owner is a way to share out profit, not an expense.
+1l0xv|## Why revenue is not cash
+ku1lz|Cafés took bread worth USD 10,000 and will pay for it next year. Do we count this as revenue now? Yes. The bakery has done its part: the bread has been delivered. Under the accounting rules, revenue is recognized when the goods are delivered, and expenses are recognized when they help to earn that revenue. When the money is paid does not matter. This is called **accrual accounting**.
+8pl2h|The same goes for the flour. The bakery bought 20,000 worth of it, but only 15,000 became an expense: this is the flour in the bread that was sold. The remaining 5,000 is in the storeroom and is still an asset.
+jem46|?? In December, a furniture workshop sold a table for USD 1,200 and will get the money in February. The wood for the table cost USD 500. It was bought and paid for in October. What profit on this table will the workshop show for the year that ended on December 31?
+6p21z|=> The table was delivered in December, so the revenue of 1,200 belongs to this year. The wood went into the table that was sold, so the expense of 500 belongs to this year too.
+q9u62|=> The profit is USD 700, although not a single dollar has come in for the table yet.
+jk8vh|## The oven wears out
+49rz0|The oven cost USD 50,000 and will last five years. It would not be fair to record the whole expense in the year it was bought: the oven helps to earn money in all five years. So its cost is divided by the number of years it will last: USD $50000/5=10000$ a year. This expense is called **depreciation**.
+a4gt0|The money for the oven was paid once, when it was bought. After that, depreciation lowers profit every year but takes no cash. This is one of the main reasons why profit and cash are different.
+wcopp|## The cash flow statement
+wu9s7|The **cash flow statement** counts only real money that came in and went out. It is divided into three flows.
+e0zh6|| Flow | What is in it | USD |
+i61zd|| **Operating** (CFO), from the business itself | 80,000 from customers − 5,000 to the supplier − 40,000 wages and rent − 4,000 interest − 4,200 tax | 26,800 |
+x1ecd|| **Investing** (CFI), buying and selling assets | the mixer | −8,000 |
+8zfn4|| **Financing** (CFF), dealings with the bank and the owners | −10,000 loan repayment − 5,000 to the owner | −15,000 |
+pjxsr|| **Total** | | 3,800 |
+g887r|Cash was 35,000 and is now USD 38,800. Here the interest paid to the bank is in operating, as in the American rules. Under the international rules it can be different, and the lesson [[FS4]] is about that.
+e1r60|A healthy company looks like this: operating is positive, and investing is negative because the company is growing. If operating is negative year after year, the business is living on other people's money.
+59j7e|## From profit to cash
+2gsox|Profit is 16,800, but operating brought in USD 26,800. You can explain the difference line by line.
+5ja1m|| Step | USD |
+mti1d|| Net income | 16,800 |
+nii2q|| Depreciation: there is an expense, but no cash went out | +10,000 |
+a6wl4|| Customers still owe money: there is revenue, but no cash | −10,000 |
+3aebr|| Used flour from the storeroom that was bought earlier | +15,000 |
+f1tt3|| Paid the old debt to the supplier | −5,000 |
+jfv21|Remember the direction. If an asset other than cash has grown, cash went into it. If the debt to suppliers has grown, cash stayed in the company.
+agt1t|?? In one year, a company has a profit of USD 100 and depreciation of 20, accounts receivable rose by 50, and the debt to suppliers rose by 10. How much cash did the business bring in?
+s4er2|=> Profit is 100, but there is less cash: customers have not yet paid for half of that profit.
+0tl28|## How the three statements are linked
+kpys7|| The bakery's balance sheet | Start of the year | End of the year |
+hn63r|| Cash | 35,000 | 38,800 |
+b01zd|| Owed by customers | 0 | 10,000 |
+cl61n|| Flour | 20,000 | 5,000 |
+0ba8i|| Equipment | 50,000 | 48,000 |
+vlku8|| **Total assets** | 105,000 | 101,800 |
+2ad1e|| Owed to the supplier | 5,000 | 0 |
+4j9s1|| Bank loan | 40,000 | 30,000 |
+d6479|| Equity | 60,000 | 71,800 |
+66f96|| **Total** | 105,000 | 101,800 |
+4k2ht|- Net income of 16,800, less the 5,000 paid out to the owner, was added to equity: $60000+16800-5000=71800$.
+imhk1|- The total of the cash flow statement, 3,800, is the change in the “Cash” line.
+ble47|- Depreciation took 10,000 off the equipment, and the mixer added 8,000.
+zulek|The balance sheet gives you two photos. The other two statements tell you what happened between them.
+sdqc0|!! A profitable company can go bankrupt. If it gives its customers six months to pay but pays wages every month, the money will run out before the profit arrives. That is why a banker looks at operating cash flow first.
+5r9u3|Net income :: NI=(EBIT-Interest)\times(1-t) :: $t$ is the tax rate
+726hf|Cash from the main business :: CFO=NI+Dep-\Delta AR-\Delta Inv+\Delta AP :: a rise in receivables and inventory takes cash away, a rise in the debt to suppliers leaves it in
+b5d6y|Equity at the end of the year :: E_1=E_0+NI-Div :: profit adds to it, dividends reduce it
+qif40|Income statement :: a report on what a company sold, spent and earned over a period
+bw6mf|Revenue :: the value of everything a company sold over a period
+jygy3|Cost of goods sold :: what the company spent on the products that its customers bought
+bzzr7|EBIT :: profit before interest and taxes
+pmzpy|Net income :: what is left for the owners after all the expenses
+vxj07|Accrual accounting :: recording a sale when the goods are delivered, not when the money is paid
+z5qe8|Depreciation :: a yearly expense for the wear of assets that were bought earlier
+7wlhd|Cash flow statement :: a report on the real money that came in and went out
+6pyt3|Operating cash flow :: money that the main business brought in
+9hjli|Investing cash flow :: money from buying and selling assets
+u1gxe|Financing cash flow :: money from banks and owners, and payments to them
+0ld68|- Revenue is recognized when the goods are delivered, not when the money arrives.
+bs75k|- Depreciation lowers profit but takes no cash.
+4myj3|- Cash is divided into three flows: the business itself, assets, and banks and owners.
+jqj9f|- A rise in receivables and inventory takes cash away. A rise in the debt to suppliers leaves it in the company.
+oz59c|- Net income less dividends is added to equity on the balance sheet.
+mk2eu|- A profitable company can run out of money.
+2ydnu|? A company delivered goods for USD 40,000 in December and will get the money in January. Its year ends on December 31. When should it recognize the revenue?
+p9e65|* In December, when the goods were delivered
+mzf2z|- In January, when the money arrives
+3jtgw|- Half in December and half in January
+j9myk|> In accrual accounting, what matters is when the goods are delivered. Until January, the amount is on the balance sheet as accounts receivable.
+1vom4|? A machine bought for USD 60,000 will last 6 years, and the expense is divided equally. How does it affect the second year?
+2v83a|* Profit is USD 10,000 lower, and cash does not change
+4k7tu|- Profit and cash are both USD 10,000 lower
+zcnti|- Neither profit nor cash changes
+vreqf|> Depreciation is 60,000 / 6 = 10,000 a year. The cash went out in the year of the purchase. We leave out the effect on tax here.
+ubeyc|? A company took out a loan from a bank. Which flow does this money go into?
+wfc6p|> Dealings with banks and owners are financing.
+xihqj|? Profit for the year is USD 50,000, depreciation is 8,000, and inventory rose by USD 12,000. Nothing else changed. What is operating cash flow?
+dgbfp|> 50,000 + 8,000 − 12,000 = 46,000. A rise in inventory takes cash away. You get 70,000 if you add it.
+3drkb|? EBIT is USD 200, interest is USD 50, and the tax rate is 20%. What is net income?
+rv0wf|> (200 − 50) × (1 − 0.20) = 120. Tax is taken from the profit after interest. You get 110 if you take the tax from EBIT, and 160 if you leave out interest.
+lje4q|? Equity at the start of the year is USD 300, net income is 40, and dividends are 15. What will equity be at the end of the year?
+hkcuc|> 300 + 40 − 15 = 325. Dividends are profit paid out to the owners, so they reduce equity.
+lmcpv|%% Nobody knows what a future return will be. But you can say what to expect on average and how far off you might be. A few numbers are enough for this.
+4iuxk|%+ find the mean and the median and understand when they are far apart
+crv46|%+ calculate a standard deviation step by step and explain what it means
+6338c|%+ add and multiply probabilities
+w4ng5|%+ find an expected value
+0v3gi|%+ explain correlation and why it lowers the risk of a portfolio
+f02eq|## Mean and median
+cwiln|Five people work in a department. They earn USD 500, 600, 700, 800 and 5,000. What is a usual salary there?
+e9svz|- **Mean**: add up the values and divide by how many there are. This gives USD $7600/5=1520$.
+w4t4u|- **Median**: put the values in order and take the one in the middle. This gives USD 700.
+382i3|The mean is higher than what four of the five people get, because one salary, the director's, has pulled it up. A value like this, far away from the others, is called an **outlier**. The median does not react to it.
+ntxx8|If the number of values is even, the median is the average of the two in the middle. For 4, 6, 9, 20 it is $(6+9)/2=7.5$.
+9fsqz|Use the mean when the total matters, and the median when you need a typical case.
+kvhm9|## Spread around the mean
+angkr|Here are two funds over five years:
+m4lgh|| Year | Fund A | Fund B |
+oqjz2|| Mean | 10% | 10% |
+utsaa|The mean is the same, but the owners of the two funds had very different years. We need a number that shows how far the values are from the mean. The most common one is the **standard deviation**. Let us calculate it for Fund A.
+d5cn3|1. The mean is 10%.
+ndnaj|2. The deviations from the mean are −2, 0, 2, −1, 1.
+6cwt2|3. Square them so that the minuses do not cancel out the pluses: 4, 0, 4, 1, 1. The sum is 10.
+1rva3|4. Divide by the number of values minus one: $10/4=2.5$. This is the **variance**.
+xc840|5. Take the square root: $\sqrt{2.5}=1.58\%$.
+6p3g3|For Fund B, the same steps give 16.96%. In an ordinary year, Fund A is about one and a half percentage points away from its mean, and Fund B is almost seventeen points away.
+mxzhp|Why do we divide by four and not by five? Five years are only a part of the fund's whole history. They are a sample, and dividing by $n-1$ corrects a small error. You will find more in the lesson [[QM5]].
+vm3l3|In finance, the standard deviation of returns is what we call risk, or **volatility**.
+53edf|?? A stock returned 4%, 10% and 16% in three years. Find the mean and the standard deviation.
+bk4ju|=> The mean is $30/3=10\%$. The deviations are −6, 0, 6. Their squares are 36, 0, 36, and the sum is 72.
+7oa0t|=> The variance is $72/2=36$, and the standard deviation is $\sqrt{36}=6\%$.
+7ch21|## Probability
+dnphu|A **probability** is a number from 0 to 1. Zero means it will never happen, one means it will certainly happen, and 0.3 means about 30 cases out of 100. The probabilities of all the possible outcomes add up to 1.
+43hdd|Two rules cover most problems:
+2s7cb|- **“Both of them”: multiply**, if the events do not affect each other. A coin lands on heads twice in a row: $0.5\times0.5=0.25$.
+hzd3w|- **“At least one”: work backward.** Find the probability that none of them happens, and subtract it from one.
+hl3tm|>> Two companies from different industries may fail to pay back their debt, with probabilities of 2% and 3%. Both at once: $0.02\times0.03=0.0006$, which is 0.06%.
+jlbn4|>> Neither of them: $0.98\times0.97=0.9506$. So at least one: $1-0.9506=4.94\%$.
+8o50x|!! You can multiply only if the events are independent. If both companies build houses, a bad year can hit both of them at once, and the true probability is higher.
+yygjl|## Expected value
+ccahm|The **expected value** is the average of all the outcomes, weighted by their probabilities. This is the weighted average that you already know, only here the weight is a probability.
+oor82|>> A project has a 60% probability of a +20% return and a 40% probability of −10%. The expected return is $0.6\times20\%+0.4\times(-10\%)=12\%-4\%=8\%$.
+x3879|You will never see the 8% itself: you will get either 20 or −10. The expected value tells you how much you would get on average if you did this many times.
+05fki|?? A lottery ticket costs USD 2. With a probability of 1 in 1,000, it wins USD 1,200. Is it worth buying tickets to make money?
+gvtto|=> The expected win is USD $0.001\times1200=1.20$. A ticket costs USD 2.
+nm0ih|=> On average, each ticket loses USD 0.80. So no, not to make money.
+7btp5|## Correlation
+zn6o8|An ice cream stand earns 20% in a sunny year and loses 10% in a rainy one. An umbrella stand loses 8% in a sunny year and earns 16% in a rainy one. Each one is risky on its own. Now put half of your money into each:
+8v576|| Year | Ice cream | Umbrellas | Half in each |
+dh0le|| Sunny | 20% | −8% | 6% |
+c83n8|| Rainy | −10% | 16% | 3% |
+73nc9|You earn something in any weather, because the two stands behave in opposite ways. How closely two quantities move together is shown by **correlation**, a number from −1 to +1:
+orcn6|- +1 means that they always move in the same way;
+88qxw|- 0 means that there is no straight-line link between them;
+0ee7o|- −1 means that they always move in opposite directions.
+pmwhn|The lower the correlation, the better one security smooths out the other. This is exactly why diversification works.
+vitqz|!! Correlation does not prove a cause. Ice cream and swimsuits sell at the same time, but not because of each other. The reason is the heat.
+7nhjt|## The normal distribution
+rth3x|If you measure the height of a thousand people, most of them will be close to the mean, and few will be very tall or very short. The graph looks like a bell. This is the **normal distribution**. Two facts are true for it:
+qcnxv|- about 68% of the values are no further than one standard deviation from the mean;
+ulb6o|- about 95% are no further than two.
+9yb7r|>> A stock returns 8% a year on average, and its standard deviation is 12%. In about two years out of three, the result will be from −4% to 20%. In 95 years out of 100, it will be from −16% to 32%.
+1vabr|Real markets behave worse than the bell: big falls happen more often than it promises. So calculations like this are an estimate, not a guarantee.
+wgs3n|Mean :: \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i :: the sum of the values divided by how many there are
+dhl6x|Sample standard deviation :: s=\sqrt{\frac{\sum_{i=1}^{n}(x_i-\bar{x})^2}{n-1}} :: the square root of the variance
+9usm4|Expected value :: E(X)=\sum p_i x_i :: multiply each outcome by its probability and add up the results
+pg5db|At least one of two independent events :: P=1-(1-p_1)(1-p_2) :: one minus “neither of them”
+zda2c|Mean :: the sum of the values divided by how many there are
+9fugk|Median :: the value in the middle when all of them are put in order
+2s62z|Outlier :: a value that is very different from the others
+hklum|Variance :: the average squared deviation from the mean
+u8dcf|Standard deviation :: the usual distance from the mean, the square root of the variance
+bl9pg|Volatility :: the spread of returns, which is how risk is measured in finance
+ayum0|Probability :: a number from 0 to 1 that shows how often something happens
+5gk6z|Expected value :: the average of all the outcomes, weighted by how likely they are
+j4ms0|Correlation :: a number from −1 to +1 that shows how closely two quantities move together
+3w829|Normal distribution :: a bell-shaped picture in which most values are near the mean
+mf02k|- Outliers affect the mean, but not the median.
+k27qu|- The standard deviation shows how far a result usually is from the mean. In finance, this is risk.
+9mvgf|- For “both of them,” multiply the probabilities of independent events. For “at least one,” take one minus “none of them.”
+ei0bw|- An expected value is an average weighted by probabilities.
+ywwxi|- The lower the correlation, the more diversification helps.
+6z2ul|- In a normal distribution, 68% of the values are within one standard deviation of the mean, and 95% are within two.
+dhsos|? Returns over five years were 3%, 5%, 4%, 6% and 42%. Which number best describes an ordinary year?
+2ajbf|* The median, 5%
+agzgt|- The mean, 12%
+qquty|- The highest value, 42%
+o7pdd|> One unusual year pulled the mean up to 12%, although in four years out of five the return was no higher than 6%. In order, the values are 3, 4, 5, 6, 42, and 5% is in the middle.
+m2v16|? A project loses USD 50 with a probability of 30% and earns USD 40 with a probability of 70%. What is its expected value?
+5klup|> 0.3 × (−50) + 0.7 × 40 = −15 + 28 = 13. You get 43 if you forget the minus, and −5 is the average without probabilities.
+b1rzb|? There are three independent suppliers, and each one may be late with a probability of 10%. What is the probability that at least one of them will be late?
+6lg71|> None of them: 0.9³ = 0.729. At least one: 1 − 0.729 = 27.1%. The answer 0.1% is the probability that all three will be late.
+ppovd|? For which pair of securities will diversification reduce risk the most?
+gn58n|* Correlation of −0.4
+z9rx3|- Correlation of 0.1
+rcydb|- Correlation of 0.9
+5x3vo|> The lower the correlation, the more often a fall in one security comes together with a rise in the other.
+cozpq|? The mean return is 6%, the standard deviation is 5%, and the distribution is normal. What range will hold about 95% of the results?
+rjl6a|* From −4% to 16%
+d8omp|- From 1% to 11%
+q2elh|- From 0% to 12%
+ipcvd|> Two standard deviations on both sides: 6 ± 10. The range 1–11% is one standard deviation, about 68% of the results.
+mxgss|? What is the standard deviation of the sample 2, 4, 6?
+3qmhe|> The mean is 4, the squared deviations are 4, 0, 4, and their sum is 8. Then 8 / 2 = 4, and the square root is 2. You get 1.63 if you divide by three instead of two, and 4.00 is the variance, before you take the root.
+a21yd|%% You do not need perfect English to pass. You need to read short questions quickly, and their language repeats itself: two or three dozen phrases do almost all the work.
+9ds34|%+ find what a question is really asking
+z5wsp|%+ understand the words that change the answer: most likely, least likely, closest to
+gck8b|%+ understand the phrases that set the conditions: all else equal, respectively, in excess of
+u1eqm|%+ recognize the words for a rise, a fall and an error in financial statements
+bunfh|%+ make a plan to get used to exam English before the exam
+lcpm7|## How a question is built
+58cdb|Almost every question has three parts: the information, the question itself and three answer choices.
+cggft|The first sentence gives the information: an analyst has collected some data about a bond. The second is the question: what will happen to the price if the yield goes from 4% to 5%? Then come the answer choices: the price will fall, rise or stay the same.
+opr9k|It is a useful habit to start with the last line before the answer choices. Then you know what to look for, and half of the numbers stop being important at once. Words like *an analyst gathers the following information* tell you nothing, so your eyes can pass over them.
+ve7ft|## Words that change the answer
+qdj2v|The most important words in an exam question are in italics.
+zaslg|| Phrase | What you need to do |
+yq1vr|| *most likely* | choose the option that has the best chance of being true |
+ggvrt|| ***least likely*** | choose the option that does **not** fit: the other two do |
+cmy0s|| *closest to* | calculate, then take the nearest number |
+citen|| *best described as* | choose the most exact description |
+i6kmf|| *most appropriate* | choose the right thing to do in this situation |
+rkme4|| *most accurate* | choose the statement that is completely true |
+8tmnt|| *except* | all the options fit but one, and you need that one |
+0leyp|!! *Least likely* and *except* turn the question around. When you practice, say it in your own words: “Which option does not belong here?” The usual mistake is to see the first true option and mark it right away.
+tgfbk|=> The question is: what does **not** bring a shareholder any income? Dividends and a higher share price do.
+8hb3w|=> Only a bond repays par value. A share does not. The answer is B.
+d9xze|## Phrases that set the conditions
+5jdc3|| Phrase | What it means |
+2zmvb|| *all else equal*, *holding other factors constant* | nothing else changes, so look at only one cause |
+brbdl|| *assuming*, *given that*, *provided that* | take what comes next as true |
+6n3d1|| *unless otherwise stated* | if the question does not say something different |
+e7fjw|| *respectively* | in the same order: the first number goes with the first name |
+mj2fj|| *relative to*, *compared with* | measured against something else |
+pc7k2|| *in excess of* | above, more than |
+n0mr3|| *at least* / *at most* | this much or more / this much or less |
+utvvc|| *prior to* / *subsequent to* | before / after |
+k2jt4|| *per annum* | each year |
+w08bb|>> *The returns on Funds X and Y were 6% and 9%, respectively.* The order is the same: X returned 6%, and Y returned 9%.
+p4w3t|>> *A return of 7% in excess of the risk-free rate of 3%* means 7 percentage points on top of three, or 10% in total. But *an excess return over the risk-free rate* is the difference itself.
+35rwr|## Up, down and wrong
+rkw6a|Many questions ask only about the direction. You need to recognize the words for it instantly.
+blnqu|| Up | Down | No change |
+az84g|| *appreciate* (a currency or an asset) | *depreciate* | *stable* |
+twqui|| *steepen* (a curve) | *flatten* | *parallel shift* |
+7gujh|| *overstated*: shown as more than it really is | *understated*: shown as less than it really is | *accurately reported* |
+llpl8|| *amplify*: make stronger | *mitigate*, *reduce*: make weaker | *offset*: balance out |
+u1dql|Be careful with words that look familiar. Some of them look like a word in another language but mean something different, and some have a special meaning in finance. *Actual* means what really happened, not “current.” *Eventually* means in the end, not “possibly.” A *security* is usually a stock or a bond, not protection. *Interest* is most often money paid for a loan, not curiosity. *Principal* is the amount that was borrowed, and a *principle* is a rule.
+ft3y1|?? Read this: *If a company understates its expenses, its net income is overstated.* What does it mean?
+878w2|=> The company showed lower expenses than it really had. Because of this, its net income looks higher than it really is.
+xok5k|=> Check the logic: profit is revenue minus expenses. If you subtract less, you get more.
+tyswv|## One question from start to finish
+3dmfk|1. The last line asks about the direction of the cash flow from the main business.
+vah37|2. The information: revenue is the same, but *accounts receivable*, the money that customers owe, went up. *All else equal* means that nothing else changed.
+8zgr6|3. The reasoning: the company sold as much as before, but customers owe it more. So less money came in.
+y840m|4. The answer is *decrease*. You saw this rule in the lesson [[ST13]].
+3c5x9|Notice how much of this was English and how much was understanding. You need the language to recognize a situation you know. What solves it is what you have learned.
+ph7nm|## A plan for six months
+kwxgy|- Learn each term in exactly the words the exam uses. In the lessons the terms are in bold, and the cards ask you for these very words.
+mzgbz|- Read ten questions every day. If you meet an unfamiliar word for the second time, write it down.
+gzuph|- Three months before the exam, do all of your studying in English: the lessons, the explanations and also your own notes.
+aoszh|- The lesson videos help you get used to the sound of the terms. On the exam itself, there is nothing to listen to.
+p4nhg|- The exam does not ask you to speak or write, so do not spend time on that.
+cjv7y|Speed comes with repetition. At first, a question will take you three minutes. By the end of the course, it will take less than a minute and a half.
+aekj6|Most likely :: the option that has the best chance of being true
+fu1o5|Least likely :: the option that does not fit: look for the one that does not belong
+69phz|Closest to :: the number nearest to your own result
+t8l3l|All else equal :: every other condition stays the same
+it7ra|Respectively :: in the same order: the first number goes with the first name
+h2f0g|In excess of :: above, more than the number given
+168r4|Overstated :: shown in the financial statements as more than it really is
+q9pty|Understated :: shown in the financial statements as less than it really is
+fya7q|Offset :: to balance out, to cancel the effect of something else
+cvm15|Principal :: the amount that was borrowed, without interest
+nkdoh|- First read the last line: what exactly is the question?
+pq735|- *Least likely* and *except* mean “find the one that does not fit.”
+l7p7q|- *All else equal* means that you think about only one cause.
+kmg0j|- *Respectively* means in the same order as the names.
+p7mbu|- Learn the terms in the exact words of the exam, not through a translation.
+memq6|> Least likely means that you look for the one that does not fit. The oven and the flour are assets, and the bank loan is a liability.
+isx7x|> Respectively means in the same order: A has 40 million, and B has 55 million.
+u3ev0|> At least means this much or more. With 5 or 6 million the borrower is fine, and 4 million breaks the condition.
+h9htm|> Overstates means shows more than there really is. Revenue is higher than it should be and expenses are the same, so profit is too high as well.
+8juwh|> In excess of means above. 8% − 3% = 5%.
+jm0km|> Fully offset means completely balanced out. One cost went up by exactly as much as the other went down.
+7pi5b|Work in this order. When you finish a lesson, take its test. When you finish a topic, take the topic test. Once a week, do a mixed set from all the topics you have finished: it is the “Mixed set” button on the Practice page. Your score there will be lower than in the lesson tests. That is normal: the mixed set checks exactly what you will need on the exam.
+nr6if|Here is an example for 11 hours. You can swap the days around. What matters is that the week has new lessons, review and problems. The home page tells you what to do today: every day it has flashcards, the next lesson, ten questions and three calculations from what you have covered.

@@ -1,39 +1,25 @@
 // Разбор текстовой разметки уроков (content/*.txt) в структуру для приложения.
 // Описание разметки — в README.
 
-// Делит строку по регулярному выражению, не заходя внутрь $...$ и `...`
-function splitOutside(line, re) {
+// Делит строку на части, не заходя внутрь $...$ и `...`
+function splitOutside(line, cut) {
   const holes = [];
-  const masked = line.replace(/\$[^$]*\$|`[^`]*`/g, (m) => {
-    holes.push(m);
-    return `\u0001${holes.length - 1}\u0002`;
-  });
-  return masked
-    .split(re)
-    .map((p) => p.replace(/\u0001(\d+)\u0002/g, (_, i) => holes[+i]).trim())
-    .filter(Boolean);
+  const masked = line.replace(/\$[^$]*\$|`[^`]*`/g, (m) => `\u0001${holes.push(m) - 1}\u0002`);
+  return cut(masked).map((p) => p.replace(/\u0001(\d+)\u0002/g, (_, i) => holes[+i]).trim());
 }
 
-const splitBullets = (s) => splitOutside(s, /(?:^|\s)- (?=\S)/);
-const splitNumbers = (s) => splitOutside(s, /(?:^|\s)\d{1,2}\. (?=\S)/);
-
-function cells(line) {
-  return splitOutside(line.replace(/^\|/, "").replace(/\|\s*$/, "") + " ", /\|/).length === 0
-    ? []
-    : (() => {
-        // сохраняем пустые ячейки
-        const holes = [];
-        const masked = line.replace(/\$[^$]*\$|`[^`]*`/g, (m) => {
-          holes.push(m);
-          return `\u0001${holes.length - 1}\u0002`;
-        });
-        return masked
-          .replace(/^\|/, "")
-          .replace(/\|\s*$/, "")
-          .split("|")
-          .map((p) => p.replace(/\u0001(\d+)\u0002/g, (_, i) => holes[+i]).trim());
-      })();
-}
+const splitBullets = (s) => splitOutside(s, (x) => x.split(/(?:^|\s)- (?=\S)/)).filter(Boolean);
+// Новый пункт начинается только со следующего по порядку номера: в «3. Осталось 1, 1. Сумма 10» пункт один
+const splitNumbers = (s) =>
+  splitOutside(s, (x) => {
+    let next = parseInt(x, 10);
+    return x.replace(/(?:^|\s)(\d{1,2})\. (?=\S)/g, (m, n) => (+n === next ? (next++, "\n") : m)).split("\n");
+  }).filter(Boolean);
+// Пустые ячейки остаются, строка из одних пустых — не строка
+const cells = (line) => {
+  const row = splitOutside(line, (x) => x.replace(/^\|/, "").replace(/\|\s*$/, "").split("|"));
+  return row.some(Boolean) ? row : [];
+};
 
 export function parseContent(text) {
   const modules = [];
@@ -43,6 +29,7 @@ export function parseContent(text) {
 
   const push = (b) => m.blocks.push(b);
   const last = () => m.blocks[m.blocks.length - 1];
+  const bad = (n, line) => (m.bad = [...(m.bad || []), `${n}: ${line.slice(0, 60)}`]);
 
   text.split("\n").forEach((raw, i) => {
     const line = raw.trimEnd();
@@ -51,7 +38,7 @@ export function parseContent(text) {
 
     if (line.startsWith("@@ ")) {
       const [id, en, ru, min] = line.slice(3).split("|").map((s) => s.trim());
-      m = { id, en, ru, min: +min, why: "", blocks: [], formulas: [], terms: [], quiz: [], checks: [], line: n };
+      m = { id, en, ru, min: +min, why: "", need: [], goals: [], main: [], blocks: [], formulas: [], terms: [], quiz: [], checks: [], line: n };
       modules.push(m);
       mode = "theory";
       q = null;
@@ -61,6 +48,8 @@ export function parseContent(text) {
       m.why += (m.why ? " " : "") + line.slice(3);
       return;
     }
+    if (line.startsWith("%+ ")) return m.goals.push(line.slice(3).trim());
+    if (line.startsWith("<< ")) return m.need.push(...line.slice(3).split(",").map((s) => s.trim()));
     if (line.startsWith("== ")) {
       mode = line.slice(3).trim();
       q = null;
@@ -82,6 +71,7 @@ export function parseContent(text) {
       m.terms.push({ en: line.slice(0, k).trim(), ru: line.slice(k + 4).trim(), line: n });
       return;
     }
+    if (mode === "main") return line.startsWith("- ") ? m.main.push(line.slice(2).trim()) : bad(n, line);
     if (mode === "quiz") {
       if (line.startsWith("? ") || line.startsWith("?! ")) {
         const mock = line.startsWith("?! ");
@@ -95,9 +85,7 @@ export function parseContent(text) {
         q.opts.push(line.slice(2).trim());
       } else if (line.startsWith("> ")) {
         q.exp += (q.exp ? " " : "") + line.slice(2).trim();
-      } else {
-        m.bad = [...(m.bad || []), `${n}: ${line.slice(0, 60)}`];
-      }
+      } else bad(n, line);
       return;
     }
 
@@ -110,6 +98,8 @@ export function parseContent(text) {
       } else push({ t: "ex", p: [line.slice(3)], line: n });
       return;
     }
+    if (line.startsWith("?? ")) return push({ t: "ask", q: line.slice(3).trim(), a: [] });
+    if (line.startsWith("=> ")) return last()?.t === "ask" ? last().a.push(line.slice(3).trim()) : bad(n, line);
     if (line.startsWith("@fig ")) return push({ t: "fig", s: line.slice(5).trim() });
     if (line.startsWith("!! ")) return push({ t: "trap", s: line.slice(3) });
     if (line.startsWith("KK ")) return push({ t: "keys", s: line.slice(3) });

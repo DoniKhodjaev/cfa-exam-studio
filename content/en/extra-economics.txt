@@ -1,24 +1,24 @@
-7f0hv|> The price is above AVC, so part of the fixed cost is covered. Shutting down would cost more.
-l0y5s|> MR = 100 − 4Q = 20, so Q = 20. Read the price off the demand curve: 100 − 2 × 20.
-strzp|> It was 0.10² + 0.15² = 0.0325 and becomes 0.25² = 0.0625. The increase is 2 × 0.10 × 0.15.
-57g1m|> A nowcast is updated with every new data point and describes the present, not the future.
-74j8o|> They first run down what has piled up. That is why output falls more than sales in a contraction.
-py8bb|> Housing affordability depends on the mortgage payment relative to income.
-8tm5h|> Balanced budget multiplier: spending enters demand in full, while the tax cuts consumption by only 0.8 of the amount.
-2uxpm|> Debt grows 5% through interest while the economy grows only 2%. Holding the ratio requires a primary surplus.
-ds5zc|> It works on its own, without a new decision. The other choices are discretionary policy.
-9cy09|> MV = PY: 5% + 0% = inflation + 2%.
-r5vym|> Quantitative easing: demand for long bonds pushes their price up and their yield down. The monetary base grows.
-k4n92|> If markets believe the target, a one-off price jump does not feed into wages and further price increases.
-vchmv|> Cabotage is transport within a country by a foreign operator. Restricting it is an economic tool.
-f4sm7|> Autarky means closed self-sufficiency. Multilateralism means taking part in shared rules rather than dictating them.
-1oxi9|> Likelihood, velocity and size of impact are assessed. What is already priced in is secondary.
-qgzh8|> A shirt costs 0.5 chairs in A and 1 chair in B. Chairs are relatively cheaper in B.
-fmjdf|> The tariff is collected only on what is actually imported: 2 × 70.
-3oqsv|> The ladder is: free trade area, customs union, common market, economic union, monetary union.
-8jcs6|> 1.04 × 1.02/1.06 − 1. The rise in the rate is almost fully offset by higher inflation at home.
-ytfel|> Dollarization: the country can no longer issue money or set the policy rate. The budget remains its own.
-or5mz|> The Marshall–Lerner condition: volumes must respond more than the price of imports.
-hj06z|> 12,600 × 1.140/1.045. The rate of the price currency goes in the numerator. 13,797 uses the simple difference in rates.
-ypxf0|> The Australian dollar gained 4.0%. For the US dollar, invert the rate: 0.6500/0.6760 − 1.
-wilsi|> 0.9310/0.9500 − 1 = −2.0%. So the euro interest rate is above the franc rate.
+2uxpm|> Interest adds 5% to the debt, but the economy grows by only 2%. To hold the ratio steady, the country needs a primary surplus.
+h0q4a|> Revenue of 500 does not even cover the variable cost of 540. If the firm operates, it loses 540 + 200 − 500 = 240. If it shuts down, it loses only the fixed cost of 200. Operating at a loss makes sense only when revenue is greater than variable cost.
+hgn8f|> MR falls twice as steeply as demand: 100 − 4Q = 20, so output Q = 20. The price comes from the demand curve: 100 − 2 × 20 = 60. The answer 20 is MC, and 80 is what you get if you forget the two in front of Q.
+6u23g|> The HHI adds up squared shares. It was 0.10² + 0.15² = 0.0325 and became 0.25² = 0.0625. The increase is 0.0300, or directly 2 × 0.10 × 0.15. The other two answers are the levels before and after the merger, not the increase.
+3fnvc|> The quarter is not over, and there are no statistics for it yet, so growth is estimated from fresh daily and weekly data. A lagging indicator changes after the economy. Trend extrapolation simply continues past growth and does not use new data.
+j515l|> The warehouse is too full, and the extra goods have to be sold. To do this, firms make less than they sell, so in a contraction output falls more than sales. Making more would fill the warehouse even further, and new people are not needed at this level of output.
+hx6sh|> The rate is rising faster than incomes, so the mortgage payment takes a larger and larger part of them. Fewer households can buy a home. A growing number of households and cheap mortgages do the opposite: they support demand.
+py5lx|> Spending adds all 50 to demand. Because of the tax, people spend only 0.8 × 50 = 40 less: they would have saved the other 10 anyway. So demand grows already in the first round: the balanced budget multiplier is greater than zero.
+xyr4k|> Incomes rise, taxes take a larger and larger share of them, and less is left for purchases. This is how an automatic stabilizer slows demand in an expansion. More tax is collected, so the deficit shrinks, and at a higher tax rate the multiplier is smaller.
+5rw64|> MV = PY. Velocity does not change, so money growth of 5% equals inflation plus output growth of 2%. Inflation is 5% − 2% = 3%. You get 7% if you add the two, and 5% if you forget that there are more goods too.
+ljz3p|> This is quantitative easing. Strong demand for long-term bonds raises their price and lowers their yield. They are paid for with new money, so the monetary base grows, not shrinks. The policy rate is not raised at such a time: it is already close to zero.
+00bpe|> If the market believes in the target, then after a jump in prices workers do not demand a bigger raise, firms do not raise prices in advance, and inflation comes back down by itself. The policy rate is still needed, and credibility does not guarantee full employment.
+2lekf|> Cabotage is the right of a foreign company to carry people and goods inside a country, and here it has been restricted. Nationalization would mean that the government had taken over an airline. A financial sanction concerns money: payments, currency, investment.
+8clnz|> The country influences its neighbors and sets the rules for them itself: this is hegemony. Under autarky it would close itself off from them, and under multilateralism it would live by common rules together with everyone else.
+fkcp0|> Likelihood and size of impact matter together: on average such a risk will cost the most. An unlikely and small risk can wait. What everyone knows about is usually already in the price.
+kvclv|> A shirt costs 3/6 = 0.5 of a chair in A and 4/4 = 1 chair in B, so shirts cost less in A. A chair costs 2 shirts in A and one in B, so it is better for B to make chairs. A country cannot have a comparative advantage in both goods at once.
+kgsqb|> The tariff is paid only on what is imported after it is introduced: 2 × 70 = 140. The answer 200 uses the previous 100 units, and 60 uses the 30 units that are no longer imported.
+sp450|> The last stage adds a single currency to the common policy. A common external tariff appears earlier, in a customs union, and free movement of workers in a common market, so an economic union already has both.
+sjlwm|> 1.04 × 1.02/1.06 − 1 = 0.1%: higher inflation at home ate up almost all of the rise in the exchange rate. If you swap the two inflation rates, you get 1.04 × 1.06/1.02 − 1 = 8.1%. If you forget foreign inflation, you get 1.04/1.06 − 1 = −1.9%.
+tp3hr|> Of the three wishes, only two can come true together. To have a fixed exchange rate and its own interest rate, the country has to restrict capital. Otherwise money will go where the interest is higher and break the fixed rate. If the country adopted a foreign currency, it would lose its own interest rate.
+ad62f|> After a currency depreciates, imports cost more in local money. The balance will improve if buyers change their volumes a lot: foreigners buy more of our goods, and we buy less of theirs. If demand is inelastic, the volumes stay almost the same, and the bill for imports only grows.
+0cqd8|> UZS is on top, so its interest rate goes on top: 12,600 × 1.140/1.045 = 13,745. In the forward market the dollar is more expensive, and UZS is cheaper. If you swap the rates, you get 11,550. The number 13,797 is an approximation: the difference between the rates, 9.5%, was added to the spot rate.
+s18hl|> The Australian dollar is at the bottom, and it has appreciated: 0.6760/0.6500 − 1 = 4.0%. The US dollar is on top, and it has depreciated. The rate turned upside down gives its price: 0.6500/0.6760 − 1 = −3.8%. The answer 4.0% is about the other currency.
+4o2i3|> The euro is at the bottom: in the forward market it buys 0.9310 francs instead of 0.9500, which is less. 0.9310/0.9500 − 1 = −2.0%, so it is a discount. You get 1.9% if you read the difference of 0.0190 as a percentage. The interest rate is higher in euros than in francs.

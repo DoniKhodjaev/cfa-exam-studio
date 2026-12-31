@@ -1,584 +1,1003 @@
-wt57s|%% When a firm shuts down, how it sets its price, and why a monopolist keeps its profit for long while a competitive firm does not.
-ieqpd|## Profit: accounting and economic
-zpr8x|Economic profit = revenue − **all** costs, including opportunity costs (for example, the required return on capital). Normal profit is an economic profit of zero.
-m5uyo|The main rule for **any** market structure: profit is highest where **MR = MC** (marginal revenue equals marginal cost).
-dxv56|## Breakeven and shutdown
-b8k26|| Situation | Short run | Long run |
-9gsnq|| P ≥ ATC | operate at a profit | stay |
-n45vw|| AVC ≤ P < ATC | operate at a loss: part of fixed costs is covered | exit |
-4wx8c|| P < AVC | shut down | exit |
-yamwh|**Breakeven point**: P = minimum ATC. **Shutdown point**: P = minimum AVC. The same in totals: shut down if TR < TVC.
-06cjw|>> Price 9, AVC 7, ATC 11. Each unit contributes 2 toward fixed costs. Operate in the short run, exit in the long run.
-56id3|## Economies of scale
-41d1d|The long-run LRAC curve looks like the letter U. The falling part is **economies of scale** (specialization, volume discounts), the rising part is **diseconomies of scale** (bureaucracy, coordination). The bottom is the **minimum efficient scale**. In the long run under perfect competition firms operate exactly there.
-anf1j|## The four structures
-k23ef|| Sellers | many | many | few | one |
-db2dg|| Product | identical | differentiated | similar or different | no close substitutes |
-b9l5t|| Barriers to entry | none | low | high | very high |
-s7gx8|| Pricing power | none (price taker) | some | noticeable | large |
-soai9|| Long-run economic profit | zero | zero | possible | possible |
-qqfxa|| Nonprice competition | none | advertising, brand | yes | advertising |
-krgxg|Under perfect competition the firm's demand curve is horizontal and **P = MR = MC**. In all others demand slopes down, MR lies below price, and **P > MC**.
-sl6t0|**Monopolistic competition**: in the short run there is a profit, then competitors arrive and P = ATC. But output is below the minimum efficient scale, so there is excess capacity.
-t3i33|## Oligopoly models
-v7st4|- **Kinked demand**: competitors follow a price cut but not a price increase. So prices are “sticky”.
-fqbqt|- **Cournot**: firms choose **quantity** at the same time. The price is between monopoly and competition.
-0sik8|- **Nash equilibrium** (game theory): nobody wants to change strategy alone. Collusion pays for all, but each one gains by breaking it.
-hwnlb|- **Stackelberg**: the leader moves first and gets more.
-g5xc4|Collusion is more stable when there are few firms, the product is identical, orders are small and frequent, cost structures are similar, and the threat of retaliation is real.
-8djkv|## Market concentration
-zgdhx|- **N-firm concentration ratio**: the sum of the shares of the N largest. Simple, but it misses mergers inside the top group and ignores barriers to entry.
-kaqdo|- **HHI**: the sum of **squared** shares. Sensitive to mergers.
-rpi4t|>> Shares of 40, 30, 20, 10%. CR₂ = 70%. HHI = 0.16 + 0.09 + 0.04 + 0.01 = 0.30.
-hfb6n|!! Neither measure sees potential entry. In a market with two firms but no barriers, prices can be competitive.
-unugs|Profit maximum :: MR=MC :: for any market structure
-vge6q|Monopolist :: MR=P\left(1-\frac{1}{|\varepsilon_P|}\right) :: ε is the price elasticity of demand
-dcebp|Breakeven / shutdown :: P=\min ATC \;/\; P=\min AVC :: the breakeven and shutdown points
 ss7q7|HHI :: HHI=\sum s_i^2 :: the sum of squared shares
 a9n20|Shutdown point :: the price below which a firm stops producing in the short run
 d8p2x|Economies of scale :: average cost falls as output rises
 tery1|Price taker :: a firm that does not influence the price
 likop|Nash equilibrium :: nobody gains by changing strategy alone
 kzf5v|Herfindahl-Hirschman index :: a concentration measure, the sum of squared market shares
-s2ymy|> P > AVC: revenue covers variable costs and part of fixed costs. The firm cannot raise the price itself.
-f8lac|> New entrants eat up the profit, but because demand slopes down, output stays to the left of minimum ATC.
-wfeq6|> MR = MC works for everyone. P = MC holds only under perfect competition.
-atg9m|> 0.09 + 0.0625 + 0.04 + 0.0225 + 0.01 = 0.225. 0.75 is CR₃.
-l34uk|> Barriers to entry are visible in neither. HHI does notice mergers.
-ktjoh|> Raise the price and you lose customers; cut it and everyone follows. So prices are stable.
-idf9y|> To the right of minimum LRAC, growth makes each unit more expensive.
-8z8dl|> Few participants and an identical product make agreement and monitoring easier.
-7fb97|%% Which phase of the cycle we are in, what happens to inventories, employment and sectors, and which indicators run ahead of events.
-grc0n|## Phases
-05gkm|| Phase | Output and employment | Inflation |
-9mqco|| **Recovery** | growth from the bottom, negative output gap; layoffs slow, little hiring yet | moderate, may be falling |
-fohnd|| **Expansion** | growth above trend, hiring, capital spending | starts to accelerate |
-1tl24|| **Slowdown** | growth slows from the peak, the economy is still above potential | keeps rising |
-u8v57|| **Contraction** | decline, layoffs, bankruptcies | falls with a lag |
-5joh3|Three views of the cycle: **classical** (level of GDP), **growth cycle** (deviation from trend), **growth rate cycle** (rate of growth).
-84nkc|## How firms behave
-9zijr|- **Labor**: first they cut overtime, then people. At the start of an upturn they first raise hours and hire later. So **unemployment** falls with a delay.
-b4tg9|- **Capital spending**: early in a decline orders for light equipment are canceled; heavy projects react later. It grows when capacity utilization is high.
-zsws4|- **Inventories**: the inventory-sales ratio **rises** at the start of a decline (sales fell, the warehouse is full) and **falls** at the start of an upturn.
-418xy|!! A high ratio of inventories to sales is a bad sign: production will be cut.
-6bsek|## The credit cycle
-tq8wc|Credit expands and contracts more strongly and for longer than the business cycle. Easy money inflates asset prices, especially real estate. Declines that coincide with a credit contraction are usually deeper and longer.
-gxje1|## Sectors by phase
-vlynb|An upturn favors **cyclical** sectors: industrials, materials, durable goods, financials. A decline favors **defensive** ones: utilities, health care, staples.
-7ue0a|Housing is sensitive to mortgage rates and is among the first to recover. Exports depend on growth abroad, imports on growth at home.
-1ktxp|## Indicators
-2ot2k|| Leading | Coincident | Lagging |
-23u6n|| new orders, weekly jobless claims, building permits, stock index, 10Y − policy rate spread, average workweek | industrial production, real income, nonfarm employment, sales | duration of unemployment, inventory-sales ratio, unit labor costs, prime rate, services CPI |
-4amkv|**Diffusion index**: the share of index components that are rising. It shows how broad the movement is.
-ym4t8|>> The spread of 10-year bonds over the policy rate narrowed and turned negative, jobless claims are rising, the stock index is falling. All three are leading: a decline is likely.
-njezp|!! The stock index is leading, employment is coincident, and the **duration** of unemployment is lagging. These three are confused most often.
-bho8q|Expansion :: the phase of growth above trend
-rpium|Contraction :: the phase of falling output
-tc6be|Leading indicator :: a measure that changes before the economy does
-tx6du|Lagging indicator :: a measure that confirms what has already happened
-2jxpr|Diffusion index :: the share of index components moving in one direction
+tc6be|Leading indicator :: an indicator that changes before the economy
 du2w1|Inventory-sales ratio :: the ratio of inventories to sales
-1hoby|> Sales fell while the warehouse is still full. Later production is cut and the ratio returns to normal.
-kzibz|> Production is coincident, the duration of unemployment is lagging.
-k7lga|> Until the upturn is confirmed, hiring and building are risky.
-gcn72|> Credit cycles are longer, deeper and sharper than business cycles.
-4pyk6|> A flat or inverted curve means an expected slowdown and lower rates.
-k7ttj|> Demand for electricity and water hardly depends on the phase of the cycle.
-x2o44|> Labor costs rise in the late phase and fall only after a decline has begun.
-0e0sj|> There is still growth, but its rate is falling while inflation keeps rising by inertia.
-wctfm|%% Government taxes and spending: the tools, the multiplier, the lags and the debate about public debt.
-jo0a4|## Who controls what
-7i4ex|**Fiscal policy** is government taxes and spending. **Monetary policy** is the quantity of money and the interest rate, set by the central bank. The goals are similar: stable growth and low inflation. Fiscal policy has one more, redistribution of income.
-81vki|- **Expansionary**: spending up or taxes down → the deficit grows → demand grows.
-ayop4|- **Contractionary**: the opposite.
-zjpyv|**Automatic stabilizers** work without decisions: in a recession taxes fall and benefits rise. **Discretionary** measures are separate government decisions.
-rpfoh|## Tools
-qbjsw|| Tool | Pros | Cons |
-yh9vj|| **Transfer payments** (benefits) | help for the poor | do not create GDP directly |
-vt1ni|| **Current spending** (wages, goods) | quick effect on demand | hard to cut |
-end5p|| **Capital spending** (roads, schools) | raises the economy's potential | very slow |
-gugqu|| **Indirect taxes** (VAT, excises) | can be introduced almost at once, influence behavior | regressive |
-y9123|| **Direct taxes** (on income) | progressive | slow to adopt, weaken incentives |
-8pngg|A good tax system has **simplicity, efficiency, fairness** (horizontal and vertical), and **revenue sufficiency**.
-ktali|$c$ is the marginal propensity to consume, $t$ is the tax rate. A larger $c$ means a larger multiplier, a larger $t$ a smaller one.
-bdmj5|>> c = 0.8, t = 0.25: 1/(1 − 0.6) = 2.5. Spending of +10 billion gives up to +25 billion of demand.
-gflzr|The **balanced budget multiplier** is positive: higher spending fully paid for by taxes still raises demand, because people would have saved part of the tax money anyway.
-6zzyn|**Ricardian equivalence**: if people understand that the debt will have to be repaid through taxes, they save the extra money and the stimulus does not work.
-qmrdi|## Is public debt dangerous
-6e6xq|**Yes**: a large debt leads to high taxes in the future, can undermine confidence and cause **crowding out**: the government borrows, rates rise, private investment falls.
-yw9sr|**No**: the debt is held by the country's own citizens, it finances infrastructure, and in a recession spare capacity stands idle anyway.
-vzy68|Debt to GDP falls when the economy grows **faster** than the real interest rate on the debt.
-dfmtf|## Three lags
-hwcz6|**Recognition** (notice the problem) → **action** (take a decision) → **impact** (wait for the effect). Because of them a stimulus may arrive when the recession is already over.
-lxdnt|!! Do not judge policy only by the size of the deficit: in a recession it grows by itself. Look at the **structural (cyclically adjusted) deficit**, the deficit at full employment.
-jshov|Fiscal multiplier :: \frac{1}{1-c(1-t)} :: c = MPC, t is the tax rate
 ptlo8|Automatic stabilizers :: taxes and benefits that smooth the cycle by themselves
-ap2c2|Crowding out :: government borrowing displaces private investment through higher rates
 kqlml|Ricardian equivalence :: people save a tax cut because they expect future taxes
 87ke7|Structural deficit :: the budget deficit that would exist at full employment
-v0lx1|Impact lag :: the time from a decision to its effect on the economy
-1erqx|> 1/(1 − 0.75 × 0.8) = 1/0.4 = 2.5. 4.00 forgets the tax.
-qy215|> Indirect taxes can be changed almost at once; capital projects take years.
-o6z6d|> The problem has already been seen and a decision is being taken: the action lag.
-aau0h|> People will save the extra money to pay future taxes.
-o7pi0|> Competition for savings raises rates.
-81tk1|> Nobody took a decision; built-in mechanisms worked.
-d49ho|> A larger leakage of income into taxes on every round means a weaker effect.
-qxkw4|> The actual deficit also changes with the cycle, the structural one only with policy.
-azmw3|%% How a central bank moves an economy with a single rate, what its goals are, and when the tool stops working.
-jj4ap|## Roles of a central bank
-7pfj8|Monopoly issuer of money, banker to the government, banker to the banks and **lender of last resort**, supervision and the payment system, managing reserves, monetary policy. The main goal almost everywhere is **price stability**.
-d2t6s|| Tool | Easing | Tightening |
-juph5|| **Policy rate** | cut | raise |
-1km6y|| **Open market operations** | **buy** bonds, more money | **sell** |
-q12kh|| **Reserve requirements** | cut | raise (rarely used) |
-guuee|Money multiplier = 1 / reserve requirement. At 10% every dollar of reserves can create up to 10 dollars of deposits.
-ztwey|## The transmission mechanism
-da2oy|Policy rate ↑ → market rates ↑, asset prices ↓, expectations worsen, the currency **appreciates** → domestic demand and net exports ↓ → inflation ↓.
-zdcd3|## A good central bank
-3rnj7|- **Independence**: operational (chooses the rate itself) and target (chooses the goal itself).
-ebp20|- **Credibility**: the market believes the target will be met. Then expectations themselves hold inflation down.
-m55d7|- **Transparency**: publishes forecasts and explains decisions.
-f694j|## What is targeted
-g8g3z|**Inflation targeting**: usually about 2%, not zero, a margin against deflation. **Exchange rate targeting**: a rate against an anchor currency; the country then “imports” the anchor's inflation and interest rate and loses its independence.
-7l4ve|## The neutral rate
-v94mt|**Neutral rate** = real trend growth + target inflation. A rate below neutral means policy is expansionary, above neutral it is contractionary.
-9fgct|>> Trend growth 2.5%, inflation target 2%. The neutral rate is 4.5%. With a rate of 6%, policy is contractionary.
-qwxd2|## When it does not work
-si0vn|- **Bond market vigilantes**: the market does not believe inflation is under control, and long rates rise against the central bank's wishes.
-ap4ap|- **Liquidity trap**: the rate is near zero, people hold cash, demand does not grow.
-94wzh|- **Deflation**: the rate cannot be pushed far below zero.
-pt2as|- Banks do not want to lend even with excess reserves.
-cu4ga|The answer is **quantitative easing (QE)**: large-scale purchases of bonds.
-p3b59|## Together with fiscal policy
-6ygzs|| Fiscal | Monetary | Result |
-t8qzg|| easy | easy | strong growth of demand |
-hcdp9|| tight | tight | falling demand, higher rates |
-qz5s4|| easy | tight | higher rates, the **public sector** share grows |
-b8d0g|| tight | easy | lower rates, the **private sector** share grows |
-mib7v|!! Other things equal, a higher rate makes the currency **appreciate**: capital comes in for the yield. That hurts exports.
-qa1b7|Neutral rate :: r_{neutral}=g_{trend}+\pi_{target} :: compare with the policy rate
-rir5b|Money multiplier :: \frac{1}{\text{reserve requirement}} :: the maximum creation of money
-3hl6o|Fisher equation :: R_{nom}=R_{real}+\pi^e :: money is neutral in the long run
-4idqe|Open market operations :: purchases and sales of securities by the central bank
-ia5va|Neutral rate :: a rate that neither speeds up nor slows down the economy
-1imw5|Liquidity trap :: demand for money is infinitely elastic and stimulus does not work
-youq7|Quantitative easing :: large-scale asset purchases when the rate is near zero
-fy928|Target independence :: the central bank sets the inflation target itself
-6g0r6|> Selling bonds takes money away from banks, and rates rise.
-wes81|> The neutral rate is 5% and the policy rate is lower, so policy is expansionary.
-jwgw5|> A higher yield attracts foreign capital.
-y3lza|> Rates are low and government spending is shrinking, so the private sector takes its place.
-zn6e2|> It chooses the tool itself; the government sets the target.
-3nbyj|> The extra money simply settles in accounts.
-07u83|> To hold the exchange rate the country has to follow the anchor's interest rate, and reserves are needed.
-2u46l|%% A module without formulas: vocabulary, institutions, and the logic of “likelihood, velocity, size of impact”.
-mb1pw|## Who acts
-wirnp|**State actors** are governments; **non-state actors** are companies, NGOs, influential people. States choose between **cooperation** and **non-cooperation** according to national interests: security, economy, culture. Motives for cooperation: resources, military security, standardization, soft power.
-rd9g3|## Globalization and nationalism
-eruaf|Four archetypes of a country:
-jg2ll|| | Does not cooperate | Cooperates |
-2myzt|| **Globalization** | Hegemony: influences others through its power | Multilateralism: common rules and mutual trade |
-rgw2t|| **Nationalism** | Autarky: self-reliance | Bilateralism: deals in pairs |
-q9b0g|**Regionalism** lies between bilateralism and multilateralism: a group of neighbors cooperates.
-gj0nl|Gains from globalization: more sales, lower costs, access to resources. Costs: inequality, weaker standards, interdependence. How business responds to risk: **reshoring** (bring production back), **nearshoring** (closer to home), several suppliers, doubling down on a key market.
-422p1|## International institutions
-gr2lh|| | Task |
-942aj|| **IMF** | stability of the currency system, short-term loans for balance of payments problems |
-8ap9a|| **World Bank** | fighting poverty: long-term development projects, soft loans and grants |
-tcadn|| **WTO** | trade rules and settlement of trade disputes |
-5mlpf|!! The IMF is an ambulance for the currency and the balance of payments. The World Bank is a construction site of roads and schools. The WTO does not lend money.
-32hwt|## Tools of geopolitics
-4qcoi|- **National security**: armed conflict, espionage, military alliances.
-lou7h|- **Economic**: sanctions, tariffs, nationalization, common markets and currencies.
-bbjkw|- **Financial**: currency restrictions, access to payment systems, bans on foreign investment.
-98ohh|**Cabotage** is the right to carry passengers and goods within a foreign country; banning it is also a tool.
-ararn|## Geopolitical risk for an investor
-cvhy7|- **Event risk**: the date is known (elections). **Exogenous risk**: sudden (a war, a coup). **Thematic risk**: develops over years (climate, cyber threats).
-m6l8u|- It is assessed along three axes: **likelihood** (probability), **velocity** (speed of impact), **size and nature of impact**.
-3ww41|- Velocity: **high** means volatility and a flight to quality; **medium** means costs for companies; **low** means long-term themes that change asset allocation.
-d4s7k|The required return rises with the risk. The analytical tools are scenarios and **signposts**, signals chosen in advance.
-xw23q|>> Sanctions on semiconductor exports are introduced: an economic tool, medium velocity, as companies rebuild supply chains and margins fall.
-voqv0|Autarky :: a country relying on itself with minimal trade
-5tx24|Multilateralism :: taking part in common rules and trade with many countries
-ajsnp|Exogenous risk :: a sudden risk that cannot be foreseen
-6kxn8|Velocity :: the speed at which a risk hits the portfolio
-w3hb0|Cabotage :: the right to provide transport within another country
-p55vu|> This is exactly the IMF's task. The World Bank finances long-term development.
-y1ime|> The date is known in advance: event risk.
-itq48|> Self-sufficiency plus a refusal to cooperate.
-785sr|> Financial tools are about currency and capital flows, security tools are about force.
-hkr6a|> Not home (reshoring) but closer to it.
-sza9p|> Probability is likelihood, scale is size of impact.
-send1|> A known risk that unfolds over decades.
-gk054|> The WTO is about rules and disputes, not loans.
-m819f|%% Who gains and who loses from trade, tariffs and quotas. You need to be able to read the welfare loss diagram.
-zox50|## Gains and costs
-cfiwr|**Gains**: specialization and economies of scale, more choice, lower prices, competition, exchange of technology. **Costs**: lost jobs in industries that compete with imports, growing inequality.
-bjz7v|**Absolute advantage** means producing at a lower cost. **Comparative advantage** means a lower **opportunity** cost. Trade pays when there is a comparative advantage, even if one country is better at everything.
-4h452|>> In an hour country A makes 10 shirts or 5 phones; B makes 6 shirts or 2 phones. A phone costs A 2 shirts and costs B 3 shirts. A specializes in phones and B in shirts, although A is stronger in both.
-itoib|## Trade restrictions
-d3d7c|Arguments in favor: protecting infant industries, national security, jobs, government revenue.
-m6jj4|| | Tariff | Quota | VER (voluntary export restraint) |
-lk9ei|| Domestic price | rises | rises | rises |
-9c60z|| Consumers | lose | lose | lose |
-kez80|| Domestic producers | gain | gain | gain |
-sk22o|| Who gets the difference | **the government** | holders of licenses (quota rent) | **the foreign exporter** |
-0tsdc|**Export subsidy**: producers gain, consumers and the government lose, the domestic price rises.
-9wdwq|**Deadweight loss** is society's net loss: inefficient domestic production plus lost consumption.
-79atx|## A small and a large country
-w69h8|A small country does not affect the world price, so it **always** loses from a tariff. A large one can push the world price down (improve its **terms of trade**) and in theory gain, but the world as a whole still loses, and partners may retaliate.
-krquw|!! With every restriction consumers lose and producers gain. The question is almost always about **who gets the money**.
-k8bfe|## Integration: each step includes the previous one
-j4cgp|| Step | What is added |
-2674q|| **Free trade area** | no barriers between members |
-yni38|| **Customs union** | + a common external tariff |
-wln45|| **Common market** | + free movement of labor and capital |
-n1slb|| **Economic union** | + common institutions and economic policy |
-t1oos|| **Monetary union** | + a single currency |
-ocqqx|**Trade creation**: a cheap partner replaces expensive home production (good). **Trade diversion**: a more expensive partner in the bloc displaces a cheap outside supplier (bad).
-aqirh|Comparative advantage :: a lower opportunity cost of production
-cuh14|Deadweight loss :: a net loss of welfare
-hmbrs|Quota rent :: income of those who received the right to import under a quota
-itfzd|Voluntary export restraint :: a voluntary limit on exports by the selling country
-otu4y|Trade diversion :: cheap outside imports displaced by imports from the bloc
-f9b75|> With a tariff the money goes to the government, with a VER to the exporter.
-blre7|> A small country does not affect the world price, so only the deadweight loss is left.
-nj9bj|> Labor and capital are the sign of a common market. There is no common policy yet.
-tq1s4|> Y has a lower opportunity cost of a car, so its comparative advantage is in cars; X has it in wheat.
-yctxy|> The supplier became more expensive, which is a loss of efficiency.
-c42mo|> Less competition and a higher price.
-7pb1o|> Producers find it more profitable to export, so the domestic market must pay more. The government loses.
-nzdyn|> Opportunity cost matters, not absolute cost.
-j09d3|%% Who trades currencies, what the real exchange rate is, and what a country pays for a fixed rate.
-x7fj7|## Quotes
-1ym35|The notation **A/B** (price/base) shows how many units of A **one** unit of B costs. USD/EUR = 1.10: one euro costs 1.10 dollars. The base currency is in the denominator.
-agqy1|A **direct quote** is the price of foreign currency in domestic currency. A rise in the A/B quote means that B **appreciated** and A depreciated.
-ghkor|## Percentage change in a currency
-c9n5z|Always compute it for the **base** currency: $\frac{S_1}{S_0}-1$. For the other currency, invert the quote.
-yyuzm|>> USD/EUR moves from 1.20 to 1.08. The euro: 1.08/1.20 − 1 = **−10%**. The dollar: 1.20/1.08 − 1 = **+11.1%**. Not symmetric!
-5suvc|## The real exchange rate
-ezi43|When the real rate rises, foreign goods become more expensive for us and ours become more competitive. It rises when the nominal rate $S_{d/f}$ or foreign prices rise, and falls when domestic prices rise.
-9c7lv|## The market
-7jse7|**Spot** (usually T+2) and **forward**. The largest volume is in **FX swaps**, used to roll forwards and for funding. The **sell side** is the large dealer banks. The **buy side** is companies, funds, hedge funds, central banks, retail.
-orxw9|## Exchange rate regimes
-edgou|| Regime | Essence |
-knrgg|| **No separate legal tender** | another country's currency (dollarization) or a union |
-j5quz|| **Currency board** | a hard fixed rate, the monetary base fully backed by reserves |
-gstkv|| **Fixed peg** | ±1% around an anchor or a basket |
-kwhnf|| **Target zone** | a wider band, about ±2% |
-z7qoe|| **Crawling peg** | the rate is regularly adjusted for the inflation difference |
-e1m5x|| **Managed float** | the central bank intervenes without an announced target |
-auguq|| **Independent float** | the market decides by itself |
-4ak5i|**Impossible trinity**: you cannot have a fixed exchange rate, free movement of capital and an independent monetary policy at the same time. One has to be given up.
-fncjg|## Trade balance and capital
-1ygjr|A trade deficit must equal a capital inflow. A devaluation improves the balance if demand for exports and imports is elastic enough (**Marshall–Lerner condition**: $\omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0$). At first the balance often worsens, the **J-curve**, because contracts have been signed for the old volumes.
-xzl9r|**Absorption approach**: a devaluation helps only if there is spare capacity or if domestic spending falls.
-7asln|## Capital controls
-nl6i8|Goals: lower volatility of asset prices, keep a fixed rate, keep interest rates low, protect strategic industries. The price is administrative costs and investors' distrust.
-2sa6e|Change in the base currency :: \frac{S_1}{S_0}-1 :: for an A/B quote the base is B
-mpqdx|Real exchange rate :: S_{d/f}\times\frac{CPI_f}{CPI_d} :: d is domestic, f is foreign
-1k80f|Trade balance :: X-M=(S-I)+(T-G) :: saving minus investment plus the budget
-b6sei|Marshall–Lerner :: \omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0 :: a devaluation improves the balance
-5bnhz|Base currency :: the currency whose unit is being priced in a quote
-09635|Currency board :: a fixed rate with the monetary base fully backed by reserves
-v9xob|Crawling peg :: a fixed rate that is regularly adjusted
-pghg0|J-curve :: after a devaluation the trade balance first worsens, then improves
-p1049|Impossible trinity :: a fixed rate, free capital and an independent policy are incompatible
-lidga|> The base currency is the euro: 0.95/1.00 − 1 = −5%. The franc rose by 5.26%.
-jqvl5|> The domestic CPI is in the denominator. Our goods become more expensive relative to foreign ones.
-y90xc|> The impossible trinity.
-y536t|> The rate “crawls” by rules that are clear in advance.
-so6cs|> Contract volumes are still the old ones, while imports already cost more.
-ax9hi|> Swaps are used to roll positions and for funding.
-j4x01|> Dealers make the market; everyone else comes to them as a client.
-5teps|%% Pure arithmetic: cross rates, forwards, points. It is easy to get full marks if you watch what is in the denominator.
-n9kjk|## Cross rate
-fhps2|Arrange the quotes so that the common currency **cancels out**, like a fraction:
-1gagi|>> USD/EUR = 1.10 and JPY/USD = 150. JPY/EUR = 150 × 1.10 = 165. If USD/EUR = 1.10 and USD/GBP = 1.32 are given, then EUR/GBP = 1.32/1.10 = 1.20.
-xh57g|## The forward rate from interest rates
-oaw94|Investing at home or abroad with a forward must give the same result. That is **covered interest rate parity**:
-5jdfd|The rate of the numerator currency goes in the numerator. With continuous compounding: $F=S e^{(r_A-r_B)T}$.
-ihmst|>> S(USD/EUR) = 1.1000; $r_{USD}$ = 5%, $r_{EUR}$ = 3%, 1 year. F = 1.10 × 1.05/1.03 = 1.1214.
-gsokk|A rule for checking: **the currency with the higher interest rate trades at a forward discount**. Here the dollar has the higher rate → in the forward market the euro costs more dollars.
-pd3tc|## Forward points
-83kqv|The difference F − S written in the last digits of the quote. For most pairs 1 point = 0.0001, for yen pairs = 0.01.
-yjcqz|>> S = 1.1000, points +214 → F = 1.1000 + 0.0214 = 1.1214. The points are positive, so the base currency is at a **premium**.
-fteuk|| | Base currency | Interest rates |
-wvy7s|## Arbitrage
-m421z|If the market forward differs from the computed one, money can be earned without risk:
-yusk8|1. The market F is **above** the computed one → the base currency is overpriced in the forward market.
-xw64x|2. Borrow in currency A, buy B spot, deposit at $r_B$.
-eh6c0|3. Sell B forward, repay the loan. What remains is the profit.
-ik2e3|>> S(USD/EUR) = 1.10, rates 5% and 3%, market F = 1.13. Borrowed 1.10 USD → 1 EUR → 1.03 EUR → ×1.13 = 1.1639 USD. Repaid 1.155. The profit is 0.0089 USD on every euro.
-itnuk|!! The forward rate is **not a forecast** of the future spot rate. It is simply the no-arbitrage condition at today's interest rates.
-sseo6|!! Rates in the problem are annual while the period is 90 days. Do not forget to multiply by 90/360.
+j4cgp|| Stage | What is added |
 73sto|Cross rate :: \frac{A}{C}=\frac{A}{B}\times\frac{B}{C} :: the common currency cancels out
-z4w9k|Forward rate :: F_{A/B}=S_{A/B}\frac{1+r_A T/360}{1+r_B T/360} :: the numerator's rate goes in the numerator
-6s6xh|Forward points :: (F-S)\times 10{,}000 :: for the yen × 100
-jpxme|Continuous :: F=Se^{(r_A-r_B)T} :: A is the price currency, B is the base
-yqfj8|Cross rate :: the rate between two currencies derived from a third
-knadr|Forward points :: the difference between forward and spot, in points
-exkra|Forward premium :: the base currency costs more forward than spot
-jsy7z|Covered interest rate parity :: the forward is set by the spot rate and the interest rate difference
-ru4og|> 1.50/1.20 = 1.25 euros per pound.
-lahdp|> 18 × 1.10/1.04 = 19.04. The peso has the higher rate and is cheaper in the forward market.
-8dxmy|> The low interest rate is offset by the appreciation built into the forward.
-witnb|> The forward comes from arbitrage, not from forecasts.
-zk0hb|> (AUD/USD)/(AUD/NZD) = 1.5/0.9 = 1.6667 NZD per USD.
-zltmx|> Sell what is overpriced: the base currency B in the forward market, and buy it spot.
-mwh51|%% Who answers for the debts, who pays the tax, and how a public company differs from a private one.
-pis31|## Forms of business
-xxekz|| | Owner's liability | Tax | Capital |
-m8kmk|| **Sole proprietorship** | unlimited | personal income | own money only |
-5gtgs|| **General partnership** | unlimited for all | personal income | the partners |
-iu7hg|| **Limited partnership** | GP unlimited, LP up to the contribution | personal income | broader thanks to LPs |
-ed4mz|| **LLC** | limited | usually personal income | medium |
-rv0ws|| **Corporation** | limited | the company itself, then the shareholder's dividends | practically unlimited |
-bzek2|A corporation is a separate **legal entity**: it owns property, signs contracts, can sue and be sued. Ownership is separated from management.
-pab18|**Double taxation**: profit is taxed at the company and then again as a dividend at the shareholder.
-27xop|>> Pretax profit is 100, the corporate tax is 20%, everything is paid out as dividends, the dividend tax is 10%. The shareholder gets 100 × 0.8 × 0.9 = 72. The effective rate is 28%.
-hk6av|| Trading in shares | exchange, liquid | negotiated deals, restrictions |
-sccc7|| Disclosure | mandatory and regular | little |
-wkbco|| Investors | anyone | qualified |
-5kvow|| Price | visible every day | an appraisal |
-9plds|**Free float** is the share of stock actually available to the market, without large strategic owners.
-pcxiv|## How a company goes public
-43gab|- **IPO**: sells new shares, the **company** gets the money; there is an underwriter.
-1yhrq|- **Direct listing**: existing shares start trading, **no** new money, cheaper.
-hruih|- **SPAC**: an empty shell raises money on an exchange and then buys a private company.
-84wda|- **Acquisition** by a public company.
-t9ytj|The way back: an **LBO** (a buyout with debt) or an **MBO** (a buyout by management), usually at a premium to the market.
-mfgr3|The number of public companies in developed markets is falling: mergers, available private capital, disclosure costs.
-1zbuy|!! Public/private is about **trading in shares and disclosure**, not about the state. A state-owned company can be public.
-wj2cw|Limited liability :: liability only up to the money invested
-d6z1u|Double taxation :: tax on the company's profit and then on dividends
-xjq0u|Direct listing :: going to an exchange without new shares or an underwriter
-s9ybk|SPAC :: a public shell company for buying a private firm
-nrifz|Free float :: the share of stock in free circulation
-r7n7s|> The GP manages and answers with everything it owns, the LP only with its contribution.
-q6hgx|> Existing shares are simply admitted to trading.
-h6guo|> A corporation has a separate legal entity and hired management.
-7z3rx|> No exchange means fewer duties to disclose.
-l7sm7|> Management buys out the shares and the company leaves the exchange.
-h3f57|> Primary market: the money for new shares goes to the issuer.
-wbkrz|> First the money and the listing, then the search for a target.
-auh8f|%% Why a lender and a shareholder want different things from the same company.
-68a42|## Two types of claims
-150by|| Claim | contractual, priority | residual |
-k9hnj|| Income | fixed, capped at the interest | no upper limit |
-z8tsj|| Loss | up to the loan amount | up to the investment |
-73xzw|| Term | yes | no |
-4t0tb|| Vote | no, but there are covenants | yes |
-a2927|| Attitude to risk | want **less** risk and leverage | ready for **more** |
-j1x1x|A shareholder's equity is like a **call** on the company's assets: if assets exceed debt, all the rest is theirs; if not, they lose what they invested and no more.
-jgzup|>> Assets 100, debt 80. A risky project: 50% → assets of 140, 50% → 60. In the bad scenario the lender loses 20, and in the good one gets nothing above 80. The shareholder gets 60 or 0. The average value of assets did not change, but value moved to the shareholder.
-3v9n2|## The parties and their interests
-gr26j|- **Board**: protects shareholders, hires the CEO. **Managers**: salary, bonus, keeping the job.
-scgf4|- **Employees**: pay, safety, stability. **Customers**: quality, price, service.
-fwf88|- **Suppliers**: payment on time, long relationships; they give short-term credit. **Governments**: taxes, employment, compliance with the law.
-rxiid|**Shareholder theory**: value for shareholders comes first. **Stakeholder theory**: everyone's interests count.
-8n0jl|Investors take **environmental, social, governance** factors into account because the harm a company does to others (**negative externalities**) increasingly returns to it as fines, taxes and lost customers.
-0z8cq|- **Environmental**: physical risk (weather) and transition risk (new rules, technologies). **Stranded assets** are assets that lost their value ahead of time.
-cn07e|- **Social**: labor, product safety, customer data, local communities.
-cj4df|- **Governance**: board structure, compensation, shareholder rights. The easiest to measure and the longest used by analysts.
-28d0f|!! For creditors ESG matters mainly through the **downside**, for shareholders through both risk and opportunity. It matters more for long-term bonds than for short-term ones.
-26mjb|Residual claim :: the right to what is left after all obligations
-vr6zy|Stakeholder theory :: a company takes everyone's interests into account, not only shareholders'
-ocywh|Negative externality :: costs that a company shifts onto society
-yyz4y|Stranded assets :: assets that lost their value ahead of time, such as coal reserves
-r3rrx|Transition risk :: the risk of losses in the move to a low-carbon economy
-mcvx3|> Their income is capped while losses are real, so stability suits them better.
-jti1q|> Limited liability.
-ryc1f|> They cannot be used profitably until the end of their useful life.
-jot8v|> A payment deferral is short-term credit from the supplier.
-kiu2f|> Unlimited growth and a limited loss.
-u7013|> Environmental and social risks play out over years.
-sde1x|> Shareholders are only one of the parties.
-4x4m5|> A wider spread raises the value of the shareholders' “option” at the creditors' expense.
-h61e9|%% Conflicts of interest and the mechanisms that restrain them. In case questions look for who the agent is, who the principal is and what went wrong.
-2evd5|The owner (principal) hires a manager (agent) who knows more and has goals of his own. Forms of the conflict:
-32haj|- **Insufficient effort**: too little attention to the business.
-rf0zh|- **Inappropriate risk**: too cautious (a career tied to one firm) or too risky (a bonus in options has upside but no downside).
-6e9gu|- **Empire building**: growth for the sake of size. **Entrenchment**: copying competitors and avoiding change to keep the job.
-coqzj|- **Self-dealing**: personal spending at the company's expense.
-blq5m|Other pairs: **controlling vs minority shareholders** (especially with two classes of shares), **shareholders vs creditors** (risk and dividends), the board against shareholders.
-xx5cg|**Agency costs** are direct (audit, control) and indirect (missed decisions).
-8lquq|## Mechanisms
-2wqo7|| Mechanism | What it gives |
-dfxei|| **General meeting** | annual (AGM) and extraordinary; an **ordinary resolution** needs a simple majority, a **special resolution** a qualified one |
-5tr5g|| **Board** | independent directors, committees |
-uwmtw|| **Audit committee** | reporting, external and internal audit, controls |
-1brld|| **Nominating/governance** | board candidates, codes |
-av1gf|| **Compensation** | management salaries and bonuses |
-6a86w|| **Covenants, indenture, collateral** | protection for creditors |
-0xgwd|| **Activist shareholders, proxy fight, takeover** | outside pressure on weak management |
-ijr6s|| **Law and whistleblowers** | outside rules and signals from within |
-cirtb|**Cumulative voting** lets you give all your votes to one candidate and helps minority shareholders. A **staggered board** replaces directors in parts, so it is harder to seize control.
-alopm|>> 4 board seats, 100 shares. With statutory voting you have 100 votes for each seat. With cumulative voting 400 votes can go to one candidate.
-d8ve1|## Risks and benefits
-iwiu8|**Poor governance**: weak control, fraud, fines, reputation, expensive debt, default. **Good governance**: operating efficiency, lower costs, a narrower credit spread, a higher valuation.
-5avwr|!! One person as chair and CEO (CEO duality), a large package of options and few independent directors are red flags in questions.
-leluk|Principal–agent relationship :: one party hires another to act in its interest
-poqtq|Agency costs :: costs caused by the conflict between an agent and a principal
-09yp5|Cumulative voting :: the right to give all votes to one candidate
-rkxuu|Staggered board :: directors are elected in parts in different years
-4a7o1|Proxy fight :: a contest for shareholder votes to replace the board
-hya7g|> Growth for size and status. Entrenchment is acting to keep one's job.
-j6zvd|> Votes can be concentrated on one candidate.
-1g73q|> The auditor must not report to those being audited.
-vxlnz|> An option gains from a rise and loses almost nothing from a fall.
-ag3pf|> Control is out of proportion to the money invested.
-cccgx|> Only part of the directors change in a year.
-kjub5|> Lower agency risk means a narrower spread.
-571tm|> They restrict new debt, dividends and asset sales.
-84dlm|%% A topic you know from the bank. What matters here is the exact formulas and CFA terminology.
-nzokd|| Measure | Formula | Meaning |
-8iok0|| **DOH** (days of inventory on hand) | Inventory / COGS × 365 | how many days goods stay in stock |
-8f7hg|| **DSO** (days sales outstanding) | Receivables / Revenue × 365 | how long we wait for customers' money |
-xqyxi|| **DPO** (days payable outstanding) | Payables / COGS × 365 | how many days the supplier lends to us |
-oiooy|A shorter cycle needs less outside financing. To shorten it, sell inventory faster, collect faster, pay later. A negative CCC is possible (a retailer sells before it pays).
-lnz60|>> Inventory 40, COGS 365, receivables 60, revenue 730, payables 50. DOH = 40, DSO = 30, DPO = 50. CCC = 20 days.
-smiyh|## The cost of a supplier discount
-ngzuu|Terms of **2/10 net 30**: a 2% discount if you pay by day 10, otherwise the full amount on day 30.
-3kehp|$$EAR=\left(1+\frac{\%discount}{1-\%discount}\right)^{365/(\text{extra days})}-1$$
-4wrjr|>> 2/10 net 30: (1 + 0.02/0.98)^{365/20} − 1 = 44.6%. If a bank lends at 25%, it pays to take the discount.
-ox7xn|!! The extra days are 30 − 10 = 20, not 30.
-vullx|## Sources of liquidity
-cddkq|**Primary**: ordinary business, cash in accounts, short-term loans, cash flow from operations. **Secondary**: they change the company's position, such as selling assets, renegotiating debt, bankruptcy.
-6yzne|**Drags** delay receipts (overdue receivables, obsolete inventory). **Pulls** speed up payments (a supplier wants money sooner, a credit limit is cut).
-2hr2e|| Ratio | Formula |
-10rm1|The quick ratio excludes inventory and prepayments. If current is high and quick is low, the company is sitting on its stock.
-wj6l8|## Approaches to financing working capital
-basxt|| What finances current assets | long-term debt and equity | the permanent part with long-term, the seasonal part with short-term | short-term debt |
-0o5cj|| Pros | reliable, no refinancing | balance | cheaper, more flexible |
-lkahz|| Cons | more expensive, less flexible | — | the risk of not being renewed |
-h8mm5|Cash conversion cycle :: CCC=DOH+DSO-DPO :: lower is better
-fie4q|DOH, DPO :: \frac{Inventory}{COGS}\times365,\;\frac{Payables}{COGS}\times365 :: both relative to COGS
-i31ie|DSO :: \frac{Receivables}{Revenue}\times365 :: relative to revenue
-hl56n|Cost of forgoing a discount :: \left(1+\frac{d}{1-d}\right)^{365/n}-1 :: n is the number of extra days
-lv4xu|Quick ratio :: \frac{Cash+Securities+Receivables}{CL} :: without inventory
-ffh74|Drag on liquidity :: a delay in receipts
-x60xj|Pull on liquidity :: a speeding up of payments
-bwfds|Trade credit :: a payment deferral from a supplier
-b67pu|Net working capital :: current assets less current liabilities (excluding cash and debt)
-50qsw|> (1 + 0.01/0.99)^(365/30) − 1 = 13.0%. 9.6% uses 40 days, 12.2% is simple multiplication.
-cbnwd|> A drag is a delay in inflows. The other two are pulls.
-hg3ki|> Inventory is in the current ratio but not in the quick ratio.
-dacem|> Cheaper and more flexible, but with refinancing risk.
-xkbk7|> DPO rises, and it is subtracted.
-7ucuz|> The company's operating structure changes.
-lv9ou|%% NPV, IRR, ROIC and real options. A must-have skill on the calculator and a frequent interview topic.
-q137w|## Types of projects
-v3eas|**Going concern** (maintenance, replacement, cost savings), **regulatory compliance** (forced), **expansion** (growing the existing business), **new lines of business** (the riskiest).
-q4vks|The process: ideas → analysis → selection and plan → monitoring and post-audit.
-hn4u3|## Which cash flows to count
-jdwqd|1. Only **cash**, not accounting profit.
-7axk9|2. Only **incremental** ones: with the project minus without it.
-v3xn4|4. **Sunk costs**: leave out. **Opportunity costs**: include. **Externalities** (for example, **cannibalization**): include.
-1tlj2|5. **Do not subtract financing costs**: they are already in the discount rate.
-59j65|!! Loan interest in project cash flows is double counting. The most popular trap.
-a1tjo|## NPV and IRR
-u1dj3|NPV > 0 means accept: this is how much value the project adds. IRR > the required rate means accept.
-jjs3m|>> Invest 1,000, receive 400, 500, 400. At 10%: NPV = −1,000 + 363.6 + 413.2 + 300.5 = 77.4. IRR = 14.3%.
-pr1g0|**When they disagree.** For independent projects the answer is the same. For **mutually exclusive** ones the ranking can differ because of the size or timing of cash flows. Trust **NPV**: it measures money and assumes reinvestment at the cost of capital. IRR assumes reinvestment at the IRR itself.
-g4kj5|**Multiple IRR**: if the cash flows change sign more than once, there may be several solutions or none.
-azthw|ROIC > WACC means the company creates value. Plus: it can be computed from the statements, from outside. Minus: it is accounting-based, backward-looking and averaged.
-1vstf|## Typical mistakes
-8rnt8|- **Inertia**: a budget “like last year plus a little”.
-41xv9|- Management's pet projects; using EPS or ROE as a guide instead of NPV.
-yoid9|- Interest in the cash flows; forgotten inflation: nominal cash flows go with a nominal rate.
-mn6on|- Ignoring alternatives, and counting sunk costs.
-m2as1|A right, but not an obligation, to change the project. The value of the option is **added**: project NPV = NPV without the option − cost of the option + value of the option.
-g0401|| Option | Example |
-843db|| **Timing** | wait with the decision |
-v7yaf|| **Sizing** | expand or drop (**abandonment**) |
-qk3mg|| **Flexibility** | change the price, the volume or the raw material |
-e1vb6|| **Fundamental** | the project itself depends on the price of an underlying asset: a mine, a well |
-wn878|NPV :: NPV=\sum\frac{CF_t}{(1+r)^t} :: accept if NPV > 0
-lbqeh|IRR :: \sum\frac{CF_t}{(1+IRR)^t}=0 :: accept if IRR > r
-a7dux|ROIC :: \frac{NOPAT}{\text{Avg invested capital}} :: compare with WACC
-lc58z|Project with an option :: NPV-\text{Cost}_{opt}+\text{Value}_{opt} :: an option only adds value
-qdyhd|Sunk cost :: money already spent, irrelevant to the decision
-7llc2|Cannibalization :: a new product takes sales away from an old one
-qi5lz|Mutually exclusive projects :: only one can be chosen
-x7l4i|Hurdle rate :: the minimum return for accepting a project
-i611y|Abandonment option :: the right to stop a project
-fcibm|> The study is a sunk cost. The rent is an opportunity cost, the fall in sales is cannibalization.
-ggsgm|> In a conflict NPV wins: it shows the gain in value in money.
-g9o9k|> Otherwise the cost of financing is counted twice.
-hhue9|> The right to drop a project changes its size after the start.
-6ez3d|> The sign changes twice, so two IRRs are possible. Rely on NPV.
-beh9z|%% WACC, the Modigliani–Miller theorems, and three explanations of why companies choose the leverage they do.
-o093e|Interest is tax-deductible and dividends are not, so $(1-t)$ applies only to debt. Weights are at **market** value or target. Rates are **marginal** (what new capital costs today), not the historical coupon.
-s4xje|>> Debt 40%, pretax cost 7%, tax 20%, equity 60% at 13%. WACC = 0.4×5.6% + 0.6×13% = 10.04%.
-g20pi|## What determines the structure
-ylouz|- **Business risk**: stability of revenue, operating leverage. A predictable cash flow supports more debt.
-ler5l|- **Assets**: liquid and tangible ones make good collateral. **Life cycle**: a start-up uses equity; growth, a little debt; maturity, more debt and buybacks.
-qzolg|- **Market**: low rates and spreads push toward debt. **Tax rate**: the higher it is, the more valuable the shield.
-ws5h1|| | Without taxes | With taxes |
-xjjy3|| **Proposition I** | $V_L=V_U$: the structure does not matter | $V_L=V_U+tD$: debt adds a tax shield |
-yu40z|| WACC | constant | falls as debt grows |
-qaiqa|The meaning of Proposition II: debt is cheap, but equity becomes more expensive by exactly enough to keep WACC unchanged when there are no taxes.
-47ipr|>> $r_0$ = 10%, $r_d$ = 6%, D/E = 0.5, no taxes: $r_e$ = 10% + 4%×0.5 = 12%. WACC = 1/3×6% + 2/3×12% = 10%.
-075lx|The tax shield grows, but so do the costs of financial distress: direct (lawyers, bankruptcy) and indirect (customers and employees leave). The **optimal capital structure** is where WACC is lowest and value is highest.
-6jj4v|## Other explanations
-6fjc8|- **Pecking order**: because of information asymmetry companies first use **internal funds**, then **debt**, and **equity** last of all.
-k4192|- **Agency costs / free cash flow hypothesis**: debt disciplines managers and leaves no spare cash for silly projects.
-bad4f|- **Signaling**: the market reads a share issue as “the shares are overvalued”.
-ylf6g|The **target capital structure** differs from the optimal one: markets change, issuing securities costs money, and management waits for a convenient moment.
-p2un2|!! WACC problems often give both book and market weights. You need the market ones (or the target, if given).
-q7sm1|WACC :: w_dr_d(1-t)+w_pr_p+w_er_e :: market or target weights
-5q4nu|MM I with taxes :: V_L=V_U+tD :: shield = tax rate × debt
-f6irw|MM II without taxes :: r_e=r_0+(r_0-r_d)\frac{D}{E} :: r₀ is the cost of capital without debt
-ol9v3|MM II with taxes :: r_e=r_0+(r_0-r_d)(1-t)\frac{D}{E} :: rises more slowly
-fox6e|Trade-off :: V_L=V_U+tD-PV(CFD) :: CFD is the costs of financial distress
-vaoh4|Tax shield :: tax saved because of interest
-f6u9w|Costs of financial distress :: costs of a threatened default, direct and indirect
-gkd99|Pecking order theory :: own funds first, then debt, then equity
-xkll8|Target capital structure :: the structure management aims for
-bhnqz|> 0.3 × 6% × 0.75 + 0.7 × 12% = 9.75%. 10.20% ignores the tax shield.
-t09rd|> Cheap debt is exactly offset by more expensive equity.
-4jje1|> The less information a method reveals, the more it is preferred.
-yp0ol|> Beyond that point every new dollar of debt does more harm than good.
-8j0cs|> You need the price of new capital today, after tax.
-a3m8s|> A stable cash flow and tangible assets.
-w1wi6|> Managers know more and sell when the price is high.
-yuse9|%% How a company earns money: who the customer is, what they pay for and at what price. A vocabulary for case questions.
-tkvl1|## What a model is made of
-dfnc7|- **Customers**: who they are, B2B or B2C, geography, segments.
-te2dn|- **Offering**: what we sell and which customer problem we solve. The **value proposition** is why they will choose us.
-73lrm|- **Channels**: direct sales (own team), through intermediaries (a distributor, a retailer), **drop shipping**, **omnichannel**, an agency model.
-w4a24|- **Pricing**, the **value chain** (internal steps that create value) and the **supply chain** (all steps, including other companies').
-jqluj|- **Profitability and unit economics**: how much we earn per unit.
-dabbj|>> Price 50, variable costs 30, fixed costs 100,000. The contribution margin is 20 per unit, the breakeven point is 5,000 units.
-xdk6z|## Pricing
-m60wd|| Approach | Essence |
-wlo6s|| **Value-based** | by value to the customer |
-5q7mg|| **Cost-based** | cost + markup |
-rxjam|| **Price discrimination** | different prices for different groups: **tiered** (by volume), **dynamic** (by time), **auction** |
-7qnsr|| **Bundling** | a set is cheaper than its parts |
-ljq0s|| **Razors-and-blades** | a cheap base, expensive consumables |
-uq990|| **Penetration pricing** | a low price to gain market share |
-yk1b5|| **Freemium** | the basic version is free, the extended one is paid |
-se3ay|| **Hidden revenue** | the user does not pay, the advertiser does |
-9u30f|Instead of a sale: **subscription** (predictable revenue), **leasing**, **licensing**, **franchising**, **fractional ownership**.
-exox5|## Types of models
-iuz34|- **Private label / contract manufacturer**: produces under someone else's brand. **Value-added reseller**: adds installation and service to a product. **Licensing**: gives a brand or technology for a royalty.
-s6dxy|- **Network effects**: every new user makes the service more valuable to others. **One-sided** is a messenger, **two-sided** is a marketplace, where sellers need buyers and the other way round.
-giwrt|- A **platform** connects sides, unlike a **linear** business that creates value itself. **Crowdsourcing**: users create the content.
-3h5ki|## Models of financial organizations
-aszno|Banks earn the **spread** between loans and deposits, and fees. Asset managers earn a percentage of assets. Exchanges and payment systems earn on volume.
-2irvy|!! Network effects and economies of scale are different things. The first raises **value** for the customer, the second lowers **costs** for the company.
-bgvcb|Value proposition :: the reason why a customer chooses this particular product
-c86vi|Unit economics :: revenue and costs per unit of product or per customer
-gm855|Network effect :: value grows with the number of users
-4cmkq|Razors-and-blades pricing :: a low price for the base and a high margin on consumables
-ll1uz|Freemium :: a free basic version and paid features
-tmpm6|> The margin lives in the consumables.
-cew37|> The two groups make the platform more valuable to each other.
-k43l7|> The price depends on time and demand.
-cl5l6|> The user pays nothing, a third party pays. With freemium some users do pay.
-bblel|> The supply chain also covers other companies' links.
-o5q9l|> The brand belongs to the retailer.
-t763q|> The goal is scale; profit comes later.
+jb1tp|%% When you buy a stake in a company, you pay for its future profit. Here you will learn what protects that profit and what takes it away: how much a firm should produce, when it should shut down, and why one firm sets its own price while another cannot.
+ojjq3|%+ find the output with the highest profit using the rule MR = MC
+hxp8x|%+ decide what is better when the price is low: operate at a loss, shut down or leave the market
+ss2pu|%+ explain why average cost first falls and then rises as a firm grows
+glczj|%+ recognize a market structure from a description and say whether the firm will keep its profit
+qg1kf|%+ calculate a monopolist's output and price, and explain how prices are set in an oligopoly
+reiss|%+ calculate the concentration ratio and the HHI, and name what they miss
+h1hs4|## Will the profit last: four market structures
+alcmr|A bakery is making good money, and you are thinking of buying a stake in it. If it is easy to open another one nearby, someone will, and the fight for customers will push prices down. If it is hard, the profit can last for years. This lesson teaches you to tell these cases apart.
+u7lj4|The things that keep new firms out are called **barriers to entry**: a license, a patent, expensive equipment. There are four market structures, and they differ in barriers, the number of sellers and the product.
+7pqes|| Structure and example | Sellers | Product | Barriers | Pricing power |
+vq1x9|| **Perfect competition**: wheat | very many | identical | almost none | none |
+9q9pv|| **Monopolistic competition**: cafés | many | similar but differentiated | low | some |
+onszy|| **Oligopoly**: mobile phone service | a few | identical or differentiated | high | considerable |
+a37zk|| **Monopoly**: city water supply | one | no close substitute | very high | large |
+f1r9e|Firms also compete through advertising and brand, not only through price. This is **non-price competition**. Only perfect competition has none of it, because everyone sells the same product.
+g66e8|?? A city has 60 hair salons. Each has its own stylists and prices, and opening a new one does not cost much. Which structure is this?
+b19jv|=> There are many sellers and barriers are low, but the services differ and each salon sets its own price. This is monopolistic competition.
+2bepl|## How much to produce: the rule MR = MC
+zxhmy|Start with perfect competition: every bakery sells the same cakes, and the market sets the price. A single bakery cannot change it, so it is a **price taker**.
+a15s0|Rent is USD 20 a day. Another USD 10 is the opportunity cost from the lesson [[QM1]]: what the money invested in the oven would have earned elsewhere. Together these are **fixed costs**: they do not depend on output. **Variable costs** grow with every cake: flour, gas, labor.
+wegxp|**Total cost** (TC) is all the costs together. **Marginal cost** (MC) is how much the last cake added to them.
+pr1j8|| Output, cakes | TC | MC |
+zu5uh|The fifth cake added $75-62=13$. **Marginal revenue** (MR) is how much the last cake added to revenue. It pays to keep baking up to the last cake whose MR is not below its MC. If output changes smoothly and not in whole cakes, the two are equal at that point, which gives the rule $MR=MC$. It holds for any market structure.
+nkx7t|>> The price is USD 20, so every cake has $MR=20$. The fifth costs 13 and adds 7 to profit. The sixth would cost 21 and reduce profit by 1. We bake five, and the profit is USD $5\times20-75=25$.
+xn2jz|This is **economic profit**: even the opportunity cost has been subtracted. An accountant would not subtract it and would report USD 35. That is **accounting profit**.
+e56ta|## Operate at a loss or shut down
+ya9ok|The price has fallen, and the bakery is losing money. In the **short run** it cannot get rid of its fixed costs: the rent is paid, and the oven cannot be sold right away. In the **long run** it can change everything and even leave the market.
+1yugi|>> The price is 10, and we bake 4 cakes: the MC of the fifth is already 13. Total revenue (TR) of 40 covers total variable cost (TVC), $62-30=32$, and 8 of the fixed costs. The loss is $30-8=22$. If the bakery shuts down, it loses 30, so it is better to operate.
+56wxu|The same per cake: **average total cost** (ATC) is $62/4=15.5$, and **average variable cost** (AVC) is $32/4=8$. The price of 10 is between them.
+qfzci|| Price | Revenue | Short run | Long run |
+ywvss|| at or above ATC | $TR\ge TC$ | operate | stay |
+e305u|| between AVC and ATC | $TVC\le TR<TC$ | operate at a loss | exit |
+4ssxk|| below AVC | $TR<TVC$ | shut down | exit |
+33snj|The lowest ATC is the **breakeven point**: USD $75/5=15$ at 5 cakes, while at 6 it is already 16. At this price economic profit is zero, and accounting profit is 10, exactly the opportunity cost. This is **normal profit**: there is no reason to leave, but it does not attract new firms.
+2amo8|The lowest AVC is the **shutdown point**: USD 8 at 3–4 cakes.
+xywtv|Comparing revenue with TC and TVC works in any market. The two lowest points are the limits only for a price taker.
+ivaw8|?? The price has fallen to 7, and the best output is now 3 cakes. What should the bakery do now, and what should it do in the long run?
+fwvpn|=> Revenue of 21 is less than variable cost, $54-30=24$. If the bakery operates, it loses $54-21=33$. If it shuts down, it loses 30. It should shut down now.
+6zsr1|=> The price is below the lowest ATC, so in the long run the bakery should exit.
+ahwjo|## How the size of a firm changes its costs
+c5539|In the long run a firm can choose any size, from one oven to a factory. The **LRAC** (long-run average cost) curve looks like the letter U. The horizontal axis shows output, and the vertical axis shows the lowest cost per unit at that output.
+3tp0e|- On the left it falls: **economies of scale**. Workers specialize, machines are busy, and large orders of raw materials get a discount.
+2wbh1|- On the right it rises: **diseconomies of scale**. A large firm is hard to manage, departments repeat each other's work, and raw materials become more expensive. Such a firm gains by getting smaller.
+t91lv|- At the bottom is the **minimum efficient scale**, the size with the lowest average cost. If the bottom is flat, cost per unit stays the same along it. This is called constant returns to scale.
+hhnq6|Under perfect competition all firms end up at this size:
+an3cy|1. The price is above ATC, and there is an economic profit.
+wkfgg|2. There are almost no barriers, so new firms open.
+hrwv2|3. More is produced: the supply curve shifts to the right, and the price falls.
+lsw7t|4. The price reaches the lowest point of the LRAC. Economic profit is zero, and new firms stop coming. Firms of any other size make a loss: they change their size or leave.
+lt0fs|Behind high barriers the price is higher, and a firm can operate with excess costs for years. Economies of scale can be a barrier too: a small newcomer has higher costs. If it is cheapest for one firm to serve the whole market, this is a **natural monopoly**.
+6nxy1|## Monopoly: output from MR = MC, price from demand
+cbh7t|Put output Q on the horizontal axis and price P on the vertical axis. A price taker's demand curve is horizontal: it can sell any amount at the market price. Each unit brings in P, so at the best output $P=MR=MC$. A monopolist's demand curve slopes down: to sell more, it has to lower the price for everyone.
+bkuel|>> A ferry is the only way to reach an island. Demand is $P=90-3Q$: at USD 60 it carries 10 cars a day, and at 57 it carries 11. The new car brings in 57, but the first ten now pay 3 less each. MR is $57-30=27$.
+uqv8n|If demand is a straight line, MR also starts at 90 but falls twice as steeply: $MR=90-6Q$ (at $Q=10.5$ it is the same 27).
+i72ex|>> Carrying one car costs USD 18. This is MC. Output: $90-6Q=18$, so $Q=12$. The price comes from the demand curve: $90-3\times12=54$.
+d1187|!! $MR=MC$ gives you only the output. For the price, go up from the point where MR and MC cross to the demand curve: 54, not 18.
+3t2kv|If the ferry raises its price by 1%, from USD 54 to 54.54, it will carry 11.82 cars on average instead of 12, or 1.5% fewer. This is what the **price elasticity of demand** shows: by what percentage sales change when the price changes by 1%. Here $|\varepsilon|=1.5$, with the minus sign dropped. Elasticity decides how far the price is above MC:
+e1djq|For the ferry $54(1-1/1.5)=18$, the same as MC. With $|\varepsilon|=4$ the price would be 24: $24(1-1/4)=18$. The more easily customers leave, the closer the price is to MC.
+1r8bb|## Monopolistic competition: why the profit disappears
+ylbe8|Now suppose the bakery has its own recipe. If it raises the price, it loses some customers but not all of them: the demand curve for its cakes slopes down. It finds its output and price the way a monopolist does.
+evvfp|>> Short run: suppose $MR=MC$ at 4 cakes, and the price is USD 25. ATC is 15.5, so economic profit is USD $(25-15.5)\times4=38$.
+3tsho|But barriers are low:
+5non2|1. The profit is easy to see, and new bakeries open.
+c1v7b|2. Some customers move to them. At every price the old bakery sells less: its demand curve shifts to the left.
+z4dg7|3. There are more similar cakes, and it is easier to switch to another bakery. Demand is more elastic, and the curve is flatter.
+giqb2|4. The price falls to ATC. Economic profit is zero, and new firms stop coming.
+wld5e|>> Long run: $MR=MC$ at 3 cakes, the price is USD 18, and ATC is also $54/3=18$.
+dkapm|Under perfect competition the bakery would make 5 cakes at USD 15, at the lowest ATC. Here output is smaller. This is **excess capacity**. The price of 18 is also above MC, which is 6.
+4k83a|Advertising and product differences help to keep the price up, but their cost raises ATC.
+rw60e|Under perfect competition a firm's supply curve is its MC above the lowest AVC: once you know the price, you know the output. A bakery with its own recipe has no such curve, and neither does a monopolist. They set the price themselves, so their output depends on demand too.
+qkakp|## Oligopoly: the price depends on how rivals respond
+xxg1s|There are only a few firms, and rivals see any price change at once. The rule $MR=MC$ works here too, but MR depends on the response the firm expects, so there is no single formula for the price. Barriers are high, and economic profit is possible even in the long run.
+wrcnq|| Model | Assumption | Result |
+0p6qn|| **Kinked demand curve** | rivals match a price cut but not a price increase | the price does not change for a long time |
+4fqcb|| **Cournot** | all firms choose output at the same time and treat the others' output as fixed | the price is below the monopoly price but above the competitive one; the more firms, the closer it is to the competitive price |
+waqr6|| **Stackelberg** | the leader chooses output first, and the others adjust | the leader sells more and earns more |
+cn2fm|| **Dominant firm**, the price leader | the largest firm sets the price using the demand left over after the small firms; they accept this price | the leader's share usually falls over time |
+t1g9v|Where the kink in the first model comes from:
+9hcv7|1. Two mobile operators charge USD 10. The first raises its price, and the second does not. Customers leave: above USD 10 demand is elastic, and the curve is flat.
+yftlv|2. The first cuts its price, and the second does the same. There are almost no new customers: below USD 10 demand is inelastic, and the curve is steep.
+7q9s8|3. Neither move pays, so the price does not change. At the kink MR drops in one jump. As long as MC passes through this gap, the best output and price stay the same.
+407ng|## Collusion: why it pays to break the deal
+c4gca|**Collusion** is an agreement on price or output that lets the firms earn a monopolist's profit together. If it is open, it is called a **cartel**. Two operators have agreed to keep the price high. Their profits, in USD millions:
+vfzrm|| | The second keeps it high | The second cuts it |
+srdn4|| The first keeps it high | 50 and 50 | 10 and 70 |
+mg0cl|| The first cuts it | 70 and 10 | 30 and 30 |
+x47nr|The first number is the first operator's profit. If the second keeps its word, the first gains by cutting the price: 70 instead of 50. If the second has cut, the first gains by cutting too: 30 instead of 10. The second operator thinks the same way, and both end up with 30. This is a **Nash equilibrium**: neither of them gains by changing its decision alone.
+aihz1|Collusion lasts longer when:
+r46jy|- there are few firms, or one is much larger than the others
+67m7l|- the product is identical and costs are similar
+i50o0|- orders are small and frequent: cheating on one order does not earn much
+a0849|- cheating is punished quickly and hard
+ox4jc|- there is no competition from outside the group
+jqe2i|## How to measure market concentration
+lfy5m|Pricing power is hard to measure directly, so analysts look at market shares.
+xgmkg|- The N-firm **concentration ratio** (CR) is the sum of the shares of the N largest firms.
+fwcw5|- The **Herfindahl-Hirschman index** (HHI) is the sum of the squared shares. It is 1 for a monopoly and 1/N for N identical firms: the closer to 1, the weaker the competition.
+4epyd|>> The shares are 40, 30, 20 and 10%. CR₂, the share of the two largest, is 70%. $HHI=0.4^2+0.3^2+0.2^2+0.1^2=0.30$. With shares in percent it is 3,000.
+knis7|The concentration ratio is simpler, but it treats 35 and 35% the same as 65 and 5%. It also hardly notices a merger of the two largest firms. Suppose they have 30 and 20%, and every other firm has 2%: CR₄ is 54%, and after the merger 56%. In the HHI a large share counts for more, so it sees the difference in both cases.
+dano6|!! Neither measure sees barriers to entry or the elasticity of demand. If entry is easy, even two firms cannot keep the price high.
+m8yih|?? Two firms with shares of 30% and 20% merge. How does the HHI change?
+wries|=> It was $0.3^2+0.2^2=0.13$ and became $0.5^2=0.25$. The increase is 0.12.
+wggge|=> A faster way: twice the product of the shares, $2\times0.3\times0.2=0.12$.
+b1rdc|Profit maximum :: MR=MC :: for any market structure; under perfect competition also $P=MC$
+ag5up|Monopolist :: MR=P\left(1-\frac{1}{|\varepsilon|}\right) :: $\varepsilon$ is the price elasticity of demand
+wkkog|Breakeven / shutdown :: P=\min ATC \;/\; P=\min AVC :: the breakeven point and the shutdown point
+rukfd|MR with linear demand :: P=a-bQ \;\Rightarrow\; MR=a-2bQ :: falls twice as steeply as demand
+gjg49|Increase in the HHI after a merger :: \Delta HHI=2s_1s_2 :: $s_1$ and $s_2$ are the shares of the two firms before the merger
+j59d3|Barriers to entry :: whatever makes it hard for new firms to enter a market
+fkedr|Economic profit :: revenue minus all costs, including opportunity costs
+5hrsr|Normal profit :: accounting profit that just covers the opportunity costs
+2aaxn|Marginal cost :: how much one more unit of output adds to costs
+7csqs|Marginal revenue :: how much one more unit sold adds to revenue
+ipgwn|Average variable cost :: variable cost per unit of output
+e41ke|Breakeven point :: the price at which economic profit is zero
+m1xjv|Minimum efficient scale :: the firm size with the lowest average cost
+dag5f|Natural monopoly :: a market that one firm can serve more cheaply than two
+2uil3|Price elasticity of demand :: the percentage by which sales change when the price changes by 1%
+2w56h|Excess capacity :: output is below the level at which average cost is lowest
+5wvh5|Kinked demand curve :: a model in which rivals match a price cut but not a price increase
+4btr9|Collusion :: an agreement between firms on price or output
+8rit7|Concentration ratio :: the combined share of the few largest firms in a market
+05r5h|- Profit is highest where MR = MC. This is true for any market structure.
+7wxxx|- If the price is below ATC, the firm makes a loss. If it is below AVC, the firm shuts down even in the short run. In the long run revenue must cover all costs.
+jkgj3|- As a firm grows, average cost first falls (economies of scale) and then rises (diseconomies of scale).
+cxy6g|- Economic profit lasts as long as there are barriers to entry. Under perfect and monopolistic competition new firms bring it down to zero.
+xscp9|- Under monopolistic competition P = ATC in the long run, but output is below the level with the lowest ATC, and the price is above MC.
+jkjra|- A monopolist finds its output from MR = MC and its price on the demand curve.
+5w3sq|- In an oligopoly the price depends on how rivals respond. Collusion is good for all the firms together, but each one gains by breaking it.
+8tedp|- The HHI is the sum of the squared shares. Neither it nor the concentration ratio sees barriers to entry.
+14eur|> The price of 12 is above the AVC of 10: each unit covers its own variable cost and another 2 of the fixed costs. The loss is 15 − 12 = 3 per unit. After a shutdown it would be 5, because fixed costs are paid in any case. The market sets the price, so the firm cannot raise it.
+pux5i|> Barriers are low: as long as there is a profit, new firms come in, and the profit disappears no matter how different the products are. The demand curve slopes down, so the firm produces less than the output with the lowest ATC. Firms produce exactly at that lowest point only under perfect competition.
+drlbk|> As long as a new unit brings in more than it costs (MR > MC), it pays to produce it. A monopolist's price is above its MR, so P = MC is right only under perfect competition. At P = ATC economic profit is zero, and that is not the maximum.
+4zs6y|> The HHI is the sum of the squared shares: 0.09 + 0.0625 + 0.04 + 0.0225 + 0.01 = 0.225. The number 0.750 is the sum of the three largest shares, that is, CR₃. Five identical firms would give 0.200, or 1/5.
+u9aa6|> Both measures see only the current shares. If entry is easy, even two firms cannot keep the price high, but the numbers do not show it. You do not need cost data to calculate them. A merger of the largest firms hardly shows in the concentration ratio, but the HHI goes up.
+nh0lu|> Rivals do not want to lose customers. They match a price cut, but if someone raises the price, they keep their own price and take the customers. No firm gains by moving alone, so the price does not change for a long time.
+gldu5|> The firm has grown past its best size, and each unit costs more. By getting smaller, it will lower its average cost. Spreading fixed costs over more output helps in the short run, but in the long run there are no fixed costs.
+93y1b|> With few firms and an identical product, it is easy to agree on a price and easy to notice cheating. If products or costs differ, each firm prefers its own price, and it is harder to agree.
+xdopl|> There are only four firms, and entry is expensive: this is an oligopoly. The product is also identical under perfect competition, but there are very many sellers there and almost no barriers. Under monopolistic competition the products differ.
+jpcva|%% Company profits and share prices depend on whether the economy is growing or shrinking. After this lesson you will be able to identify the phase of the cycle from the news and say what usually happens next.
+egl0d|%+ name the phase of the cycle from output, employment and inflation
+td3w5|%+ explain how firms change inventories, staff and equipment purchases in different phases
+obky7|%+ explain how the credit cycle differs from the business cycle and why it makes a contraction deeper
+x4jas|%+ predict what will happen to household spending, housing, exports and imports
+dai26|%+ tell leading, coincident and lagging indicators apart and draw a conclusion from them
+8ov5z|## Why it matters whether the economy is growing or shrinking
+2ncaq|In good years a furniture factory works two shifts, and in bad years it sells half as much. If you buy its shares just before a downturn, you can lose money even when the factory is managed very well. Such companies are called **cyclical**: they rise and fall together with the economy. They make furniture, cars, materials and machinery (industrials). **Defensive** companies hold up better in a downturn: people always need electricity and water (utilities), medicine and food.
+zqk2o|Real GDP ([[ST11]]) does not grow evenly. Sometimes it grows faster than usual, sometimes more slowly, and now and then it falls. The repeated ups and downs that affect almost the whole economy are called the **business cycle**. It has no timetable: some cycles last a couple of years, others more than ten.
+am8z0|Is a country producing a lot or a little? To find out, compare its GDP with **potential GDP**: the output the economy can keep up for a long time without speeding up inflation. The difference between the two is the **output gap**.
+q02x7|>> Potential GDP is USD 500 billion, and actual GDP is 485 billion. The gap is $485/500-1=-3\%$: some people and machines have no work.
+hdhxt|>> If GDP is 510 billion, the gap is $510/500-1=2\%$. There are not enough people and machines, and firms raise prices.
+bjww6|## The four phases of the cycle
+2ot4c|Two signs tell you the phase: whether output is above or below potential, and whether it is growing faster or more slowly than potential.
+w40te|| Phase | Output | Employment | Inflation |
+x776t|| **Recovery** | below potential but catching up | fewer layoffs, but almost no hiring | moderate, may still be falling |
+qpz8c|| **Expansion** | above potential and growing faster than it | firms hire, unemployment falls | slowly speeds up |
+mdeaa|| **Slowdown** | above potential but growing more slowly than it | hiring slows down | keeps speeding up |
+ax8z1|| **Contraction** | below potential and falling further behind, often shrinking | firms cut hours, then jobs | slows down, but not at once |
+mjk99|The chart does not show GDP itself. It shows the output gap: GDP minus potential, in percent. The dashed line at zero is potential. The highest point of the curve is the **peak**: GDP is furthest above potential. The lowest point is the **trough**: GDP is furthest below it.
+h7jjk|- Recovery: from the trough to zero. The gap is negative and narrowing.
+0dwf4|- Expansion: from zero to the peak. The gap is positive and widening.
+itq2q|- Slowdown: from the peak to zero. The gap is positive and narrowing.
+g5o0l|- Contraction: from zero to the trough. The gap is negative and widening.
+7ndz0|!! In a slowdown the curve goes down, but GDP itself is still growing, only more slowly than potential.
+hkhuq|>> Potential is USD 500 billion, GDP is 510, and the gap is 2%. A year later potential is 515 and GDP is 520. GDP has grown, but the gap has narrowed: $520/515-1=1\%$.
+yjwz4|Inflation lags behind output. Firms raise prices when goods are already in short supply, and they stop only when goods are left unsold.
+ugbw5|?? GDP is above potential, and potential grows by 0.6% a quarter. GDP grew by 0.9% last quarter and by 0.4% this quarter. Inflation is speeding up. Which phase is this?
+ddlhc|=> GDP is above potential, so this is an expansion or a slowdown.
+2lvgj|=> GDP is still growing, but more slowly than potential, so the gap is narrowing. This is a slowdown.
+b2kom|## When was the peak passed: three correct answers
+4ep5g|Potential grows by 3% a year, and over four years GDP changes like this: +5%, +4%, +2%, −1%. When did the economy pass its peak? It depends on what you look at.
+6wlu0|| Cycle | What you look at | First year after the peak |
+w6ei5|| **Classical cycle** | GDP itself: did it go up or down | the fourth: GDP fell by 1% |
+bno5j|| **Growth cycle** | the gap between GDP and potential | the third: GDP grew by 2%, and potential by 3% |
+15tpl|| **Growth rate cycle** | the growth rate of GDP | the second: growth slowed from 5% to 4% |
+eqe1c|The four phases and the chart above follow the growth cycle, which is used most often. GDP itself rarely falls, so in the classical cycle contractions are short and expansions are long. The growth rate cycle notices a turn before the other two, and it does not need potential GDP. This is convenient: nobody can see potential GDP, it can only be estimated.
+q0191|## Inventories: why output falls more than sales
+ki8ps|| Month | Sold | Made | In the warehouse | Inventory ÷ sales |
+n1h7z|| first | 80 | 100 | 170 | 2.1 |
+a7y7b|| second | 80 | 50 | 140 | 1.8 |
+mj6zo|| third | 80 | 60 | 120 | 1.5 |
+v3c3j|| fourth | 80 | 80 | 120 | 1.5 |
+dls5n|1. Sales have fallen, but the factory is still following its old plan. The warehouse is too full, and the ratio rises.
+0cqrw|2. The extra chairs have to be sold, so the factory makes fewer than it sells. Output falls by half, although sales have fallen by only 20%.
+nscgm|3. The warehouse is back to normal. Output rises from 60 to 80, although sales have not changed.
+7xem1|!! A high ratio is a bad sign: output will soon be cut. A low ratio is a good sign: the warehouse will have to be filled again.
+yqguo|## People and equipment: what changes first
+z6d8s|Hiring and firing are expensive: new workers need training, and a skilled worker who has left may not come back. So the factory first changes working hours and only then the number of people.
+0bczw|- In a contraction it cancels overtime, stops hiring, and only after that lays people off.
+shb9r|- In a recovery it brings overtime back, and it hires once it believes that the rise in demand will last.
+1w1r1|So the workweek changes before the economy does, and unemployment changes after it.
+5gsg8|>> Workers are paid USD 800 a day and make 100 chairs, which is USD 8 per chair. Output has fallen to 80, but nobody has been laid off yet: USD $800/80=10$ per chair.
+6zjw7|These are **unit labor costs**, the cost of labor per unit of output. The contraction has already started, but these costs are still rising.
+b7t0j|Whether a firm buys equipment depends on what share of its machines is busy. This share is called **capacity utilization**.
+cgovs|- Computers, software and small machines are ordered as early as the recovery, and in a contraction they are the first to be canceled: such orders are cheap and quick.
+im3th|- Buildings and large production lines are ordered at the height of the expansion, when utilization is high. They take a long time to build, so spending on them falls later and makes the contraction last longer.
+wj7fo|## The credit cycle: why some contractions are deeper than others
+8b3al|A **credit cycle** works like this: at first it is easy and cheap to borrow, and later banks lend unwillingly and at high rates.
+qu4d0|1. The economy is growing, and debts are repaid on time. Banks lend more, charge less and check borrowers less strictly.
+bse5l|2. People use this money to buy and build homes, and home prices rise. When a house costs more, the bank lends even more against it: if the debt is not repaid, the bank will take the house.
+7gssr|3. Prices stop rising, and some borrowers cannot pay. The house is worth less than the debt, and banks lose money.
+m262c|4. Banks refuse even reliable customers. Households and firms spend less, and the contraction gets worse.
+n4tkp|Credit cycles are usually longer than business cycles, and their ups and downs are larger (greater amplitude). The two do not always turn at the same time. But if a contraction comes together with a fall in credit, it is usually deeper and longer. This happened in 2008–2009, after home prices fell in the US.
+pxaq7|That is why investors watch credit. It shows what lies ahead for housing and construction, how hard a contraction will be and whether the authorities will step in.
+fryyt|## Who buys how much: households, housing, exports and imports
+76fe8|It is easy to put off buying a car or furniture. These are **durable goods**: they last for years. When people are afraid of losing their jobs, they save more. Surveys of consumer confidence show how they feel.
+m23xa|Housing is a small part of GDP, but it changes sharply. Demand depends on the mortgage rate, on home prices relative to incomes and on the number of new households.
+tctla|>> On a mortgage of USD 100,000, interest for a year is USD 4,000 at a rate of 4% and 6,000 at 6%, or 50% more. If incomes have grown by only 5%, fewer households can buy a home.
+fhpp7|Late in an expansion, rates and prices rise faster than incomes, and housing is one of the first to weaken. In a contraction rates are cut, and housing is one of the first to recover.
+hso8m|Imports follow the country's own GDP: the higher the incomes, the more foreign goods people buy. Exports follow the GDP of the countries that buy them. So if the contraction is only at home, imports fall and exports hold up, and this softens the contraction.
+mafur|The exchange rate matters too: if the home currency has become stronger, imports are cheaper, and exports are more expensive for foreigners. But the exchange rate works more slowly than the difference in GDP growth, because contracts have already been signed.
+orvfl|?? Country A is in an expansion, and Country B, its main customer, is in a contraction. What will happen to A's imports and exports?
+z5o3i|=> Imports rise: they depend on A's own incomes.
+foez9|=> Exports fall: B buys less. Net exports fall and slow the expansion down.
+e0jtw|## Indicators: what changes earlier and what changes later
+8mqr5|GDP for a quarter is published several weeks after the quarter ends, and then it is revised. So analysts follow indicators that come out more often.
+jnpba|| Type | Examples |
+bs2cf|| **Leading indicator**: changes before the economy | new orders, building permits, the workweek, new claims for unemployment benefits, consumer expectations, the stock index, the spread between the 10-year yield and the overnight rate |
+rrkzz|| **Coincident indicator**: changes together with the economy | industrial production, the number of people employed, personal income, sales |
+i7kok|| **Lagging indicator**: changes after the economy | the duration of unemployment, the inventory-sales ratio, unit labor costs, the prime rate (the rate for a bank's best customers), inflation in services |
+cckj2|Leading indicators show plans: first come the order and the permit, then the work. The spread is less obvious. It is the yield on 10-year government bonds minus the overnight rate, which the central bank controls.
+ex44t|1. The market expects a weak economy and, with it, lower interest rates.
+25rhb|2. Investors buy long-term bonds while the yield is still high. The price of the bonds rises, and the yield falls.
+xhuxb|3. The spread narrows. A narrow spread, and even more a negative one, warns of a slowdown.
+8jhp2|!! The number of people employed is coincident, but the **duration** of unemployment is lagging. The inventory-sales ratio is lagging too: it rises after sales have already fallen.
+ixbt3|## How to read the indicators together
+jpfzy|One indicator is often wrong, so leading indicators are combined into a single index. But the index can also rise because of just one component. A **diffusion index** shows what share of the components is moving in the same direction as the whole index.
+4c0qd|>> The index has risen, and so have 8 of its 10 components. The diffusion index is 80%, so the rise is broad. If only 3 of the 10 have risen, the signal is weak.
+u6a6y|**Nowcasting** means estimating what is happening now, before the official statistics come out. The estimate is updated with daily and weekly data. It does not replace a forecast for the year. It fills in for the GDP figure that has not been published yet.
+paqt9|?? The spread has turned negative, there are more and more new claims for unemployment benefits, and the stock index is falling, but industrial production is growing. What does this mean?
+n41bb|=> The spread, the claims and the stock index are leading indicators, and all three have become worse.
+lo2p2|=> Production is a coincident indicator: there is no contraction right now, but one is likely in the coming months.
+9yhvs|Expansion :: the phase in which output is above potential and grows faster than it
+4vbzb|Contraction :: the phase in which output is below potential and falls further behind, often shrinking
+toj53|Lagging indicator :: an indicator that changes after the economy and confirms what has happened
+ov2kf|Diffusion index :: the share of an index's components that move in the same direction as the index
+6v2eo|Business cycle :: the repeated ups and downs of almost the whole economy
+u7vtq|Potential GDP :: the output an economy can keep up for a long time without speeding up inflation
+qzjyq|Output gap :: the difference between actual and potential GDP
+25qd9|Recovery :: the phase in which output is below potential but catching up
+vwq5z|Slowdown :: the phase in which output is above potential but grows more slowly than it
+me6jf|Unit labor costs :: the cost of labor per unit of output
+c2u32|Capacity utilization :: the share of equipment that is working
+fdmah|Credit cycle :: a period of easy, cheap credit followed by a period of difficult, expensive credit
+whcds|Durable goods :: goods that last for years: a car, furniture, a refrigerator
+uf64b|Coincident indicator :: an indicator that changes together with the economy
+2dl87|Nowcasting :: estimating what is happening in the economy now, before the statistics come out
+qcc6a|- The phases follow each other in a circle: recovery, expansion, slowdown, contraction. In a slowdown GDP is above potential and still growing, but more slowly than potential, and inflation is speeding up.
+1q4le|- Firms change working hours first and the number of people later.
+y5umc|- Credit cycles are longer and stronger than business cycles. A contraction together with a fall in credit is deeper and longer.
+gijet|- Imports depend on the country's own GDP, and exports depend on the GDP of the countries that buy them.
+x4gaw|- Leading indicators change before the economy (orders, building permits, stocks, the spread), coincident ones together with it (production, employment), and lagging ones after it (the duration of unemployment, unit labor costs).
+aph3p|- A narrow or negative spread between the long-term yield and the overnight rate warns of a slowdown.
+awisf|> A permit is issued before construction starts, so it tells you about future work. Industrial production changes together with the economy (coincident), and the duration of unemployment changes after it (lagging).
+pa4f4|> Early in a recovery it is not clear whether the rise in demand will last. Overtime is easy to cancel, while new people need training and may have to be laid off later. Plants are built even later, when capacity utilization is high.
+wfpbe|> Credit grows and shrinks for longer than the economy does, and its swings are larger. The two cycles do not have to happen at the same time. But if a contraction comes while credit is shrinking, it is usually deeper.
+ynnb7|> The market expects a weak economy and lower rates, so it buys long-term bonds, and their yield falls toward the policy rate. A wide spread means that fast growth is expected. The spread says nothing about current production: it is a leading indicator.
+spttn|> People pay for electricity and water in any phase, so the profits of utilities change little in a contraction. Industrials and consumer durables depend on the cycle: it is easy to put off buying machinery, a car or furniture.
+piac4|> Early in a contraction output is already falling, but nobody has been laid off yet, and labor per unit of output becomes more expensive. These costs start to fall only when the contraction has been going on for a long time. So the indicator lags behind the economy.
+ealkp|> Growth is getting weaker, but output is still above potential, and inflation is speeding up: this is a slowdown. In a recovery and in a contraction output is below potential: in a recovery it is catching up, and in a contraction it is falling further behind.
+jwbkt|> Imports depend on incomes at home, so they fall in a contraction. Exports depend on the incomes of the buyers, and their economies are growing. So exports minus imports increases and softens the contraction.
+qyzmg|%% The government collects taxes and spends money. This affects demand, bond yields and company profits. After this lesson you will be able to calculate what each dollar of government spending turns into, and to say when such help for the economy will not work.
+33gry|%+ compare fiscal and monetary policy: who decides, with what tools and for what purpose
+qf3fl|%+ name the tools of fiscal policy, their strengths and weaknesses
+5iqn1|%+ calculate the fiscal multiplier and explain what it depends on
+jyw5y|%+ give arguments for and against a large government debt
+azyyf|%+ explain why fiscal help often comes too late
+t0tj7|%+ determine whether fiscal policy is stimulating the economy or holding it back
+h4967|## Who manages the economy and with what tools
+wwfuo|A country is in a recession: people lose their jobs and buy less, so firms cut output. Two institutions can help.
+xvff7|| Who decides | the government and parliament | the central bank |
+9y8bx|| Tools | taxes and government spending | the interest rate and the amount of money |
+pbfj4|| Shared goal | steady growth, low inflation | steady growth, low inflation |
+3tgd5|| Separate goal | share out income and resources: who to help, what to build | above all, stable prices |
+jqwsk|| How fast they decide | a law takes months to pass | the rate is changed at a single meeting |
+0gytw|**Expansionary** fiscal policy: spending goes up or taxes go down. The deficit grows, and demand rises. This is how governments help in a recession.
+pca2g|**Contractionary** fiscal policy: spending is cut or taxes are raised. This holds demand back when prices are rising too fast.
+ojsbh|Economists disagree about how much this helps. Keynesians believe that fiscal policy has a strong effect on output as long as there are idle people and machines. Monetarists believe that the effect does not last and that the central bank has more influence. When everyone already has a job, new spending mostly raises prices.
+s7d74|## What works by itself and what needs a decision
+67obh|A worker earned USD 1,000 a month and paid 300 of it in tax. Then the worker was laid off. Now there is no tax to pay, and there is a benefit of 400. There used to be USD 700 to spend, and now there is 400, not zero. The worker buys less but still buys, so the shop nearby does not close.
+blpw8|Nobody passed a new law. Taxes and benefits that smooth the cycle by themselves are called **automatic stabilizers**. In an expansion they work the other way: incomes rise, taxes take more, fewer benefits are paid, and demand grows more slowly.
+15i5l|If the authorities have to make a separate decision, for example to build a road or hand out one-time payments, this is **discretionary policy**.
+wj1vt|The budget pays for the stabilizers. Because of this one worker it lost USD 300 in tax and paid out 400 in benefits, 700 in all. That is why the deficit grows by itself in a recession.
+sma0t|## Strengths and weaknesses of the tools
+uy94u|| Tool | Strength | Weakness |
+ffnce|| **Transfer payments**: pensions, benefits | help the poor, who spend almost all of the money | hard to cancel; not part of GDP themselves: the government buys nothing |
+414zs|| **Current spending**: teachers' salaries, medicine | raises demand quickly | hard to cut later |
+1n0kf|| **Capital spending**: roads, hospitals | raises output in the future | takes years to plan and build |
+98l59|| **Indirect taxes**: a tax included in the price of a product, such as value-added tax (VAT) or an excise tax on tobacco | can be changed almost at once, influence habits | the poor pay a larger share of their income (regressive) |
+lbvc1|| **Direct taxes**: on income and profit | the rich can be charged a larger share (progressive) | take a long time to pass; a high rate discourages people from working more |
+x28s5|A good tax meets four requirements:
+9x8ce|- **simplicity**: it is clear how much to pay and when
+qrlop|- **efficiency**: it gets in the way of work and investment as little as possible
+9rn9f|- **fairness**: people with equal incomes pay equal tax (horizontal equity), and the rich pay more than the poor (vertical equity)
+ozoq0|- **revenue sufficiency**: it brings in enough money to cover spending
+kak8a|## The multiplier: what USD 100 turns into
+05o14|The government paid some builders USD 100. A quarter went to tax, and 75 was left. Out of every dollar they have after tax, people spend 80 cents. This share, 0.8, is called the **marginal propensity to consume** (MPC). Shops will receive USD $75\times0.8=60$.
+o6zll|For the sellers this is income. They also pay tax and spend 80% of what is left, so USD 36 is passed on, then 21.60 and so on. Each round is 60% of the one before.
+5i6um|>> The total is USD $100+60+36+21.6+\ldots=250$. Demand has grown 2.5 times as much as spending.
+2cb8w|Where does 250 come from? Call the whole sum $S$. Everything after the first 100 is the same sum multiplied by 0.6. So $S=100+0.6S$, which gives $S=100/0.4=250$. The number 2.5 is the **fiscal multiplier**:
+luw5z|Here $c$ is the MPC, $t$ is the tax rate, and $c(1-t)$ is the share that reaches the next round. The higher $c$ is, the larger the multiplier. The higher $t$ is, the smaller the multiplier: each round loses more to taxes.
+kcejp|?? The MPC is 0.9, and the tax rate is 30%. Government spending has risen by USD 20 billion. By how much will demand rise?
+ojcrg|=> The share that reaches the next round is $0.9\times0.7=0.63$. The multiplier is $1/(1-0.63)=2.70$.
+3ewpv|=> Demand will rise by USD $20\times2.70=54$ billion. This is the upper limit: some of the money will go to imports.
+2nicz|## Taxes and spending together: two special cases
+8270y|**Spending and taxes rise by the same amount.** The government spends USD 50 more and collects USD 50 more. It seems that nothing has changed for demand. But all of the spending goes into demand, while the tax makes people spend only USD $0.8\times50=40$ less: they would have saved the other 10 anyway. Demand has grown by 10 in the first round alone. So the **balanced budget multiplier** is greater than zero. For the same reason a dollar of spending raises demand more than a dollar of tax cuts.
+u007m|**Taxes are cut with borrowed money.** A family gets an extra USD 100 and thinks: the debt will have to be repaid, so taxes will go up later. It saves all 100, and demand does not change. This is **Ricardian equivalence**. In practice not everyone does this: people who barely have enough money will spend the extra.
+1k95m|?? The government has cut spending by USD 30 and has cut taxes by the same amount. The MPC is 0.9. What will happen to demand in the first round?
+kd6k3|=> The spending cut takes 30 out of demand. Out of their 30, people spend only $0.9\times30=27$.
+0lw1j|=> Demand has fallen by 3, although the deficit has not changed.
+8y163|## When debt grows faster than the economy
+i2thf|Every deficit is added to the government debt. To judge whether the debt is large or small, look at the ratio of debt to GDP: the larger the economy, the more taxes it brings in to pay the interest.
+fgq14|Suppose both debt and GDP are USD 100 billion. Government revenue is just enough to cover all spending except the interest on the debt. This means that the **primary balance** is zero. The government has to borrow to pay the interest, and the debt grows by exactly this amount.
+yr5tj|>> The real interest rate is 5%, and real GDP growth is 2%. A year later debt is 105, and GDP is 102. The ratio of debt to GDP was 100%, and now it is $105/102=102.9\%$.
+5lp34|If the interest rate is above the growth rate, the ratio rises. If it is below, the ratio falls. When the rate is high, the ratio can be held steady only with a primary surplus: revenue is greater than spending even before interest is counted.
+w6xe3|?? Debt is USD 80 billion, and GDP is 100. The real interest rate is 1%, growth is 3%, and the primary balance is zero. What will happen to the ratio?
+21580|=> Debt is $80\times1.01=80.8$, GDP is 103, and the ratio is $80.8/103=78.4\%$.
+di2lh|=> It was 80%. The debt has grown in dollars, but the economy has grown faster, so the ratio has fallen.
+vh6x4|## Is a large debt dangerous: arguments for and against
+m9alk|The main danger is **crowding out**, a fall in private investment:
+3pc8x|1. The government needs to borrow a lot, so it issues many bonds.
+vbjs1|2. To sell them, it has to offer a higher yield.
+ctvb4|3. Investors have no reason to lend to firms at a lower rate. Rates rise for everyone.
+59c14|4. At such a rate some projects do not pay off. Firms build less than they could.
+7ril7|There are two more dangers:
+ucprq|- to pay the interest, the government will raise taxes, and a high tax rate discourages people from working and investing
+j9zy4|- if investors stop trusting the government, the central bank will pay for the deficit with new money, and inflation will rise
+wo3di|Why a large debt may not be a problem:
+k5spt|- most of it is owed to the country's own citizens, and the interest stays in the country
+zr336|- the money was used to build roads and schools, which will increase GDP and future taxes
+vsvln|- in a recession people and machines are idle, so there is no private investment to crowd out
+pzupw|- if people save more because they expect higher taxes, the government borrows these savings, and rates do not rise
+56bs1|## Why help comes too late
+4rau1|A recession began in January.
+1zu48|1. In June statistics showed that output was falling. Before that nobody knew about the recession: this is the **recognition lag**.
+ilruz|2. In December parliament approved new spending. The problem was already known, but it took time to decide what to do: this is the **action lag**.
+o3cf3|3. The next summer construction began, and the money reached people. The decision had been made but had not yet had an effect: this is the **impact lag**.
+7hj59|By that summer the economy was growing by itself. There were no idle people left, so the new spending raised prices, not output.
+rx811|There are other difficulties too:
+a8d73|- forecasts are not accurate, and nobody knows exactly how much to spend
+qqjlu|- if both unemployment and inflation are high, new spending will reduce the first but speed up the second
+mtcal|- new spending is easy to introduce, but canceling it is unpopular
+uttja|## Is fiscal policy stimulating the economy or holding it back
+6e72w|The deficit has grown. Does this mean that the government has decided to help the economy? Not always: in a recession it grows by itself. So we subtract the part of the deficit that comes from the phase of the cycle. What is left is the **structural deficit** (also called cyclically adjusted). This is what the deficit would be at full employment.
+h1dyj|| USD billions | First year | Second year |
+eeaqr|| Actual deficit | 50 | 60 |
+bzrq6|| Part caused by the recession | 30 | 45 |
+ihg2x|The actual deficit has grown, but only because of the recession. The structural deficit has fallen from 20 to 15: the authorities themselves cut spending or raised taxes. The policy is contractionary.
+u49sx|!! Judge the authorities' decisions by the **change** in the structural deficit, not by the actual deficit and not by the size of the debt.
+9qcdl|?? The actual deficit has fallen from 40 to 30, while the structural deficit has risen from 10 to 25. What kind of policy is this?
+l625q|=> The structural deficit has risen: the authorities have increased spending or cut taxes. The policy is expansionary.
+cfn6v|=> The actual deficit has fallen because the economy was growing and more taxes were collected.
+cm6bo|Fiscal multiplier :: \frac{1}{1-c(1-t)} :: $c$ is the MPC, $t$ is the tax rate
+hu60n|Crowding out :: the government borrows, interest rates rise, and private investment falls
+7rc2z|Impact lag :: the time between a decision and its effect on the economy
+q05lw|Discretionary policy :: fiscal measures that need a separate decision by the authorities
+azywy|Transfer payments :: pensions and benefits for which the government gets nothing in return
+06kdo|Indirect taxes :: taxes included in the price of a product: VAT, excise taxes
+cctx6|Marginal propensity to consume :: the share of each extra after-tax dollar that people spend
+p8ydh|Fiscal multiplier :: how much demand grows for each extra dollar of government spending
+6grqc|Balanced budget multiplier :: the rise in demand when spending and taxes grow by the same amount
+9xx31|Primary balance :: government revenue minus spending, not counting interest on the debt
+320ko|Recognition lag :: the time it takes to notice a problem
+8ej7o|Action lag :: the time between noticing a problem and making a decision
+0fpo0|- Fiscal policy is the government's taxes and spending. Monetary policy is the central bank's interest rate and money.
+a5aip|- Automatic stabilizers work without new decisions: in a recession taxes are lower and benefits are higher.
+tz4fb|- Indirect taxes are the fastest to change, and large construction projects are the slowest to take effect.
+8vk8l|- The multiplier $1/(1-c(1-t))$ rises with the MPC and falls when the tax rate rises.
+82ycf|- The ratio of debt to GDP rises if the real interest rate is above real growth and the primary balance is zero.
+3vbeg|- When a government borrows a lot, interest rates can rise and private investment can fall (crowding out).
+p7n1d|- Help is delayed three times: before the problem is noticed, before a decision is made and before it takes effect.
+n6ic7|- The change in the structural deficit shows whether fiscal policy is stimulating the economy or not.
+tjp2j|> The share that reaches the next round is 0.75 × (1 − 0.20) = 0.60, so the multiplier is 1/(1 − 0.60) = 2.50. If you forget the tax, you get 1/(1 − 0.75) = 4.00. The number 1.67 is 1/0.60: here 0.60 was not subtracted from one.
+rbl3y|> An excise tax is part of the product's price, and a new rate can be introduced almost at once. Income tax is changed by law and announced in advance, and a road takes years to design and build.
+1ykvv|> The problem has been noticed, but the measure has not been adopted yet: this is the action lag. The recognition lag is the time before the problem is noticed. The impact lag starts later, when the decision has been made but has not yet had an effect.
+sr3s0|> People understand that the debt will be repaid out of their own taxes, so they save all of the extra money. Consumption does not change, and neither does demand. The multiplier would work in full only if nobody thought about future taxes.
+6px93|> The government and firms borrow from the same pool of savings. The government needs a lot, interest rates rise, and some private projects no longer pay off. Fiscal drag is something else: incomes rise, and taxes take a larger and larger share of them.
+fm829|> Less tax was collected and more benefits were paid under the old rules, and nobody made a new decision. A discretionary expansion is a separate measure, for example a new spending program. Monetary easing is the job of the central bank.
+qopow|> In each round more money goes to tax, and less reaches the next purchases. With an MPC of 0.8 and a tax rate of 25% the multiplier is 2.50, and with a tax rate of 40% it is only 1.92.
+1vpr0|> The actual deficit can also grow by itself: in a recession less tax is collected. The effect of the cycle has been removed from the structural deficit, so it changes only when the authorities make decisions. The size of the debt tells you about past years, not about today's policy.
+tun4j|> The government controls spending and taxes: this is fiscal policy. The central bank changes the interest rate and the amount of money. Buying government bonds is also its tool: it spends its own money, not the budget's.
+80zcm|> If the government owes the money to its own citizens, the interest stays inside the country. Future taxes make people less willing to work and invest, and higher interest rates crowd out private investment: these are arguments against a large debt.
+lwtcm|%% A single interest rate decision by a central bank changes the prices of bonds, stocks and currencies on the same day. After this lesson you will be able to trace this path step by step, say whether policy is stimulating the economy or holding it back, and recognize the cases when it is powerless.
+icn1x|%+ name the roles of a central bank and its main goal
+cq487|%+ explain how open market operations, the policy rate and the reserve requirement work
+b3w1n|%+ trace step by step how the rate reaches demand, inflation and the exchange rate
+d7mln|%+ use the neutral rate to tell whether policy is stimulating the economy or holding it back
+eandi|%+ compare inflation, interest rate and exchange rate targeting, and name the qualities of a good central bank
+kz7od|%+ explain when monetary policy does not work and how it combines with fiscal policy
+70i1p|## Who is in charge of a country's money
+bh5cv|Prices are rising by 8% a year, and the same savings buy less and less. It is the central bank's job to stop this. It has other jobs too:
+vqlny|- it issues the country's cash, and nobody else is allowed to
+qrebs|- it keeps accounts for the government and for ordinary banks, and it handles payments between them
+rmzdf|- it is the **lender of last resort**: it lends to a bank when all the depositors come for their money at once
+lw19f|- it oversees the payments system and, in many countries, the banks themselves
+rmxza|- it holds the country's reserves: foreign currency and gold
+oferr|- it conducts monetary policy, that is, it changes the interest rate and the amount of money
+pnyk8|For almost every central bank the main goal is **price stability**. When inflation is high and keeps jumping, it is hard for a firm to plan, and those who have lent money at a fixed rate lose. There are often other goals too: high employment, stable banks, a steady exchange rate.
+g30dl|## Where money comes from and why it raises prices
+wz98k|You put USD 100 in a bank. The bank must keep part of it, for example 10%, in reserve. This is the **reserve requirement**. The bank lends out the other 90. The borrower pays the money to a seller, who puts the USD 90 in another bank. That bank keeps 9 and lends out 81, and so on.
+gicps|>> Together with the first deposit, the total becomes USD $100+90+81+\ldots=100/0.10=1000$.
+rxx1z|The **money multiplier** is $1/0.10=10$. This is the upper limit: banks may lend less, and people keep some of the money in cash.
+psf22|What will happen to prices? A village has USD 100, and each dollar is spent 4 times a year. That makes USD 400 of purchases: 200 loaves of bread at USD 2 each. Now there is USD 110 but the same amount of bread, so a loaf costs USD $110\times4/200=2.20$. There is 10% more money, and prices are 10% higher. This is the **quantity theory of money**:
+k5g6w|$M$ is the amount of money, $V$ is how many times a year each unit is spent (velocity), $P$ is the price level, and $Y$ is output. If $V$ does not change, money growth equals inflation plus output growth.
+m17wv|>> Money has grown by 8% and output by 3%. Inflation is about $8\%-3\%=5\%$.
+h8x59|This takes years. At first firms do not change their prices right away, and new money can increase output. In the long run it changes only prices: this is **money neutrality**.
+d9han|## The central bank's three tools
+fi28z|| Tool | To stimulate the economy | To hold it back |
+5mafe|| **Open market operations** | buy bonds from banks: they will have more money | sell bonds: banks will give up money for them |
+h2c14|| **Policy rate**: the rate at which banks borrow from the central bank | cut it: borrowing is cheaper, and loans to customers get cheaper too | raise it: borrowing costs more, and loans get more expensive |
+qsm93|| **Reserve requirement** | lower it: a bank can lend more | raise it: a bank has to keep more |
+hp7rz|The policy rate has different names. Often it is the **repo rate**: the central bank lends money for a short time and takes bonds as collateral. In the US it is the federal funds rate: banks lend to each other overnight at this rate, and the central bank keeps it within a set range.
+x8v6m|The reserve requirement is rarely changed: it is hard for banks to adjust quickly. In the US it was cut to zero in March 2020, and in 2026 it is still zero.
+6i16c|!! When the central bank **buys** bonds, there is more money and rates are lower. When it **sells** bonds, there is less money and rates are higher.
+ic6wi|?? The central bank has sold USD 10 billion of bonds to banks. What will happen to lending?
+0iqxd|=> The banks paid out of their reserves, so they have less money available.
+njc8k|=> They lend less and charge a higher rate. The policy is holding the economy back.
+24dwl|## How the rate reaches the prices in a store
+k4c2m|The central bank has unexpectedly raised the rate. Now the **monetary transmission mechanism** starts to work:
+nsqcc|1. Market rates rise. Loans cost more, and deposits pay more: people and firms borrow less and spend less.
+fgoiz|2. The prices of bonds, stocks and homes fall. Their owners have become poorer, so they also spend less.
+vpesu|3. Expectations get worse. Firms put off hiring and construction.
+fru9o|4. The currency gets stronger: foreigners bring in money to earn the higher rate. Imports get cheaper, but our exports cost foreigners more, and they buy less.
+qlnba|5. Demand at home and net exports fall. Growth slows, it is harder to raise prices, and inflation comes down.
+wmf8e|It usually takes a year or two for this to reach inflation. If the rate is cut, each step goes the other way.
+j5vc9|!! The word “unexpectedly” matters. If the increase had been expected, the prices of the currency and bonds would have changed in advance.
+xv8fe|?? The central bank has unexpectedly cut the rate. What will happen to the currency and to a local exporter?
+htif9|=> Money goes where it earns more. The local currency is sold, and it gets weaker.
+wmoy8|=> The exporter's goods are cheaper for foreigners, and sales rise.
+rmmsx|## Stimulating or holding back: the neutral rate
+3xyvl|Is a rate of 4% high or low? Compare it with the rate at which the economy neither speeds up nor slows down. This is the **neutral rate**. To find it, use a link from the lesson [[QM1]]: the nominal rate is the real rate plus expected inflation. It is known as the Fisher equation, or the Fisher effect.
+g11dm|For the real rate, take the usual long-term growth of real GDP, $g_{trend}$. For expected inflation, take the central bank's target, $\pi_{target}$:
+dca99|>> Usual growth is 2.5%, the target is 2%, and the neutral rate is 4.5%. A rate of 6% is above it, so the policy is **contractionary**: it holds the economy back. A rate of 3% is below it, so the policy is **expansionary**: it stimulates the economy.
+tob5b|!! The rate has been raised from 2% to 3%, and the neutral rate is 4.5%. The policy is still stimulating the economy, only less than before.
+4euha|Before raising the rate, it is important to understand why prices are rising.
+11y90|- People want to buy more than the economy can produce (a demand shock). A high rate will reduce demand.
+k9lxz|- Oil has become more expensive, or the harvest has failed (a supply shock). Output is falling anyway, and a high rate will make the downturn deeper.
+o7yw4|## What makes a good central bank
+iq5ot|- **Independence**. Before an election the government gains from a low rate, even if prices rise later. That is why the decision belongs to the central bank. If the bank chooses the interest rate itself, this is **operational independence**. If it also sets its own inflation target, it has **target independence** too.
+chy2p|- **Credibility**. People believe that the bank will reach its goal.
+deg17|- **Transparency**. The bank publishes forecasts and explains its decisions, so everyone knows what to expect.
+xcglv|>> The inflation target is 2%, but gasoline has suddenly become more expensive. If people trust the bank, workers do not ask for a 10% raise, firms do not raise prices in advance, and the jump fades away.
+xvg8k|>> If they do not, wages rise to catch up with prices, prices rise to catch up with wages, and the rate will have to be raised much higher.
+9agiv|That is why people say that credibility anchors inflation expectations: it keeps them in place.
+afg8j|## What a central bank can target
+6odxf|| Target | When to hold back | When to stimulate | Weak point |
+q2ry6|| **Inflation targeting**: inflation | the forecast is above the target: raise the rate | the forecast is below the target: cut the rate | needs credibility and a good forecast |
+swvwr|| **Interest rate targeting**: a market rate within set limits | the rate has fallen below the limit: take money out | the rate has risen above the limit: add money | in an expansion rates rise, so the bank adds money and speeds up inflation |
+t5v1s|| **Exchange rate targeting**: the exchange rate against another currency | the home currency is getting weaker: buy it, and rates rise | the home currency is getting stronger: sell it, and there is more money | the exchange rate decides, not the country's own economy |
+zapvs|The inflation target is set above zero, in developed countries usually at about 2%. This margin is needed so that prices do not start to fall in a recession.
+avlzq|A country with a fixed exchange rate ends up with the interest rate and the inflation of the country whose currency it is tied to. As long as money can move freely in and out, it cannot run its own policy. The lesson [[EC7]] explains why.
+joqfu|?? A country keeps a fixed exchange rate against the dollar. The US has raised its rate, but the country itself is in a recession. What will its central bank do?
+9msyo|=> Money moves into dollars, the local currency is sold, and the exchange rate is under threat.
+48bzt|=> The bank sells dollars from its reserves, buys its own currency and raises the rate, although a recession calls for a low one.
+qpkrg|## When the rate does not help
+vhcov|A central bank controls the overnight rate. The rest depends on banks, investors and buyers.
+so1i9|- Investors do not believe that inflation will be stopped, so they sell long-term bonds. Long-term rates rise in spite of the central bank. Such investors are called **bond market vigilantes**.
+7e6yl|- Banks do not lend, although they have plenty of money: they are afraid that the loans will not be repaid.
+1diyg|- **Liquidity trap**: the rate is close to zero, but people still hold on to their money and do not spend it. New money changes nothing.
+4dc3s|- **Deflation**: prices are falling by 2%, and the rate is 0%. The real rate is $0\%-(-2\%)=2\%$, and it can hardly go any lower. People also put off buying: tomorrow things will be cheaper.
+myd6i|Then the central bank buys a large amount of long-term bonds. This is **quantitative easing** (QE):
+cm86h|1. The central bank pays for them with new money. The **monetary base** grows: this is cash plus the money that banks keep in their accounts at the central bank.
+m111n|2. Demand pushes up the price of the bonds, and their yield falls.
+0b4oy|3. Other long-term loans, such as mortgages, get cheaper too.
+9b77o|But QE cannot make banks lend.
+6t9pl|## Together with fiscal policy
+0v1o6|Fiscal policy and monetary policy can work in the same direction or in different directions.
+holqd|| Fiscal policy | Monetary policy | Result |
+ey4lk|| easy (stimulates) | easy (stimulates) | demand grows the most |
+kzjgw|| tight (holds back) | tight (holds back) | demand falls both from the government and from the private sector |
+28104|| easy (stimulates) | tight (holds back) | rates are high, and the government's share of GDP grows |
+j7oll|| tight (holds back) | easy (stimulates) | rates are low, and the private sector's share grows |
+r5eei|Why the government's share grows in the third row:
+8okep|1. The government spends more.
+4c6n7|2. The central bank keeps the rate high so that inflation does not rise.
+87mzf|3. Credit is expensive, so firms and households spend less. The government takes their place in GDP.
+y02x0|In the fourth row it is the other way round: the government steps back, and cheap credit helps firms and households.
+ti3vq|Neutral rate :: r_{neutral}=g_{trend}+\pi_{target} :: compare it with the central bank's rate
+o484s|Money multiplier :: \frac{1}{\text{reserve requirement}} :: the upper limit: how much in deposits each new unit of money can create
+vp3cz|Fisher equation :: R_{nom}=R_{real}+\pi^e :: $\pi^e$ is expected inflation
+3vxs1|Quantity theory of money :: MV=PY :: if $V$ is constant, money growth equals inflation plus output growth
+tj4ak|Open market operations :: the central bank buys and sells bonds
+029m6|Neutral rate :: the interest rate at which the economy neither speeds up nor slows down
+4qkk5|Liquidity trap :: the rate is close to zero, and new money does not increase demand
+fyiyp|Quantitative easing :: buying a large amount of long-term bonds when the rate is already close to zero
+3ipza|Target independence :: the central bank chooses its own inflation target
+39l7l|Lender of last resort :: the one who lends to a bank when nobody else will
+mdtab|Reserve requirement :: the share of deposits that a bank must keep in reserve
+ehqmp|Money multiplier :: how many times larger total deposits can become than the new money
+yrqsq|Quantity theory of money :: if there is more money but the same amount of goods, prices rise
+jvtur|Monetary transmission mechanism :: the path from the central bank's rate to demand and inflation
+62vjr|Operational independence :: the central bank chooses the interest rate itself
+86mqi|Credibility :: people believe that the central bank will reach its goal
+9rrgz|Inflation targeting :: the rate is changed so that inflation comes to the announced target
+lrvs0|Exchange rate targeting :: policy is used to keep the exchange rate against another currency fixed
+h65ja|Monetary base :: cash plus the money that banks keep in their accounts at the central bank
+pryzs|- The main goal of a central bank is price stability.
+e5ape|- When it buys bonds, there is more money and rates are lower. When it sells them, there is less money and rates are higher.
+xun0v|- When the rate is raised, loans cost more, assets are cheaper, the currency is stronger, and demand and inflation are lower.
+ehsdf|- The neutral rate is usual growth plus the inflation target. A rate below it stimulates the economy, and a rate above it holds the economy back.
+lw8sv|- Operational independence: the bank chooses the interest rate itself. Target independence: it chooses the target itself.
+bjjc0|- If capital moves freely, a country with a fixed exchange rate loses its own monetary policy.
+wqj1l|- Near zero the rate is powerless (liquidity trap), and the central bank buys long-term bonds (QE).
+dkqjn|- Easy fiscal policy with a high rate increases the government's share of GDP. Tight fiscal policy with a low rate increases the private sector's share.
+2xvnt|> Banks pay for the bonds, and the money goes from them to the central bank. They have less money available, and rates rise: this is tightening. Buying bonds or lowering the reserve requirement does the opposite: it leaves banks more money to lend.
+jwrhp|> The neutral rate is usual growth plus the inflation target: 2% + 3% = 5%. A rate of 4% is below it, so the policy stimulates the economy. Compare 4% with the neutral rate, not with inflation and not with zero.
+ylodk|> Foreign money comes in to earn the higher rate. To invest it, people buy the local currency, and it appreciates. The word “unexpected” matters: if the increase had been expected, the exchange rate would have changed in advance.
+f42m1|> The government spends less or takes more in taxes, so its share of GDP falls. At the same time the low rate helps firms and households to borrow and spend. High rates and a larger government share would come from the opposite combination.
+1fi2s|> The bank chooses the rate itself: this is operational independence. The target was set by the government, so the bank does not have target independence. A bank has both when it decides for itself what inflation to aim for and what rate to use.
+zptw0|> The rate is already close to zero, and people hold on to their money and do not spend it, so new money does not raise demand. Stable expectations, independence and transparency do the opposite: they make policy more effective.
+3ldpz|> To keep the exchange rate against the dollar from changing, the country keeps its rate close to the US rate, even if it needs a different one at home. It also ends up with US inflation. Reserves are in fact needed: the country uses them to buy its own currency when others are selling it.
+vwlmh|> The largest total of deposits is the new deposit divided by the reserve requirement: 100 / 0.08 = 1,250. If you multiply 100 by 8, you get 800, and if you divide by 0.80 instead of 0.08, you get 125.
+oe2vy|> Taxes are set by the government and parliament: this is fiscal policy. The central bank lends to banks when nobody else will, oversees payments and is responsible for price stability.
+2jx9s|> To keep the local currency from falling, the central bank buys it with its reserves and raises the rate, which makes the currency more attractive to hold. A low rate would only speed up the outflow of money. Buying foreign currency is right in the opposite case, when the home currency is getting stronger.
+vxgtu|%% Sanctions, elections or a war can change the price of a stock in one day, and the company's reports will not say a word about it. After this lesson you will be able to name the type of risk, recognize the tools one country uses to put pressure on another, and decide which risk matters more for a portfolio.
+qr30h|%+ explain why countries sometimes cooperate and sometimes compete
+1fdbn|%+ name the benefits and costs of globalization, and how companies protect themselves in case it reverses
+i4qy9|%+ tell the jobs of the IMF, the World Bank and the WTO apart
+lkj78|%+ recognize a tool from its description: national security, economic or financial
+00f56|%+ tell event risk, exogenous risk and thematic risk apart
+dwunt|%+ assess a risk for a portfolio: how likely it is, how fast it hits and how hard
+wdnlp|## Why investors follow politics
+i9gdz|A company assembles phones and buys the chips from a neighboring country. Sales are growing, and there is no debt. One day the neighbors ban the export of chips. The factory stops, and the shares lose a third of their price in a day.
+0z7vs|**Geopolitics** studies how geography affects politics and relations between countries: who borders whom, who has which resources, whose waters ships sail through. **Geopolitical risk** is the danger that the actions of countries or some event will disrupt normal life and trade.
+6ybry|Governments (**state actors**) are not the only ones who act. Large companies, international organizations and influential people also change relations between countries. These are **non-state actors**.
+yc4e9|## Cooperate or compete
+gdmuj|A country acts in its own interests: security, the economy, culture. It pays to cooperate if:
+b65ur|- countries are safer together: small ones join a military alliance
+nqmqp|- one country lacks what another has: oil, land, workers
+3d2lb|- common standards are needed, for example identical containers and flight rules
+2phuh|- influence without force matters (**soft power**): education, movies, student exchanges
+l0rqr|If interests clash, security usually matters more than trade. The decision also depends on who is in power and whether an election is coming soon. Stable courts, laws and elections make a country a reliable partner.
+4mi74|Two questions are used to describe a country: does it trade with the whole world, and does it cooperate with others?
+org58|| Type | Trades with the world | Cooperates | What it looks like |
+7o59u|| **Autarky** | hardly at all | no | provides for itself, closed to foreign goods and money |
+gdai8|| **Hegemony** | yes | no | a strong country dictates its rules to others |
+aody2|| **Multilateralism** | yes | yes | lives by common rules together with many countries |
+73gjs|| **Bilateralism** | a little | yes, in pairs | makes a separate deal with each country |
+5fxk0|Between the last two there is **regionalism**: neighbors remove barriers among themselves but not for anyone else.
+s4lqt|## What globalization gives and what it costs
+dftm5|Benefits: more customers, lower costs, access to other countries' resources and technology and to investors' money.
+6nwbj|Costs:
+3c08i|- not everyone wins: a factory at home closes, and people lose their jobs
+oedin|- production moves to places with weaker rules on labor and the environment
+at2u6|- countries depend on each other: when one supplier stops, factories stop all over the world
+b5vzg|So globalization can also go into reverse. Companies prepare for this in different ways:
+rkpkh|- **reshoring**: bring production back to the home country
+vq7te|- **nearshoring**: move it to a country closer to home
+fttfo|- find a second supplier in another country
+n5vzj|- make the product right in the market where it is sold
+sec39|?? A company opens a second factory in another country and does not close the first. What is it protecting itself from, and what does it pay for this?
+3h45c|=> If sanctions or a war stop one factory, the other will keep working.
+s78xl|=> It pays in money: two factories cost more than one, and economies of scale ([[EC1]]) are smaller.
+udzq2|## Three organizations that are easy to confuse
+s5toy|For many years a country bought more from abroad than it sold. Now its reserves of foreign currency have run out, and it cannot pay for fuel or repay its debts. This is a **balance of payments crisis**: the balance of payments is all of a country's payments to and from the rest of the world.
+3acag|| Organization | Main job | How it helps |
+nc9x5|| **IMF**, the International Monetary Fund | stable currencies and payments between countries | gives short-term loans to a country that cannot make its payments abroad, and asks for reforms in return; monitors the economy |
+gmauq|| **World Bank** | fighting poverty | gives cheap long-term loans and grants for roads, schools, hospitals |
+boka7|| **WTO**, the World Trade Organization | trade by common rules | holds negotiations and settles trade disputes; does not give money |
+zoz1r|Our country first goes to the IMF. Later, when it needs a power plant, it goes to the World Bank. And if a neighbor raises tariffs and breaks an agreement, the WTO settles the dispute.
+7ovu5|## How countries help each other and how they apply pressure
+o7ki7|| Tools | Cooperation | Pressure |
+2e1bf|| **National security tools** | a military alliance | armed conflict, espionage |
+osbvg|| **Economic tools** | a free trade area, a common market, a common currency | trade sanctions, tariffs, nationalization |
+71a1e|| **Financial tools** | free exchange of currencies, openness to foreign investment | cutting a country off from payment systems, closing the currency market, banning foreign investment |
+td9qp|**Sanctions** are bans in response to the actions of another country. **Nationalization** means that the government takes over a private company.
+8suiq|Cooperation lowers risk, and investors are more willing to put money into the country. Pressure hurts in different ways. War destroys factories and roads, and people leave. Trade sanctions take away customers, and the industry cuts output. After a ban on payments the currency falls, and it is hard to pay for imports.
+6hrl9|Some measures belong to several types at once (multifaceted). One example is **cabotage**, the right of a foreign company to carry people and goods inside a country. It concerns both trade and security, so it is often banned. A foreign airline can fly to the capital, but it cannot take passengers on a flight between two cities in the country.
+od8kl|!! Tariffs and trade sanctions are economic tools. Financial tools concern currency, payments and investment.
+7686q|## Three types of geopolitical risk
+u0rzl|The type depends on what is known about the risk in advance.
+lvw2y|| Risk | What is known in advance | Examples |
+w0e83|| **Event risk** | the date is known, but not the outcome | an election, a referendum, a new law |
+vtkty|| **Exogenous risk** | nothing: the event is sudden | an invasion, a coup, the effects of a natural disaster |
+719o6|| **Thematic risk** | the theme itself: it builds up over years | climate change, cyberattacks, migration |
+35ehn|?? For six months a country has been discussing a referendum on leaving a trade bloc. It will be held on June 12. In a neighboring country, power suddenly changed hands a few days ago. What types of risk are these?
+tu3uo|=> The date of the referendum is known, but the outcome is not. This is event risk.
+tb46r|=> Nobody expected the change of power. This is exogenous risk.
+4ihc9|## How to decide which risk matters more
+gatc4|Ask three questions about each risk:
+o6o7c|- **likelihood**: how probable it is
+5vs0n|- **velocity**: how fast it will hit the portfolio
+0ldb9|- **size and nature of impact**: how hard it will hit, and whether it will hit one company, an industry or the whole economy
+0r3u9|| Velocity | When the effect shows | What happens |
+pahju|| high | days and weeks | prices swing sharply, money moves into safe securities (flight to quality) |
+3fc8b|| medium | months | in some industries costs rise and profits fall |
+r0fxy|| low | years | investors gradually change what is in the portfolio |
+4dkte|>> Risk 1: a ban on chip exports has a probability of 25%, and the portfolio would lose 4%. On average this is $0.25\times4\%=1\%$.
+5xvrt|>> Risk 2: a coup in a distant country has a probability of 5%, and the loss would be 6%. On average this is $0.05\times6\%=0.3\%$. Start with the first risk.
+0p2ps|Nobody can calculate the probability exactly, but this shows you the order. First come the risks that are both likely and dangerous. Some risks have been known to everyone for a long time, and they are already reflected in the price.
+vzh4n|## How risk gets into the price and what to do in advance
+i87ax|1. The risk has grown. Investors want a higher return for it ([[QM1]]).
+f5wgz|2. The same future money is discounted at a higher rate, so it is worth less today.
+e62bb|3. Profit is also expected to be lower: raw materials cost more, and there are fewer markets.
+p4688|4. The share price falls even before anything has happened.
+1larq|Write two or three scenarios in advance: what will happen, what it will do to the portfolio, what to sell or buy then. For each one choose **signposts**, signals which show that it is coming true. For the ban on chips these are a new law in the neighbors' parliament, checks at the border, harsh statements before an election.
+p93qw|?? In a year, the country where a company has all its factories may introduce a new tax on exports. Parliament is debating it. What is the velocity here, and what will be the signal?
+5wgve|=> The hit is not immediate: costs rise, and profit falls over several months. The velocity is medium.
+zur6l|=> The signals: the law has passed its first vote, and ministers have named a date.
+mnlrw|Autarky :: a country provides for itself and hardly trades with others
+ewegu|Multilateralism :: a country trades and cooperates with many others by common rules
+ke94t|Exogenous risk :: a sudden event that nobody expected
+o8ty1|Velocity :: how fast a risk will hit a portfolio
+50a8x|Cabotage :: the right of a foreign company to carry people and goods inside a country
+9htg2|Geopolitical risk :: the danger that the actions of countries will disrupt normal life and trade
+najry|Hegemony :: a strong country dictates its rules to others
+4r36b|Regionalism :: neighboring countries remove barriers among themselves but not for anyone else
+h9iic|Reshoring :: bringing production back to the home country
+77664|Nearshoring :: moving production to a country closer to home
+j7jbb|Balance of payments crisis :: a country does not have enough foreign currency to pay for imports and debts
+owcyq|Nationalization :: the government takes over a private company
+hrnxn|Event risk :: the risk of an event whose date is known but whose outcome is not
+u6df1|Thematic risk :: a known risk that builds up over years
+4hgpv|Signposts :: signals chosen in advance which show that a scenario is coming true
+rvbqz|- The IMF helps when a country runs short of foreign currency, the World Bank finances development, and the WTO looks after trade rules.
+x1561|- Autarky means closing off from the world, hegemony means dictating rules, and multilateralism means living by common rules.
+g6fjk|- Reshoring brings production back home. Nearshoring moves it closer to home.
+vqryp|- Tariffs and trade sanctions are economic tools. Bans on payments and investment are financial tools.
+m0rbw|- Event risk has a known date, exogenous risk comes suddenly, and thematic risk builds up over years.
+i7agz|- A risk is judged by three things: likelihood, velocity and size of impact.
+gxks2|- Deal first with the risks that are both likely and dangerous for the portfolio.
+4k9qs|> The country urgently needs foreign currency to make payments abroad: this is what the IMF is for. The World Bank gives long-term loans for development, for example for roads and schools. The WTO looks after trade rules and does not give money.
+996ky|> The date of an election is known in advance, and only the outcome is unknown. Exogenous risk comes suddenly, for example a coup. Thematic risk builds up over years, like climate change.
+1ahex|> The country provides for itself and closes itself off from foreign goods and money: this is autarky. Under hegemony it would dictate its rules to others, and under multilateralism it would trade and cooperate with many countries.
+ldauo|> Trade sanctions and tariffs get in the way of trade in goods, so they are economic tools. Financial tools concern currency, payments and investment. National security tools are about force: the army, intelligence services, military alliances.
+1d8b8|> Production has moved closer to home but is still in a foreign country: this is nearshoring. With reshoring it would come back to the home country. Cabotage is the right of a foreign company to carry goods and people inside a country.
+53f0s|> Velocity is speed: will the portfolio feel the hit in days, months or years? Likelihood shows how probable the event is, and size of impact shows how many assets it will affect.
+hqefk|> The problem has been known for a long time, and it builds up over decades: this is thematic risk. Event risk has an exact date, for example election day, and exogenous risk takes people by surprise.
+bje04|> The WTO is about common trade rules, negotiations on them and settling disputes. Loans to countries that are short of foreign currency come from the IMF, and roads and schools in developing countries are financed by the World Bank.
+9cqfc|%% A tariff in the news affects many people at once: the local factory, the store, the buyer, the neighboring country. After this lesson you will be able to calculate who gained and who lost how much, and to compare different restrictions.
+ifdb9|%+ explain why trade pays off even if one country does everything better
+2thzh|%+ name who gains from trade and who loses
+6az75|%+ calculate how a tariff divides money among consumers, producers and the government
+f5mfu|%+ compare a tariff, a quota, a voluntary export restraint and an export subsidy
+y4fyg|%+ tell the stages of integration apart, from a free trade area to a monetary union
+zkvks|%+ explain when a trade bloc helps and when it does harm
+u9vlh|## Why buy from someone who does everything worse
+kupl5|In one day Country A can sew 10 shirts or assemble 5 phones. Country B can make 6 shirts or 2 phones. A is better at both: it has an **absolute advantage**. Why should it trade with B at all?
+wbskr|Look at what each country gives up for one phone. This is the opportunity cost ([[QM1]]).
+g9qo5|| Country | Shirts per day | Phones per day | One phone costs |
+6vtoe|| A | 10 | 5 | 2 shirts |
+4tsk6|| B | 6 | 2 | 3 shirts |
+k8m77|A phone costs less in Country A. But a shirt costs less in B: only a third of a phone, while in A it costs half a phone. The country with the lower opportunity cost has a **comparative advantage**. Each country should make the product in which it has this advantage.
+4d9p1|>> They trade 1 phone for 2.5 shirts. A phone cost A 2 shirts, and A received 2.5. Making its own phone would have cost B 3 shirts, and B gave 2.5. Each of them gained half a shirt.
+k1sx5|The exchange pays off at any price between 2 and 3 shirts. So even a country that is weaker at everything can trade: it always has some product with a lower opportunity cost.
+9c7mk|?? In one day Country X makes 8 tons of grain or 4 tons of steel, and Country Y makes 9 tons of grain or 3 tons of steel. Who should make the steel?
+274ms|=> A ton of steel costs X $8/4=2$ tons of grain, and it costs Y $9/3=3$ tons.
+hhibj|=> Steel costs X less. Y should grow the grain.
+t652r|## Who gains and who loses from trade
+2ogix|The benefits for the country as a whole:
+uqvac|- everyone does what costs them less, and there are more goods in total
+nnu30|- a factory sells to the whole world, output grows, and cost per unit falls (economies of scale from the lesson [[EC1]])
+iwxdb|- there is more choice, and foreign firms keep local firms from raising prices
+ua7xt|- technology comes in together with goods and factories
+ht9gf|But these benefits are not shared equally:
+5c0qp|- an industry that competes with imports cuts jobs; a miner or a garment worker will not become a programmer in a month
+y4vov|- inequality may grow: demand rises for some jobs and falls for others
+11tyr|- the country depends on supplies from abroad ([[EC5]])
+tq98v|The gains are usually larger than the losses. So economists advise countries not to close the border but to help people who have lost their jobs: train them and pay them benefits.
+rdr7w|Restrictions are introduced anyway. The arguments: to protect a new industry while it is weak; not to depend on neighbors for food and weapons; to save jobs; to bring in money for the government; to respond to another country's tariff.
+6hkp9|## A tariff: who loses how much
+nuhov|A **tariff** is a tax on imports. Our country is small: no matter how much it buys, the world price of a shirt stays at USD 4. This is what the term **small country** means.
+qpd17|Put the number of shirts, in millions, on the horizontal axis and the price on the vertical axis. The demand line slopes down, and the supply line of domestic factories slopes up. At a price of 4 people buy 14 million, domestic factories make 5, and the other 9 are imported. Then a tariff of USD 2 is introduced. Imports now cost at least 6, so domestic factories also charge 6.
+bkh5t|| | Price 4 | Price 6 |
+75zu1|| Bought | 14 | 11 |
+i96eb|| Made at home | 5 | 7.5 |
+elrre|| Imported | 9 | 3.5 |
+7ngmn|1. **The government** gets USD 2 for each imported shirt: USD $2\times3.5=7$ million.
+b7syw|2. **Producers** get USD 2 more for each of the previous 5 million shirts, which is USD 10 million. The new 2.5 million shirts cost more to make, from USD 4 to 6, so the gain on them is USD 1 on average, which is another 2.5 million. In total this is USD 12.5 million.
+oc0m3|3. **Consumers** pay USD 2 more for each of 11 million shirts, which is USD 22 million. Another 3 million shirts are not bought. People valued them at USD 4 to 6, so on average USD 1 of benefit is lost on each, which is 3 million. In total this is USD 25 million.
+h7eux|4. The whole country: USD $12.5+7-25=-5.5$ million.
+35ygd|Nobody gets this 5.5 million. It is the **deadweight loss**: 2.5 is lost on expensive production at home, and 3 on purchases that did not happen.
+83fgt|!! The tariff is paid only on what is imported **after** it is introduced: 3.5 million shirts, not 9.
+nmoce|## Quota and voluntary restraint: who gets the money
+lsai3|A **quota** limits the quantity, not the price: no more than 3.5 million shirts can be imported. There are fewer goods, and the price rises to the same USD 6. For consumers and domestic factories the result is the same as with a tariff. Only one thing is different: who takes the USD 7 million.
+jmgwx|A shirt costs USD 4 on the world market and sells for 6 inside the country. The difference goes to whoever has the right to import. This is the **quota rent**. If the government sells these rights, it gets the money. If it has given them to foreigners for free, the money goes abroad.
+yamcp|A **voluntary export restraint** (VER) means that the exporting country itself promises to sell less abroad, usually to avoid a tariff. Its firms keep the right to sell at the high price, so they get the USD 7 million. For the importing country this is worse than a tariff: it loses USD $5.5+7=12.5$ million.
+9imrn|?? Two countries have limited imports of the same product to the same quantity: one with a tariff, the other through a VER. Where is the loss larger?
+z7jic|=> The price has risen by the same amount, so consumers have lost equally and producers have gained equally.
+esvk9|=> But the first country has kept the money from the price difference in its budget, while the second has given it to foreign firms. The second country loses more.
+f60je|## The export subsidy, and all the measures compared
+0ecqp|An **export subsidy** means that the government pays extra for each unit exported. A ton of wheat costs USD 10 everywhere, and the government of a small country pays exporters another 2.
+hww59|1. Farmers get 12 abroad, so at home they will not sell for less than 12.
+uundm|2. The price inside the country rises to USD 12. Local buyers take less. Imports have to be blocked: otherwise local buyers would buy foreign wheat at 10.
+raug5|3. Farmers grow and export more. The government pays for this.
+4d6pa|| Price inside the country | rises | rises | rises | rises |
+v2yvm|| Consumers | lose | lose | lose | lose |
+430yw|| Domestic producers | gain | gain | gain | gain |
+mmvxp|| Government | gets money | gets money if it sells the rights | gets nothing | pays |
+j853e|| The country as a whole (small) | loses | loses | loses more | loses |
+yucw4|!! In all four cases the price, consumers and producers are affected in the same way. The difference is **who gets the money** from the price gap.
+wckqz|## What is different about a large country
+2mzbe|A big buyer, a **large country**, can change the world price. It has introduced a tariff of USD 2 and now buys much less. To avoid losing such a customer, sellers have cut the price from USD 4 to 3.50.
+td6v5|Inside the country a shirt costs USD $3.50+2=5.50$. Consumers pay 1.50 more, and foreign sellers have paid the other 0.50 on each shirt. The country now buys imports more cheaply. We say that its **terms of trade** have improved: this is the price of exports relative to the price of imports.
+k3ywa|If this gain is larger than the deadweight loss, the large country comes out ahead. But sellers lose more than it has gained, the world as a whole gets poorer, and other countries may respond with a tariff of their own. A small country cannot change the world price, so it always loses from a tariff.
+4v048|An export subsidy is the opposite: it costs a large country more than a small one. Exports grow, the world price falls, and part of the subsidy goes to foreign buyers.
+2ppau|## How countries join together
+l976b|It is easier to make a deal with neighbors than with the whole world. Each new stage includes everything from the stages before it.
+o1oqf|| **Free trade area** | no tariffs between members; each member sets its own tariffs for everyone else |
+hr8d5|| **Customs union** | one common tariff for everyone else |
+3pmtg|| **Common market** | people and capital move freely |
+zi4pw|| **Economic union** | common institutions and a common economic policy |
+btnr9|| **Monetary union** | a single currency |
+qisf0|Since 2020 the US, Mexico and Canada have been linked by a free trade agreement, the USMCA. In July 2026 the US declined to extend it for a new term: the agreement is in force, but now it is reviewed every year, and without an extension it will end in 2036. The countries that pay in euros form a monetary union.
+olbty|The higher the stage, the greater the benefit of a large common market, and the fewer decisions a country makes on its own. It is also harder to leave.
+x96dm|?? A group of countries has removed tariffs between its members and set a common tariff for everyone else, but people still need a permit to work in a neighboring country. Which stage is this?
+yil14|=> There is a common external tariff, so this is already a customs union.
+no5zv|=> People do not move freely, so the group has not reached a common market.
+84jqj|## When a bloc helps and when it does harm
+70a8h|Countries join together to sell more, buy more cheaply, attract factories to a large market, bargain together with large neighbors and have fewer conflicts. But they do not always gain. Suppose the tariff is USD 2 for everyone.
+ok9o1|>> **Trade creation**. Fabric made at home costs 12, and the neighbor's costs 11. With the tariff the neighbor's fabric cost 13, so the country bought its own. After it joins the bloc, it buys at 11: cheap production has replaced expensive production.
+0l33x|>> **Trade diversion**. Fabric from a distant country costs 9, and fabric from a neighbor in the bloc costs 10. Before, both paid the tariff, 11 against 12, and the country bought from the distant one. Now the neighbor's fabric costs 10, and the country buys it, although the world can make it for 9.
+k8qnr|In the second case the country pays 10 abroad instead of 9 and also loses the tariff. Joining a bloc pays off if it creates more trade than it diverts.
+jchz4|Comparative advantage :: the ability to make a product at a lower opportunity cost than others
+th4sh|Deadweight loss :: a loss that is nobody's gain
+j5huq|Quota rent :: the price difference that goes to whoever has the right to import
+qxga2|Voluntary export restraint :: the exporting country itself limits its exports
+zpuu5|Trade diversion :: a cheap supplier outside the bloc is replaced by a more expensive one inside it
+7olqh|Absolute advantage :: the ability to make more of a product in the same time
+fhh1e|Tariff :: a tax on imported goods
+ck2at|Export subsidy :: a government payment for each unit exported
+wn6rf|Terms of trade :: the price of exports relative to the price of imports
+3unds|Free trade area :: members have removed tariffs between themselves
+s8oy7|Customs union :: a free trade area with a common external tariff
+gwxpa|Common market :: a customs union in which people and capital move freely
+vely6|Economic union :: a common market with common institutions and policy
+sno9n|Trade creation :: expensive production at home is replaced by cheaper imports from the bloc
+0bv9r|- Trade pays off when countries have different opportunity costs. An absolute advantage is not needed.
+9zrun|- A restriction helps domestic producers and hurts consumers, and the price inside the country rises.
+juecm|- With a tariff the money goes to the government, with a quota to whoever holds the import rights, and with a VER to foreign exporters.
+o94mr|- An export subsidy raises the price inside the country, and the government pays for it.
+4mext|- A small country always loses from a tariff. A large country can gain at the expense of sellers.
+auynu|- The stages are free trade area, customs union, common market, economic union, monetary union.
+faobb|- Trade creation means that we buy more cheaply. Trade diversion means that we pay more than we could.
+y77yd|> Both a tariff and a VER raise the price inside the country. With a tariff the difference goes to the government. With a VER only foreign exporters can sell at the high price, and the difference goes to them. Consumers pay more in both cases.
+0ssln|> A small country cannot push down the world price, so its own consumers pay the whole tariff. Part of what they lose goes to producers and the government, and the rest disappears: this is the deadweight loss. Only a large country can improve its terms of trade.
+v2snq|> Free movement of people and capital is what makes a common market different from a customs union. An economic union would also need common institutions and a common economic policy, and nothing is said about them.
+5iq4n|> A car costs Country Y 3 tons of wheat and Country X 4 tons. Y has the lower opportunity cost, so Y should make cars and X should grow wheat. Both gain: each gets the other's product for less than it would cost to make it at home.
+vyrv6|> A more expensive supplier has replaced a cheap one only because it does not pay the tariff: this is trade diversion. With trade creation, imports from the bloc replace more expensive production at home, and the country gains.
+jgqf2|> A quota reduces imports, the price inside the country rises, and domestic factories sell more and at a higher price. Domestic consumers pay more because of this. Foreign consumers are not affected: the quota limits imports, not exports.
+hqhek|> For each unit exported the firm gets the world price plus the subsidy, so at home it will not sell for less than that. The price inside the country rises. The government receives nothing: it pays the subsidy.
+xuyww|> Even the weakest country gives up less than others to make some product, and it pays to sell that product. Absolute advantage shows who produces more, but it is not needed to gain from trade.
+8j0nh|> Cheap imports push out local fabric, and factories lay people off. Buyers of clothing pay less, and foreign exporters sell more. The country as a whole usually gains, but that does not make it any easier for the industry's workers.
+b7joy|%% Almost every portfolio contains some foreign currency, and you can lose more on its exchange rate than you earned on the stocks. After this lesson you will be able to read any exchange rate, say which currency has become more expensive and by how much, and explain what a country pays for a fixed exchange rate.
+fe5rk|%+ read USD/EUR and say which currency is being bought and which one is used to pay
+5frgc|%+ calculate by what percentage one currency appreciated and the other depreciated
+i4ltv|%+ tell the nominal exchange rate from the real one, and calculate how the real rate has changed
+abq5s|%+ name the participants in the currency market and the types of trades
+l6fbj|%+ compare exchange rate regimes and explain the impossible trinity
+i0ki6|%+ explain how the exchange rate affects trade and capital flows, and why governments restrict capital
+u9lgv|## You exchanged 110 dollars: what USD/EUR means
+6ubq6|You are flying to Spain. At the exchange office you hand over USD 110 and get EUR 100. What did you buy? Euros. What did you pay with? Dollars. How much does one euro cost? USD $110/100=1.10$.
+dr2nz|This is written as USD/EUR = 1.10. Read the slash as “per one”: 1.10 dollars per one euro. The price of apples is written the same way, USD 5 per kilogram: the money is on top, and the product is at the bottom.
+fkmxy|- At the bottom is the **base currency**. It is the one being bought, and there is always one unit of it.
+lnlrn|- On top is the **price currency**. The number says how much of it is paid for one unit of the base currency.
+a8gvl|Now look at it from the other side of the counter. The exchange office gave EUR 100 and bought USD 110. One dollar cost it EUR $100/110=0.9091$, that is, EUR/USD = 0.9091. It is the same exchange rate, only turned upside down: $1/1.10=0.9091$.
+m2xsr|If your own currency is on top and the foreign currency is at the bottom, this is a **direct quote**: the price of foreign money in your own money. For an American this is USD/EUR.
+1muug|!! Bank websites often write this euro price of 1.10 as EUR/USD. The CFA program uses the opposite order: USD/EUR = 1.10. On the exam, read it as “units of the top currency per one unit of the bottom currency.”
+2xk2z|?? JPY/USD = 150. How many yen does USD 20 cost? How many dollars will you get for JPY 6,000?
+bd5iy|=> The dollar is at the bottom: one dollar costs 150 yen. For USD 20 you will get JPY $20\times150=3000$.
+tbb8f|=> For 6,000 yen you will get USD $6000/150=40$.
+txn2u|## Which currency has become more expensive and by how much
+qn34y|A year ago USD/EUR was 1.20, and now it is 1.08. One euro used to cost 1.20 dollars, and now it costs 1.08. **The euro has become cheaper (depreciated), and the dollar has become more expensive (appreciated).**
+yzbtb|By how much did the euro depreciate? It is at the bottom, so the exchange rate is its price: $1.08/1.20-1=-10\%$.
+yx48h|By how much did the dollar appreciate? Its price is the exchange rate turned upside down. A dollar used to cost EUR $1/1.20=0.8333$, and now it costs $1/1.08=0.9259$, which is 11.1% more. There is a shorter way: $1.20/1.08-1=11.1\%$.
+rgryr|$S_0$ is the old exchange rate, and $S_1$ is the new one. The first formula is for the currency at the bottom, and the second is for the currency on top.
+kyrbd|The percentages differ because they are taken from different numbers: 0.12 is 10% of 1.20 but 11.1% of 1.08.
+y34ja|?? JPY/USD has risen from 140 to 147. Which currency has appreciated? By how much has each currency changed?
+wvdws|=> The dollar is at the bottom. It used to cost 140 yen, and now it costs 147. The dollar has appreciated by $147/140-1=5\%$.
+1vckq|=> The yen has depreciated, but not by 5%: $140/147-1=-4.8\%$.
+i7z7u|## The real exchange rate: prices in both countries count
+ohzm8|A room in a Spanish hotel costs EUR 100, and the same room at home, in the US, costs USD 110. At an exchange rate of 1.10 the prices are equal.
+4hc8y|A year later the exchange rate is the same, but everything in Spain costs 2% more, and in the US 6% more. The Spanish room costs EUR 102, or USD $102\times1.10=112.20$, and the room at home costs USD $110\times1.06=116.60$. The exchange rate has not changed, but Spain has become cheaper for an American. The **nominal exchange rate** did not show this. The **real exchange rate** does:
+si0ig|$d$ (domestic) is the home country, and $f$ (foreign) is the other country. $S_{d/f}$ is the nominal exchange rate, the price of the foreign currency in the home currency. $CPI$ is the price level.
+gsedd|>> The real exchange rate was 1.10 and became $1.10\times1.02/1.06=1.0585$, which is 3.8% lower. Spanish goods have become cheaper for Americans, and American goods have become more expensive for the Spanish.
+uykf0|When the real exchange rate **rises**, foreign goods cost us more and our goods cost foreigners less, so exporters find it easier to sell. A rise in the nominal rate or in foreign prices pushes it up, and a rise in our own prices pushes it down.
+cqlqq|You can also work directly in percentages: $(1+\Delta S)(1+\pi_f)/(1+\pi_d)-1$, where $\pi$ is inflation.
+1m7bg|>> The foreign currency has appreciated by 5%. Inflation is 1% there and 3% at home: $1.05\times1.01/1.03-1=3.0\%$. The real exchange rate has risen, so foreign goods have become more expensive for us.
+1vv38|## Who exchanges currency and why
+3ciyu|Tourists are a small part of the market. Large amounts are exchanged for other reasons:
+1rwfu|- a company pays for imports or exchanges the money it has earned from exports
+76k6b|- an investor buys foreign stocks, bonds or factories
+nycgz|- a company fixes the exchange rate in advance so that it does not hurt profit: this is **hedging**, protection from risk
+9t78u|- a trader buys a currency in the expectation that it will rise: this is **speculation**
+ny20b|Prices are quoted by large banks that act as dealers. They are the **sell side**. Their clients are the **buy side**: companies, funds, governments, central banks, private individuals. Funds are divided into two types. **Real money accounts**, such as pension funds, trade without borrowed money. **Leveraged accounts**, such as hedge funds, borrow.
+33l57|The types of trades are:
+ciwv5|- **spot**: the currencies are exchanged now, and the money usually arrives in two business days
+sgb9g|- **forward**: the exchange rate is agreed today, but the exchange takes place later, for example in six months
+i5eie|- **FX swap**: the currencies are exchanged today and exchanged back after a set time, at a rate agreed at the start. This is a way to borrow a currency for a while and to extend forwards
+jpa51|The largest part of the market is FX swaps. In the April 2025 survey of the Bank for International Settlements (BIS) they made up 42% of turnover, spot trades 31%, and forwards 19%.
+161pi|## Who decides what the exchange rate will be
+bnjk8|The exchange rate can be set by the market or held by the central bank. Here are the regimes from the most rigid to the most flexible:
+r7nki|| Regime | How it works |
+erkwo|| **No separate legal tender** | the country has no currency of its own: it uses a foreign one (**dollarization**) or a shared one, such as the euro |
+usx7q|| **Currency board** | the country has its own currency, exchanges it at a constant rate and backs all of it with reserves |
+avbkl|| **Fixed peg** (fixed parity) | the central bank holds the rate against a foreign currency, within 1% either way |
+cwbtf|| **Target zone** | the same, but the band is wider, for example 2% either way |
+7pqof|| **Crawling peg** | the fixed rate is moved little by little: by the difference in inflation (passive) or by a plan announced in advance (active) |
+9pg2o|| **Crawling bands** | the band around the rate is widened step by step so that in time the currency can float freely |
+ilwb5|| **Managed float** | the rate floats, but the central bank sometimes steps in without announcing a target |
+o04f3|| **Independent float** | the market decides the rate |
+98und|How to hold a fixed rate when everyone is selling the currency:
+1m1us|1. The central bank buys it with dollars from its reserves.
+yj5pu|2. It raises the interest rate to make the currency attractive to hold.
+uk72j|3. If the reserves are running out, it announces a new exchange rate at which its currency is worth less. This is a **devaluation**.
+skdf9|A fixed rate is convenient for trade: prices in contracts are predictable. A floating rate helps in a recession: the currency depreciates, and exports grow.
+s0n72|## The impossible trinity: two out of three
+optao|A country wants three things at once: a fixed exchange rate, free movement of capital and its own interest rate. Let us see if this can work.
+wi4pi|1. The exchange rate against the dollar is fixed, and money moves freely. The central bank raises its interest rate to 8%, while the rate in the US is 4%.
+g303r|2. Investors bring in dollars: the exchange rate does not change, and the interest is twice as high. They buy the local currency, and it starts to appreciate.
+21u70|3. To stop the exchange rate from changing, the central bank sells its own currency. There is more and more money in the country.
+7u0mz|4. This pushes the interest rate back down to 4%. The country has failed to keep its own interest rate.
+sk8t6|This is the **impossible trinity**. You can choose only two of the three:
+7kux5|| Chosen | Given up |
+w2gmr|| a fixed exchange rate and free capital | its own monetary policy |
+4vces|| free capital and its own policy | a fixed exchange rate |
+kxb5n|| a fixed exchange rate and its own policy | free movement of capital |
+fsgqt|?? A country has replaced its own money with dollars, and capital moves freely. Who decides what interest rates it has?
+510nx|=> It cannot print dollars, and it cannot change the rate either. Rates are determined by the US central bank and the market.
+b1x6w|=> The budget is still its own: the government decides on taxes and spending, as before.
+5xwwu|## A trade deficit is an inflow of foreign money
+eslt1|In one year households and firms saved USD 90 billion but invested 100 in factories and homes. The government collected 40 in taxes and spent 45. The shortfall is USD $10+5=15$ billion. The country buys abroad what it lacks and pays with other people's money: it borrows the money or sells shares and factories to foreigners.
+pus06|$X-M$ is exports minus imports, $S$ is saving, $I$ is investment, $T$ is taxes, and $G$ is government spending.
+iu7er|>> USD $(90-100)+(40-45)=-15$ billion: the trade deficit is 15, and exactly that much foreign capital has come into the country.
+ups36|To reduce the deficit, the country has to save more, invest less or cut the budget deficit. This is the idea behind the **absorption approach**: the trade balance is the country's output minus its spending. A cheaper currency will improve it only if output grows more than spending. If all people and machines are already busy, output will not grow, and spending will have to be cut.
+7rc8w|Investors' money moves faster than goods, so today the exchange rate depends mainly on that money.
+gkpc9|## Will a cheaper currency help trade
+rcbfk|The local currency has depreciated. Our goods are cheaper for foreigners, so they will buy more of them. Foreign goods are more expensive for us, so we will buy fewer of them. But each imported product now costs more in local money. If we hardly cut our purchases, the bill for imports will grow, and so will the deficit.
+9oyua|Everything depends on the elasticity of demand ([[EC1]]). Trade will improve if the **Marshall–Lerner condition** is met:
+qao5v|$\omega_X$ and $\omega_M$ are the shares of exports and imports in trade, and together they equal 1. $\varepsilon_X$ and $\varepsilon_M$ are the elasticities of demand for them.
+btsl3|>> The shares are 0.5 each, and the elasticities are 0.8 and 0.6: $0.5\times0.8+0.5\times(0.6-1)=0.2$. This is above zero, so the trade balance will improve.
+t8ld8|>> The elasticities are 0.3 and 0.4: $0.5\times0.3+0.5\times(0.4-1)=-0.15$. The balance will get worse.
+zuq6d|In the first months it often gets worse in any case: contracts have been signed and volumes are the same, but imports already cost more. Later buyers find other products, and the balance rises. Put time on the horizontal axis and the balance on the vertical axis: the line goes down and then up, like the letter J. This is the **J-curve**.
+hpti2|## Why governments restrict the movement of capital
+2czzn|**Capital restrictions** are a ban, a quota or a tax on moving money into or out of a country. Governments usually have similar goals:
+9padn|- to keep asset prices from collapsing when everyone is selling at once in a crisis
+q44o8|- to hold a fixed exchange rate and still have their own interest rate
+9p3m7|- to keep rates low: the money has nowhere to go, and it is cheaper for the government to borrow
+u659d|- to keep important industries, such as communications and defense, in the hands of local owners
+e8q1v|The cost is trust. Investors are afraid that they will not be able to get their money out, so they ask for a higher return or do not come at all. Controls are expensive, and people learn to get around them.
+8dik8|?? In a crisis a country has banned taking capital out. How does this help now, and what is the danger later?
+3yzh3|=> Now people sell less local currency and fewer stocks, the reserves are safe, and there is no need to raise the interest rate.
+9f20j|=> Later new investors will demand a higher return: the ban might be introduced again.
+ki5l6|Change in the base currency :: \frac{S_1}{S_0}-1 :: for the currency at the bottom; for the currency on top use $\frac{S_0}{S_1}-1$
+cu4vy|Real exchange rate :: S_{d/f}\times\frac{CPI_f}{CPI_d} :: $d$ is the home country, $f$ is the foreign country
+ny5zg|Trade balance :: X-M=(S-I)+(T-G) :: saving minus investment plus the government budget balance
+m4ci1|Marshall–Lerner :: \omega_X\varepsilon_X+\omega_M(\varepsilon_M-1)>0 :: then a cheaper currency improves the trade balance
+epudl|Change in the real exchange rate :: \frac{(1+\Delta S)(1+\pi_f)}{1+\pi_d}-1 :: $\Delta S$ is the change in the nominal rate, $\pi$ is inflation
+enkv3|Base currency :: the currency at the bottom of the quote: it is being bought, and there is always one unit of it
+6mj7k|Currency board :: a fixed exchange rate under which all the local currency is backed by reserves
+o10gb|Crawling peg :: a fixed exchange rate that is regularly moved by a small amount
+xekgl|J-curve :: after a currency depreciates, the trade balance first gets worse and then improves
+gfjiv|Impossible trinity :: a fixed exchange rate, free capital and an independent policy cannot exist together
+4iesj|Price currency :: the currency on top of the quote: the price is given in it
+dkqqr|Direct quote :: a quote with your own currency on top and the foreign currency at the bottom
+xd4bz|Real exchange rate :: the exchange rate adjusted for prices in the two countries
+zk1gx|Sell side :: large dealer banks that quote prices
+7ie8s|FX swap :: an exchange of currencies today and an exchange back after a set time at a rate known in advance
+n5w6p|Dollarization :: a country uses a foreign currency instead of its own
+5kllc|Target zone :: the exchange rate is held in a wider band than under a fixed peg, for example 2% either way
+7wj0u|Managed float :: the exchange rate floats, but the central bank sometimes steps in
+o1rd9|Absorption approach :: the trade balance is a country's output minus its spending; it improves if output grows more than spending
+wfssk|Capital restrictions :: bans, quotas and taxes on moving money into and out of a country
+b1pdv|- USD/EUR = 1.10 means that one euro costs 1.10 dollars. The product is at the bottom (base), and the money is on top (price).
+6y7ex|- If the number has risen, the currency at the bottom has appreciated, and the currency on top has depreciated. Their percentages are different.
+686k4|- The real exchange rate takes prices into account. When it rises, foreign goods cost us more, and our exporters find it easier to sell.
+6kati|- FX swaps are the largest part of the market. Dealer banks are the sell side, and their clients are the buy side.
+3xcn5|- A fixed exchange rate, free capital and your own interest rate: you can choose only two.
+fzhi3|- A trade deficit equals the inflow of foreign capital.
+y0x2v|- A cheaper currency improves the trade balance if demand is elastic, and usually not right away (J-curve).
+txisq|- Capital is restricted in order to hold the exchange rate, interest rates and asset prices. The cost is investors' trust.
+ub5h1|> The euro is at the bottom, so the exchange rate is its price in francs. It fell from 1.00 to 0.95: 0.95/1.00 − 1 = −5.00%. The franc, the currency on top, appreciated by 5.26%: 1.00/0.95 − 1. That is the change in the franc, not in the euro.
+hr9rw|> The real exchange rate is the nominal rate multiplied by foreign prices and divided by domestic prices. Domestic prices rose more, so it fell. Foreign goods became cheaper for us, and our goods became more expensive for foreigners, so they are harder to sell.
+ectj1|> A fixed exchange rate, free capital and an independent monetary policy cannot exist together. The country has already chosen two of them, so its interest rate follows a foreign one. A trade surplus and reserves do not get in the way of this regime, and it even needs reserves.
+ujli7|> The exchange rate is moved little by little to follow the difference in inflation, so that the country's goods do not become more expensive for foreigners. Under a currency board the rate is not changed at all, and under a managed float the central bank steps in without a rule announced in advance.
+5u9pw|> Contracts have already been signed: people buy the same amount, but imports cost more in local money. Later the volumes change, and the balance rises, like the line of the letter J. The Laffer curve is about something else: the tax rate and government revenue.
+42af5|> X − M = (S − I) + (T − G) = (200 − 250) + (150 − 180) = −50 − 30 = −80, which is a deficit. You get 20 with a plus or a minus if you mix up the sign in one of the parentheses.
+cwj2w|> An FX swap is an exchange today and an exchange back after a set time. It is used to extend forwards and to borrow a currency for a while, so there are very many such trades: 42% of turnover in the April 2025 BIS survey. Forwards made up 19%, and options 7%.
+314ty|> The sell side is the dealer banks: they quote prices and are ready both to buy and to sell. A company that hedges its imports and a pension fund come to them as clients, so they are the buy side.
+96lb3|> In a crisis investors sell everything at once, and asset prices fall. The limit gives the market a break. But it scares away those who invest for a long time: they are afraid that they will not be able to get their money out. And this measure is used to hold the exchange rate, not to let it float.
+tddk6|%% A company sells abroad and will receive foreign currency in six months. After this lesson you will be able to find the exchange rate between any two currencies through a third one and calculate a fair exchange rate for the future. You will also see when a difference in rates lets you make money without risk.
+i0oxf|%+ find a cross rate, the exchange rate between two currencies through a third one
+xupwz|%+ explain why the forward rate follows from today's exchange rate and two interest rates
+8p2uz|%+ calculate the forward rate for one year and for any number of days
+dhuh3|%+ convert forward points and percentages into an exchange rate and back
+3kd9u|%+ say which currency is at a forward premium, which is at a discount, and why
+zs7bf|%+ find an arbitrage opportunity and list its steps
+pr2re|## A Japanese company's two problems
+z10tw|A Japanese company is buying a part for EUR 100. The bank shows only the exchange rates against the dollar: USD/EUR = 1.10 and JPY/USD = 150. How many yen will the company need? This is the first problem: find the exchange rate between two currencies through a third one.
+975gc|The company has to pay in six months, and by then the exchange rate will have changed. Can it fix the exchange rate for the future purchase today, and what will this rate be? This is the second problem: the forward rate.
+1qi5u|Remember the notation from the lesson [[EC7]]. USD/EUR = 1.10 means that one euro costs 1.10 dollars. What you buy is at the bottom, and what you pay with is on top. If the number has risen, the currency at the bottom has appreciated.
+nqiel|## The cross rate: the common currency cancels out
+o37lu|Let us follow the company's steps. EUR 100 costs USD $100\times1.10=110$, and USD 110 costs JPY $110\times150=16500$. So one euro costs 165 yen: JPY/EUR = 165. The dollar was needed only along the way.
+izam0|The exchange rate between two currencies found through a third one is called a **cross rate**:
+kv0us|These are ordinary fractions: $\frac{JPY}{USD}\times\frac{USD}{EUR}=\frac{JPY}{EUR}$, and the dollar has canceled out.
+ppp9v|If the common currency is on top in both rates or at the bottom in both, first turn one of the rates upside down.
+k4lej|>> USD/EUR = 1.10, USD/GBP = 1.32. How many euros does a pound cost, that is, what is EUR/GBP? A pound costs 1.32 dollars, and a euro costs 1.10. So a pound costs $1.32/1.10=1.20$ times as much as a euro: EUR/GBP = 1.20.
+7tjfy|>> The same with fractions: $\frac{EUR}{USD}\times\frac{USD}{GBP}=\frac{1}{1.10}\times1.32=1.20$.
+6a4tz|!! Check the answer in words. A pound costs more than a euro, so there is more than one euro per pound. The answer 0.83 is the rate turned upside down, GBP/EUR.
+4pn5a|?? CHF/USD = 0.90, MXN/USD = 18. How many pesos (MXN) does one franc (CHF) cost?
+d9b8w|=> One dollar buys 0.90 francs or 18 pesos. So 0.90 francs cost 18 pesos.
+5cbpa|=> MXN/CHF $=18/0.90=20$: one franc costs 20 pesos.
+bl60a|## Two ways to invest and one fair exchange rate
+mn8tc|You have USD 1,100 for a year. USD/EUR is 1.10 today, and the interest rate is 5% in dollars and 3% in euros.
+15xn1|1. Keep the money in dollars. In a year you will have USD $1100\times1.05=1155$.
+ckbcl|2. Buy EUR 1,000 and deposit them at 3%. In a year you will have EUR 1,030. Agree today on the exchange rate at which you will sell them then.
+rjncc|Such an agreement is called a forward, and the exchange rate in it is the **forward rate** $F$. The rate for an exchange today is the **spot rate** $S$.
+1u2ke|In both cases everything is known today, and there is no risk. So the result must be the same too: $1030\times F=1155$, which gives $F=1155/1030=1.1214$.
+8n2gr|Today a euro costs 1.10 dollars, and in the forward market it costs 1.1214. **In the forward market the euro is more expensive, and the dollar is cheaper.** The dollar earns more interest but loses exactly as much on the exchange rate. This is **covered interest rate parity**. “Covered” means that the exchange rate is fixed in advance and there is no risk.
+6kmax|## The formula for the forward rate
+cwd27|The same works for any pair and any period:
+q6a41|$r_A$ is the annual interest rate of the top currency, $r_B$ is the annual interest rate of the bottom currency, and $T$ is the period in days. The rate of the top currency goes on top, and the rate of the bottom currency goes at the bottom. A higher $r_A$ means a higher $F$, and a higher $r_B$ means a lower $F$.
+plx0l|Interest rates are always given for a year, so they are multiplied by the fraction of the year: 180 days is $180/360=0.5$.
+glxen|>> CHF/USD = 0.90, the interest rate is 2% in francs and 6% in dollars, and the period is 180 days. $F=0.90\times\frac{1+0.02\times0.5}{1+0.06\times0.5}=0.90\times\frac{1.01}{1.03}=0.8825$. In the forward market the dollar is cheaper than today.
+mrikq|!! If you do not multiply the interest rates by the fraction of the year, you get $0.90\times1.02/1.06=0.8660$. An answer like this is usually among the options.
+rmo63|With continuous compounding ([[ST4]]) $F=Se^{(r_A-r_B)T}$, where $T$ is already in years. For the euro example $1.10\times e^{0.05-0.03}=1.1222$: again the euro is more expensive in the forward market.
+qhc96|?? JPY/EUR = 165, the interest rate is 1% in yen and 3% in euros. What exchange rate will the Japanese company fix for 180 days?
+jzlxp|=> The yen is on top, and the euro is at the bottom: $F=165\times\frac{1.005}{1.015}=163.37$.
+m72mv|=> In the forward market the euro is cheaper than today. The company will pay JPY 16,337 for the part.
+480da|## Forward points and percentages
+dqjrw|Dealers do not quote the forward rate itself. They quote how much it differs from the spot rate, in **forward points**. One point is 0.0001. If the yen is on top and the rate has two decimal places, one point is 0.01.
+s4037|>> USD/EUR: the spot rate is 1.1000, and the forward rate is 1.1214. $(1.1214-1.1000)\times10000=+214$ points. In the forward market the euro is more expensive.
+cfulb|>> USD/GBP: the spot rate is 1.2500, and the points are −35. The forward rate is $1.2500-0.0035=1.2465$. In the forward market the pound is cheaper.
+kvdjg|>> JPY/USD: the spot rate is 150.00, and the points are −120. The forward rate is $150.00-1.20=148.80$. In the forward market the dollar is cheaper.
+9jal4|Sometimes the difference is given as a percentage of the spot rate: $F/S-1$.
+3ei7o|>> USD/EUR: the spot rate is 1.2500, and the forward rate is 2% higher. $F=1.2500\times1.02=1.2750$, which is +250 points. In the forward market the euro is more expensive.
+fjsee|!! A minus in front of the points means that you subtract them. And watch the decimal places: −35 points is 0.0035, not 0.035.
+i8ycb|## Premium and discount: the currency with the higher interest rate gets cheaper
+6s4mq|| | The bottom currency in the forward market | Where the interest rate is higher |
+qonl3|| $F>S$, points with a plus | more expensive than today: a **forward premium** | in the top currency |
+6mkce|| $F<S$, points with a minus | cheaper than today: a **forward discount** | in the bottom currency |
+xh0b8|Why is this so? Dollars pay 5%, and euros pay 3%. If today's exchange rate could be fixed for the future, nobody would hold euros. For both ways to give the same result, the owner of euros has to gain about 2% on the exchange rate. That is why the euro is more expensive in the forward market.
+b397j|!! A premium or a discount always belongs to a specific currency. If the euro is at a premium to the dollar, the dollar is at a discount to the euro.
+sq9uf|?? USD/GBP: the spot rate is 1.2500, and the one-year forward rate is 1.2400. Which currency is at a premium, and where is the interest rate higher?
+ugm4g|=> In the forward market a pound costs fewer dollars. The pound is at a discount, $1.24/1.25-1=-0.8\%$, and the dollar is at a premium.
+w65dt|=> The currency with the higher interest rate is at a discount. So the interest rate is higher in pounds than in dollars.
+w02ei|## Arbitrage: what to do if the forward rate is wrong
+7hzm6|The calculated USD/EUR forward rate is 1.1214, but a dealer is ready to buy euros from you in a year at 1.13. The euro is too expensive in the forward market, so that is where you should **sell** it.
+32c4m|1. Borrow USD 1,100 at 5%. You will have to repay 1,155.
+jg40l|2. Use the dollars to buy EUR 1,000 at the spot rate.
+vcrvw|3. Deposit the euros at 3%. In a year you will have EUR 1,030.
+z26g2|4. Also today, sell these EUR 1,030 forward at 1.13.
+hm9et|>> In a year you will receive USD $1030\times1.13=1163.90$ and repay 1,155. The profit is USD 8.90, without risk and without any money of your own.
+12nbw|This is arbitrage ([[QM4]]). It does not last long: everyone buys euros in the spot market, so they get more expensive there, and everyone sells them in the forward market, so they get cheaper there. The forward rate returns to the calculated one.
+4dg0l|?? A dealer sells euros forward at 1.11, cheaper than the calculated rate. What should you do?
+tec1c|=> That is where you should buy them. Borrow EUR 1,000 at 3%. You will have to repay 1,030.
+32ph8|=> Sell them for USD 1,100, deposit the dollars at 5% and, also today, buy euros forward. In a year you will have USD 1,155.
+phcp8|=> At the forward rate this is EUR $1155/1.11=1040.54$. After you repay the debt, EUR 10.54 is left.
+bg3nf|## A forward rate is not a forecast
+nghni|The one-year forward rate is 1.1214. Does this mean that a euro will cost 1.1214 dollars in a year? No. This rate comes from the spot rate and two interest rates, and there is nobody's opinion about the future in it. In a year a euro may cost 1.05 or 1.20.
+m52uy|Even if dealers are sure that the euro will rise more, they cannot quote a higher forward rate: others will make money on it through arbitrage, as in the previous section.
+7kzrk|Then what is a forward for? It removes uncertainty. The Japanese company already knows today that it will pay JPY 16,337 for the part, and it can set the price of its own products.
+71ez9|Forward rate :: F_{A/B}=S_{A/B}\frac{1+r_A T/360}{1+r_B T/360} :: the interest rate of the top currency goes on top
+0qut7|Forward points :: (F-S)\times 10{,}000 :: for exchange rates in yen multiply by 100
+l9mem|Continuous :: F=Se^{(r_A-r_B)T} :: $T$ is in years, A is the top currency, B is the bottom currency
+zmf11|Premium or discount :: \frac{F}{S}-1 :: a plus means that the bottom currency is at a premium, a minus means a discount
+bzep8|Cross rate :: the exchange rate between two currencies found through a third one
+k6k6j|Forward points :: the difference between the forward rate and the spot rate; one point is usually 0.0001
+jg6j9|Forward premium :: the currency is more expensive in the forward market than today
+3m8w8|Covered interest rate parity :: two investments without risk, one in your own currency and one in a foreign currency with a forward, give the same result
+t5ptg|Forward discount :: the currency is cheaper in the forward market than today
+r9bit|Forward rate :: the exchange rate for a future exchange, agreed today
+emiut|Spot rate :: the exchange rate for an exchange today
+5oktx|- Cross rate: arrange the rates so that the common currency cancels out, and check the answer in words.
+4w21t|- The forward rate follows from the spot rate and two interest rates: the rate of the top currency goes on top, and the rate of the bottom currency goes at the bottom.
+1n9h6|- Interest rates are annual: multiply them by T/360.
+88h48|- Points are added to the spot rate with their sign. One point is 0.0001, or 0.01 for the yen.
+pub5e|- In the forward market the currency with the higher interest rate is cheaper (discount), and the one with the lower rate is more expensive (premium).
+bl4t1|- If the forward rate is above the calculated one, borrow the top currency, buy the bottom currency at the spot rate, invest it and sell it forward.
+8c6yh|- The forward rate is not a forecast.
+nnh10|> A pound costs 1.50 dollars, and a euro costs 1.20. So a pound costs 1.50/1.20 = 1.25 times as much as a euro. The number 0.80 is the rate turned upside down, pounds per euro. You get 1.80 if you multiply the rates: then the dollar does not cancel out.
+2ybn5|> The interest rate of the top currency goes on top: 18 × 1.10/1.04 = 19.04. In the forward market the dollar is more expensive, and the peso with its high rate is cheaper. If you swap the rates, you get 17.02, and 18.00 is today's exchange rate.
+j93qf|> One point is 0.0001, so −45 points is −0.0045: 1.0850 − 0.0045 = 1.0805. If you add instead of subtracting, you get 1.0895, and if you take a point to be 0.001, you get 1.0400.
+cqtja|> Two investments without risk must give the same result. The bottom currency is more expensive in the forward market, so its owner gains on the exchange rate, and that is why its interest rate is lower. With a higher rate it would be at a discount, and with equal rates the forward would be the same as the spot.
+7ja3w|> The forward rate is calculated from the spot rate and two interest rates: with any other rate, you could make money without risk. There is no opinion about the future in it, so it is not a forecast. The central bank influences interest rates, but it does not set the forward rate itself.
+r7fbn|> A period of 90 days gets a quarter of the annual rate: 150 × 1.0025/1.0125 = 148.52. If you use the full annual rates, you get 144.29. If you turn the fraction upside down, you get 151.50, but the dollar has the higher rate, so it has to be cheaper in the forward market.
+i4qeu|> One US dollar costs 1.50 Australian dollars, and one New Zealand dollar costs 0.90. So one US dollar buys 1.50/0.90 = 1.6667 New Zealand dollars. The number 0.6000 is the rate turned upside down, and 1.3500 is the product, in which nothing has canceled out.
+79lri|> Currency B is too expensive in the forward market: you sell it there and buy it today, at the spot rate. You borrow the money for this in currency A, and until the forward date you invest the B you have bought. The opposite order is needed when the forward rate is below the calculated one.
+4gruv|A factory sells 100 chairs a month and keeps 150 in its warehouse. Its **inventory-sales ratio**, inventory divided by sales, is 1.5. The economy slows down, and sales fall to 80.
+gomvt|| before the slowdown | 100 | 100 | 150 | 1.5 |
+xbj9f|This is how inventories, a small part of GDP, make both the contraction and the start of the upturn stronger.
+7f1q2|| Phase | Inventory-sales ratio |
+9r82h|| Recovery | falls to a low level: sales have picked up, but output lags behind |
+mbamf|| Expansion | rises to normal: the warehouse is being filled again |
+od2fv|| Slowdown | rises to a high level: sales weaken, but output has not changed yet |
+gcem1|| Contraction | falls to normal: firms make less than they sell |
+30ojk|- In a slowdown the inventory-sales ratio rises: sales weaken before output is cut. In a contraction firms make less than they sell, and output falls more than sales.
+926fm|> Sales are already weakening, but firms are still following their old plans. Goods pile up in the warehouse, and there is more inventory per unit of sales. The ratio starts to fall in the contraction, when output is cut below sales.
+x61fn|**Globalization** means that countries are linked more and more closely by trade, money, people and ideas. The company in our example sells phones in forty countries and buys parts wherever they are cheaper. Globalization is driven mostly not by governments but by **non-state actors**: companies, people and organizations.

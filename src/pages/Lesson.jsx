@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { MODULES, ORDER, topicOf, gensOf, genId, newSeed, getQ, optionOrder, casesOf } from "../lib/content.js";
-import { useStore, set, get, setSettings, dayKey } from "../lib/store.js";
+import { MODULES, COURSE, topicOf, placeOf, gensOf, genId, newSeed, getQ, optionOrder, casesOf, loadTheory } from "../lib/content.js";
+import { useStore, set, get, setSettings, dayKey, moduleState } from "../lib/store.js";
 import { startModuleTest, testSize } from "../lib/session.js";
 import { stepsOf, recallOptions } from "../lib/steps.js";
 import { T, Tex } from "../lib/inline.jsx";
@@ -8,7 +8,7 @@ import { Options } from "../ui/Question.jsx";
 import { LessonVideo, VideoRows } from "../ui/Player.jsx";
 import { VIDEOS } from "../lib/videos.js";
 import { EN } from "../lib/t.js";
-import { Head, pct, Chevron, plural, useKeys, Sub } from "../ui/bits.jsx";
+import { Head, pct, Chevron, plural, useKeys, State, STATE_TXT, Sub } from "../ui/bits.jsx";
 import { Fig } from "../ui/Fig.jsx";
 import { Check } from "lucide-react";
 
@@ -83,8 +83,83 @@ export function Block({ b }) {
         <T as="p" s={b.s} />
       </div>
     );
+  if (b.t === "ask") return <SelfCheck b={b} />;
   return null;
 }
+
+// Вопрос с решением, которое скрыто, пока его не попросят
+function SelfCheck({ b }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <section className="self">
+      <b>Реши сам</b>
+      <T as="p" s={b.q} />
+      {open && (
+        <div className="self-a">
+          {b.a.map((x, k) => (
+            <T key={k} as="p" s={x} />
+          ))}
+        </div>
+      )}
+      <button type="button" className="btn small" aria-expanded={open} onClick={() => setOpen(!open)}>
+        {open ? "Скрыть ответ" : "Показать ответ"}
+      </button>
+    </section>
+  );
+}
+
+// Что будет уметь ученик, зачем это и какие уроки нужны до этого
+function Aims({ m, s }) {
+  return (
+    <>
+      <h2>После урока ты сможешь</h2>
+      <ul className="goals">
+        {m.goals.map((g) => (
+          <T key={g} as="li" s={g} />
+        ))}
+      </ul>
+      <h2>Зачем это нужно</h2>
+      <T as="p" s={m.why} />
+      {m.need.length > 0 && (
+        <>
+          <h2>Что пройти до этого</h2>
+          <ul className="path need">
+            {m.need.map((id) => (
+              <li key={id}>
+                <a href={`#/m/${id}`}>
+                  <State st={moduleState(s, id)} n={id.slice(2)} />
+                  <span>
+                    <b>{MODULES[id].ru}</b>
+                    <small>
+                      {placeOf(id)}, {STATE_TXT[moduleState(s, id)]}
+                    </small>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </>
+  );
+}
+
+const Main = ({ m }) => (
+  <ul className="main-points">
+    {m.main.map((x) => (
+      <T key={x} as="li" s={x} />
+    ))}
+  </ul>
+);
+
+const Video = ({ id }) =>
+  VIDEOS[id] ? (
+    <section className="card">
+      <h2>Видео к уроку</h2>
+      <p className="muted">На английском. Это дополнение: тест решается и без него.</p>
+      <LessonVideo id={id} />
+    </section>
+  ) : null;
 
 // Вопрос на память: определение → термин. В статистику не идёт.
 function Recall({ id, term }) {
@@ -92,8 +167,8 @@ function Recall({ id, term }) {
   const opts = useMemo(() => recallOptions(id, term), [id, term]);
   return (
     <section className="recall">
-      <h3>Вспомни термин</h3>
-      <p>{term.ru[0].toUpperCase() + term.ru.slice(1)}</p>
+      <h2>Вспомни термин</h2>
+      <T as="p" s={term.ru[0].toUpperCase() + term.ru.slice(1)} />
       <div className="recall-opts">
         {opts.map((o) => {
           const ok = o.en === term.en;
@@ -106,7 +181,7 @@ function Recall({ id, term }) {
       </div>
       {p && p !== term.en && (
         <p role="status">
-          Это <b>{term.en}</b>, а {p}: {opts.find((o) => o.en === p).ru}.
+          Это <b>{term.en}</b>, а {p}: <T s={opts.find((o) => o.en === p).ru + "."} />
         </p>
       )}
       {p === term.en && <p role="status">Верно.</p>}
@@ -167,7 +242,7 @@ function Formulas({ m }) {
         {m.terms.map((x) => (
           <div key={x.en}>
             <dt>{x.en}</dt>
-            <dd>{x.ru}</dd>
+            <T as="dd" s={x.ru} />
           </div>
         ))}
       </dl>
@@ -197,7 +272,8 @@ function TestCall({ id, l }) {
   return (
     <>
       <p>
-        {n} {plural(n, "вопрос", "вопроса", "вопросов")} на английском, как на экзамене. Разбор сразу после ответа. Урок засчитан от 70%.
+        {n} {plural(n, "вопрос", "вопроса", "вопросов")}
+        {topicOf(id).w && " на английском, как на экзамене"}. Разбор сразу после ответа. Урок засчитан от 70%.
         {l?.best ? ` Лучший результат: ${pct(l.best)}.` : ""}
       </p>
       <button className="btn main" onClick={() => startModuleTest(id)}>
@@ -207,8 +283,15 @@ function TestCall({ id, l }) {
   );
 }
 
-// Пока перевод урока не готов, честно говорим об этом
-const Untranslated = ({ m }) => (EN && /[А-Яа-я]/.test(m.why + m.blocks.map((b) => b.s || "").join("")) ? <p className="note">This lesson has not been translated yet, so its text is still in Russian. The questions are in English.</p> : null);
+// Теория лежит отдельным файлом: load — ещё идёт, err — не пришла, ok — на месте
+function useTheory(id) {
+  const [st, setSt] = useState("load");
+  useEffect(() => {
+    loadTheory(id).then(() => setSt("ok"), () => setSt("err"));
+  }, [id]);
+  return MODULES[id].ready ? "ok" : st;
+}
+const NoTheory = ({ st }) => (st === "err" ? <p className="warn" role="alert">Текст урока не загрузился. Проверь интернет и обнови страницу.</p> : <div className="fig-wait" />);
 
 export function Lesson({ id, at }) {
   const s = useStore();
@@ -221,15 +304,22 @@ function Steps({ id, at }) {
   const m = MODULES[id];
   const t = topicOf(id);
   const l = s.lessons[id];
+  const theory = useTheory(id);
   const steps = stepsOf(id);
   const last = steps.length - 1;
   const i = Math.min(last, Math.max(0, at === undefined ? (l?.passed ? 0 : l?.step || 0) : +at || 0));
   const st = steps[i];
   const top = useRef(null);
+  const entry = useRef(i); // шаг, на котором урок открыли
 
   useEffect(() => {
+    // из поиска попадают сразу в середину: это ещё не чтение, место в уроке не меняем
+    if (i !== entry.current) entry.current = null;
+    const was = get().lessons[id];
+    const peek = i === entry.current && i > Math.max(was?.max || 0, was?.step || 0) + 1 && i < last;
     set((x) => {
       const o = x.lessons[id] || { open: Date.now() };
+      if (peek) return { active: dayKey(), lessons: { ...x.lessons, [id]: o } };
       return { ...(i > 0 && { active: dayKey() }), lessons: { ...x.lessons, [id]: { ...o, ts: Date.now(), step: i, max: Math.max(o.max || 0, i), read: o.read || (i === last ? Date.now() : 0) } } };
     });
     top.current?.focus({ preventScroll: true });
@@ -240,7 +330,7 @@ function Steps({ id, at }) {
     if (ev.key === "ArrowRight" && i < last) go(i + 1);
     if (ev.key === "ArrowLeft" && i > 0) go(i - 1);
   });
-  const next = ORDER[ORDER.indexOf(id) + 1];
+  const next = COURSE[COURSE.indexOf(id) + 1];
   const name = (x) => (x.kind === "intro" ? "О чём урок" : x.title.replace(/[*$`]/g, ""));
 
   return (
@@ -249,7 +339,7 @@ function Steps({ id, at }) {
       <header className="step-head">
         <div className="step-top">
           <a className="back" href={`#/learn/${t.code}`}>
-            <Chevron left /> {t.ru}, модуль {id.slice(2)}
+            <Chevron left /> {placeOf(id)}
           </a>
           <a href={`#/m/${id}/all`} className="nowrap" onClick={() => setSettings({ view: "all" })}>
             Весь урок
@@ -257,42 +347,36 @@ function Steps({ id, at }) {
         </div>
         <nav className="step-bar" aria-label="Шаги урока">
           {steps.map((x, k) => (
-            <a key={k} href={`#/m/${id}/${k}`} className={k === i ? "cur" : k <= (l?.max || 0) ? "did" : ""} aria-current={k === i ? "step" : undefined} aria-label={`Шаг ${k + 1}: ${x.title.replace(/[*$`]/g, "")}`} title={x.title.replace(/[*$`]/g, "")} />
+            <a key={k} href={`#/m/${id}/${k}`} className={k === i ? "cur" : k <= (l?.max ?? -1) ? "did" : ""} aria-current={k === i ? "step" : undefined} aria-label={`Шаг ${k + 1}: ${x.title.replace(/[*$`]/g, "")}`} title={x.title.replace(/[*$`]/g, "")} />
           ))}
         </nav>
         <h1 ref={top} tabIndex={-1}>
           {st.kind === "intro" ? m.ru : <T s={st.title} />}
         </h1>
         {st.kind === "intro" && <Sub m={m} as="p" />}
-        <Untranslated m={m} />
       </header>
 
       <article key={i} className="card">
         {st.kind === "intro" && (
           <>
             <p className="simple">{m.simple}</p>
-            <LessonVideo id={id} />
-            <div className="intro-row">
-              <div>
-                <h2>Зачем это нужно</h2>
-                <T as="p" s={m.why} />
-                <p className="muted">
-                  {steps.length} {plural(steps.length, "шаг", "шага", "шагов")}, около {m.min} минут без видео. Можно прерваться: место запомнится.
-                </p>
-              </div>
-              <ol className="outline">
-                {steps.slice(1).map((x, k) => (
-                  <li key={k}>
-                    <a href={`#/m/${id}/${k + 1}`}>
-                      <T s={x.title} />
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </div>
+            <Aims m={m} s={s} />
+            <p className="muted">
+              {steps.length} {plural(steps.length, "шаг", "шага", "шагов")}, около {m.min} минут. Можно прерваться: место запомнится. Тема уже знакома? <a href={`#/m/${id}/${last}`}>Сразу к тесту</a>
+            </p>
+            <ol className="outline">
+              {steps.slice(1).map((x, k) => (
+                <li key={k}>
+                  <a href={`#/m/${id}/${k + 1}`}>
+                    <T s={x.title} />
+                  </a>
+                </li>
+              ))}
+            </ol>
           </>
         )}
-        {st.kind === "sec" && (
+        {st.kind === "sec" && theory !== "ok" && <NoTheory st={theory} />}
+        {st.kind === "sec" && theory === "ok" && (
           <>
             {st.blocks.map((b, k) => (
               <Block key={k} b={b} />
@@ -303,7 +387,10 @@ function Steps({ id, at }) {
         {st.kind === "try" && <TrySelf id={id} />}
         {st.kind === "sum" && (
           <>
-            <p className="muted">Закрой правую часть рукой и вспомни. Всё это уже добавлено в карточки.</p>
+            <h2>Главное</h2>
+            <Main m={m} />
+            <h2>{m.formulas.length ? "Формулы и термины" : "Термины"}</h2>
+            <p className="muted">Закрой правую часть рукой и вспомни.{t.code !== "EX" && " Всё это уже добавлено в карточки."}</p>
             <Formulas m={m} />
           </>
         )}
@@ -338,6 +425,7 @@ function Steps({ id, at }) {
           <span />
         )}
       </nav>
+      {i === 0 && <Video id={id} />}
     </div>
       <aside className="rail" aria-label="Содержание урока">
         <section className="card">
@@ -360,7 +448,7 @@ function Steps({ id, at }) {
             })}
           </ol>
         </section>
-        {i > 0 && (
+        {i > 0 && VIDEOS[id] && (
           <section className="card">
             <h2>Видео к уроку</h2>
             <VideoRows m={id} list={VIDEOS[id]} />
@@ -376,10 +464,11 @@ function Whole({ id }) {
   const m = MODULES[id];
   const t = topicOf(id);
   const l = s.lessons[id];
-  const k = ORDER.indexOf(id);
-  const next = ORDER[k + 1];
-  const prev = ORDER[k - 1];
-  const heads = useMemo(() => m.blocks.map((b, i) => ({ ...b, i })).filter((b) => b.t === "h"), [m]);
+  const k = COURSE.indexOf(id);
+  const next = COURSE[k + 1];
+  const prev = COURSE[k - 1];
+  const theory = useTheory(id);
+  const heads = m.blocks.map((b, i) => ({ ...b, i })).filter((b) => b.t === "h");
   useEffect(() => {
     if (!get().lessons[id]) set((x) => ({ lessons: { ...x.lessons, [id]: { open: Date.now() } } }));
   }, [id]);
@@ -388,7 +477,7 @@ function Whole({ id }) {
 
   return (
     <div className="page lesson">
-      <Head back={{ href: `#/learn/${t.code}`, label: t.ru }} title={m.ru} sub={`Модуль ${id.slice(2)} из ${t.n}. ${EN ? "" : m.en + ". "}Около ${m.min} минут.`}>
+      <Head back={{ href: `#/learn/${t.code}`, label: t.ru }} title={m.ru} sub={`${t.w ? `Модуль ${id.slice(2)} из ${t.n}.` : `Урок ${id.slice(2)} из ${t.n}.`} ${EN ? "" : m.en + ". "}Около ${m.min} минут.`}>
         <a href={`#/m/${id}/0`} className="nowrap" onClick={() => setSettings({ view: "steps" })}>
           По шагам
         </a>
@@ -396,9 +485,9 @@ function Whole({ id }) {
       <div className="lesson-grid">
         <article>
           <p className="simple">{m.simple}</p>
-          <LessonVideo id={id} />
-          <T as="p" className="why" s={m.why} />
-          {m.blocks.map((b, i) =>
+          <Aims m={m} s={s} />
+          {theory !== "ok" && <NoTheory st={theory} />}
+          {theory === "ok" && m.blocks.map((b, i) =>
             b.t === "h" ? (
               <h2 key={i} id={`s${i}`}>
                 <T s={b.s} />
@@ -407,6 +496,8 @@ function Whole({ id }) {
               <Block key={i} b={b} />
             )
           )}
+          <h2 id="main">Главное</h2>
+          <Main m={m} />
           <h2 id="formulas">{m.formulas.length ? "Формулы и термины" : "Термины"}</h2>
           <Formulas m={m} />
           <Cases id={id} />
@@ -419,6 +510,7 @@ function Whole({ id }) {
               </button>
             )}
           </section>
+          <Video id={id} />
           <nav className="pager" aria-label="Соседние уроки">
             {prev ? (
               <a href={`#/m/${prev}`}>
@@ -440,6 +532,9 @@ function Whole({ id }) {
               <T s={h.s} />
             </button>
           ))}
+          <button type="button" onClick={() => jump("main")}>
+            Главное
+          </button>
           <button type="button" onClick={() => jump("formulas")}>
             {m.formulas.length ? "Формулы и термины" : "Термины"}
           </button>

@@ -155,7 +155,7 @@ export function Result({ n }) {
       <Head back={{ href: "#/practice", label: "Практика" }} title={`${pct(score)}: ${r.ok} из ${r.ids.length}`} sub={`${r.form === "R" ? "Случайный вариант" : `Пробный ${r.form}`}, ${ruDate(r.ts, { day: "numeric", month: "long", year: "numeric" })}`} />
       <p>
         {score >= 0.7 ? "Выше 70%: хороший запас. " : "Ниже 70%: запаса пока нет. "}
-        Слабее всего: {weak.map((w) => w.t.ru.toLowerCase()).join(", ")}. CFA Institute не публикует проходной балл, поэтому 70% — ориентир, а не граница.
+        Слабее всего: {weak.map((w) => w.t.ru.toLowerCase()).join(", ")}. CFA Institute не говорит, сколько верных ответов нужно на самом экзамене, поэтому 70% — ориентир, а не граница.
       </p>
       <table className="tbl ready">
         <thead>

@@ -1,0 +1,885 @@
+wj2cw|Limited liability :: liability only up to the money invested
+d6z1u|Double taxation :: tax on the company's profit and then on dividends
+xjq0u|Direct listing :: going to an exchange without new shares or an underwriter
+s9ybk|SPAC :: a listed shell company created to buy a private one
+26mjb|Residual claim :: the right to what is left after all obligations
+vr6zy|Stakeholder theory :: a company takes everyone's interests into account, not only shareholders'
+ocywh|Negative externality :: costs that a company shifts onto society
+yyz4y|Stranded assets :: assets that lost their value ahead of time, such as coal reserves
+r3rrx|Transition risk :: the risk of losses in the move to a low-carbon economy
+leluk|Principal–agent relationship :: one party hires another to act on its behalf
+poqtq|Agency costs :: costs caused by the conflict of interest between an agent and a principal
+09yp5|Cumulative voting :: the right to give all votes to one candidate
+rkxuu|Staggered board :: directors are elected in parts in different years
+4a7o1|Proxy fight :: a contest for shareholder votes to replace the board
+i31ie|DSO :: \frac{Receivables}{Revenue}\times365 :: uses revenue
+ffh74|Drag on liquidity :: a delay in money coming in
+x60xj|Pull on liquidity :: payments that have to be made sooner
+bwfds|Trade credit :: extra time to pay that a supplier gives
+b67pu|Net working capital :: current assets less current liabilities (excluding cash and debt)
+qdyhd|Sunk cost :: money already spent, irrelevant to the decision
+7llc2|Cannibalization :: a new product takes sales away from an old one
+qi5lz|Mutually exclusive projects :: only one can be chosen
+x7l4i|Hurdle rate :: the minimum return for accepting a project
+i611y|Abandonment option :: the right to stop a project
+fox6e|Trade-off :: V_L=V_U+tD-PV(CFD) :: CFD stands for the costs of financial distress
+vaoh4|Tax shield :: tax saved because of interest
+f6u9w|Costs of financial distress :: the direct and indirect costs that appear when a default is likely
+gkd99|Pecking order theory :: own funds first, then debt, then equity
+xkll8|Target capital structure :: the structure management aims for
+bgvcb|Value proposition :: the reason why a customer chooses this particular product
+c86vi|Unit economics :: revenue and costs per unit of product or per customer
+gm855|Network effect :: value grows with the number of users
+4cmkq|Razors-and-blades pricing :: a low price for the main product and a high margin on the supplies it needs
+ll1uz|Freemium :: a free basic version and paid features
+sglyb|%% The shares and bonds an analyst values are issued by companies. The form of a company decides who pays its debts, how many times its profit is taxed, and how easy it is to sell a stake in it.
+nl0cg|%+ compare five forms of business: who manages, who is responsible for the debts, where tax is paid, where the money comes from
+5flb0|%+ name the features of a corporation and explain what each one is for
+98b3l|%+ calculate how much of the profit double taxation takes
+x7f0c|%+ compare a public and a private company, and calculate market capitalization and free float
+r00sl|%+ tell the four routes to an exchange apart and say who gets the money in each
+tga3b|%+ explain how and why a company leaves the exchange
+5b2dc|## Who pays if the business closes
+1j7ps|Amina opens a teahouse called Piala. She puts in USD 40,000 of her own money and borrows USD 60,000 from a bank. A year later the teahouse closes. The furniture and dishes are sold, and the bank gets USD 25,000. A debt of USD 35,000 remains.
+dzj6h|Who pays it depends on the **organizational form** of the business: the way it is set up under the law.
+fqrkm|- **Unlimited liability**. Amina pays the rest of the debt, even if she has to sell her apartment. In total she loses USD $40000+35000=75000$.
+8d8uw|- **Limited liability**. Amina loses only the USD 40,000 she put in. The rest of the debt becomes the bank's loss. That is why a bank often asks the owner of a small company for a **personal guarantee**: the owner is then personally responsible for that loan as well.
+xtvbj|Five questions help you compare the forms:
+luoky|1. Is the business legally separate from its owner?
+s0y2v|2. Who manages it?
+9asfl|3. Who is responsible for its debts?
+9qlen|4. How many times is the profit taxed?
+asnxv|5. Where does the money for growth come from?
+wqmyb|## One owner: sole proprietorship
+gaubl|Until Amina sets up a separate company, her teahouse is a **sole proprietorship**: a business with one owner, like that of any self-employed person. In the eyes of the law, Amina and the teahouse are the same person:
+ybkau|- She manages it herself and shares the profit with no one.
+xdy1u|- Liability is unlimited: the teahouse's debts are her personal debts.
+ipuyv|- Tax is paid once: the teahouse's profit counts as Amina's personal income. This is **pass-through taxation**: the owner pays the tax, not the business.
+jkdzm|- Only she can provide the money for growth: her savings, the teahouse's profit, a personal loan.
+mbmn3|On the plus side, such a business is simple and cheap to start.
+ridp9|## Two kinds of partnership
+bx6ov|For a second teahouse, Amina brings in a friend, Timur. He puts in money, and they manage the business and share the profit together. This is a **general partnership**: each partner is personally responsible for all the debts of the business. Suppose Timur orders dishes for the teahouses worth USD 20,000, and there is no money to pay for them. The supplier can demand the full amount from Amina.
+s99uz|Then two investors appear. They are ready to give money, but they do not want to manage or to risk their personal property. A **limited partnership** suits them. It has two kinds of partners:
+uedky|- The **general partner** (GP) manages the business and is responsible for its debts with everything they own.
+xj1bq|- A **limited partner** (LP) puts in money, does not manage, and risks only that contribution.
+43a0s|Many investment funds work this way. There is also a variation, the **limited liability partnership** (LLP): all the partners may manage, and the liability of each one is limited. Lawyers and auditors often choose it.
+9w7e6|In any partnership tax is paid once: each partner pays it on their own share of the profit.
+o9axz|?? Amina is the only GP. Two investors put in USD 50,000 each as LPs. Piala has closed, its property has been sold, and USD 80,000 of debt remains. Who loses how much?
+x8sxy|=> Each LP loses only the contribution, USD 50,000.
+542ba|=> Amina loses her contribution and still owes USD 80,000: a GP has unlimited liability.
+xe5r2|## The corporation: a separate person with its own debts
+l68n1|Piala now has 200 teahouses, and Amina wants to build a tea factory for USD 30 million. Only hundreds of investors together can provide that much. They do not know each other, will not risk their homes for someone else's business, and will want to sell their shares easily. A **corporation** suits them: a company whose ownership is divided into shares. Its features:
+90u50|- **Separate legal entity**. The company itself owns property, takes loans, signs contracts, and goes to court in its own name. Its shares pass to new owners, and it keeps working.
+afugg|- **Limited liability** for all owners. A shareholder loses no more than the price paid for the shares.
+4f8w6|- **Separation of ownership and management**. Shareholders elect a **board of directors**, and the board hires the managers and monitors them. In a sole proprietorship, the owner and the manager are the same person.
+lcth1|- The widest access to money: a great many people can buy its shares and bonds. A company that issues them is called a **corporate issuer**.
+3jfro|- Its own tax on profit, which is the subject of the next section.
+z8c3n|Managers may act for their own benefit and not for the owners'. The lesson [[CF3]] is about that.
+08ahj|!! It is the owners' liability that is limited, not the company's. A corporation is responsible for its debts with everything it has.
+g6f16|## Why a corporation's profit is taxed twice
+x6img|Piala is now a corporation and has earned USD 10 million before tax. It is a separate person, so it pays tax on the profit first. The rest goes to shareholders as dividends. For a shareholder this is personal income, and the shareholder pays tax too. This is **double taxation**. It works this way in many countries, but not in all: in some, shareholders pay no tax on dividends.
+hmnuc|>> The company's tax of 20% takes USD 2 million and leaves USD 8 million.
+4psb6|>> The 10% tax on dividends takes USD 0.8 million and leaves shareholders USD 7.2 million.
+9re1e|>> The two taxes together: $(2+0.8)/10=28\%$. This is the **effective tax rate**: the share of the profit that taxes have taken.
+ck2w3|The same in one formula:
+h83hx|Here $t_c$ is the company's tax rate, and $t_d$ is the tax rate on dividends. After the first tax, 80% of the profit is left. After the second, 90% of that remainder is left: $1-0.8\times0.9=0.28$. If either rate rises, the effective rate rises too. The formula works when all the profit after tax is paid out as dividends.
+47lml|!! You cannot add 20% and 10%: 30% is a wrong answer. The second tax applies only to what is left after the first.
+12er7|?? Only USD 4 million of the 8 is paid out as dividends. What share of the profit have taxes taken?
+zwl3a|=> The company pays the same USD 2 million, and the shareholders pay USD $4\times0.1=0.4$ million.
+0090f|=> $(2+0.4)/10=24\%$. There is no dividend tax yet on the money that stays in the company.
+0qr3s|## LLC and nonprofit: no double tax
+d3v66|An **LLC** (limited liability company) is similar to a corporation: it is a separate person, and the liability of all its owners is limited. But the profit is taxed once, in the hands of the owners, as in a partnership. A stake in an LLC is harder to sell than a share: the other owners often have to agree.
+o5m1z|!! A single tax is the rule for an LLC in the United States. In other countries a similar company, such as an OOO in Russia, often pays its own tax on profit. On the exam, an LLC means limited liability and pass-through taxation.
+0em7f|Questions may also use more general names. A **private limited company** is a company like an LLC: liability is limited, there is one tax, but not everyone can buy a stake. A **public limited company** is a corporation: anyone can become an owner, and the profit may be taxed twice.
+xtgmc|A **nonprofit corporation** is created for the public good: a university, a hospital, a charity. It has no shareholders and pays no dividends. If its income is higher than its spending, the difference (the **surplus**) goes to its mission. It usually pays no tax on profit.
+lpar8|Compare the five forms. An LLC and a corporation are legally separate from their owners. The other three usually are not.
+9pmko|| Form | Who manages | Owners' liability | Tax | Money for growth |
+6pkwc|| Sole proprietorship | the owner | unlimited | once | own money, a personal loan |
+moyvx|| General partnership | the partners | unlimited | once | the partners' contributions |
+nuh6w|| Limited partnership | the GP | unlimited for the GP, limited for LPs | once | contributions from the GP and LPs |
+lg4i8|| LLC | the owners or a manager | limited | once | the owners' contributions |
+r2mi1|| Corporation | the board and the managers | limited | twice | shares and bonds |
+7uh9o|## How a public company differs from a private one
+8yux6|Timur wants to sell his Piala shares. They do not trade on an exchange, so he has to find a buyer and agree on a price himself. For now Piala is a **private company**. The shares of a **public company**, also called a **listed company**, trade on an exchange, and anyone can buy them.
+cjijr|| Question | Public company | Private company |
+w2bgv|| Selling shares | fast, on the exchange | slow, often with the consent of the other owners |
+geusm|| What the company is worth | the share price is visible every day | known from rare deals and appraisals |
+rztnw|| **Disclosure**: sharing information | the law requires regular reports for everyone | much less, mostly to its own investors |
+7ekzm|| Who can buy new shares | anyone | a small group: this is a **private placement** |
+bimn7|The small group usually consists of **accredited investors**: investors that the law considers experienced or wealthy enough to take this risk.
+ud38n|Suppose Piala has 12 million shares on the exchange at USD 15 each. The price multiplied by the number of shares is the **market capitalization**: USD $15\times12=180$ million.
+5b26y|Not all the shares are for sale. Amina holds 6 million, a tea supplier holds 1.2 million, and they do not plan to sell. That leaves $12-6-1.2=4.8$ million shares, or 40%, for the market. This is the **free float**.
+nk4f6|!! A public company is not a company owned by the state. Here “public” means that the shares trade on an exchange, even if the state holds most of them. A public limited company is only a form of business: it may list its shares on an exchange, but it does not have to.
+x33gk|## Four routes to the exchange
+9sb6t|Piala raises the money for the factory through an **IPO** (initial public offering): for the first time, it sells new shares to anyone who wants them. An investment bank, the **underwriter**, runs the sale. Selling 2 million shares at USD 15 brings in USD $2\times15=30$ million before fees.
+7o9z1|Before the IPO there were 10 million shares, and Amina's 6 million gave her 60% of the company. Now there are 12 million shares, and the same 6 million are only 50%. Her share of the company is smaller, although she has sold nothing. This is **dilution**.
+ltrzs|An IPO is one of four routes:
+ps6i2|| Route | What happens | Who gets the money (**proceeds**) |
+unzbq|| IPO | the company sells new shares | the company |
+h2pow|| **Direct listing** | existing shares start trading on an exchange; no underwriter, faster and cheaper | the owners; there is no new money for the company |
+0fllb|| **SPAC** | a listed shell buys the private company | the owners and the company |
+zbpxu|| **Acquisition** | an ordinary public company buys the private one | the owners |
+8ucil|A **SPAC** (special purpose acquisition company) is a **shell**, a company with no business of its own. It holds its own IPO, keeps the money in a separate account, and looks for a private company. Investors do not know in advance which company it will buy. If there is no deal within the time limit, usually about two years, they get their money back.
+4i87g|?? In the same IPO Timur sells 500,000 of his own shares. How much do the company and Timur receive?
+tm80b|=> The money for new shares goes to the company: USD 30 million. The money for old shares goes to their owner: USD $0.5\times15=7.5$ million to Timur.
+zdwzb|=> The company gets no money from the trading that follows the IPO.
+sh6ac|## How a company leaves the exchange
+i9jmn|Later, a Piala share falls to USD 10. The managers are sure the company is worth more, and they offer shareholders USD 13 per share. This is 30% above the market price: without such a **premium**, shareholders are unlikely to agree. The 12 million shares cost USD 156 million, and USD 110 million of that is borrowed. This deal has two names at once:
+ype9o|- **Leveraged buyout** (LBO): a company is bought mostly with borrowed money.
+ns6a0|- **Management buyout** (MBO): the buyers are the company's own managers.
+h6ony|When all the shares have been bought, they stop trading, and the company is private again. It no longer has to spend money on reports for everyone. And a long restructuring is easier when the market does not expect a profit every quarter.
+tkole|In developed markets the number of public companies is falling: they get bought, and new companies find enough money in private funds. In emerging markets the number is growing.
+hbwdz|Effective rate with double taxation :: t_{eff}=1-(1-t_c)(1-t_d) :: if all the profit after tax is paid out as dividends
+6vtzu|Market capitalization :: \text{Price}\times\text{Shares outstanding} :: the share price times the number of all the company's shares
+nr3cq|Free float :: the shares that can be bought on the market: all except the stakes of permanent owners
+pgzbd|Sole proprietorship :: a business with one owner, not legally separate from that owner
+lq9u2|General partner :: a partner who manages the business and is responsible for its debts with everything they own
+lvli8|Pass-through taxation :: tax on the profit is paid once, by the owner and not by the business
+x1l2d|Limited partner :: a partner who puts in money, does not manage, and risks only that contribution
+6temp|Board of directors :: the people shareholders elect to hire the managers and monitor them
+qq3k6|Nonprofit corporation :: a corporation without shareholders: it spends its surplus on its mission, not on dividends
+gj5ey|Market capitalization :: the share price multiplied by the number of shares
+prhs5|Private placement :: a sale of securities to a small group of investors, not to everyone
+1sdfi|Leveraged buyout :: the purchase of a whole company mostly with borrowed money
+2ru8s|Management buyout :: the purchase of a company by its own managers
+x08oy|Private limited company :: a company like an LLC: limited liability and one tax, but not everyone can buy a stake
+v4cz1|Public limited company :: a corporation whose shares anyone can buy; they do not have to trade on an exchange
+bi8dr|- With unlimited liability, the owner pays the debts of the business with personal property. With limited liability, the owner loses only the money invested.
+q9xns|- Sole proprietorship and general partnership: unlimited liability for everyone. Limited partnership: only for the general partner. LLC and corporation: limited for everyone.
+cslw9|- A corporation is a separate legal entity. Shareholders elect the board, the board hires the managers, and the money comes from many investors.
+jy4pz|- A corporation's profit is taxed twice: $t_{eff}=1-(1-t_c)(1-t_d)$. Do not add the two rates.
+9bitu|- Public or private is a question of share trading and disclosure, not of state ownership.
+38bnk|- In an IPO, the money for new shares goes to the company. A direct listing brings no new money. A SPAC is a shell with cash that looks for a private company.
+qn1zw|- An LBO or an MBO makes a company private again, usually at a premium to the market price.
+xhpdc|> In a limited partnership the general partner manages the business and is responsible for its debts with everything they own. A limited partner puts in money, does not manage, and risks only that contribution. A corporation has shareholders, a partnership does not.
+uhrja|> After the company's tax, 75% of the profit is left. After the tax on dividends, 80% of that remainder is left: 1 − 0.75 × 0.80 = 40%. You get 45% if you simply add the two rates, and 25% if you forget the shareholders' tax.
+zqhxe|> In a direct listing, existing shares start trading on an exchange, and the company gets no new money. An IPO is for a company that does want to raise money, and a leveraged buyout takes a company off the exchange.
+n3cu8|> The shareholders of a corporation elect a board, and hired managers run the company. In a sole proprietorship the owner manages it. The other two features belong to a sole proprietorship: unlimited liability and a tax that is paid once.
+affqg|> A private company does not sell shares to everyone, so the law does not require regular reports to the market. Shares that are easy to sell and a large number of shareholders are features of a public company.
+lsr10|> The managers buy the shares from the other owners, and the shares stop trading. No new shares are sold. The free float does not grow, it disappears: no shares are left for the market to buy.
+ntgwm|> The company itself sells the new shares, so the money goes to the company. Existing shareholders get money only if they sell their old shares in the same IPO. The exchange only organizes the trading.
+855ut|> A SPAC lists its shares without having a business of its own, raises cash, and looks for a private company to buy. A private equity fund takes money from a small group of investors and does not need an exchange for that. A subsidiary with securitized assets holds the loans that stand behind a bond issue.
+94ie4|> Market capitalization counts all the shares: 40 × 25 = 1,000 million. Free float leaves out both permanent stakes: (40 − 16 − 4)/40 = 50%. 500 million is the value of the free float only, and 60% is the result if you forget the fund's stake.
+z8b5x|> Anyone can buy shares of a public limited company, while a private limited company usually restricts the number of owners or the sale of stakes. The owners of both risk only the money they invested. A single tax, paid only by the owners, is a feature of a private limited company.
+34ir7|%% A bank and a shareholder give money to the same company but want different things from it. Once you know what each of them has been promised, you can see where their disputes come from and what risk each one faces.
+wcmki|%+ compare what lenders and shareholders get in a good year and in a bad year
+2harc|%+ explain why lenders want less risk, while shareholders accept more
+84ubc|%+ show with numbers how a risky project moves money from lenders to shareholders
+36luw|%+ name the groups that depend on a company and what each of them wants
+irjsg|%+ tell shareholder theory from stakeholder theory
+qci3h|%+ name the ESG factors that investors look at and say who cares about them more
+zq7h1|## One business, two kinds of money
+q425u|Let's go back to the time when Piala's shares traded on an exchange. Two groups put money into the company. Banks and bondholders lent it USD 60 million at 5% a year. Shareholders bought its shares.
+mdtq9|Here are three different years. Amounts are in USD million, and tax is left out for now.
+leezv|| | Bad year | Normal year | Excellent year |
+6pfho|| EBIT, earnings before interest and tax | 2 | 13 | 30 |
+bic8n|| Interest to lenders | 3 | 3 | 3 |
+x2oes|| Left for shareholders | −1 | 10 | 27 |
+8zk07|Lenders are owed the same USD 3 million every year. Everything else, profit or loss, goes to shareholders. That is why one group may like a plan that frightens the other.
+hlii2|## What lenders want
+czh3q|**Lenders** are banks and bondholders. Their relationship with the company is set out in a contract:
+vf05b|- Interest and debt must be paid on time, even in a bad year. If the company does not pay, this is a default.
+8iah8|- They are paid before shareholders. This is called a **priority claim**.
+g6rj0|- They will not get more than was promised. The excellent year brought them the same USD 3 million as the normal one.
+5l71x|- They can lose everything they lent.
+2n5di|- They have no vote at the shareholders' meeting.
+f4ur7|They cannot gain from growth, but they can lose a lot. So lenders want steady income, little debt, and cautious projects.
+9uiuz|What protects them is not a vote but the contract. A **covenant** is a condition that the company must meet until it repays the debt. For example, it may not borrow more than an agreed amount, or it may not pay dividends when cash is low.
+3z65j|A bank and a bondholder are both lenders, but their positions are different. A bank sees internal reports and can agree with the company on a new repayment date. There are thousands of bondholders. They read only public reports and ratings, but they can sell their bonds on the market.
+yw1o7|## What shareholders want
+5w1qc|Shareholders have a **residual claim**: the right to what is left after suppliers, employees, lenders, and the government. No date and no amount is promised to them. But there is no limit on how much may be left. And they can lose only what they invested: a corporation has limited liability, as you saw in the lesson [[CF1]].
+yjfnx|| What is promised | interest and repayment of the debt | nothing |
+lbdui|| When they are paid | before shareholders | last |
+16gv4|| Best outcome | they get everything the contract promises | their gain has no limit |
+v4ddk|| Worst outcome | they lose everything they lent | they lose everything they invested |
+w9ul6|| Vote at the meeting | no, but there are covenants | yes |
+230tv|| Attitude to risk | less debt and less risk | ready to take risk for growth |
+nag58|So shares are more dangerous for the investor, and debt is more dangerous for the company itself: it must pay interest, but it can skip dividends.
+ytzoe|Debt magnifies the result for shareholders. In the excellent year EBIT was 2.3 times as large as in the normal year, but the amount left for shareholders was 2.7 times as large: USD 27 million instead of 10. A fall is magnified in the same way. The more debt a company has for each dollar of its owners' money, the higher its **financial leverage**. High leverage may attract shareholders, but it frightens lenders.
+i1rjz|?? Piala closes and sells all its property. The debt is USD 60 million. How much do lenders and shareholders get if the property sells for USD 45 million? And for USD 100 million?
+q2gb9|=> USD 45 million: lenders take everything and lose 15 million. Shareholders get zero, but they do not have to pay anything extra.
+hy3na|=> USD 100 million: lenders get their 60 million, and shareholders get the rest, 40 million.
+9ftez|## Why a share is like an option
+ay08s|Let's take the same example and try different prices for the property. The debt is 60, and amounts are in USD million.
+8s2fo|| Price of the property | To lenders | To shareholders |
+nyai8|Below 60, shareholders get zero, no matter how much is missing. Above 60, every extra dollar goes to them.
+z7hbf|A **call option** works the same way. It is the right, but not the obligation, to buy an asset at a price agreed in advance. If the asset is worth less than that price, the holder does not use the right and loses only what it cost. If the asset is worth more, the holder takes the difference.
+77w78|It is as if shareholders could buy the company from lenders for the amount of the debt. If the company is worth more than USD 60 million, they repay the debt and keep the rest. If it is worth less, they walk away. That is why equity is said to be like a call option on the company's assets: the gain is unlimited, and the loss is limited.
+egux3|## How risk moves money from lenders to shareholders
+9ehzd|Imagine a hard year. All of Piala's property is worth USD 70 million, and the debt is USD 60 million. The managers propose a risky project. There is a 50% chance that the company will be worth USD 100 million and a 50% chance that it will be worth USD 40 million.
+rh8hx|| USD million | Without the project | Success | Failure | With the project, on average |
+l966s|| Value of the company | 70 | 100 | 40 | 70 |
+mwtdj|| To lenders | 60 | 60 | 40 | 50 |
+9bjjw|| To shareholders | 10 | 40 | 0 | 20 |
+iidf9|On average the company is worth no more than before: it was 70, and it is still 70. But 10 million has moved from lenders to shareholders. Shareholders take the whole success, but they share the failure with lenders.
+prew6|That is why lenders object to decisions like these:
+sgya6|- Replacing safe assets with risky ones.
+lnakp|- Borrowing more, especially to pay the money out to shareholders.
+n65eu|- Selling property that lenders were counting on.
+bvg3l|Covenants are written to prevent exactly such decisions.
+xqdfw|?? Piala borrows another USD 20 million and immediately pays it to shareholders as dividends. Who has gained, and who has lost?
+2gfqp|=> Shareholders have received USD 20 million in cash. The company has no more property than before, but its debt has grown from USD 60 million to USD 80 million.
+gucth|=> The existing lenders now face more risk: if things go badly, the same property will have to cover a larger debt.
+3jq24|## Who else depends on the company
+g10fg|A **stakeholder** is anyone who is affected by the company or who affects it. Lenders and shareholders are only two such groups. Here are the others:
+gy156|| Who | What they do for Piala | What they want |
+rj592|| **Board of directors** | hires and monitors the chief executive officer (CEO) | to protect shareholders and its own reputation |
+zkzv3|| **Managers** | run the company every day | pay, a bonus, a secure position |
+yne1o|| **Employees** | do the work | good pay, safety, stability |
+d9ajk|| **Customers** | bring in revenue | quality, a clear price, service |
+373bu|| **Suppliers** | provide tea, dishes, and time to pay | payment on time and long cooperation |
+4yiu4|| **Government** | provides courts, roads, and rules | taxes, jobs, respect for the law |
+8asqd|| **Society**: for example, people who live near the factory | accepts such a neighbor | clean water and air, quiet |
+77iv7|A supplier is also a lender. It delivers the tea today and gets the money a month later. Such a delay is called trade credit, and the lesson [[CF4]] is about it.
+wbrq7|The interests of these groups collide. Raising the price of tea by 10% is good for shareholders and bad for guests. Cutting the night shift is a saving for the company and a loss for the employees.
+psbq3|## Who the company works for
+j2rno|The board is deciding where to build the tea factory. In the first city the land is USD 2 million cheaper. In the second, 150 people would get work in a place where there is almost none. There are two views on such a choice.
+bymx8|- **Shareholder theory**. The company belongs to its shareholders, and its main goal is the value of their shares. Laws and contracts protect everyone else. On this view, you build where it is cheaper.
+fnspq|- **Stakeholder theory**. The company weighs the interests of everyone it affects: employees, customers, suppliers, neighbors. The second city is worth discussing too.
+f5gsj|The second view has a problem: there are many goals, they conflict with each other, and it is not clear which number should be used to judge the managers.
+rmefv|!! Stakeholder theory does not ignore shareholders. They are still one of the groups, just not the only one.
+vul7o|## ESG: harm that comes back to the company's books
+0ljor|The factory pours dirty water into a river and saves USD 1 million a year on cleaning it. People who fish downstream lose USD 3 million. Piala's financial statements do not show this 3 million. It is a **negative externality**: the company gets the benefit, and others pay part of the cost.
+5shve|More and more often, such costs come back to the company as a fine, a tax, a lawsuit, or lost customers. That is why investors look at **ESG**, three groups of factors: environmental, social, and governance.
+tqxre|The **environmental** group has two kinds of risk:
+4mxor|- **Physical risk** is damage from the weather and the climate themselves. A drought has destroyed half of the tea crop, and the raw material costs more.
+9av7b|- **Transition risk** is loss from the move to an economy with lower emissions: a new tax on coal, a ban on old boilers, a competitor's cleaner technology.
+wjf58|Assets that lose their value ahead of time are called **stranded assets**. Coal reserves are an example: a deposit was expected to last 30 years, but under new rules it no longer pays to mine coal there.
+skh2b|## Social, governance, and who cares more about ESG
+lt6w5|- **Social** is about people: the safety of employees and products, pay, customers' personal data, relations with neighbors.
+gh9v1|- **Governance** is about how the company is run: the independence of the board, managers' pay, shareholders' rights. Investors considered it long before the other two. The lesson [[CF3]] is about it.
+ghwa7|From a long list, an investor picks the **material factors**: those that can make a real difference to the company's money. For a factory they are water and coal. For an app with a million users, they are the users' personal data.
+1kom6|ESG matters to lenders and shareholders in different ways:
+vzca7|- A lender worries about a bad outcome: will there be enough money after a fine or a drought? Good news will not increase the lender's income.
+zq7ht|- A shareholder sees both a risk and an opportunity: clean technology may bring new customers.
+zftoy|- The longer the bond, the more ESG matters. Such risks take years to appear, and a three-month debt will be repaid before that.
+xwh4o|?? Piala has two bonds: one will be repaid in three months, the other in twenty years. In five years the country will ban coal boilers. Which lender should care more?
+og68t|=> The first lender hardly cares: the money will come back before the ban.
+91zx7|=> The second lender should care more: the factory will have to replace its boilers, and less money will be left for interest. This is transition risk.
+w26hq|Covenant :: a condition in a debt contract that the company must meet until it has repaid the debt
+dvxxf|Shareholder theory :: the main goal of a company is value for its owners
+9nh7k|Physical risk :: damage from the weather and the climate themselves: floods, drought, heat
+r006k|Stakeholder :: anyone who is affected by the company or who affects it
+xv7kt|- Lenders are promised interest and repayment, and they are paid first. Shareholders get what is left: it has no limit, and they can lose only what they invested.
+dqicp|- So lenders want less debt and less risk, and shareholders accept more risk. For the company itself, debt is more dangerous than shares: interest is mandatory, dividends are not.
+qjpqt|- Equity is like a call option on the company's assets. If the risk has grown but the average value of the assets has not, money moves from lenders to shareholders.
+1cgur|- Lenders have no vote. Covenants in the contract protect them.
+zp5sh|- Shareholder theory puts shareholders first. Stakeholder theory weighs the interests of all groups.
+8pvq4|- Physical risk is damage from the weather, and transition risk comes from new rules and technology. Stranded assets lose their value ahead of time.
+lauwk|- ESG matters to lenders because of bad outcomes, and the longer the debt, the more it matters.
+pdmgk|> A lender gets no more than the promised interest but can lose the whole debt. So a lender needs steady income and little debt. Risky projects and share repurchases are good for shareholders: the growth goes to them, and the cash leaves the company.
+djw2m|> A corporation has limited liability: a shareholder's personal property is not used to pay its debts. If there is not enough money, lenders bear the rest of the loss, and the shareholder loses only what was paid for the shares.
+sxxhk|> The coal was meant to be mined for decades, but new rules have made mining unprofitable, and the reserves have lost their value ahead of time. Restricted assets are assets that a company cannot use freely. Contingent liabilities are possible future debts, for example from a lawsuit.
+ns2bz|> A supplier delivers goods now and gets the money a few weeks later, so it lends to the company for that time. With customers it is usually the other way around: the company itself gives them time to pay. Employees provide work, not goods on credit.
+rwrqc|> If the assets are worth more than the debt, the whole excess goes to shareholders. If they are worth less, shareholders lose only what they invested. A call option works the same way: unlimited gain, limited loss. A put option (the right to sell) and a short position are the opposite: they gain when the price falls.
+axxnc|> New rules, lawsuits, and climate change take years to affect a company, and a long bond will still be outstanding then. An overnight debt will be repaid before that. Treasury bills are issued by the government, and these last only three months.
+offb6|> Under stakeholder theory a company weighs the interests of everyone it affects: employees, customers, suppliers, shareholders. The share price as the only goal is shareholder theory, and lenders are just one of the groups.
+tusn7|> The outcomes are now more spread out, but the average is the same. Shareholders take the gain above the debt, and lenders bear part of the larger loss, so value moves to shareholders. Only the value of the company as a whole stays the same, but it is divided differently.
+4s1w4|> Without the project, shareholders have 90 − 80 = 10. With the project they get 50 or 0, on average 25, which is 15 more. Lenders lose the same amount: on average they get 65 instead of 80. Only the average value of the assets does not change: it is 90.
+slnw6|> Injuries at work show how a company treats its employees, so this is a social factor. Emissions are environmental, and voting rights belong to governance.
+q7i0x|> If interest or debt is not paid on time, this is a default, while a company does not have to pay dividends. Shareholders elect the board of directors, lenders do not. Lenders gain nothing when profit grows: they are promised the same amount.
+ag14v|%% The owners of a large company do not run it themselves: hired people manage their money. Here you will see how these people can use other people's money for their own benefit and what stops them.
+s61hr|%+ explain who the principal is, who the agent is, and why their interests differ
+q8xkd|%+ recognize from a description how a manager harms shareholders: empire building, entrenchment, self-dealing
+fsyci|%+ spot a conflict between large and small shareholders, and between shareholders and lenders
+js29t|%+ count votes under statutory and cumulative voting
+z1qcx|%+ say what the shareholders' meeting, the board, its committees, and forces outside the company can do
+jxv8l|%+ find signs of poor governance in a description of a company and say what they can lead to
+eo3r2|## Who manages other people's money
+kj0zq|Piala's board has hired a chief executive officer (CEO), Karim. He is paid USD 300,000 a year and a bonus of 1% of revenue. Revenue is USD 73 million, so the bonus is USD 730,000.
+jjmr3|Karim proposes to buy a chain of hotels. Revenue will rise to USD 100 million, but the hotels lose money, and profit will fall. Shareholders will lose money, while Karim's bonus will rise to USD 1 million.
+cjg7e|This is a **principal–agent relationship**. The principal gives a task, and the agent acts on the principal's behalf. Shareholders are the principal, and directors and managers are the agents. Trouble starts when two things are true at once:
+lmvhm|- Their goals are different. Shareholders want valuable shares, and Karim wants a bonus and a position.
+enupf|- The agent knows more. Karim sees all the internal reports, and shareholders do not. This is **information asymmetry**, unequal information.
+zd0zx|**Corporate governance** is the rules, checks, and incentives that make agents work for the people whose money they manage.
+lh4a9|!! Here the principal is the one who gives the task. In bond problems the same word means the amount of the debt.
+zcbho|## How a manager harms shareholders
+qa55k|None of this has to break the law. There are five kinds of conflict:
+irwcm|- **Insufficient effort**. Karim does not watch the costs: he spends a lot of time on the boards of other companies.
+m47ph|- **Inappropriate risk-taking**. A manager is too careful if their pay and career depend on one company, and too bold if they have been given many stock options.
+2kpvy|- **Empire building**, growth for the sake of size. The hotel deal is an example: the company is bigger, the bonus is higher, the profit is lower.
+3h00s|- **Entrenchment**, holding on to the job. The manager avoids change, copies competitors, and starts projects that nobody else can finish.
+lorqn|- **Self-dealing**, deals for personal benefit: private trips at the company's expense, purchases from a brother's firm.
+0eoni|Why do options push a manager toward risk? Suppose Karim has the right to buy shares at USD 15. If the price rises to 25, he earns USD 10 on each share. If the price falls to 5, he does not use the right and loses nothing, but a shareholder has lost USD 10.
+14bxz|?? The first manager has been putting off the replacement of an old accounting system for three years: the change could cost them their job. The second has made the company pay the rent for their country house. What kind of conflict is each case?
+xfclo|=> The first: entrenchment. The manager protects the position, not the company's money.
+004xx|=> The second: self-dealing. The company pays the manager's personal expenses.
+uahe6|## A large owner against small owners
+71mdn|Amina holds 50% of the shares and decides almost everything. She is the **controlling shareholder**. The others are **minority shareholders**.
+88afq|Piala rents an office from Amina's private firm and pays it USD 1 million a year too much. As a shareholder, Amina loses half of this, USD 0.5 million, but as the owner of the firm she gets the whole million. The other shareholders lose USD 0.5 million and get nothing. A deal between a company and someone who has influence over it is called a **related-party transaction**.
+rw5s0|Some owners have more votes than their money alone would give them. With **dual-class shares**, a share of one class has more votes than a share of the other.
+htgc3|>> Suppose 2 million of Amina's shares carry 10 votes each. The other 10 million shares, including 4 million more of hers, carry one vote each.
+tvur2|>> Amina has $2\times10+4=24$ million votes out of $2\times10+10=30$ million. This is 80% of the votes with 50% of the capital.
+pqzuo|The second pair in conflict is shareholders and lenders. Risky projects and dividends paid with borrowed money are good for shareholders at the lenders' expense. The lesson [[CF2]] is about this.
+jkx7o|## What the conflict costs
+kgdr7|**Agency costs** are everything the owners lose because of the conflict of interest and everything they spend to control it.
+5xax4|- **Direct** costs are payments for control. The auditor, the independent directors, and internal checks cost Piala USD 0.5 million a year.
+4vtym|- **Indirect** costs are bad decisions and missed gains. Karim turned down a project that would have added USD 2 million for shareholders, because it was too much trouble.
+xma16|You can see direct costs in the financial statements, but not indirect ones. The first way to reduce the conflict is **disclosure**, sharing information: the fuller and more honest the reports, the smaller the information asymmetry. The rest of the lesson is about the other ways.
+pmxi5|## What shareholders decide at their meeting
+f1f4z|Once a year there is an **annual general meeting** (AGM), where shareholders elect directors and hear a report. If a question cannot wait, for example when someone has proposed a merger, the company calls an **extraordinary general meeting**.
+vky03|There are two kinds of decisions:
+vt8dy|- An **ordinary resolution** needs more than half of the votes. Directors and the auditor are chosen this way.
+e90o3|- A **special resolution** needs many more votes, for example two thirds or 75%. This is how a company changes its charter, merges, or closes. The law and the charter set the required share of votes.
+hpmzd|Shareholders who cannot come can give their vote to someone else. This is **proxy voting**.
+nz4v8|Shareholders also vote on managers' pay. This is **say on pay**. The vote is usually advisory. It does not change the pay, but it shows the board what the owners think.
+qecfy|## How a small shareholder can win a seat on the board
+2puct|Piala's board has five seats. Amina has 6 million shares, Timur has 2 million, and the other shareholders did not come to the meeting.
+an8rg|- **Statutory voting**. Shareholders vote on each seat separately: one share, one vote. Five times in a row, 6 million beats 2 million, and Amina's people take all the seats.
+dzjvp|- **Cumulative voting**. The votes for all the seats are added together, and you can give them all to one candidate:
+8vitm|Shares is the number of shares, and Seats is the number of seats. The more seats there are, the more votes you can put behind one person.
+lq8lr|>> Timur has $2\times5=10$ million votes, and he gives them all to one candidate.
+lf2tl|>> Amina has $6\times5=30$ million. To take all five seats, she needs more than 10 million for each one, which is more than 50 million in total. She does not have that many, so Timur gets one seat.
+aipr2|?? A shareholder has 100 shares, and four directors are being elected. How many votes can the shareholder give to one candidate under each method?
+5edas|=> Statutory: 100, one for each share.
+v87pv|=> Cumulative: $100\times4=400$. That is why cumulative voting helps minority shareholders.
+s0jlk|## The board of directors and its committees
+h5pqk|The board hires and fires the CEO, approves the strategy, and checks the financial reports. What it needs most is **independent directors**: people with no job at the company, no deals with it, and no family ties to its managers.
+bs1u4|In some countries there is one board, with both managers and outside directors on it (a **one-tier board**). In others, such as Germany, there are two: a management board runs the company, and a supervisory board monitors it (a **two-tier board**).
+eixov|Committees do part of the work:
+02tiy|| Committee | What it does |
+rkv3v|| **Audit committee** | monitors financial reporting and internal controls, proposes an external auditor and oversees its work |
+3agci|| **Nominating and governance committee** | looks for candidates for the board, makes sure the governance rules are followed |
+rcebk|| **Compensation committee** | decides how much managers are paid and for what |
+3pujx|The auditor reports to a committee and not to the chief financial officer: people who are being checked must not give orders to the people who check them. And the compensation committee can fix Karim's bonus: pay him not for revenue but for the profit earned on the money invested. Then he gains nothing from buying hotels that lose money.
+gw01j|A **staggered board** is elected in parts, for example three of nine directors each year. Someone who has bought up the shares will get a majority, five seats, only at the second meeting. The board works more steadily, but a weak board is harder to replace.
+1pdwd|## Who puts pressure on managers from outside
+hu6z4|| Who | How they act |
+zbj7o|| An unhappy shareholder | as an **activist shareholder**, buys a block of shares and publicly demands change; starts a **proxy fight**, a battle for other shareholders' votes, to replace the board; sues the directors on behalf of the company (a **derivative lawsuit**) |
+5p4v3|| Another company | carries out a **hostile takeover**: gets control against the will of the board, for example by offering to buy the shares of all shareholders (a **tender offer**) |
+596fu|| Lenders | the bond contract (**indenture**), covenants, property pledged for the debt (**collateral**) |
+xgdqe|| Employees | an employment contract, a labor union; a **whistleblower** reports wrongdoing from inside |
+5c431|| Customers and suppliers | a contract; they can leave for another company |
+6qztl|| Government | laws on disclosure and shareholder rights, governance codes |
+6bnzk|After a takeover weak managers are usually fired, so even the threat of one restrains them.
+ouuj3|!! Covenants protect lenders, not minority shareholders. They protect them from decisions that are good for shareholders at the lenders' expense. For example, they limit new debt, dividends, and the sale of property.
+k619u|## What poor governance leads to and what good governance brings
+mdn9u|| | Poor | Good |
+aqjzw|| Control | errors, fraud, misleading reports | problems are noticed early |
+1lkpe|| Decisions | deals in favor of a manager or a large owner | money goes into profitable projects |
+f9yzp|| Law and reputation | fines, lawsuits, lost customers | fewer disputes |
+gqpzx|| Debt | higher default risk, borrowing costs more | lower cost of debt |
+wmahz|| Shares | the market values them lower | the market values them higher |
+gasj7|>> Piala borrows USD 60 million at 5%. After a scandal over its financial statements, lenders ask for 6.5%. This is an extra USD $60\times0.015=0.9$ million a year.
+mnb76|Warning signs in a description of a company: the CEO is also the chair of the board (**CEO duality**), few directors are independent, pay is mostly in options, there are deals with relatives, and there are dual-class shares.
+uwch9|?? A board has seven people: the CEO, who is also the chair, the CEO's brother, the chief financial officer, a former manager, and three independent directors. The chief financial officer heads the audit committee. What is wrong here?
+x8k9j|=> The CEO leads the people who are supposed to check the CEO. This is CEO duality.
+y2yqr|=> Three of the seven are independent, less than half.
+0k6r4|=> The chief financial officer is responsible for the financial statements and also checks them. An audit committee should have independent directors.
+pc00o|Empire building :: a manager makes the company bigger for the sake of a bonus and status, not profit
+gciaz|Entrenchment :: a manager makes decisions in a way that protects the manager's own job
+kz0ae|Self-dealing :: a manager spends the company's money on personal needs or on people close to them
+f0x53|Minority shareholders :: owners who have too few votes to decide for everyone
+kqw93|Special resolution :: a decision of the meeting that needs many more than half of the votes
+k4081|Audit committee :: a committee of the board that oversees financial reporting and the auditor
+z4tdo|Say on pay :: a shareholder vote on managers' pay, usually advisory
+b12hk|CEO duality :: the chief executive officer is also the chair of the board
+a0jqa|- Shareholders are the principal, and managers and directors are the agents. A conflict appears when their goals are different and the agent knows more.
+yfsyn|- Empire building is growth for the sake of size, entrenchment is holding on to the job, and self-dealing is spending the company's money on personal needs.
+272xo|- Many options push a manager toward risk: the manager shares the rise in price with shareholders, but not the fall.
+ke0ov|- Cumulative voting helps minority shareholders: the votes for all the seats can go to one candidate.
+lhf63|- The audit committee oversees the auditor, and the compensation committee decides on pay. A staggered board slows down a change of the board and a takeover.
+a0uop|- Covenants, the indenture, and collateral protect lenders.
+y8cj8|- Good governance lowers default risk and the cost of debt. Poor governance leads to fines, a damaged reputation, and expensive debt.
+l633y|> The company grows for the sake of its size and the CEO's pay, not for the shareholders' money. Entrenchment is about decisions that help a manager keep the job. Self-dealing is spending the company's money directly on oneself or on people close to them.
+5b1vk|> The votes for all the seats are added together and can go to one candidate. Under statutory voting shareholders vote on each seat separately, and the large owner wins every time. With staggered elections fewer directors are elected each year, so it is even harder to get onto the board.
+606a6|> The audit committee consists of independent directors and oversees financial reporting and the auditor. The chief financial officer prepares the reports and should not oversee the people who check them. The compensation committee deals with managers' pay.
+2myh4|> If the share price rises, the option holder earns money. If it falls, the holder simply does not use the right. The manager shares the success with shareholders but not the loss, and so takes more risk than shareholders need. Dividends do not help the manager: the share price falls after they are paid.
+w8vcy|> The owner of shares with extra votes controls the company, although most of the money came from others. This owner can make decisions for their own benefit at the expense of the other shareholders. Disputes with lenders and employees also happen without dual-class shares.
+gnrvy|> Only part of the board, for example a third, is replaced at one meeting, so a buyer needs two meetings to get a majority. If all the directors were elected at once, one meeting would be enough.
+j4ija|> With good governance there is less fraud and there are fewer risky deals and disputes, so default is less likely and lenders accept lower interest. High default risk and low efficiency are results of poor governance.
+09mmt|> Covenants limit new debt, dividends, and the sale of property: decisions that are good for shareholders at the lenders' expense. Minority shareholders are protected by the law and the voting rules, not by a bond contract.
+o2f9v|> The votes for all the seats are added together: 2,000 × 5 = 10,000, and they can all go to one candidate. 2,000 is the limit under statutory voting, and 400 is the result if you divide the votes between the seats instead.
+dfdst|> Indirect costs are missed gains and bad decisions. Payments to the auditor and to the people who monitor internal controls are direct costs: money spent on control.
+s1faj|%% A profitable company may be unable to pay salaries on Friday if its money is sitting in the warehouse and with customers. Here you will calculate how many days it stays there and learn where companies find money when they run short.
+06ar9|%+ calculate DOH, DSO, DPO, and the cash conversion cycle and say what each number means
+eqimk|%+ compare the cycles of different companies and name the price of each way to shorten them
+r6oos|%+ calculate what it costs to give up a supplier's discount
+n098o|%+ tell primary sources of liquidity from secondary ones, and a drag from a pull
+7fupm|%+ compare the liquidity of two companies by their current, quick, and cash ratios
+8ii3j|%+ compare short-term sources of money and three approaches to financing current assets
+ww3df|## Where the money gets stuck
+v1gc1|Piala is profitable, but this does not mean that it has cash every day. Follow one batch of tea:
+h7khe|- Day 0. The supplier delivers the tea. There is no need to pay yet.
+lqy3f|- Day 25. Piala pays the supplier.
+9rccs|- Day 30. The tea is sold to a hotel, which will pay later.
+f3yqe|- Day 50. The hotel pays.
+yiqiv|The money left on day 25 and came back on day 50. For these 25 days Piala lives on its own or borrowed money. The time between paying the supplier and being paid by the customer is called the **cash conversion cycle** (CCC).
+u275j|The longer it is, the more money has to stay tied up in the business. This lesson answers two questions: how to measure and shorten this time, and where to get money while it lasts.
+pvnid|## Three numbers from the financial statements
+s2ohm|There are thousands of batches, so the cycle is calculated for the whole company at once. In a year Piala sold goods for USD 73 million, and the cost of goods sold (COGS) was USD 36.5 million. It has USD 3 million of inventory in the warehouse, customers owe it USD 4 million, and it owes suppliers USD 2.5 million. You saw the three measures below among the ratios in the lesson [[FS11]]. Here they add up to one answer.
+e3bgh|| Measure | Formula | Piala |
+q9jq8|| **DOH**, days of inventory on hand: how many days goods stay in the warehouse | $\frac{Inventory}{COGS}\times365$ | $\frac{3}{36.5}\times365=30$ |
+y6xra|| **DSO**, days sales outstanding: how many days we wait for a customer's money | $\frac{Receivables}{Revenue}\times365$ | $\frac{4}{73}\times365=20$ |
+zy67i|| **DPO**, days payable outstanding: how many days pass before we pay a supplier | $\frac{Payables}{COGS}\times365$ | $\frac{2.5}{36.5}\times365=25$ |
+gh9wj|The denominators differ for a simple reason. Inventory and payables (the debt to suppliers) are recorded at the purchase price, so they are compared with COGS. Receivables (customers' debts) are recorded at the selling price, so they are compared with revenue.
+kn1kp|If customers owe more while revenue stays the same, DSO rises: the company waits longer for its money. It is the same with inventory and DOH.
+hkr03|If a problem gives balances for the beginning and the end of the year, use their average. If it gives one number, use that number. DPO is more accurate when you use **purchases**, but if they are not given, use COGS.
+9cs6n|## Putting the numbers into one cycle
+q7apv|The first two numbers are the days when money is locked up, first in goods and then in customers' debts. The third is the days when the supplier pays for the goods instead of you, so it is subtracted.
+tqqct|>> Piala: $30+20-25=25$ days. The batch of tea gave the same result.
+1a0re|The graph shows the same 30, 20, and 25: the red segment is those same 25 days. Pay the supplier later and watch it get shorter.
+3qh4j|Every day of the cycle costs money. Piala's revenue for one day is USD $73/365=0.2$ million. If customers start paying 5 days earlier on average, USD $5\times0.2=1$ million will come back to the account, and the company will not have to borrow this million.
+dg687|!! DPO is subtracted. If you add up all three numbers, you get 75 days instead of 25, and that is usually one of the answer choices.
+oaoi9|?? Revenue is 730, COGS is 584, inventory is 80, receivables are 60, and payables are 40. Find the cash conversion cycle.
+gb247|=> $CCC=50+30-25=55$ days.
+bddwh|## Whose cycle is better
+e05r5|| Company | DOH | DSO | DPO | CCC |
+wia6h|| Piala, teahouses | 30 | 20 | 25 | 25 |
+hienz|| Bazaar, supermarkets | 20 | 3 | 45 | −22 |
+fz31u|| Keramika, a tableware factory | 90 | 60 | 40 | 110 |
+mvvvr|Bazaar has a negative cycle. Customers pay right away at the checkout, while suppliers wait a month and a half, so it is the suppliers who finance the stores. Keramika, on the other hand, needs money for almost four months ahead. This is a difference between industries, not between good and bad management. That is why you compare companies from one industry, or one company over the years.
+larxu|There are three ways to shorten the cycle, and each has its price:
+3isif|- Keep less inventory. But goods may run out, and a sale will be lost.
+hau4u|- Collect debts faster. But a customer may go to someone who is willing to wait.
+x29t0|- Pay the supplier later. But you may lose a discount and damage the relationship.
+504e7|A short cycle is usually better, but the shortest one is not always the best.
+n8c74|## What it costs to give up a discount
+hhxzv|When a supplier gives you time to pay, this is called **trade credit**. Its price is hidden in the discount. Piala has bought tea for USD 100,000 on terms of **2/10 net 30**: pay by day 10 and get a 2% discount, or pay the full amount on day 30.
+xmenp|The choice is USD 98,000 on day 10 or USD 100,000 on day 30. Giving up the discount is the same as borrowing USD 98,000 for 20 days and paying back USD 2,000 more. For 20 days this is $2000/98000=2.04\%$. There are $365/20=18.25$ such periods in a year, and interest compounds:
+p8quj|$d$ is the discount as a decimal, and $n$ is how many days later you pay without the discount. The larger the discount and the fewer the extra days, the more it costs to give the discount up.
+aesyn|>> $(1+0.02/0.98)^{365/20}-1=44.6\%$ a year. A bank lends at 12%, so it is better to borrow from the bank and take the discount.
+nioef|!! There are $30-10=20$ extra days, not 30. The first ten days are free with the discount and without it.
+q4nw0|?? The terms are 3/15 net 60, and a bank loan costs 15% a year. Should you take the discount?
+je85b|=> There are $60-15=45$ extra days. $(1+0.03/0.97)^{365/45}-1=28.0\%$.
+lkmd5|=> Paying the supplier later costs 28% a year, and the bank asks for 15%. Take the discount, even if you have to borrow to do it.
+nm25g|## How to pay when there is not enough money
+m4boy|A company's **liquidity** is its ability to pay its bills on time. Sources of money are divided into two kinds.
+5x15a|- **Primary sources**: cash in bank accounts, securities that are easy to sell (marketable securities), money coming in from sales, trade credit, a short-term loan. The company keeps working as before.
+fkrmg|- **Secondary sources**: selling a factory, issuing new shares, renegotiating the terms of debt, postponing construction, cutting dividends, filing for bankruptcy and asking a court for protection from lenders. They change the company itself and are often expensive. Companies turn to them when primary sources are not enough.
+34ceo|Liquidity gets worse in two ways:
+nmjr1|- **Drag on liquidity**: money comes in later than expected. A hotel does not pay, or tea in the warehouse is out of date and does not sell. **Tight credit** belongs here too: the economy is in a recession, and a new loan is hard to find.
+1oiw3|- **Pull on liquidity**: money goes out earlier than expected. A supplier demands payment right away, or the bank has cut a credit line that was already open.
+66xxm|To tell them apart, ask: is the money we are owed late, or is the money we owe due sooner?
+q8t7x|?? Piala has three pieces of news. A hotel asks for one more month to pay. The bank has reduced the credit line. The board has decided to sell a building to repay a loan. Which is a drag, which is a pull, and which is a source of liquidity?
+kugnv|=> The hotel is a drag: the money will come later. The bank is a pull: the company can borrow less and may have to repay the old debt sooner.
+tb5wg|=> Selling the building is a secondary source: the company gives up something it used to earn money with.
+q1ry8|## Will there be enough money: three ratios
+5bwbh|Compare the balance sheets of two companies on the same date, in USD million:
+o5jug|| | Piala | Keramika |
+44xyo|| Cash and marketable securities | 2 | 0.5 |
+n2bu2|| Receivables | 4 | 3.5 |
+6ou2c|| Inventory | 3 | 8 |
+hfwpo|| Current liabilities | 5 | 5 |
+hszrh|| **Current ratio**: all current assets / current liabilities | $9/5=1.8$ | $12/5=2.4$ |
+72pjf|| **Quick ratio**: the same without inventory | $6/5=1.2$ | $4/5=0.8$ |
+xgj86|| **Cash ratio**: only cash and marketable securities | $2/5=0.4$ | $0.5/5=0.1$ |
+9rrqb|By the current ratio Keramika is stronger, but its assets are mostly tableware in the warehouse, and that still has to be sold. By the quick and cash ratios Piala is safer. If the current ratio is high and the quick ratio is low, the reason is usually inventory. Prepaid expenses, if there are any, are left out of the quick ratio too: you cannot pay a bill with them.
+9hmje|**Net working capital** shows how much money a company always keeps tied up in the business. It differs from working capital in the lesson [[ST12]]: cash and marketable securities are taken out of assets, and short-term bank debt is taken out of liabilities. Of Piala's 5 million, 2 million is a bank loan: USD $(4+3)-(5-2)=4$ million.
+eg3ub|## Where to get money for a short time
+0ewbi|| Source | How it works | Cost and reliability |
+g9j99|| **Uncommitted line of credit** | the bank is ready to lend up to an agreed amount but can refuse at any time | cheap but unreliable |
+6fck8|| **Committed line of credit** | the bank has promised to lend, usually for up to a year | the bank charges a fee for its promise |
+zkwl8|| **Revolving credit agreement** (revolver) | a commitment for several years: the company borrows, repays, and borrows again | a fee and covenants, the most reliable kind of line |
+e78pb|| Secured loan | the bank takes inventory or receivables as collateral | available even to a weak borrower |
+51oyx|| **Factoring** | receivables are sold to a bank or a factor at a discount | money right away, but not cheap |
+ptwxa|| **Commercial paper** | short-term unsecured securities, in the United States usually up to 270 days | cheap, but investors buy it only from a large, reliable company |
+jod8q|Factoring can be **without recourse**: if the hotel does not pay, the bank loses money, not Piala. The hotel's debt leaves Piala's balance sheet, and DSO falls. In factoring **with recourse** the risk stays with Piala.
+hr6w1|## How to finance current assets
+g8qkv|In summer Piala needs only USD 9 million of current assets, and in winter it needs 12. Nine are always needed: these are **permanent current assets**. Three more are the **seasonal** part. The approaches differ in which of these parts are paid for with short-term debt.
+yeqh8|| Permanent part, 9 million | long-term debt and equity | long-term debt and equity | short-term debt for some or all of it |
+zd4qp|| Seasonal part, 3 million | long-term debt and equity | short-term debt | short-term debt |
+k3po5|| Advantage | you do not depend on the bank every year | the term of the debt matches the life of the asset | usually cheaper and more flexible |
+y417w|| Disadvantage | more expensive, and in summer money sits idle | you still need the bank in winter | the bank may not renew the loan |
+tmxn0|Short-term debt is usually cheaper than long-term debt, but it has to be renewed again and again. In a bad year the bank will refuse just when the money is needed most.
+9tget|The approaches also differ in how much is kept in reserve. Under the conservative approach, a company keeps more cash and goods for each dollar of sales and is more willing to give customers time to pay. Under the aggressive approach, it is the other way around. The first is safer, and the second ties up less money.
+xwpfk|Cash conversion cycle :: CCC=DOH+DSO-DPO :: smaller is usually better; it can be negative for retail chains
+gktuc|DOH, DPO :: \frac{Inventory}{COGS}\times365,\;\frac{Payables}{COGS}\times365 :: both use COGS; DPO is more accurate with purchases if they are given
+u2ocr|Cost of giving up a discount :: \left(1+\frac{d}{1-d}\right)^{365/n}-1 :: $d$ is the discount as a decimal, $n$ is the number of extra days
+z12pu|Quick ratio :: \frac{Cash+Securities+Receivables}{CL} :: without inventory and prepaid expenses; CL is current liabilities
+9bctv|Current ratio :: \frac{CA}{CL} :: CA is all current assets
+ox1kj|Cash ratio :: \frac{Cash+Securities}{CL} :: the strictest test
+gfun6|Cash conversion cycle :: how many days pass between paying the supplier and being paid by the customer
+7tgdt|Secondary sources :: money that a company gets by changing itself: selling a factory, renegotiating debt
+ao73g|Uncommitted line of credit :: a credit line under which the bank can refuse to lend at any time
+8f3fy|Revolving credit agreement :: a bank's commitment for several years: the company borrows, repays, and borrows again
+k9u3y|Factoring :: selling receivables to a bank at a discount
+rtazx|Permanent current assets :: the part of current assets that a company needs all year round
+atp9f|- $CCC=DOH+DSO-DPO$: how many days pass between paying the supplier and being paid by the customer.
+rcpui|- DOH and DPO use COGS, and DSO uses revenue.
+6fnyv|- Compare cycles within one industry. A negative cycle means that suppliers finance the business.
+nzzw9|- Giving up the discount on terms of 2/10 net 30 costs about 45% a year: it is a loan for 20 days, not 30.
+qjviu|- A drag means that money comes in later, and a pull means that it goes out earlier. Selling a factory is a secondary source.
+ird2w|- A high current ratio with a low quick ratio usually means a lot of inventory.
+52ip7|- An uncommitted line is cheaper, and a revolver is more reliable. The aggressive approach is cheaper than the conservative one, but the bank may not renew the short-term debt.
+95kvn|> Add the days in the warehouse and the days of waiting for payment, and subtract DPO: for that many days the supplier waits instead of the company. 45 + 38 − 52 = 31. You get 135 if you add all three numbers, and 59 if you subtract DSO instead of DPO.
+rt5x6|> Without the discount you pay 40 − 10 = 30 days later: (1 + 0.01/0.99)^(365/30) − 1 = 13.0%. You get 9.6% if you use all 40 days, and 12.2% if you multiply 1% by 365/30 and forget that interest compounds.
+dkzbg|> Customers do not pay, and money comes in later than expected: this is a drag. A reduced credit line and suppliers who demand earlier payment are a pull: money is needed sooner, and the company can borrow less.
+kcg82|> Inventory is part of the current ratio but not of the quick ratio: it still has to be sold. Receivables and marketable securities are in both ratios, so they do not create such a gap.
+033vj|> Short-term debt pays even for what is needed all year round: this is usually cheaper, but the bank may not renew the loan. Under the moderate approach short-term debt covers only the seasonal part. Under the conservative approach almost everything is paid for with long-term debt and equity.
+vzom1|> The later a company pays its suppliers, the higher its DPO. DPO is subtracted, so the cycle gets shorter. More time for customers to pay raises DSO, and extra stock raises DOH. Both are added and make the cycle longer.
+wh4v6|> A company sells a plant when the usual sources are not enough, and it loses part of what it used to earn money with. Primary sources are cash in bank accounts, money coming in from sales, and short-term loans. A pull on liquidity is money going out, not a source of money.
+mw6zv|> The quick ratio includes cash, marketable securities, and receivables: (20 + 10 + 45)/50 = 1.50. You get 2.70 if you add inventory, which is the current ratio, and 0.60 if you leave out receivables, which is the cash ratio.
+bvz0n|> X has a cycle of 20 + 5 − 45 = −20 days: its suppliers wait longer than it takes to sell the goods and collect the money. Y has a cycle of 60 + 40 − 30 = 70 days, and it needs money for that time. Y's customers pay after 40 days, and X's after 5.
+lqc40|%% A company can build a factory, open new stores, or return money to shareholders. Here you will learn to calculate which investment makes the owners richer, and you will see where this calculation can mislead you.
+cenyg|%+ name the four types of investments and the steps used to select projects
+uz72s|%+ decide which amounts belong in a project's cash flows and which do not
+r9twm|%+ calculate NPV and IRR with the formula and on the calculator and make a decision
+qy1hi|%+ choose a project when NPV and IRR disagree, and recognize a case with several IRRs
+akk16|%+ calculate ROIC and say how it differs from NPV and IRR
+c9w2x|%+ find the mistake in an investment decision and name the type of a real option
+9m28r|## Is the factory worth USD 30 million
+8lng9|Piala is thinking of building a tea factory for USD 30 million. Over five years the factory will bring in USD 6, 9, 9, 9, and 13 million, 46 in total. This is more than 30. Should Piala build it?
+l3wmq|It is not clear yet. You cannot add up amounts from different years, as the lesson [[ST7]] explains: 13 million in five years is worth less than 13 million today. And the same 30 million has other uses: new teahouses, repaying debt, a payout to shareholders.
+wkjof|An investment that brings in money for more than a year is called a **capital investment**. Deciding where to direct a company's money is called **capital allocation**.
+k7vda|You will study three ways to test an investment: NPV, IRR, and ROIC. After that come the mistakes that lead from a correct calculation to a bad decision.
+neuvm|## Types of investments and how they are selected
+elyaz|| Type | Purpose | Piala's example |
+8du6w|| **Going concern** | to keep what the company has: replace old equipment, cut costs | new ovens instead of worn-out ones |
+q9v9j|| **Regulatory compliance** | to meet a legal requirement | ventilation that meets new standards |
+rbazo|| **Expansion** | to grow in the same business | 20 more teahouses |
+812s2|| **New lines of business** and other | to start a new business | a tea factory |
+y1ib1|The first type is the easiest to evaluate: the business is familiar, and past years give a hint about future ones. The second often does not pay for itself, but without it the company will not be allowed to operate. The last is usually the riskiest: there is no experience yet.
+pf616|A project goes through four steps:
+sc31u|1. **Idea generation**: collect ideas from managers, employees, and customers.
+cl88c|2. **Investment analysis**: calculate the cash flows and the return of each idea.
+hoy0x|3. **Planning and prioritization**: choose the best ideas and check whether there is enough money, people, and time.
+9qrnv|4. **Monitoring and post-audit** (or post-investment review): after the launch, compare what was promised with what was received. This shows whose forecasts are too bold.
+svyv6|## Which amounts go into the calculation
+whes4|You count **incremental cash flows**: the company's cash with the project minus its cash without it. Count cash, not accounting profit, and count it after tax. Here is the factory's second year, in USD million after tax:
+xexn4|| Amount | Count it? | Why |
+evrsp|| The new tea will bring in 10 above its costs | yes, +10 | without the factory this money would not exist |
+8rvd9|| The land for the factory could be rented out for 0.4 | yes, −0.4 | this is an **opportunity cost**: the company will lose the rent |
+mu9jy|| Some guests will buy the tea in a store instead of a teahouse: 0.6 | yes, −0.6 | this is **cannibalization**: the new product takes sales from the old one |
+7e6l5|| Market research cost 0.5 last year | no | this is a **sunk cost**: the money will not come back, whatever the decision |
+0ec7s|| Interest on the loan for the factory, 1.5 | no | the discount rate already includes the payment to investors |
+dfon7|The cash flow of the second year is USD $10-0.4-0.6=9$ million.
+9a0pa|The effects of a project on the rest of the company and on other people are called **externalities**. Cannibalization is a negative effect. There are positive ones too: ads for the new tea bring guests to the teahouses. Such money is added.
+n1gi2|!! Do not subtract interest from the cash flows. The discount rate already includes what lenders and shareholders expect. If you subtract interest as well, you count it twice.
+n1xh5|?? Piala is deciding whether to put a coffee bar in a teahouse. Which of these should it count: the barista's pay; part of the teahouse manager's pay, which the company pays anyway; the design of the bar, paid for last month; the profit from tea that the bar's guests will buy?
+gvdcr|=> Count the barista's pay and the profit from tea: without the bar these amounts would not exist.
+0p1v1|=> Do not count the manager's pay, because it will not change, or the design, because it is a sunk cost.
+1er0q|## NPV: how much money the project will add
+ld6vi|Piala's investors expect 10% a year from an investment like this. The lesson [[CF6]] will explain where this rate comes from. Bring each cash flow back to today. Amounts are in USD million:
+7lshm|| Year | Cash flow | Divide by | Worth today |
+7us9b|| **Total** | | | **3.87** |
+j0dd6|The total of the last column is the **net present value** (NPV):
+ckxl3|$CF_t$ is the cash flow of year $t$, $r$ is the required return, and $T$ is the last year. The higher the rate, the lower the NPV.
+xcv23|What does 3.87 million mean? The factory will return the 30 million, give investors their 10% a year, and add another USD 3.87 million in today's money. With 12 million shares, this is about USD 0.32 for each share. So the rule is: **if NPV is above zero, accept the project**, and if it is below zero, reject it.
+eldl8|After the cash flow of 9 you enter 3: this is how many years in a row it repeats. On the screen this is line F02. If all the inflows are the same, the five TVM keys are enough: enter the inflow in `PMT`, calculate `PV`, drop the minus sign from the answer, and subtract the investment.
+046qn|## IRR: what return the project earns
+wltif|At a rate of 14% the factory's NPV falls to USD 0.34 million, and at 15% it becomes negative: −0.45 million. Somewhere in between, NPV equals zero. That rate is the **internal rate of return** (IRR):
+6peei|You cannot solve this formula for IRR directly, so the calculator finds it by trial and error. The cash flows are already entered, and you need only two keys:
+y1na7|The factory earns 14.4% a year, and investors need 10%. The rate that you compare IRR with is called the **hurdle rate**: it is the minimum return. If IRR is above it, accept the project.
+9d4w1|If the company first only pays and then only receives, NPV and IRR give the same answer about a single project. IRR is above the required rate exactly when NPV is above zero.
+bvepy|?? An oven costs USD 2,000 and will save USD 900, 900, and 600 in the first three years. The required return is 9%. Find NPV and IRR. Should the company buy the oven?
+hvxej|=> Enter: `CF` `2ND` `CLR WORK`; `2000` `+/-` `ENTER` `↓`; `900` `ENTER` `↓` `2` `ENTER` `↓`; `600` `ENTER`.
+ly1xi|=> NPV is above zero, and IRR is above 9%. Both methods say: buy.
+6zebg|## When NPV and IRR disagree
+61dx1|There is only one plot of land, and it has room for either the factory or a small workshop. These are **mutually exclusive projects**: you can choose only one.
+1ns1z|| USD million | Invest | Brings in | NPV at 10% | IRR |
+3uk2m|| Factory | 30 | 6, 9, 9, 9, and 13 | 3.87 | 14.4% |
+cdvrs|| Workshop | 10 | 4.5 a year for three years | 1.19 | 16.6% |
+epem1|The workshop has the higher IRR, and the factory has the higher NPV. Choose the factory: USD 3.87 million is more than 1.19. IRR does not see size, and 16.6% on 10 million is less money than 14.4% on 30 million.
+5fuce|They can disagree even when the investments are equal, if the money comes at different times. On the graph both projects cost USD 1,000, but A pays back late and B pays back early. At a rate below 10.2% A is better, and above it B is better.
+x8kf6|NPV is more reliable for one more reason. It assumes that the money received will be reinvested at the required return. IRR assumes that it will be reinvested at the IRR itself, and there may be no more projects that good.
+wysr9|**Independent projects** do not get in each other's way. Accept every one that has an NPV above zero.
+n4ltj|!! **Multiple IRRs**. If the cash flows change sign more than once, there may be several IRRs or none. Take a quarry: −10 million, then +23, then −13.2 to restore the land. NPV equals zero both at 10% and at 20%. Decide by NPV.
+j0wqt|## ROIC: what return the whole company earns
+4nbij|NPV and IRR need a forecast for each project, but an analyst usually sees only the financial statements. From them the analyst calculates the **return on invested capital** (ROIC):
+5min4|**NOPAT** (net operating profit after taxes) is operating profit after tax, $EBIT\times(1-t)$. Interest is not subtracted from it, because the denominator includes the money of both shareholders and lenders. **Invested capital** is debt plus shareholders' equity. Use its average for the year.
+ikqt3|>> Piala's EBIT is USD 13 million, and the tax rate is 20%: $13\times0.8=10.4$ million. Invested capital was 70 million and became 90 million, so the average is 80.
+dv4ct|>> $ROIC=10.4/80=13\%$. Investors expect 10%, so the company creates value.
+8o3lp|| What it shows | how much money the project will add | the project's return | the return on all the money invested |
+vjik3|| Data | a forecast of cash flows | a forecast of cash flows | financial statements |
+x4ic6|| Compared with | zero | the hurdle rate | the cost of capital |
+7fgks|| Weak point | the forecast may be wrong | does not see size, and there can be several | past and average data: a bad project does not show |
+3xiy7|?? Piala will invest another USD 10 million, and NOPAT will rise from 10.4 to 11 million. Is this a good investment?
+r5p3a|=> The new money will earn $(11-10.4)/10=6\%$ a year, but investors expect 10%.
+gbui2|=> The investment is bad, although profit will rise. Growth creates value only if ROIC is above the cost of capital.
+7adt3|## Mistakes that a calculation cannot prevent
+i6r7m|The formulas are right, but the money is lost. The cause is usually one of these:
+0meyu|- **Inertia**. Every department gets as much as last year plus 5%, and nobody compares projects.
+3fo2g|- **Pet projects**, the bosses' favorites. Karim's hotels from the lesson [[CF3]] are checked less strictly than other projects.
+1jtjh|- The goal is earnings per share (EPS) or ROE, not NPV. The 6% investment from the previous section will raise EPS if the company borrows at 5%, but it will make shareholders poorer.
+mzbwz|- There is no comparison with other options. Nobody asked whether it would be better to return the money to shareholders.
+aki7n|- A sunk cost influences the decision: “We have already spent 5 million, so we must finish building.” Only future cash matters.
+hmlkr|- Inflation is only half counted. Cash flows in future prices need a nominal rate, and cash flows in today's prices need a real rate.
+wb7zy|- The company's own money seems free. This is called **source of capital bias**. Profit kept in the company belongs to shareholders, and they expect a return on it.
+ctz6e|- The forecast is too bold: it leaves out part of the shared costs or ignores how competitors will respond.
+fjpws|## The right to change your mind: real options
+14wd4|Piala can rent a place for a new teahouse with the right to leave after a year. If there are few guests, Piala will close it and will not lose money for another four years. The right, but not the obligation, to change a project is called a **real option**.
+7g5k5|| Type | What right it gives | Example |
+ajuhx|| **Timing option** | to wait before starting | build when the price of tea becomes clear |
+hdrxe|| **Sizing option** | to expand the project (**growth option**) or give it up (**abandonment option**) | close the teahouse after a year |
+mab33|| **Flexibility option** | to change the price (**price-setting option**) or the volume and raw materials (**production-flexibility option**) | an oven that runs on both gas and coal |
+nqupi|| **Fundamental option** | the project itself depends on the price of a commodity | an oil well that works only when oil is expensive |
+p1ad2|Subtract what the right costs, and add what it is worth:
+z315p|$NPV_{base}$ is the project without the option, $\text{Cost}_{option}$ is what the company pays for the right, and $\text{Value}_{option}$ is how much money the right will add.
+eo9pw|>> Without the right to leave, the NPV of the teahouse is −USD 0.3 million. A lease with this right costs 0.2 million more, and the right itself will save 0.8 million in losses.
+ojv8x|>> USD $-0.3-0.2+0.8=0.3$ million. With such a lease, Piala opens the teahouse.
+gd6m8|If NPV is above zero even without the option, the project is already profitable, and you do not have to value the option. A free right that you do not have to use cannot make the project worse.
+6iasb|NPV :: NPV=\sum\frac{CF_t}{(1+r)^t} :: accept if NPV > 0; $r$ is the required return
+txmlh|IRR :: \sum\frac{CF_t}{(1+IRR)^t}=0 :: accept if IRR is above the required rate
+92q2s|ROIC :: \frac{NOPAT}{\text{Avg invested capital}} :: compare it with the cost of capital (WACC)
+dd6ph|Project with an option :: NPV-\text{Cost}_{opt}+\text{Value}_{opt} :: subtract the cost of the option, add its value
+jz9i2|NOPAT :: EBIT\times(1-t) :: $t$ is the tax rate; do not subtract interest
+x18qe|Capital allocation :: deciding which projects and payouts a company's money should go to
+vciq2|Post-audit :: a check after the launch: did the cash flows received match the ones promised
+ymo86|Net present value :: the value today of all of a project's cash flows, including the investment
+4v09i|NOPAT :: operating profit after tax, with no interest subtracted
+gmqrv|Pet projects :: projects that the bosses like and so check less strictly than others
+yv20a|Internal rate of return :: the rate at which a project's NPV equals zero
+p03tr|Incremental cash flows :: the company's cash with the project minus its cash without it
+8epet|Timing option :: the right to wait and start the project later
+lgw87|Real option :: the right, but not the obligation, to change a project
+r0qtf|- An NPV above zero means that the project will give shareholders money on top of the required return. Accept such a project.
+ktz32|- The calculation includes only cash that will change because of the project. Count opportunity costs and cannibalization, but not sunk costs or interest.
+3dndx|- IRR is the rate at which NPV equals zero. Compare it with the hurdle rate.
+a3w9u|- Choose between mutually exclusive projects by NPV: IRR sees neither size nor timing.
+zuwel|- If the cash flows change sign more than once, there may be several IRRs. Then NPV decides.
+7mw5x|- $ROIC=NOPAT/\text{Average invested capital}$. If it is above the cost of capital, the company creates value.
+dkt67|- NPV with a real option is NPV without it, minus the cost of the option, plus its value.
+9capz|> The study was paid for last year, and this money will not come back whether the project starts or not: it is a sunk cost. The lost rent is an opportunity cost, and the decline in sales of an existing product is cannibalization. Both appear because of the project, so they are counted.
+kvlhm|> Only one project can be chosen, and what matters to shareholders is how much money it will add: an NPV of 50 is more than 42. An IRR of 18% is higher than 14%, but it is a percentage and does not show how much was invested and for how long.
+l97gi|> `3` `N`; `8` `I/Y`; `200` `PMT`; `0` `FV`; `CPT` `PV` → −515.4194: this is what the inflows are worth today. NPV = 515.4 − 500 = 15.4. You get 100 without discounting, and −23.7 if you put all 600 at the end of the third year.
+mm2sx|> The payment to lenders is already part of the rate used to discount the cash flows. If you also subtract interest from the cash flows, you count it twice, and NPV comes out too low. An adjustment for tax will not fix this.
+lavnj|> The right to stop a project changes its size after it has started. This is an abandonment option, one of the sizing options. A timing option is the right to wait before starting at all. A fundamental option exists where the whole project depends on the price of a commodity, such as oil.
+lf7ej|> The cash flows change sign twice, and NPV equals zero at two rates, 10% and 50%. So decide by NPV, not by IRR. A payback period cannot be negative, and a terminal value is not needed: the project has already ended.
+nxkxw|> ROIC = 36/240 = 15%, and investors need 12%. The company earns more on the money invested than this money costs, so it creates value. 12% is the WACC that ROIC is compared with, not ROIC itself.
+mym1b|> Subtract the cost of the option and add its value: −5 − 3 + 10 = 2. You get 5 if you forget that the option costs money, and −8 if you subtract the cost but do not add the value.
+977oq|> New boilers only keep production at its current level, so this is a going concern project. Expansion would increase output, and regulatory compliance applies when the law requires the replacement.
+a9kq6|> The budget grows out of habit, and nobody checks where the money would bring more: this is inertia. A pet project is one favorite project of the bosses, and a sunk cost error is a decision made because of money that cannot be recovered.
+mpdjh|%% In the last lesson the factory was tested at a rate of 10%. Here you will learn where such a rate comes from and why a company cannot simply borrow more cheap money to lower it.
+uogr7|%+ calculate WACC and explain what it means
+8oicu|%+ say which company can carry more debt and why
+d1d45|%+ explain both Modigliani–Miller propositions with two identical companies and solve a problem with them
+evavz|%+ explain how tax and bankruptcy risk together set the optimal amount of debt
+7rb9z|%+ compare three explanations of why a company chooses debt or shares
+wcacf|%+ tell the optimal capital structure from the target one
+yhlxo|## Where the 10% came from
+96ul3|Two groups have put money into Piala. On the exchange its shares are worth USD 180 million, and its debt is USD 60 million, 240 in total. Shareholders are paid last, so they expect more: 12% a year. Lenders have been promised 5%. The lesson [[EQ12]] will explain how to estimate the return that shareholders expect. Here it is given.
+rjywa|How much must a new project earn to satisfy both groups? At least the average rate. Shareholders have put in three times as much, so their 12% counts three times as much in the average. This rate is called the **weighted-average cost of capital** (WACC). A project that earns less makes investors poorer.
+nnk3x|The mix of debt and equity that finances a company is its **capital structure**. This leads to the main question of the lesson. Debt costs 5%, and equity costs 12%. Why not borrow more and bring the average rate down?
+5ar26|## How to calculate WACC
+pxlin|Interest reduces tax. Piala pays lenders USD $60\times5\%=3$ million, so its profit before tax is 3 million lower. At a tax rate of 20%, it pays the government 0.6 million less. So the debt really costs 2.4 million, which is 4%: $5\%\times(1-0.2)$. This saving is called the **tax shield**. Dividends do not reduce a company's tax, so equity gets no such discount.
+xmd4f|- $w_d$, $w_p$, $w_e$ are the weights of debt, preferred stock, and common stock. Together they equal 1.
+6eu2k|- $r_d$, $r_p$, $r_e$ are the returns that investors expect from each source, and $t$ is the tax rate.
+5tahr|**Preferred stock** pays a fixed dividend. This dividend does not reduce tax, so preferred stock has no factor $(1-t)$. Piala has no such shares, and this part of the formula equals zero.
+6xvk6|>> The weights are $w_d=60/240=0.25$ and $w_e=0.75$.
+rjips|This is the rate that was used to test the factory. It suits projects with the same risk as the whole company. For a riskier business, use a higher rate.
+9kqk5|## Which weights and rates to use
+24aq2|- **Weights come from market values.** On the balance sheet Piala's equity is USD 30 million, but shareholders will give new money at the market price, and the market values the equity at 180 million.
+n6mf8|- **Or they are target weights.** If a company has named the structure it is aiming for, use those weights. If it has not, use its current market weights or the average for similar companies.
+eykhv|- **The cost of debt is today's rate.** This is the yield to maturity: what lenders would ask for now. The coupon on old bonds shows the rates of past years.
+iyxyl|- **Only debt has a tax effect.**
+xh9xs|!! A problem often gives both book values and market values. With book values Piala would have 66.7% debt and a WACC of 6.7% instead of 10%. At such a rate, bad projects would look good.
+si8tr|?? A company's shares are worth 400 on the market and 250 on the balance sheet. Its debt is worth 100. The coupon on the debt is 6%, and the yield to maturity is 8%. Shareholders expect 14%, and the tax rate is 25%. Find WACC.
+z8iqi|=> The market weights are $100/500=0.2$ and $400/500=0.8$.
+lbni6|## Who can carry more debt
+y1yvk|Interest has to be paid even in a bad year. So there is one question: how reliably will the company earn enough to pay it?
+0jlgv|| What to look at | More debt is possible | Less debt is better |
+5co72|| Revenue | steady: water, electricity | jumps up and down: luxury cars |
+d4751|| Fixed costs | low | high: when sales fall, profit disappears quickly |
+3dh2o|| Assets | buildings, land, equipment: good collateral | ideas and people: nothing to pledge |
+qs8ea|| Age | a mature company: cash comes in every year | a start-up: no profit yet |
+b0yby|| Tax | a high rate: a larger tax shield | a low rate |
+e3yyb|| Current debt | almost none | already high: the next loan will cost more |
+juv94|| Debt market | interest rates and risk premiums are low | borrowing is expensive |
+0xua9|| Regulator | does not interfere | limits debt, as it does for banks |
+glty1|The first two rows together are called **business risk**: how much the operating profit of the business itself goes up and down, even without debt. The higher this risk, the less debt the company can carry. The high fixed costs in the second row are the operating leverage from the lesson [[FS12]].
+cbciz|So the structure changes with age. A start-up lives on shareholders' money, a growing company begins to borrow a little, and a mature one takes on more debt and uses it to buy back its own shares.
+wwcbx|## Two identical companies with different debt
+gblws|Let's go back to the main question and start with a simple world. It has no taxes, no fees, and no bankruptcies. An investor borrows at the same rate as a company. Everyone knows the same things and expects the same cash flows. Managers work for shareholders, and the choice of projects does not depend on debt.
+jrk8w|Two identical factories, South and North, earn USD 10 million each every year. South has no debt. North has borrowed USD 50 million at 6%.
+rvbby|| USD million a year | South | North |
+9bwko|| Operating profit | 10 | 10 |
+fgltb|| To lenders | 0 | 3 |
+sm0rf|| To shareholders | 10 | 7 |
+3vv77|| To all investors together | 10 | 10 |
+9de6w|South's shareholders expect 10% a year, so South is worth USD $10/0.10=100$ million, like a perpetuity in the lesson [[QM4]]. How much is North worth? All its investors together get the same 10 million from an identical factory. So all their stakes together are worth the same 100 million: 50 of debt and 50 of equity. Debt decides who gets how much, but it does not change how much is earned.
+kq698|This is **Proposition I** of the economists Modigliani and Miller (MM), without taxes: $V_L=V_U$. $V_L$ is the value of a company with debt (levered), and $V_U$ is its value without debt (unlevered).
+tq2dn|What if North's shares cost more than 50 million? An investor could get the same income for less:
+z2l4v|>> Suppose 10% of North's shares cost USD 5.5 million. They bring in $0.1\times7=0.7$ million a year.
+30nrx|>> 10% of South's shares cost 10 million. An investor puts in 5 million of their own money and borrows 5 million at 6%. They get $0.1\times10-5\times0.06=0.7$ million.
+u4731|The income is the same, but the investor has spent 5 million of their own money instead of 5.5. Everyone will choose the second way, and the price of North's shares will fall to 50 million.
+d2mu4|## Why cheap debt does not lower WACC
+ckgid|North's shareholders have put in USD 50 million and get 7 million a year, which is 14%. South's shareholders get 10%. The extra 4% is payment for risk: interest is paid first, and any fall in profit is borne entirely by shareholders.
+4zs2a|Now take the average: $0.5\times6\%+0.5\times14\%=10\%$, the same as South's. There is more cheap debt now, but shareholders ask for a higher return, just high enough to keep WACC the same. This is **Proposition II** of MM:
+1eu7n|$r_e$ is the return that shareholders expect, $r_0$ is the cost of capital of the same company without debt, $r_d$ is the cost of debt, and $D/E$ is debt divided by equity at market values. The higher $D/E$ is, the higher $r_e$ is.
+auxml|>> North: $10\%+(10\%-6\%)\times50/50=14\%$. The table gave the same result.
+mcfgj|!! “Debt is cheaper, so WACC will fall” is the wrong answer in a world without taxes. $r_e$ rises, and WACC stays the same.
+rj6bp|?? Without debt, the cost of capital is 11%. The company has borrowed at 5%, and now $D/E=0.5$. There are no taxes. Find $r_e$ and WACC.
+98j8x|=> When $D/E=0.5$, debt is one third of all the money, and equity is two thirds: $\frac{1}{3}\times5\%+\frac{2}{3}\times14\%=11\%$. WACC has not changed.
+ogmvf|## What tax changes
+6k5tw|Now add a tax of 20% and leave everything else as it was.
+qhsin|| Profit after interest, before tax | 10 | 7 |
+ht52u|| Tax at 20% | 2 | 1.4 |
+cs7mk|| To shareholders | 8 | 5.6 |
+hqunr|| To all investors together | 8 | 8.6 |
+10hyd|North's investors together get 0.6 million more. This is the tax that North did not pay: $0.2\times3$. If the debt is permanent, the saving repeats every year. It is as reliable as the interest itself, so it is discounted at the cost of debt: USD $0.6/0.06=10$ million. This is the tax rate times the debt, $0.2\times50$:
+9a3s3|$t$ is the tax rate, and $D$ is the debt. This is Proposition I with taxes: the more debt a company has, the more it is worth.
+fl6zv|>> South is worth USD $8/0.10=80$ million, and North is worth USD $80+0.2\times50=90$ million. Of this, 50 is debt and 40 is equity.
+af6bd|The return that shareholders expect also rises with debt, but more slowly: the formula now has a factor $(1-t)$.
+v38lw|>> $D/E=50/40=1.25$, and $r_e=10\%+4\%\times0.8\times1.25=14\%$. Without tax, the same $D/E$ would give 15%.
+c3xsw|>> North's WACC is $\frac{50}{90}\times6\%\times0.8+\frac{40}{90}\times14\%=8.9\%$. It has fallen below 10%.
+nvp94|So the more debt, the better, and 100% is best of all. But no company lives like this: the model still has no bankruptcy in it.
+vc8ft|## How much debt is too much
+t9lqw|The more debt a company has, the more likely it is that in a bad year there will not be enough money for interest. Then come the **costs of financial distress**:
+ij6kg|- Direct costs: lawyers, courts, consultants.
+5f2if|- Indirect costs: suppliers demand money in advance, customers and the best employees leave, good projects are canceled.
+ma2sa|The **static trade-off theory** compares this loss with the tax saving:
+4q23o|PV is the value of these costs today. At first, each new dollar of debt saves more in tax than it adds in risk. Later it is the other way around. The best point is where the benefit of one more dollar of debt equals the harm from it. This is the **optimal capital structure**: the value of the company is the highest, and WACC is the lowest. On the graph a company without debt is worth 100. Move the debt and find the point where the company is worth the most.
+28m5g|## Why a company's actual debt differs from the calculation
+8o008|The choice between debt and equity has other explanations too:
+3q6os|- **Pecking order theory**. Managers know more about the company than investors do. So they start with money that they do not have to explain to anyone: first the company's own profit, then debt, and new shares last.
+z8yuu|- **Signaling**. The market looks for a hint in the decision. If managers sell new shares, they probably think the shares are overpriced, and the price falls. If they borrow to buy back old shares, they must think the shares are cheap and be confident about future cash.
+vgrre|- **Free cash flow hypothesis**. A manager can spend spare cash on hotels, like Karim in the lesson [[CF3]]. Mandatory interest takes the spare cash away and makes the manager count every dollar.
+nbq8z|The **target capital structure** is the percentage of debt that a company tries to keep, for example 20–30%. It does not always match the optimal one: nobody can calculate the exact optimum. And the actual percentage moves away from the target: it changes with the share price, and every issue of securities costs money. So managers wait for a good moment.
+q2fwt|?? A company with almost no debt announced a share issue of USD 100 million. On the same day its shares fell by 4%. How does signaling explain this? What should the company have started with under the pecking order theory?
+bvb0j|=> Investors thought: managers know more than we do, and they are selling because the shares are overpriced.
+gnkl3|=> Under the pecking order theory, with its own profit and then with debt. New shares come last.
+d5gkf|WACC :: w_dr_d(1-t)+w_pr_p+w_er_e :: market or target weights; only debt has a tax effect
+d0tvt|MM I with taxes :: V_L=V_U+tD :: the tax shield equals the tax rate times the debt
+k46k9|MM II without taxes :: r_e=r_0+(r_0-r_d)\frac{D}{E} :: $r_0$ is the cost of capital without debt
+307nv|MM II with taxes :: r_e=r_0+(r_0-r_d)(1-t)\frac{D}{E} :: rises more slowly than without taxes
+pj23r|Capital structure :: the mix of debt and equity that finances a company
+foxbr|Business risk :: how much the operating profit of the business itself goes up and down, even without debt
+xpbwj|Proposition I :: without taxes, the value of a company does not depend on how much debt it has
+wm61q|Proposition II :: the more debt a company has, the higher the return shareholders require
+kn3ol|Static trade-off theory :: the benefit of the tax shield is compared with the costs of financial distress
+sv5ts|Optimal capital structure :: the structure that gives the highest value of the company and the lowest WACC
+dx67g|Weighted-average cost of capital :: the average return that all of a company's investors expect, taking their weights into account
+grrcm|Free cash flow hypothesis :: debt disciplines managers: interest takes away spare cash
+8ys5q|- WACC is the average return that lenders and shareholders expect: $w_dr_d(1-t)+w_pr_p+w_er_e$. Only debt has the factor $(1-t)$.
+40oxi|- Use market or target weights. For the cost of debt, use today's yield to maturity, not the coupon.
+usw3m|- A company with steady revenue, good collateral, and a high tax rate can carry more debt.
+6cwpo|- MM without taxes: the value of the company and WACC do not depend on debt, because $r_e$ rises together with debt.
+xupzf|- MM with taxes: $V_L=V_U+tD$, and WACC falls.
+fruar|- Trade-off: the optimum is where the benefit of a new dollar of debt equals the harm from bankruptcy risk.
+ssyfm|- Pecking order: the company's own profit, then debt, then shares. The market often reads a share issue as a signal that the shares are overpriced.
+b1amj|> The market weights are 30% debt and 70% equity. 0.3 × 6% × (1 − 0.25) + 0.7 × 12% = 9.75%. You get 10.20% if you forget the tax saving on debt, and 9.00% if you take a simple average of 6% and 12% without weights.
+o7en2|> There is more cheap debt, but interest is paid before shareholders get anything, so they require a higher return. Without taxes one exactly offsets the other, and WACC does not change. It starts to fall only when interest reduces tax.
+2kp37|> Managers know more about the company than investors do, and they start with money that they do not have to explain to anyone: the company's own profit. Then they borrow. New shares come last, because the market sees them as a bad sign.
+6t3xo|> The tax shield equals the tax rate times the debt: 0.25 × 400 = 100. The value rises by this saving: 1,000 + 100 = 1,100. You get 1,400 if you add the whole debt, and 1,000 if you forget that interest reduces tax.
+m1ikx|> It pays to borrow while one more dollar of debt saves more in tax than it adds in bankruptcy risk. When the two are equal, the value of the company is the highest. One hundred percent debt would be best only in a world without bankruptcies.
+2jc8n|> WACC is needed for new decisions, so take the rate that lenders would ask for today and subtract the tax saving. The coupon and past interest show the rates of the years when the debt was issued.
+8fpbk|> People pay for water in good years and in bad ones, so there is almost always enough money for interest. The pipes and pumping stations serve as collateral. A start-up has no profit yet, and in a crisis people buy far fewer expensive cars.
+xzoe6|> Managers know more about the company than the market does, and they are more willing to sell shares that they think are overpriced. Investors understand this and lower the price. Interest and the tax shield grow when a company issues debt, not shares.
+797rq|> The weights are based on market values, so they shift with the share price. It is expensive to issue securities every time just to restore the exact weights. The tax shield and the higher return on equity influence the choice of the target itself, not the distance from it.
+oyz0a|> In the MM world an investor borrows at the same rate as a company. So investors can copy the company's debt themselves and will not pay extra for it. Managers there work for shareholders, not to make the company bigger, and there are no bankruptcies.
+qtgof|%% Before calculating anything about a company, an analyst has to say in simple words what it is paid for and why it has money left. Here you will get the words and the numbers for such a description.
+wjlsc|%+ describe a business model: who the customer is, what they get, how they buy, and at what price
+biy03|%+ tell a value chain from a supply chain
+984jd|%+ calculate the contribution margin, the breakeven quantity, and the payback period of a customer
+ea8iv|%+ recognize a pricing method from a description
+48mt6|%+ recognize a type of business model from a description: private label, franchise, platform, and others
+5tr0z|%+ tell a network effect from economies of scale
+2q7ar|## What Piala is paid for
+7t7nm|A typical Piala teahouse has 200 guests a day, and each of them spends USD 5 on average. What are they paying for? Tea at home is cheaper. A guest pays for a place to sit with friends and for the same quality in any part of the city.
+rh328|A **business model** is a short answer to five questions:
+zrfxc|1. Who is the customer?
+gtr6u|2. What do they get, and why do they choose us?
+eu4ln|3. How does the product reach them?
+56kuj|4. How much do they pay, and what for?
+515h6|5. How much is left after costs?
+f8yha|This is not a forecast yet, and it is not a plan for the year. But the answers show what profit depends on and which numbers to check first.
+erq7c|## Customer, offer, channel
+mjdq6|**Customer.** If people buy for themselves, this is **B2C** (business to consumer). If companies buy, this is **B2B** (business to business). A guest in a teahouse is B2C, and a hotel that buys tea wholesale is B2B.
+7yilj|**Offer.** A **value proposition** is the reason why a customer will choose you and not someone else. Anyone can say “We have tasty tea.” But “a place to meet, with the same quality in every part of the city” is a real reason.
+kbqr5|**Channel.** This is the path of the product to the customer:
+atwd5|| Channel | How it works |
+9ldn2|| **Direct sales** | the company sells the product itself: its own teahouse, its own website, its own salespeople |
+dxlky|| **Intermediaries** | the company sells through others: a wholesaler, a store |
+j2ogv|| **Agent** | an intermediary finds a buyer for a commission but does not own the product |
+zdjfr|| **Drop shipping** | a store takes the order and the payment, and the manufacturer ships the product straight to the customer; the store does not need a warehouse |
+njz3y|| **Omnichannel** | the channels are connected: you order in the app and pick up at the teahouse |
+ueitl|The shorter the path, the more money the company keeps. But its own salespeople and locations are expensive, even when sales are low.
+ebwvz|## Value chain and supply chain
+7pkx6|Follow a pack of tea: the plantation, the carrier, Piala's factory, a teahouse, a guest.
+twotd|- A **supply chain** is all of these steps, both the company's own and other companies'. The plantation and the carrier do not belong to Piala.
+zz77p|- A **value chain** is only the steps inside the company: buying, production, delivery to the teahouses, sales, service. For each step, ask what it gives the customer and how much it costs.
+5mcvf|The supply chain shows whom the company depends on. The value chain shows which of its own steps it does better than others.
+t3cdd|?? Piala has only one supplier of tea leaves. But it packs tea at half the cost of its competitors. Which fact is about the supply chain, and which is about the value chain?
+4f9xw|=> The supplier is a link outside the company. This is the supply chain, and it is a risk: if the supplier does not deliver, the factory stops.
+7jz76|=> Packing is the company's own step. This is the value chain, and it is an advantage.
+ad0ix|## How much the company keeps from one guest
+7dzac|**Unit economics** is the revenue and the costs of one unit of a product or of one customer. A guest pays USD 5. The food and dishes for this guest cost USD 2.50: these are variable costs. What is left is USD $5-2.5=2.5$. This is the **contribution margin**: what one sale contributes to covering fixed costs.
+ynku6|Rent, salaries, and electricity for one teahouse cost USD 117,500 a year, no matter how many guests come. How many guests does it need to avoid a loss?
+pv247|$F$ is fixed costs, $P$ is the price, and $V$ is the variable cost per unit. $Q_{BE}$ is the **breakeven quantity**: with this many sales, profit is exactly zero. In the lesson [[EC1]] breakeven was a price, and here it is a number of sales. If the rent is higher, you need more guests. If the gap $P-V$ is wider, you need fewer.
+xoshq|>> $117500/2.5=47000$ guests a year, about 129 a day. In fact 200 come, which is 73,000 a year.
+x3xys|>> The teahouse's profit is USD $(73000-47000)\times2.5=65000$.
+03lmg|If you need a certain profit, add it to fixed costs: $(117500+65000)/2.5=73000$ guests.
+qoqzq|?? Piala sells a tea subscription for USD 15 a month, and each parcel costs it USD 9. The advertising that brings in one subscriber costs USD 30. How many months does it take to earn this money back?
+t96sf|=> Each month one subscriber brings in USD $15-9=6$ above costs. $30/6=5$ months.
+qki0z|=> If subscribers leave after three months, each new one brings a loss, and sales growth will only make it bigger.
+sp1i0|## How prices are set
+k4asb|A price can be based on costs, on the benefit to the customer, or on demand. Here are six methods:
+vt8z9|| Method | How it works | Example |
+hcvks|| **Value-based pricing** | based on the benefit to the customer | software saves a firm USD 10,000 a year and is sold for 3,000 |
+kktfs|| **Cost-based pricing** | costs plus a markup | a pack costs USD 2 to make, the markup is 50%, the price is USD 3 |
+jvtu9|| **Tiered pricing** | the more you buy, the cheaper each unit is | one pack is USD 4, ten or more are USD 3 each |
+tieak|| **Dynamic pricing** | the price changes with time and demand | a ticket gets more expensive as the flight date approaches |
+0jhgp|| **Auction pricing** | bidding sets the price | ad space in search results |
+f235g|| **Penetration pricing** | cheap at first, even at a loss, to win market share | a new delivery service works almost for free for half a year |
+gqsos|Tiered, dynamic, and auction pricing are types of **price discrimination**: different buyers pay different prices for the same product.
+pio59|## When there are several products or someone else pays
+9917k|- **Bundling**. Tea, soup, and flatbread cost less together than separately.
+115tv|- **Razors-and-blades pricing**. The main product is sold almost at cost, and the company makes money on what you have to buy for it. An example is a cheap tea machine with expensive capsules.
+ecra5|- **Optional product pricing**. Extras for the main purchase are sold separately and with a large markup: syrup and honey for tea.
+lzluo|- **Freemium**. The simple version is free, and the full one costs money. An app with recipes is free, and a video course in it is USD 3 a month.
+m6och|- **Hidden revenue**. The user does not pay at all, and someone else does. A newspaper is given away for free, and advertising brings in the money.
+p1kfv|!! To tell freemium from hidden revenue, ask whether any of the users pay. If some of them pay, it is freemium. If none of them pay and an advertiser does, it is hidden revenue.
+cb321|?? A movie theater sells morning tickets at half the price of evening ones. A service stores 5 gigabytes for free and charges for any space above that. A TV channel is free for viewers. Which model does each of them use?
+lsofh|=> The movie theater: dynamic pricing, because the price depends on time and demand.
+phl6i|=> The service: freemium, because some of the users pay.
+m1u3a|=> The TV channel: hidden revenue, because an advertiser pays instead of the viewers.
+r7gri|## When customers pay to use, not to own
+vmqpv|A cup of tea can only be sold. But software, an airplane, or a brand lasts for years, so a company can charge for time or for the right to use it.
+cyxnv|| Model | What the customer gets | What the company gets |
+l304y|| **Subscription** | access for as long as they pay | steady revenue that is easy to forecast |
+e5r4l|| **Leasing** | an item for a period, and then returns it | payments and the item itself, which can be leased out again |
+4bm4c|| **Licensing** | the right to use a brand or a technology | a percentage of sales (**royalty**) with almost no investment |
+unmx5|| **Franchising** | a brand and a ready way of working, but opens the location with their own money | a fee and a percentage of sales; growth without its own money, but quality is harder to control |
+awr1x|| **Fractional ownership** | part of an expensive item, for example one eighth of an airplane | buyers who cannot afford the whole item |
+1ri67|>> A partner has opened a Piala teahouse as a franchise. The partner invested USD 200,000 of their own money, paid a fee of USD 20,000, and gives Piala 5% of sales.
+1mcnl|>> With revenue of USD 365,000 a year, this is USD $365000\times0.05=18250$ every year, and Piala has put none of its own money into the teahouse.
+yrjdl|## Who does what, and what a platform is
+gth14|- **Contract manufacturer** (private label): a factory makes a product, and it is sold under another company's brand. Piala's factory can pack tea for a supermarket with the supermarket's name on the pack.
+259tb|- **Value-added reseller**: buys another company's product and adds something of its own: installation, setup, training.
+w9gzk|- **Platform**: brings together people who need each other. A **marketplace** connects sellers and buyers and takes a commission, but it does not own the goods. An ordinary company, a **linear business**, makes and sells goods itself.
+eh6no|- **Aggregator**: collects the services of many providers and sells them under its own name, like a taxi app.
+5b37d|- **Affiliate marketing**: a website brings a buyer to a seller and gets a commission on the purchase.
+sv0dx|- **Crowdsourcing**: users themselves create the content: reviews, maps, videos.
+fptnn|A platform is strong when it has a **network effect**: each new user makes it more useful for the others.
+dmaq7|- **One-sided**: one group. The more of your friends use a messaging app, the more useful it is to you.
+c61b6|- **Two-sided**: two groups need each other. Buyers attract sellers, and sellers attract buyers.
+4z9lv|!! A network effect means that the benefit to the customer grows. Economies of scale from the lesson [[EC1]] mean that the cost per unit falls. A factory has doubled its output, and a pack of tea now costs it less: these are economies of scale. But a buyer does not benefit when other people drink the same tea: there is no network effect.
+kxrct|## How banks, funds, and exchanges make money
+4hqrw|A financial company does not produce goods, but the first question is the same: what is it paid for?
+g875x|| Company | What it is paid for | When it earns more |
+1not9|| Bank | the **spread**, which is the difference between loan rates and deposit rates, and fees | there are more loans, and they are repaid |
+ygjbc|| Asset manager | a percentage of clients' assets | the market rises and new clients come |
+tz2qy|| Exchange, payment system | a small fee on each transaction | there are more transactions, whatever the price |
+lmwpg|| Insurance company | premiums minus claims, and income from investing the premiums | there are fewer claims |
+70pdz|>> A fund manages USD 500 million and charges 0.8% a year: USD $500\times0.008=4$ million. The market fell by 20%, and assets went down to 400 million. Revenue fell to 3.2 million, although not a single client left.
+rjnp0|Breakeven quantity :: Q_{BE}=\frac{F}{P-V} :: $F$ is fixed costs, $P-V$ is the contribution margin
+kzw1n|Sales for a target profit :: Q=\frac{F+\text{Target profit}}{P-V} :: add the profit you need to fixed costs
+jdlza|Customer payback period :: \frac{\text{Acquisition cost}}{P-V} :: how many months a customer takes to pay back the money spent on winning them
+fp0k6|Business model :: how a company makes money: who the customer is, what they get, how much they pay, and what is left
+mobr2|Supply chain :: the whole path of a product from raw materials to the buyer, including other companies' steps
+khr0v|Value chain :: the steps inside the company itself that create a benefit for the customer
+7flnu|Contribution margin :: the price minus the variable cost per unit
+jox82|Penetration pricing :: a low price at the start, even at a loss, to win market share
+b7rl5|Franchising :: a partner opens a location with their own money under another company's brand and pays for this right
+oum5q|Hidden revenue :: the user pays nothing, and a third party brings in the money
+5pmq2|Drop shipping :: a store takes the order, and the manufacturer itself ships the product to the buyer
+wspy2|Value-added reseller :: buys another company's product and adds installation, setup, or training to it
+923xk|- A business model says who the customer is, what they get, how they buy, how much they pay, and what is left for the company.
+rl5mg|- A value chain is the company's own steps. A supply chain is the whole path of the product, including other companies' steps.
+s1vqs|- The contribution margin is $P-V$. The breakeven quantity is $F/(P-V)$ sales.
+fwyes|- Razors-and-blades: a cheap main product and expensive supplies. Penetration: cheap at the start to win market share. Dynamic: the price changes with demand.
+n4hhz|- With freemium, some of the users pay. With hidden revenue, none of them do.
+7619y|- A subscription gives steady revenue, and a franchise gives growth with other people's money.
+jdz1c|- A network effect raises the benefit to the customer, and economies of scale lower the company's costs.
+t8idy|> The printer is sold with almost no profit, and the company makes money on the cartridges, because the printer does not work without them. Penetration pricing is a low price at the start to win market share, and bundling is several products together at one price.
+xra9h|> Buyers attract sellers, and sellers attract buyers: the two groups make the marketplace more useful for each other. Economies of scale mean a lower cost per unit for the company, not a greater benefit to the customer.
+i00sa|> The seat is the same, but the price changes with time and demand: this is dynamic pricing. In tiered pricing the price depends on how much you buy. In cost-based pricing it depends on costs, and they do not rise as the flight date approaches.
+vspcc|> Each unit leaves 80 − 50 = 30, and this has to cover 60,000: 60,000/30 = 2,000 units. You get 750 if you divide by the full price of 80, and 1,200 if you divide by the variable costs of 50.
+965l9|> The user pays nothing, and a third party, the advertiser, brings in the money. With freemium, some users still pay for the full version. Licensing is a payment for the right to use another company's brand or technology.
+16m9u|> A value chain is the steps inside the company itself, including marketing and sales. The path from raw materials to the buyer, including outside suppliers and carriers, is called a supply chain.
+iykwc|> The factory makes the product, but the brand on the package belongs to the store. A value-added reseller buys a finished product and adds installation or service to it. A franchisor does the opposite: it lets others use its own brand for a fee.
+tpwuw|> The company loses money at first to win customers and market share quickly. In value-based pricing the price depends on the benefit to the customer, and in an auction the buyers themselves set it.
+exxu0|> The store sells in its own name, and the product goes to the buyer straight from the manufacturer, with no warehouse in between. Omnichannel connects several channels of one company. An agent sells in someone else's name and gets only a commission.
+e99k7|> The owner opens a café with their own money but under another company's brand and rules, and pays the chain for this. Leasing is paying for an item taken for a period, and fractional ownership is buying part of an expensive item.
+25mc1|Free float in percent :: 1-\frac{\text{Long-term holdings}}{\text{Shares outstanding}} :: long-term holdings are the stakes of the founder, the state, and other permanent owners

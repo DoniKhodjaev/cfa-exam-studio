@@ -1,12 +1,12 @@
 import { useMemo, useState } from "react";
-import { MODULES, TOPICS, topicOf } from "../lib/content.js";
-import { useStore, setSettings, setLang, exportData, importData, resetAll, getAiKey, setAiKey, dayKey, moduleState } from "../lib/store.js";
-import { buildPlan, currentWeek, todo } from "../lib/plan.js";
+import { MODULES, TOPICS, TOPIC, placeOf } from "../lib/content.js";
+import { useStore, setSettings, setTodo, setLang, exportData, importData, resetAll, getAiKey, setAiKey, dayKey, moduleState } from "../lib/store.js";
+import { buildPlan, currentWeek, skipBasics, todo, todoKey } from "../lib/plan.js";
 import { solveTVM, npv, irr, readNum, readFlows, writeNum } from "../lib/finance.js";
 import { fold } from "../lib/search.js";
 import { MODELS } from "../lib/ai.js";
 import { T, Tex } from "../lib/inline.jsx";
-import { Head, ruDate, plural, dec } from "../ui/bits.jsx";
+import { Head, KeysLegend, ruDate, plural, dec } from "../ui/bits.jsx";
 import { Reminder } from "../ui/Reminder.jsx";
 import { GROUPS, BY_TOPIC, CHECKED, ffLink } from "../lib/courses.js";
 import { EN } from "../lib/t.js";
@@ -19,7 +19,8 @@ export function Formulas() {
   const t = fold(q.trim());
   const groups = useMemo(
     () =>
-      TOPICS.filter((x) => code === "all" || x.code === code)
+      Object.values(TOPIC)
+        .filter((x) => code === "all" || x.code === code)
         .map((x) => ({
           x,
           mods: x.ids
@@ -55,7 +56,7 @@ export function Formulas() {
           <span className="vh">Тема</span>
           <select value={code} onChange={(e) => setCode(e.target.value)}>
             <option value="all">Все темы</option>
-            {TOPICS.map((x) => (
+            {Object.values(TOPIC).map((x) => (
               <option key={x.code} value={x.code}>
                 {x.ru}
               </option>
@@ -93,7 +94,7 @@ export function Formulas() {
                   {list.map((w) => (
                     <div key={w.en}>
                       <dt>{w.en}</dt>
-                      <dd>{w.ru}</dd>
+                      <T as="dd" s={w.ru} />
                     </div>
                   ))}
                 </dl>
@@ -230,12 +231,26 @@ export function Calc() {
 // ---------- План ----------
 export function Plan() {
   const s = useStore();
-  const plan = useMemo(() => buildPlan(s.settings), [s.settings.start, s.settings.exam]);
+  const skip = skipBasics(s);
+  const plan = useMemo(() => buildPlan(s.settings, skip), [s.settings.start, s.settings.exam, skip]);
   const cw = currentWeek(plan);
   const f = (d) => ruDate(d + "T12:00", { day: "numeric", month: "short" });
   return (
     <div className="page">
       <Head title="План до экзамена" sub={`${plan.length} ${plural(plan.length, "неделя", "недели", "недель")}, около 10–12 часов в неделю: чтение урока, тест, тренировка и повторение. Даты меняются в настройках.`} />
+      <section className="card errands">
+        <h2>Дела до экзамена</h2>
+        {todo(s.settings.exam).map((x) => {
+          const key = todoKey(s.settings.exam, x.id);
+          return (
+            <label key={x.id} className="check">
+              <input type="checkbox" checked={!!s.todo[key]} onChange={(e) => setTodo(key, e.target.checked ? 1 : 0)} />
+              <span>{x.text}</span>
+            </label>
+          );
+        })}
+      </section>
+      <KeysLegend />
       <table className="tbl plan">
         <thead>
           <tr>
@@ -259,7 +274,7 @@ export function Plan() {
                 {w.ids.length > 0 && (
                   <span className="keys small">
                     {w.ids.map((id) => (
-                      <a key={id} href={`#/m/${id}`} className={`key k-${moduleState(s, id)}`} title={MODULES[id].ru} aria-label={`${topicOf(id).ru}: ${MODULES[id].ru}`}>
+                      <a key={id} href={`#/m/${id}`} className={`key k-${moduleState(s, id)}`} title={MODULES[id].ru} aria-label={`${placeOf(id)}: ${MODULES[id].ru}`}>
                         {id}
                       </a>
                     ))}
@@ -278,12 +293,6 @@ export function Plan() {
           ))}
         </tbody>
       </table>
-      <h2>Что ещё нужно сделать</h2>
-      <ul>
-        {todo(s.settings.exam).map((x) => (
-          <li key={x}>{x}</li>
-        ))}
-      </ul>
     </div>
   );
 }
@@ -376,7 +385,7 @@ export function Settings() {
         <label className="field">
           День экзамена
           <input type="date" value={st.exam} min={st.start} onChange={date("exam")} />
-          <small>Окно августа 2027 года: 15–22 августа.</small>
+          <small>Level I в 2027 году проводят 11–17 мая, 15–22 августа и 13–19 ноября.</small>
         </label>
         <label className="field">
           Начало подготовки
@@ -493,7 +502,7 @@ export function More() {
   const L = [
     ["#/review", "Повторение", "Журнал ошибок и карточки"],
     ["#/bank", "Разборы сделок", "DSCR, ковенанты, факторинг и другое из банка"],
-    ["#/formulas", "Формулы и термины", "Поиск по всем 10 темам"],
+    ["#/formulas", "Формулы и термины", "Поиск по всему курсу"],
     ["#/figures", "Графики", "Все интерактивные графики из уроков"],
     ["#/calc", "Калькулятор BA II Plus", "Проверка ответов и нужные клавиши"],
     ["#/plan", "План до экзамена", "Недели, модули и дедлайны"],

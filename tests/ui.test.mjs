@@ -46,6 +46,24 @@ test("верный ответ числом не просит назвать пр
   assert.equal(app.$$(".tags").length, 0);
 }));
 
+test("текст урока загружается отдельно: шаги видны сразу, теория следом", withApp({ hash: "#/m/FI6/1" }, async (app) => {
+  const { loadTheory, MODULES } = await app.lib("content");
+  assert.ok(app.$$(".step-bar a").length > 4);
+  await app.act(() => loadTheory("FI6"));
+  const p = MODULES.FI6.blocks.find((b) => b.t === "p").s.replace(/[*$`].*/, "");
+  assert.ok(main(app).replace(/\u00a0/g, " ").includes(p), p);
+}));
+
+test("текст урока не загрузился: сообщение, а тест урока работает", withApp({ hash: "#/m/FI6/1", broken: "05-fixed.txt?theory" }, async (app) => {
+  await app.act(() => new Promise((r) => setTimeout(r, 300)));
+  assert.match(main(app), /Текст урока не загрузился/);
+  const { stepsOf } = await app.lib("steps");
+  await app.go(`#/m/FI6/${stepsOf("FI6").length - 1}`);
+  assert.ok(app.button("Пройти тест"));
+  await app.go("#/m/FI6/all");
+  assert.match(main(app), /Текст урока не загрузился/);
+}));
+
 test("просьба объяснить иначе отправляет введённое число", withApp({ hash: "#/run", saved: { run: run({ kind: "num", input: true, ids: ["g:0:11"], picks: { 0: { x: "987.65", ok: false } } }) } }, async (app) => {
   const real = globalThis.fetch;
   let sent;
@@ -76,7 +94,8 @@ test("сломанная страница показывает сообщени�
 });
 
 test("сломалось меню: сообщение вместо пустого экрана", async () => {
-  const app = await openApp({ hash: "#/plan", saved: { videos: { ролик: null } } });
+  // в старых браузерах у matchMedia нет addEventListener, и меню падает ещё до страницы
+  const app = await openApp({ hash: "#/plan", prepare: (w) => (w.matchMedia = () => ({ matches: false })) });
   try {
     assert.match(app.text(), /Страница не открылась/);
     assert.ok(app.button("Обновить страницу"));
@@ -89,10 +108,6 @@ test("график не загрузился: урок остаётся на м�
   await app.act(() => new Promise((r) => setTimeout(r, 300)));
   assert.match(main(app), /График не загрузился/);
   assert.doesNotMatch(main(app), /Страница не открылась/);
-}));
-
-test("карточка в меню называется по тому, что в ней лежит", withApp({ hash: "#/plan", saved: { videos: { "нет-такого": { m: "QM1", t: 100, d: 500, ts: 5 } } } }, async (app) => {
-  assert.equal(app.$(".resume h2").textContent, "Дальше по курсу");
 }));
 
 test("цвет строки браузера меняется вместе с темой", withApp({}, async (app) => {
@@ -112,7 +127,7 @@ test("в перерыве пробного страница «Практика»
     Se.endSection();
   });
   await app.go("#/practice");
-  const note = app.$(".note").textContent;
+  const note = app.$$(".note").at(-1).textContent;
   assert.match(note, /пробный 2/);
   assert.match(note, /первая сессия сдана/);
   assert.doesNotMatch(note, /осталось/);

@@ -1,247 +1,812 @@
-eif4p|%% The risk of two assets, investor utility and the efficient frontier. Portfolio σ is needed in almost every exam.
-n2ybm|## What history shows
-1l8zf|Small companies > large > corporate bonds > government bonds > bills, both in return and in risk. The distributions of returns have **negative skewness** (rare large falls) and **excess kurtosis** (fat tails). So σ alone is not enough, and liquidity matters too.
-tl0pp|## Attitudes to risk
-wrops|**Risk averse** investors demand a return for risk, **risk neutral** ones look only at return, **risk seeking** ones like risk. Theory assumes the first.
-tt3ei|$A$ is risk aversion: the higher, the more cautious. Return and σ are **decimals**.
-s767f|>> E(R) = 10%, σ = 20%, A = 4: U = 0.10 − 0.5×4×0.04 = 0.02. The same as a guaranteed 2%.
-zku15|An **indifference curve** joins combinations with the same utility; it slopes upward, and the steeper it is, the greater the risk aversion.
-cp4la|## The risk of two assets
-lv932|>> 60% equities (σ 20%), 40% bonds (σ 8%), ρ = 0.2. Variance = 0.0144 + 0.001024 + 0.001536 = 0.01696; σ = 13.0%. The weighted average would be 15.2%.
-sq39e|| ρ | Effect |
-amyb3|| +1 | no diversification, σ = weighted average |
-uli32|| < 1 | σ is **below** the weighted average |
-oldxl|| −1 | a zero-risk portfolio can be built |
-28990|With many equal assets: $\sigma_p^2=\frac{\bar\sigma^2}{N}+\frac{N-1}{N}\overline{Cov}$ → only the **average covariance** remains.
-ah06m|!! Diversification does not lower **return**: it is always a weighted average. Only risk falls. That is the “free lunch”.
-i9g6j|## The efficient frontier
-ndr66|**Minimum-variance frontier**: the lowest risk for each return. **Global minimum-variance portfolio (GMV)**: the leftmost point. **Efficient frontier**: the part of the frontier **above** the GMV.
-6faq3|Add a risk-free asset → a straight line, the **capital allocation line (CAL)**:
-g8f7w|The slope is the **Sharpe ratio**. The best CAL touches the frontier: the **optimal risky portfolio**, one for everyone. After that each investor chooses the share of the risk-free asset (**two-fund separation**): the point where the CAL touches their own indifference curve.
-026ow|>> E(R) = 9%, Rf = 3%, σ = 15%, A = 4 → w* = 0.06/0.09 = 67% in the risky portfolio.
 6bkr8|Utility :: U=E(R)-\tfrac12A\sigma^2 :: decimals, not percentages
 tn93d|Risk of two assets :: \sigma_p^2=w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\rho\sigma_1\sigma_2 :: do not forget the square root
-vgdhy|CAL :: E(R_p)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_p :: the slope is Sharpe
-r2oen|Optimal weight :: w^*=\frac{E(R_i)-R_f}{A\sigma_i^2} :: the share of the risky portfolio
-hzj29|Risk aversion :: a dislike of risk that demands a premium
-1a6ht|Efficient frontier :: the best portfolios at each level of risk
-8v7vz|Global minimum-variance portfolio :: the risky portfolio with the lowest risk
-ghayi|Capital allocation line :: combinations of the risk-free asset and a risky portfolio
-nnq9f|Two-fund separation :: everyone holds one risky portfolio and the risk-free asset
-stlqt|> √(0.0025 + 0.01) = 0.1118. 15% would be with ρ = 1, and 1.25% is the variance.
-f1qmo|> Extra return per unit of total risk.
-t6o7j|> Common risk cannot be diversified.
-5hvuc|> The risky part is the same for everyone.
-kjoez|> Below the GMV there is a portfolio with the same risk and a higher return.
-rr7xm|> Any correlation below one helps.
-43qa4|> Half in the risky one: 2 + 0.5 × 8.
-311m0|> It demands more return per unit of risk.
-iwr27|> Large falls happen more often than under a normal distribution.
-t8bm6|%% CML, SML, beta and four performance measures. It is important to remember which risk is in the denominator.
-8k9oj|If everyone agrees on the forecasts, the best risky portfolio is the **market**. The CAL with the market = **CML**:
-2hr6p|To the left of the market, part is in the risk-free asset (**lending**); to the right, money is borrowed (**borrowing**).
-f2xr2|>> Rf 3%, market 9%, σ_m 15%. Own 100 + a loan of 50: w = 1.5 → E(R) = 12%, σ = 22.5%.
-j0z50|## Two kinds of risk
-ddfmq|**Systematic (market, nondiversifiable)**: interest rates, recession. **Nonsystematic (specific)**: a strike, a lawsuit. The market pays **only** for the systematic one: the other can be removed for free.
-3g74i|About 30 different shares remove most of the specific risk.
-4cs5f|The market's β = 1, the risk-free asset's = 0. A portfolio's β is a weighted average.
-7ne0i|## CAPM and SML
-uxxiu|| X axis | σ (total risk) | **β** (systematic) |
-xdkcl|| What is on the line | only efficient portfolios | **any** fairly priced asset |
-t8mro|| Slope | the market's Sharpe ratio | the market premium |
-52367|A security **above** the SML → **undervalued** (alpha > 0) → buy. **Below** → overvalued.
-808fp|>> Rf 3%, premium 6%, β 1.2 → 10.2% is required. You expect 12% → alpha +1.8%, buy.
-evlvy|CAPM assumptions: investors are risk averse and rational, no costs or taxes, one period, the same expectations, assets are divisible, nobody influences prices.
-ttctd|## Performance evaluation
-wm8sc|| Measure | Formula | Risk | When |
-skrht|| **Sharpe** | $\frac{R_p-R_f}{\sigma_p}$ | total | all the capital is in this portfolio |
-9mfcb|| **Treynor** | $\frac{R_p-R_f}{\beta_p}$ | systematic | part of a larger portfolio |
-4kn7n|| **M²** | $(R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f$ | total | the same ranking as Sharpe, but in percentages |
-dh0z6|| **Jensen's alpha** | $R_p-[R_f+\beta_p(R_m-R_f)]$ | systematic | how much was earned above the CAPM |
-i97c7|!! Rankings by Sharpe and Treynor can differ if a portfolio has a lot of **nonsystematic** risk. An undiversified fund looks good by Treynor and bad by Sharpe.
-58exd|Building a portfolio: add securities with positive alpha; the weight is proportional to $\frac{\alpha_i}{\sigma^2_{\varepsilon i}}$. The **information ratio** = α/σ_ε.
+vgdhy|CAL :: E(R_p)=R_f+\frac{E(R_i)-R_f}{\sigma_i}\sigma_p :: the slope is the Sharpe ratio
+r2oen|Optimal weight :: w^*=\frac{E(R_i)-R_f}{A\sigma_i^2} :: the weight of the risky portfolio
 9fs6u|Beta :: \beta=\frac{Cov(R_i,R_m)}{\sigma_m^2}=\rho\frac{\sigma_i}{\sigma_m} :: the market = 1
-w7qay|CML :: E(R_p)=R_f+\frac{E(R_m)-R_f}{\sigma_m}\sigma_p :: total risk
-eityq|Sharpe :: \frac{R_p-R_f}{\sigma_p} :: an undiversified investor
-ss9bu|Treynor :: \frac{R_p-R_f}{\beta_p} :: a diversified one
-4z5lx|M-squared :: (R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f :: compare with Rm
-3eil0|Jensen's alpha :: R_p-[R_f+\beta_p(R_m-R_f)] :: positive above the SML
-rfot8|Systematic risk :: the risk of the market as a whole, cannot be removed
-1f9st|Nonsystematic risk :: the risk of a single company, can be removed
-hp4o7|Security market line :: the CAPM drawn with beta and return on the axes
-gkc67|Jensen's alpha :: return above the one required by the CAPM
-srmls|> It promises more than its beta requires.
-vrs4y|> Beta is on the SML.
-0jxmw|> All risk matters, not only the systematic part.
-7cqvi|> 10 × 15/25 + 3 = 9%. 1% worse than the market.
-3yr6i|> It can be removed for free.
-gargl|> 14.2% is required.
-ic1eb|> Treynor does not see it, Sharpe punishes it.
-fxti8|%% A qualitative module: the process, types of clients, kinds of funds. One evening of reading.
-33pxo|## Why a portfolio
-6sohs|**Diversification ratio** = σ of an equally weighted portfolio / average σ of the shares: the lower, the better the diversification. A portfolio lowers risk but does not save you from a general fall: in a crisis correlations rise.
-kk46n|## The process
-qhswy|1. **Planning**: understand the client, write the **IPS**. 2. **Execution**: **asset allocation** (the main source of differences in results), security analysis, portfolio construction, trading. 3. **Feedback**: monitoring, **rebalancing**, reporting results.
-4f8d3|## Clients
-kqa4p|| | Horizon | Risk tolerance | Income | Liquidity |
-w2af7|| **Individuals** | varies | varies | varies | varies |
-qds4s|| **DB pension** | long | high | higher for mature plans | low |
-mxwup|| **Endowments, foundations** | very long | high | for payouts (US foundations ≥ 5%) | low |
-t3vnh|| **Banks** | short | low | to pay interest | **high** |
-wiv10|| **Insurance — life** | long | low | — | high |
-m2yod|| **Insurance — P&C** | **short** | low | — | **high** |
-rtrcl|| **Investment companies** | varies | varies | varies | high (redemptions) |
-21brc|| **Sovereign wealth funds** | varies | varies | varies | varies |
-khe1o|**Defined benefit (DB)**: the employer promised a pension, and the investment risk is **the employer's**. **Defined contribution (DC)**: the employee chooses and bears the risk.
-xihz2|>> A company moves from DB to DC: market risk and longevity risk pass to the employees.
-2hiqx|## The industry
-y4oa9|**Active** (beat the index), **passive** (replicate it), **smart beta** (rules and factors). **Traditional** and **alternative** managers. The **buy side** manages money, the **sell side** sells services. Trends: growth of passive, big data, robo-advisers.
-q9z2b|| Product | How it works |
-x4v51|| **Open-end mutual fund** | shares are issued and redeemed at **NAV** at the end of the day; holds cash for redemptions |
-32ewo|| **Closed-end fund** | a fixed number of shares, trades on an exchange at a **premium or discount** to NAV |
-fqg0i|| **ETF** | on an exchange all day, close to NAV thanks to in-kind **creation/redemption**; more tax-efficient |
-2ybnt|| **SMA** | a separate account, the client owns the securities |
-s5arb|| **Hedge fund, PE** | for qualified investors |
-kwnem|A **load fund** charges for entry or exit, a **no-load** fund only for management. Money market funds are short-term and safe.
-jifab|!! A closed-end fund can trade **below** NAV for years; an ETF almost never does.
-akumx|Defined benefit plan :: a pension promised by the employer, who bears the risk
-qg81u|Defined contribution plan :: the employee bears the investment risk
-m2pco|Net asset value :: the value of a fund's assets per share
-4z0rm|Separately managed account :: an account whose securities belong to the client
-1o71a|Smart beta :: passively following factor rules
-bp165|> A contribution is promised, not a pension.
-20094|> Claims come unexpectedly and soon.
-ztibh|> The last one is an ETF.
-d5jqc|> Together with monitoring and reporting.
-8jdbl|> Redemption is paid in securities, not in cash.
-81zsz|> The horizon is practically infinite.
-tozox|> The portfolio's σ becomes smaller relative to the average.
-h10tu|> Depositors may need their money tomorrow.
-32sax|> A no-load fund charges only a management fee.
-9a5lv|> Minimal costs and tracking error.
-i4ckz|%% A written agreement with the client: goals, risk tolerance, constraints. A common question is a conflict between willingness and ability.
-ihxqd|An **investment policy statement** is written before investing starts. It protects both sides. Sections: a description of the client, purpose, duties of the parties, procedures, **objectives**, **constraints**, guidelines, evaluation and benchmark, appendices (**SAA** and **rebalancing policy**). It is reviewed regularly and when circumstances change.
-03ydf|## Objectives
-jav2w|**Risk objectives**: **absolute** (“lose no more than 5% in a year with 95% probability”) or **relative** (“tracking error ≤ 2% to the index”).
-4f9gg|**Return objectives**: absolute (“7% nominal”, “inflation + 3%”) or relative (“beat the index by 1%”). The return objective must be **consistent** with the risk.
-8ng6o|## Risk tolerance
-v9r41|| | **Ability** | **Willingness** |
-3f1u0|| Depends on | horizon, wealth, obligations, stability of income | psychology, experience, views |
-9dv5x|| How to find out | figures | a questionnaire, a conversation |
-tp7zf|| Ability | Willingness | What to do |
-hz50p|| Above | Below | take the **lower** one but explain the consequences to the client |
-td3dw|| Below | Above | take the **lower** one: ability is the limit |
-c2byb|>> A doctor, 35, with a large income, wealth and low expenses has high ability. “I can't sleep if the account falls” means low willingness. Result: below average + education.
-4zbej|!! The **lower** of the two decides. You may not talk a client into more risk than they are ready to accept.
-30r5s|## Constraints: TTLLU
-hv6ny|- **Time horizon**: the longer, the more risk is possible. - **Tax**: type of account, rate. - **Liquidity**: large expenses coming soon. - **Legal and regulatory**: trusts, insiders, limits. - **Unique**: religion, **ESG**, a concentrated position.
-pzsht|**ESG approaches**: negative screening (exclusion), positive / best-in-class, ESG integration, thematic, engagement/active ownership, impact investing. They can narrow the set of securities and change the benchmark.
-hpxrg|## Construction
-i990f|1. **Capital market expectations**: returns, σ, correlations. 2. **Asset classes**: correlation is high within a class and low between classes. 3. **Strategic asset allocation (SAA)**: long-term weights from the IPS and expectations. 4. **Risk budgeting**: how much risk and where. 5. **Tactical asset allocation (TAA)**: a temporary deviation. 6. **Security selection**.
-150el|**Rebalancing** brings the weights back, by calendar or when they leave a corridor.
-wiawl|**Core–satellite**: the core is passive and cheap, the satellites are active. Fewer fees and offsetting trades.
-gu2of|$$\text{Result}\approx\text{SAA (systematic risk)}+\text{TAA}+\text{Selection}$$
-j48x9|Investment policy statement :: a written document on the client's objectives and constraints
-fh25e|Ability to take risk :: the objective capacity to bear losses
-2rr00|Willingness to take risk :: the psychological readiness for losses
-r8fpn|Strategic asset allocation :: long-term allocation across classes
-1mdam|Tactical asset allocation :: a temporary deviation based on a forecast
-fksx2|Core–satellite :: a passive core and active additions
-xsp06|> The lower of the two + education.
-jueua|> It compares with a benchmark.
-61lbf|> The others are about willingness.
-fmc2j|> Rebalancing, on the contrary, returns to the policy.
-bbfhb|> A known outflow of money.
-ahccs|> Then allocation between them gives diversification.
-vtrmp|> Best-in-class picks the best within an industry.
-e9wsn|> For example, an inheritance, a divorce, retirement.
-1v6en|> Most of it is a cheap index.
-lu8xv|> The rules of the trust are binding.
-7ix3l|> No comparison with a benchmark.
-a0gpd|%% Fifteen errors and one question: “what does the example describe?”. Learn them by key words.
-41yad|## Two groups
-tbgne|**Cognitive errors** are failures of logic and statistics; they are **treated** with information and calculation. **Emotional biases** are feelings; usually you **adapt** to them because they are hard to correct.
-65545|| Error | Sign |
-apu0k|| **Conservatism** | updates a forecast too slowly when new data come |
-xv5m5|| **Confirmation** | looks only for what confirms the opinion |
-bc3n7|| **Representativeness** | judges by a stereotype: **base-rate neglect**, **sample-size neglect** |
-4g7pn|| **Illusion of control** | believes they influence chance; trades too often |
-zd31j|| **Hindsight** | “I knew it all along” |
-fdkas|| **Anchoring and adjustment** | tied to the first number (the purchase price) |
-1ys44|| **Mental accounting** | money in separate “envelopes”, the portfolio is not seen |
-4hic0|| **Framing** | the answer depends on the wording: “lose” or “earn” |
-kwl8f|| **Availability** | judges by what is easily recalled (advertising, news) |
-1bkre|| **Loss aversion** | a loss hurts more than a gain pleases; **disposition effect**: sells winners, keeps losers |
-cnezn|| **Overconfidence** | overrates their knowledge, diversifies little; **self-attribution**: successes are mine, failures are the market's |
-n5to1|| **Self-control** | spends now, does not save |
-kwhre|| **Status quo** | changes nothing |
-3bfdm|| **Endowment** | what is mine seems more valuable |
-ef65g|| **Regret aversion** | afraid of a mistake: too cautious or follows the crowd (**herding**) |
-vca2e|>> “I won't sell my father's shares, although they are 70% of my portfolio” is **endowment**. “I'll sell when it gets back to 100, what I paid” is **anchoring** plus **loss aversion**.
-r1yd7|!! Status quo: simply does not change. Endowment: does not change because **what is mine** is worth more. Regret: does not change out of fear of being **wrong**. Look for the reason in the text.
-kb64y|Conservatism underweights new information, representativeness overweights it.
-sfpxp|## Market anomalies
-evl5e|**Momentum**: herding and availability. **Bubbles**: overconfidence, confirmation, regret. **Value**: the **halo effect**, a good company's share is overrated too; **home bias**, people buy what is familiar.
-uc2t3|The cure: an IPS, rebalancing rules, a checklist, a written record of the reasons for a decision, a view of the whole portfolio.
-n8w58|Representativeness bias :: judging by a stereotype and a small sample
-nifwd|Anchoring bias :: being tied to an initial number
-6y90y|Disposition effect :: selling winners early and holding losers for long
-p1oxx|Mental accounting :: keeping money in separate “envelopes”
-hg0lq|Endowment bias :: what is mine seems worth more than what is not
-covbc|Regret-aversion bias :: doing nothing for fear of a mistake
-zc6z9|> Emotions are hard to correct, so you adapt to them.
-x8wkm|> Holding on to the previous opinion.
-e1vug|> Correlations between the “envelopes” are forgotten.
-hdawm|> The reason is ownership.
-wyrgh|> Part of overconfidence.
-2t8zi|> What is easily recalled seems frequent.
-281dt|> Base-rate and sample-size neglect.
-qtpyu|> Simple inertia, without attachment.
-apu1y|> Being wrong together with everyone hurts less.
-rawpp|> The wording changes, not the content.
-ew0jg|%% Not avoiding risk but choosing it consciously. Terms, governance and four ways to modify risk.
-8xuin|## The essence
-pmyq3|**Risk management** is the process in which an organization decides **how much** risk it wants, measures how much it has, and brings the two together. The goal is not minimum risk but **maximum value** at an acceptable level of it.
-r39iz|**Risk exposure** is how open an organization is to risk.
-926om|## Framework
-2pog5|**Governance** → identification and measurement → infrastructure → policies and processes → monitoring, mitigation, management → communication → strategic analysis.
-0nnkl|- **Risk governance**: top-down, from the board of directors. It sets the **risk tolerance**. A **CRO** and a risk management committee help. **Enterprise risk management** looks at the whole organization rather than at departments.
-0metr|- **Risk tolerance**: how much you are ready to lose and where you are not ready at all. Decided **before** a crisis.
-ubynp|- **Risk budgeting**: allocate the acceptable risk across assets and strategies by their characteristics (VaR, beta, duration). Even a simple budget forces you to weigh trade-offs.
-92ops|>> The board decided: annual VaR ≤ 5% of capital. The budget: 60% of risk to equities, 25% to credit, 15% to currency. The equity manager has used it all → a new trade only in place of an old one.
-1tx6l|## Sources of risk
-cn22b|| Financial | Nonfinancial |
-iw6q1|| **Market**: rates, prices, exchange rates | **Settlement**, **legal**, **compliance** |
-a4ju5|| **Credit**: a counterparty does not pay | **Model**: an error in a model, **tail risk**: underestimated tails |
-zh6kc|| **Liquidity**: cannot sell without a discount | **Operational**: people, systems, fraud, cyber |
-5wdka|| | **Solvency**: the money ran out |
-y7t15|For an individual: **mortality** (dying early) and **longevity** (the money ran out first).
-oomxe|Risks **interact**: a market loss → a margin call → liquidity → default. Together they are worse than their sum.
-gu1o4|**Wrong-way risk**: the counterparty's probability of default rises together with what it owes you.
-d8g1t|## How to measure
-h843q|σ, **beta**, **duration**, **delta / gamma / vega / rho**, **VaR**, **CVaR** (the average loss beyond VaR), **stress testing**, scenarios.
-3h41s|**VaR** has three parts: an amount, a probability, a period. “A 1-day 5% VaR of 3 million” means that on 5% of days the loss is **at least** 3 million.
-387u6|!! VaR is the **minimum** loss in the worst cases, not the maximum. The most common trap of the section.
-spjnw|## How to modify it
-h8lal|| Method | Example |
-valn4|| **Avoid / prevent** | stay out of the market |
-lo5ib|| **Accept** | **self-insurance**: a reserve; diversification |
-4epuf|| **Transfer** | **insurance**, a surety bond |
-emr18|| **Shift** | **derivatives** change the distribution of outcomes |
-62fvz|The choice depends on costs and benefits.
-ngi4c|Risk governance :: a system of decisions on risk that starts with the board
-rv1zm|Risk tolerance :: the acceptable level of losses
-2f6xt|Risk budgeting :: allocating acceptable risk across activities
-9wv2b|Value at risk :: the minimum loss over a period with a given probability
-by3vm|Wrong-way risk :: counterparty risk rises together with what it owes
-9ddt2|Self-insurance :: consciously accepting a risk with a reserve
-egy0e|> Without risk there is no return.
-aipza|> The minimum loss in the worst 5%.
-y0nwp|> Shifting means derivatives.
-qjtor|> Top-down.
-stjf9|> People, processes, systems.
-vcoio|> A budget, only in units of risk.
-zxijg|> Mortality is dying too early.
-jnmtt|> The risk is accepted consciously.
-6b440|> Together they are worse than separately.
-f2p41|> Otherwise offsets and concentration are not visible.
+sz2hl|%% A portfolio's return is the weighted average of the returns of its parts, but its risk is usually lower than the weighted average of their risks. Here you will calculate how much lower, and learn to choose a portfolio for a particular person.
+l9ucq|%+ compare asset classes by return, risk and liquidity
+sba80|%+ calculate the mean, variance, covariance and correlation from past annual returns
+ldwtd|%+ find the risk of a two-asset portfolio and explain how correlation changes it
+epfsj|%+ describe the efficient frontier, the lowest-risk portfolio and the CAL on a graph
+23qp8|%+ compare portfolios by utility for people with different attitudes to risk
+pbu6h|%+ choose the weight of the risky portfolio on the CAL
+i5fq8|## Which mix of two funds to buy
+d8cyg|You have USD 10,000 and a choice of two funds. The stock fund earns 11% a year on average, but in a bad year it loses more than 10%. The bond fund earns 5% but swings far less. You can buy one of them or mix the two in any proportion.
+tn2yp|All your investments together are a **portfolio**. The fraction of the money in each one is its **weight**. You choose a mix in three steps:
+xvxw7|1. Calculate the return and risk of every mix.
+hiol4|2. Drop a mix if another one earns more at the same risk.
+sj6q6|3. From the rest, take the one whose risk suits you.
+mbprl|The first two steps are pure calculation, so everyone gets the same answer. The third depends on the person. Risk here means the standard deviation $\sigma$: how far the return usually strays from its average.
+8xgsc|You met the basics in the lesson [[QM8]]. Here the same calculation uses returns from past years, and at the end you will choose a portfolio for a particular person.
+xgtty|## What different assets earned in the past
+oah63|This is the US market over roughly the last hundred years. The numbers are heavily rounded:
+oqs5k|| Asset class | Average return per year (geometric) | σ |
+007vx|| Small-company stocks | 12% | 32% |
+6j4c0|| Large-company stocks | 10% | 20% |
+71u29|| Long-term corporate bonds | 6% | 8% |
+5hg3t|| Long-term government bonds | 5–6% | 10% |
+2cddr|Those who took more risk earned more on average. This is the **risk–return trade-off**. There is one exception: government bonds swung a little more than corporate bonds but did not earn more. Inflation was also about 3% a year, so Treasury bills preserved the purchasing power of money but hardly increased it.
+pm09x|There are things that $\sigma$ does not show:
+s0qej|- **Excess kurtosis**: stocks have extreme results more often than a normal distribution predicts. **Negative skewness**: the largest deviations are more often downward. Both are clearest in daily and monthly data (see the lesson [[QM5]]).
+j47xv|- **Liquidity**: small-company stocks and securities from emerging markets are harder to sell. Their bid–ask spread is wider, and a large order moves the price.
+wy3mz|A past average is only an estimate of the **expected return**.
+65py1|## Risk and correlation from past years
+sppdl|Take four years of these two funds. A deviation is the year's return minus the average.
+rnsxn|| Year | Stocks, % | Bonds, % | Deviations | Their product |
+oycvd|| 1 | 13 | 9 | 2 and 4 | 8 |
+630l2|| 2 | −11 | 9 | −22 and 4 | −88 |
+g6bfu|| 3 | 37 | 9 | 26 and 4 | 104 |
+z8w35|| 4 | 5 | −7 | −6 and −12 | 72 |
+scqbh|The averages are $(13-11+37+5)/4=11\%$ and $(9+9+9-7)/4=5\%$.
+7yfas|**Variance** is the average squared deviation. For stocks it is $(2^2+22^2+26^2+6^2)/3=400$, for bonds $(4^2+4^2+4^2+12^2)/3=64$. The square root of the variance is $\sigma$: 20% and 8%. Divide by 3, not by 4: for a sample you use $n-1$.
+8zrat|**Covariance** is the average product of the deviations: $(8-88+104+72)/3=32$. The plus sign means that on average the two funds deviate in the same direction. The number 32 does not tell you how strong the link is, so you divide it by both $\sigma$ values. The result is the **correlation**, which always lies between −1 and +1:
+vtbdo|KK `2ND` `DATA` `2ND` `CLR WORK`, then the pairs: `13` `ENTER` `↓` `9` `ENTER` `↓` and so on for every year; `+/-` makes a number negative. `2ND` `STAT`, LIN mode (`2ND` `SET` changes it), then `↓`: $\bar x=11.0000$, $S_x=20.0000$, $\bar y=5.0000$, $S_y=8.0000$, $r=0.2000$. You will also see $\sigma_x=17.3205$: there the sum is divided by 4. For a sample, use $S_x$.
+clz6q|!! In percentages the variance of stocks is 400, in decimals it is $0.2^2=0.04$. Do not mix the two in one formula.
+mki9q|## How to calculate the risk of a mix
+0luzf|Put 60% in stocks and 40% in bonds. The expected return is the weighted average: $0.6\times11\%+0.4\times5\%=8.6\%$. The same average for risk, $0.6\times20\%+0.4\times8\%=15.2\%$, is too high. In the second year stocks fell and bonds rose, so the deviations partly canceled each other out. The third term of the formula allows for this:
+oi7vw|Here $w$ stands for the weights, $\sigma_p$ is the risk of the portfolio, and $\rho\sigma_1\sigma_2$ is the covariance, which a question may give you directly.
+6qm30|>> Stocks: $0.6^2\times0.2^2=0.0144$. Bonds: $0.4^2\times0.08^2=0.001024$.
+i4rik|>> Third term: $2\times0.6\times0.4\times0.2\times0.2\times0.08=0.001536$.
+07n4j|>> The sum, $0.01696$, is the variance. Its square root is $\sigma_p=13.0\%$, which is 2.2 percentage points below the weighted average.
+2rt3e|KK It is shorter in percentages: $w_1\sigma_1=12$, $w_2\sigma_2=3.2$. `12` `x²` `+` `3.2` `x²` `+` `(` `2` `×` `0.2` `×` `12` `×` `3.2` `)` `=` → 169.6000, `√x` → 13.0231
+6xea9|?? Check the formula. From the table in the previous section, find the return of the mix in each year, then the $\sigma$ of those returns.
+zh37s|=> First year: $0.6\times13+0.4\times9=11.4\%$. Then −3.0%, 25.8% and 0.2%. The average is 8.6%.
+tfkgb|=> The deviations are 2.8, −11.6, 17.2 and −8.4, and their squares add up to 508.8. Divide by 3: 169.6. The square root is 13.0%, just as the formula says.
+bbgxl|!! Did you get 1.7%? That is the variance, 0.01696: you forgot to take the square root.
+f34yy|## How correlation changes risk
+dz5m5|Keep the 60/40 weights and change only $\rho$. The first two terms always add up to 0.015424, and the third equals $2\times0.6\times0.4\times\rho\times0.2\times0.08=0.00768\rho$.
+fg5q9|| ρ | Third term | Variance | Portfolio σ |
+39vxx|- At $\rho=+1$ the risks add up: $0.6\times20\%+0.4\times8\%=15.2\%$. This is the weighted average, so mixing did not help.
+r3slp|- At any $\rho$ below +1 the risk is lower than the weighted average. This is **diversification**. Investors look for low correlation in other asset classes, industries and countries.
+g1xqt|- At $\rho=-1$ one risk is subtracted from the other: $0.6\times20\%-0.4\times8\%=8.8\%$. If $w_1\sigma_1=w_2\sigma_2$, no risk is left at all. The weight you need is $w_1=\frac{\sigma_2}{\sigma_1+\sigma_2}$, here $8/28=28.6\%$ in stocks.
+vbwqv|!! Correlation changes only the risk. The expected return is the same in every row: 8.6%.
+g5mnv|## A portfolio of many securities
+x1lqr|Now the portfolio holds many stocks with equal weights instead of two funds. Each stock has $\sigma=40\%$, and the correlation between any two is 0.25.
+hv14y|| Stocks in the portfolio | 1 | 10 | 30 | 100 |
+q7uby|| Portfolio σ | 40.0% | 22.8% | 21.0% | 20.3% |
+tly2l|The first ten stocks remove almost half of the risk. The next ninety remove only 2.5 percentage points. The risk never reaches zero, and the formula shows why:
+zo3zd|Here $N$ is the number of securities, $\bar\sigma^2$ is their average variance, and $\overline{Cov}$ is the average covariance between pairs. As $N$ grows, the first term disappears and the fraction $\frac{N-1}{N}$ gets close to one. What remains is the average covariance.
+mwm9y|>> The average covariance is $0.25\times0.4\times0.4=0.04$. For ten stocks the variance is $0.16/10+0.9\times0.04=0.052$, and its square root is 22.8%.
+cxn47|>> However many stocks you add, the risk will not fall below $\sqrt{0.04}=20\%$.
+6hd7h|?? Each stock has $\sigma=30\%$, and the correlation between any two is 0.5. What risk will the portfolio get close to if you add very many stocks?
+jurb9|=> The average covariance is $0.5\times0.3\times0.3=0.045$.
+tb56y|=> Only this remains: $\sqrt{0.045}=21.2\%$. A single stock carried 30%.
+4jdz9|## The efficient frontier
+khmfy|Go back to a correlation of 0.2 and use the same formula with different weights:
+ertmq|| Weight of stocks | Return | σ |
+v9ebu|Compare the first and third rows: the risk is the same, but the returns are 5% and 6%. Holding only bonds is a poor choice.
+tecc3|Plot the points on a graph, with risk $\sigma$ on the horizontal axis and expected return on the vertical axis. You get a curve that bulges to the left.
+6kzph|- **Minimum-variance frontier**: the whole curve. It shows the lowest risk for each level of return.
+9dquy|- **Global minimum-variance portfolio** (GMV): the leftmost point of the curve, with the lowest risk of all. Here it has 8% in stocks and $\sigma=7.8\%$ (the formula for the weights is in the lesson [[QM8]]).
+cj987|- **Efficient frontier**: the part of the curve from the GMV upward. Any portfolio below the GMV can be replaced by the one directly above it, with the same risk and a higher return. The further right you go, the less return each extra point of risk adds.
+h0he0|When there are many assets, some portfolios also lie to the right of the curve, but the curve gives a higher return at the same risk. No portfolios lie to the left of the curve or above it: you cannot build them from these assets.
+5fmmi|## The risk-free asset and the CAL
+golda|Add a risk-free deposit at $R_f=3\%$. It has $\sigma=0$. Suppose a risky mix of many securities earns 9% and has a variance of 0.02 ($\sigma=14.14\%$). Its weight is $w$, and the rest of the money is in the deposit. Only one term is left in the risk formula, so $\sigma_p=w\sigma_i$.
+1ec6e|| w | Return | σ |
+8m7s2|A weight of 150% means that part of the money is borrowed. For every USD 100 of your own you borrowed another 50 at the same 3% and put it all into the mix: $1.5\times9\%-0.5\times3\%=12\%$. Borrowing at more than 3% is covered in the lesson [[PC2]].
+xdk9u|Each extra 50% of weight adds 3 percentage points of return and 7.1 of risk, so all these portfolios lie on a straight line. This is the **capital allocation line** (CAL):
+smwgr|The subscript $i$ marks the risky mix and $p$ the whole portfolio. The line starts at $R_f$ on the vertical axis. Its slope is the **Sharpe ratio**, the extra return for each unit of risk: $(9-3)/14.14=0.42$.
+2mfal|You can draw a line from $R_f$ through any risky portfolio. The best line is the steepest one, which just touches the efficient frontier. The point where they touch is the **optimal risky portfolio**. Portfolios below this line are worse, because the line gives a higher return at the same risk. There are no portfolios above it.
+g3783|?? $R_f=2\%$, and the risky portfolio earns 10% with $\sigma=16\%$. What return should you expect if you want a risk of 12%?
+nc06h|=> The weight of the risky portfolio is $12/16=75\%$.
+7xxzw|=> The return is $2\%+0.75\times(10\%-2\%)=8\%$.
+lbk3l|## How much risk an investor will accept
+jtihh|Imagine two jobs. One pays USD 500 every week. The other pays 100 or 900 with equal chances. On average they pay the same. If you would take the second job only for extra pay, you are **risk averse**: you dislike risk. If you do not mind which one you get, you are **risk neutral**. If you like the second one more, you are **risk seeking**. Portfolio theory assumes the first case, **risk aversion**.
+gp7se|Investors compare portfolios by **utility**. This is a number. The higher it is, the better the portfolio is for that investor:
+utl7b|$A$ is the risk aversion coefficient. A risk-averse investor has $A>0$: variance lowers utility, and the larger $A$ is, the bigger the drop. A risk-neutral investor has $A=0$, and risk does not matter. A risk-seeking investor has $A<0$, and risk raises utility. Use decimals, not percentages.
+3gx7g|| Utility | $A=1$ | $A=4$ | $A=8$ |
+w0qaw|| Deposit at 3% | 0.030 | 0.030 | 0.030 |
+cm9av|| Bonds | 0.047 | 0.037 | 0.024 |
+tgdrk|| 60/40 mix | 0.078 | 0.052 | 0.018 |
+noav0|| Stocks | 0.090 | 0.030 | −0.050 |
+j2iyt|For the mix at $A=4$, $0.086-0.5\times4\times0.01696=0.052$. This investor values it the same as a guaranteed 5.2%. The deposit has $\sigma=0$, so its utility equals its rate. The best choice is different for each investor: stocks at $A=1$, the mix at $A=4$, the deposit at $A=8$.
+a30um|?? A portfolio earns 8% with $\sigma=12\%$. What will an investor with $A=6$ choose: this portfolio or a deposit at 3%?
+psxb9|=> Portfolio: $0.08-0.5\times6\times0.12^2=0.037$.
+5ovpo|=> Deposit: 0.030. That is less, so the investor chooses the portfolio.
+fjkf1|An **indifference curve** joins portfolios with the same utility. At $A=4$ the deposit and the stocks lie on the same curve, because both have a utility of 0.030. The curve goes up and to the right: more risk requires more return. The larger $A$ is, the steeper the curve. For a risk-neutral investor it is horizontal. For a risk-seeking investor it slopes downward: they accept a lower return to get more risk. The higher the curve, the greater the utility.
+pg58l|## Which point on the CAL to choose
+zodq8|If everyone has the same forecasts, the optimal risky portfolio is the same for everyone. The attitude to risk decides only how much of it each investor holds. The rest goes into the risk-free asset. This is **two-fund separation**. The weight that gives the highest utility is:
+f18a1|The larger the extra return $E(R_i)-R_f$, the higher the weight. The larger the risk or $A$, the lower the weight.
+psz5m|>> Our risky mix at $A=4$: $w^*=(0.09-0.03)/(4\times0.02)=75\%$, and the rest is in the deposit.
+7l73h|>> The return is $3\%+0.75\times6\%=7.5\%$, and the risk is $0.75\times14.14\%=10.6\%$.
+wj3vl|On the graph this is the **optimal investor portfolio**: the point where the CAL touches the highest indifference curve the investor can reach.
+7f2ns|?? The forecasts are the same, but $A=2$. What will the investor do?
+ko4ia|=> $w^*=0.06/(2\times0.02)=150\%$. The investor borrows an amount equal to half of their own money at 3% and buys more of the same risky portfolio.
+faae2|=> The return is $3\%+1.5\times6\%=12\%$, and the risk is 21.2%. The Sharpe ratio is still 0.42. Check it on the graph.
+1w284|!! Do not confuse them: the optimal risky portfolio is the same for everyone, but each investor has their own optimal investor portfolio.
+upat8|Correlation from covariance :: \rho_{12}=\frac{Cov(R_1,R_2)}{\sigma_1\sigma_2} :: from −1 to +1
+j00ha|Portfolio of N equal weights :: \sigma_p^2=\frac{\bar\sigma^2}{N}+\frac{N-1}{N}\overline{Cov} :: when N is large, only the average covariance remains
+b1qks|Zero risk at ρ = −1 :: w_1=\frac{\sigma_2}{\sigma_1+\sigma_2} :: the weight of the first asset
+dz3p6|Risk aversion :: a dislike of risk: the investor demands a higher expected return for taking more of it
+co1id|Efficient frontier :: the portfolios of risky assets with the highest return at each level of risk
+1jl49|Global minimum-variance portfolio :: the mix of risky assets with the lowest risk of all
+2qx3l|Capital allocation line :: the straight line that holds all mixes of the risk-free asset and a risky portfolio
+ojczh|Two-fund separation :: everyone holds the same risky portfolio, and the attitude to risk decides only its weight
+z4kbl|Risk–return trade-off :: on average, those who accept more risk earn more
+adjhn|Minimum-variance frontier :: the portfolios with the lowest risk for each level of return
+4tn6y|Optimal risky portfolio :: the mix of risky assets at the point where the steepest CAL touches the efficient frontier
+omk1j|Utility :: the number investors use to compare portfolios: the return minus a penalty for risk
+3zu9s|Indifference curve :: a line on the graph where all portfolios have the same utility for the investor
+259p7|Optimal investor portfolio :: the point where the CAL touches the highest indifference curve within reach
+38dvi|- The expected return of a portfolio is a weighted average. Its risk equals the weighted average only at a correlation of +1. At any lower correlation the risk is smaller.
+vwrvc|- The risk of two assets is the square root of a sum of three terms. The third contains the correlation: the lower it is, the lower the risk.
+nuvnu|- The more securities you hold, the closer the portfolio variance gets to the average covariance. Diversification cannot remove what is left.
+aa5jr|- The efficient frontier runs from the GMV upward. For any portfolio below the GMV there is another one with the same risk and a higher return.
+n3rwf|- With a risk-free asset, the best portfolios lie on the steepest CAL. Its slope is the Sharpe ratio.
+kbwj1|- With the same forecasts everyone holds the same risky portfolio, but its weight $w^*=\frac{E(R_i)-R_f}{A\sigma_i^2}$ differs from person to person: the larger $A$, the lower the weight.
+0iuzr|> At a correlation of 0 you add the squares: 0.5² × 0.10² + 0.5² × 0.20² = 0.0125, and the square root is 11.2%. The average of the two risks, 15%, is right only at a correlation of +1. 1.25% is the variance, before taking the square root.
+v4kqw|> U = E(R) − 0.5Aσ² = 0.12 − 0.5 × 5 × 0.16² = 0.12 − 0.064 = 0.056. If you do not square σ, you subtract 0.40 and get −0.280. If you leave out A, you get 0.107.
+swzvq|> The slope shows how much return each point of σ adds: (E(R) − R_f)/σ. This is the Sharpe ratio of the risky portfolio. The risk aversion coefficient does not change the slope. It decides which point on the line the investor chooses.
+f886g|> The separate swings of individual securities cancel each other out, and their contribution disappears. What remains is what links the securities to one another: the average covariance. Risk would fall to zero only if that covariance were zero itself.
+mieme|> Everyone holds the same risky portfolio, the one at the point of tangency. A cautious investor keeps more money in the risk-free asset. A bold one keeps less or even borrows. Their Sharpe ratios are the same too, because both are on the same straight line.
+f7pn2|> Every portfolio below the GMV can be replaced by one on the same curve above the GMV, with the same risk and a higher return. To the left of the curve there are no portfolios at all: these securities cannot give such a low risk.
+d0l18|> The risk of a mix equals the weighted average only at a correlation of +1. At any lower one, even 0.9, some of the swings cancel out. The correlation does not have to be negative for this. A negative one just lowers risk further.
+fy21s|> The risky portfolio gets 9/18 = 50% of the money, so the return is 2% + 0.5 × (10% − 2%) = 6%. You get 5% if you take half of 10% and forget that the other half of the money also earns 2%. You get 7% if you add half of the full 10% to 2%, instead of half of the extra 8%.
+6ih9c|> A cautious investor wants more extra return for each additional point of risk, so their curve rises more steeply. A flatter curve belongs to someone who fears risk less. A downward-sloping curve belongs to someone who likes risk.
+xwkp1|> Extreme results happen more often than in a normal distribution: this is excess kurtosis. The largest deviations are more often downward: this is negative skewness. A normal distribution is convenient for calculations, but it understates market falls.
+zjtba|> At a correlation of −1 the risk disappears when the two swings are equal: w × 12 = (1 − w) × 24, so w = 24/36 = 67%. You need more of the calmer asset. 33% is the weight of the second asset.
+io46x|> Small-company stocks earned more on average but also swung more. A higher return with lower risk, or the reverse, goes against the risk–return trade-off.
+ts4kt|> Deviations of X: −6, 0, 6. Deviations of Y: −3, 3, 0. The covariance is 18/2 = 9, the σ values are 6 and 3, and the correlation is 9/(6 × 3) = 0.50. You get 0.33 if you divide the covariance by 3 but the variances by 2, and 0.75 if you do the opposite.
+blve4|> (0.10 − 0.02)/(4 × 0.20²) = 50%. You get 63% if you do not subtract the risk-free rate, and 10% if you divide by σ instead of σ².
+mq9gw|%% The market does not pay for every kind of risk. Here you will find out which kind it pays for, calculate what return to demand from a single stock, and learn to compare the results of two fund managers.
+91in7|%+ explain what a risk-free asset changes and how the CML differs from the CAL
+rsfne|%+ separate market risk from the risk of one company and explain why the second earns no extra return
+n0fwz|%+ calculate the beta of a security and of a portfolio, and read a market model
+xqpwz|%+ find the required return with the CAPM and name the assumptions of the model
+zoka7|%+ use the SML to tell whether a security is undervalued or overvalued
+n68ef|%+ calculate the Sharpe ratio, Treynor ratio, M² and Jensen's alpha, and choose the right measure
+zv547|## Is the return enough for this risk?
+rgufr|A friend praises a stock and expects it to earn 12% a year. A fund writes in an ad: “We earned 12%, and the market only 9%.” Should you say yes?
+pk13u|The return alone cannot answer that. In a bad year the stock may lose twice as much as the market, and then 12% is too little for it. The fund may have beaten the market only because it took more risk.
+3267k|In the lesson [[PC1]] risk was the $\sigma$ of the whole portfolio. Here we split it into two parts and see that the market pays for only one of them. This gives us two calculations: what return to demand from a security, and how to compare the results of fund managers.
+y4upa|From here on, the risk-free rate is 3%, the expected return of the market is 9%, and its $\sigma=15\%$.
+8zwub|## What a risk-free asset gives you
+vpajb|Go back to the two funds from the last lesson. The bond fund earns 5% with $\sigma=8\%$. The mix of 60% stocks and 40% bonds earns 8.6% with $\sigma=13.0\%$. Put half of your money in the mix and half in a deposit at 3%.
+qpv9p|>> The return is $0.5\times8.6\%+0.5\times3\%=5.8\%$, and the risk is $0.5\times13.0\%=6.5\%$.
+pc0iu|This is better than the bond fund in both ways: the return is higher and the risk is lower.
+nmiwy|The same is true for the whole graph. Without a risk-free asset, the best portfolios lie on the efficient frontier. With one, they lie on the steepest CAL from $R_f$. At any level of risk this line gives more than the frontier. The only exception is the tangency point, where the line touches the frontier. So an investor needs only two investments: the risk-free asset and the risky portfolio at the tangency point.
+b0y7h|## The market portfolio and the CML
+m5ali|People have different forecasts, so each person has their own tangency point and their own CAL. Now assume that everyone has the same forecasts. Then everyone holds the same risky portfolio. Together investors own all securities, so this portfolio is the whole market. The weight of each security equals its share of the total value. This is the **market portfolio**. In practice a broad stock index is used in its place.
+nmkpc|You can draw a CAL through any risky portfolio, and each investor has their own. The line through the market portfolio is the same for everyone. It is called the **capital market line** (CML):
+0zf19|The subscript $m$ marks the market and $p$ your portfolio. The horizontal axis shows total risk $\sigma_p$, and the vertical axis shows expected return. The line runs from $R_f$ through the market point $M$. Its slope is the Sharpe ratio of the market.
+1nmg7|- To the left of $M$, part of the money earns $R_f$. This is a **lending portfolio**: the investor lends money.
+211j2|- To the right of $M$ is a **borrowing portfolio**: the investor borrowed money and bought more of the market than their own money allows.
+w8ee4|- Below the line are individual stocks and poorly diversified portfolios. At the same risk the CML gives more. There are no portfolios above the line.
+i92ml|>> You want a risk of 10%. Then $10/15=66.7\%$ of the money goes into the market, and the return is $3\%+0.667\times6\%=7.0\%$.
+mfw5q|## If you can borrow only at a higher rate
+53tr1|A bank pays 3% on deposits but lends at 5%. You put 150% of your money into the market, so you borrowed an amount equal to half of your own money.
+907aw|>> Borrowing at 3%: $1.5\times9\%-0.5\times3\%=12\%$. Borrowing at 5%: $1.5\times9\%-0.5\times5\%=11\%$.
+bw3r2|>> The risk is the same in both cases: $1.5\times15\%=22.5\%$.
+dtwb9|To the left of $M$ nothing changes, because nobody borrows there. To the right the line becomes flatter: its slope is $(9-5)/15=0.27$ instead of $(9-3)/15=0.40$. The line is no longer straight: it bends at $M$. The more a loan costs, the less extra return you get for each additional point of risk.
+emzyt|?? Does it make sense to borrow if the loan costs 9%, the same as the expected return of the market?
+pj7xh|=> The slope of the right part is $(9-9)/15=0$. The risk grows, but the expected return stays at 9%. It makes no sense.
+wlipf|## Market risk and the risk of one company
+nc8m5|A drug maker lost a lawsuit, and its stock fell by 30%. Other stocks did not react. But when the central bank raised its interest rate sharply, almost all stocks fell.
+csb0r|- **Systematic risk** (market risk, nondiversifiable risk) affects the whole market: interest rates, inflation, a recession.
+904z2|- **Nonsystematic risk** (company-specific, diversifiable risk) affects one company or industry: a lawsuit, a strike, a failed product.
+zwibp|In a large portfolio the successes of some companies make up for the failures of others, and the second kind of risk almost disappears. About 30 stocks from different industries remove most of it. Systematic risk remains, however many securities you add.
+sa9ef|That is why the market does not pay for nonsystematic risk. Suppose it did. Then everyone would buy such stocks for a large portfolio. The risk would disappear there, but the extra return would remain. Demand would push prices up, future returns would fall, and the extra return would be gone.
+n0sl3|!! A large $\sigma$ by itself does not promise a high return. The market pays only for the part that diversification cannot remove.
+r9njp|## Beta: how much a security moves with the market
+m5exe|The systematic risk of a security is measured by its **beta**:
+fabei|Here $\rho_{i,m}$ is the correlation of the security with the market, and $\sigma_i$ is its standard deviation. Beta is higher when the security is more closely linked to the market or swings more.
+w859c|>> A stock has $\sigma=30\%$ and a correlation of 0.6 with the market: $\beta=0.6\times30/15=1.2$.
+g2avd|>> The covariance gives the same result: $Cov=0.6\times0.30\times0.15=0.027$, the variance of the market is $0.15^2=0.0225$, and $\beta=0.027/0.0225=1.2$.
+s6i36|>> When the market rises or falls by 1%, on average this stock moves by 1.2% in the same direction.
+czk2q|The market has $\beta=1$, and the risk-free asset has $\beta=0$. A negative beta means that the security moves against the market on average.
+9ergq|The beta of a portfolio is the weighted average of the betas in it.
+qwyq0|?? Half of the money is in this stock, 30% is in a stock with $\beta=0.7$, and 20% is in a deposit. What is the beta of the portfolio?
+1adiv|=> $0.5\times1.2+0.3\times0.7+0.2\times0=0.81$. The deposit counts too: its beta is zero.
+cpvjg|## The market model
+v59ei|Beta is estimated from past returns with the regression from the lesson [[QM10]]. The horizontal axis shows the return of the market, and the vertical axis shows the return of the stock in the same months:
+g33ed|This is the **market model**. The slope is beta, $\alpha_i$ is the return of the stock when the market earns nothing, and $e_i$ is the part that the market cannot explain.
+zbi6p|>> $\alpha=0.2\%$, $\beta=1.2$, and the market rose by 4% in a month. The model expects $0.2\%+1.2\times4\%=5.0\%$. The stock rose by 7%, so 2% came from news about the company itself.
+8fqqc|The model also splits the variance: $\sigma_i^2=\beta_i^2\sigma_m^2+\sigma_e^2$. The first part is systematic, and the second is the company's own risk.
+8me62|>> Another stock has $\beta=0.8$ and $\sigma=24\%$. The part from the market is $(0.8\times0.15)^2=0.0144$, and the total is $0.24^2=0.0576$. The market's share is 25%. In a regression this is $R^2$. Diversification removes the other 75%.
+jj4d6|A model that explains the return of a security with one or more factors is called a **return-generating model**. Analysts use it to estimate expected return, find beta, and separate company news from market moves. The market model has one factor. In other models the factors can be macroeconomic (GDP growth, inflation), fundamental (company size, P/B) or statistical. Statistical factors are found by calculation and have no ready meaning. Read more in the lesson [[EQ12]].
+ndxm4|## CAPM: what return to demand
+l2fsj|The market pays only for systematic risk, and beta measures that risk. So the required return depends only on beta. At $\beta=0$ it equals $R_f$, and at $\beta=1$ it equals the return of the market. This is the **capital asset pricing model** (CAPM):
+7i5a4|The part in brackets is the market risk premium. The higher the beta, the higher the required return.
+at548|>> A stock with $\beta=1.2$: $3\%+1.2\times(9\%-3\%)=10.2\%$.
+qhor8|!! Read carefully what is given: a market return of 9% or a market risk premium of 6%. $R_f$ is already subtracted from the premium.
+8kcum|The model rests on these assumptions:
+t0iqz|- investors are risk averse and choose the highest utility;
+kgfjj|- there are no taxes or transaction costs, and anyone can borrow and lend any amount at $R_f$;
+4t2rq|- everyone invests for the same single period;
+37usg|- everyone has the same forecasts;
+pn3xz|- you can buy any fraction of a security;
+zoypt|- nobody is large enough to move prices.
+o4ws7|In real life these conditions are never fully met. So 10.2% is a guide, not an exact number. It serves as the discount rate when you value a stock (see the lesson [[EQ6]]) or a company's project.
+p0a5c|## SML: is a security undervalued or overvalued?
+nurgu|Draw the CAPM on a graph, with beta on the horizontal axis and expected return on the vertical axis. You get the **security market line** (SML). It passes through 3% at $\beta=0$ and 9% at $\beta=1$. Its slope is the market risk premium, 6%.
+kea3p|Your friend expects 12% from a stock with $\beta=1.2$, while the line requires 10.2%. The point is 1.8 percentage points above the line: it offers more than this level of risk requires. The stock is **undervalued** and worth buying. If the point is below the line, the security is **overvalued**.
+9fh6w|!! Above the line means cheap, not expensive. The expected return is high because the price is low.
+uwcqy|| Horizontal axis | $\sigma$, total risk | $\beta$, systematic risk |
+n851h|| Slope | Sharpe ratio of the market | market risk premium |
+7g7a2|| What lies on the line | only mixes of the market and the risk-free asset | any security and any portfolio, if the price is right |
+4inom|?? A stock has $\beta=0.8$, and an analyst expects 7% from it. Should you buy it?
+dizeu|=> The required return is $3\%+0.8\times6\%=7.8\%$. The expected return is lower, so the point is below the line and the stock is overvalued. Do not buy it.
+eon91|## Return per unit of total risk: Sharpe and M²
+6whfj|Over one year two funds had these results:
+skgv2|| | Fund A | Fund B | Market |
+hb1iv|| Return | 12% | 11% | 9% |
+j3nim|The **Sharpe ratio** is the extra return above $R_f$ divided by total risk: $(R_p-R_f)/\sigma_p$.
+gtfw3|>> A: $(12-3)/25=0.36$. B: $(11-3)/16=0.50$. Market: $(9-3)/15=0.40$.
+2w27h|Fund A earned the most, but for each unit of risk it earned less than the market. **M-squared** (M²) says the same thing in percentages: how much the fund would earn if its risk were brought to the level of the market. For Fund A this means 60% of the money in the fund and 40% in a deposit. The risk is $0.6\times25\%=15\%$, and the return is $0.6\times12\%+0.4\times3\%=8.4\%$. The formula gives the same result at once:
+u81zy|>> A: $(12-3)\times15/25+3=8.4\%$, which is 0.6 percentage points worse than the market. B: $(11-3)\times15/16+3=10.5\%$, which is 1.5 points better.
+j8c2y|The difference between M² and the return of the market is called M² alpha. Sharpe and M² always rank funds in the same order.
+1rxft|## Return for market risk: Treynor and Jensen's alpha
+xftgj|If a fund is a small part of a large portfolio, its own risk almost disappears there. Only its beta matters.
+ybjxw|- **Treynor ratio**: the extra return divided by beta, $(R_p-R_f)/\beta_p$.
+1r9m1|- **Jensen's alpha**: how much more the fund earned than the CAPM requires for its beta, $R_p-[R_f+\beta_p(R_m-R_f)]$. Below zero means that the fund fell behind.
+ujz0w|>> A: Treynor $(12-3)/0.9=10.0\%$, alpha $12-(3+0.9\times6)=3.6\%$.
+npvsl|>> B: Treynor $(11-3)/1.0=8.0\%$, alpha $11-(3+1.0\times6)=2.0\%$.
+3jelt|Now Fund A is ahead. Only $(0.9\times15/25)^2=29\%$ of its variance comes from the market. The rest is nonsystematic risk. Sharpe counts this risk, but Treynor does not see it.
+c3s3g|| What the fund is for you | Which risk matters | Measure |
+boeeg|| all your money | total | Sharpe, M² |
+zzm9n|| a small part of a large portfolio | systematic | Treynor, Jensen's alpha |
+ezeze|You can see beta and alpha on one graph. For each month, the horizontal axis shows the extra return of the market $R_m-R_f$, and the vertical axis shows the extra return of the fund $R_p-R_f$. The straight line through these points is the **security characteristic line** (SCL). Its slope is beta. Its height where the extra return of the market is zero is Jensen's alpha.
+3yrry|?? An investor keeps 95% of her money in an index fund and is choosing where to put the other 5%: in A or in B?
+gvzod|=> The new fund is a small part, so look at Treynor and alpha: A is better. If she put all her money into one fund, B would be better, because its Sharpe ratio is higher.
+16yeo|CML :: E(R_p)=R_f+\frac{E(R_m)-R_f}{\sigma_m}\sigma_p :: the horizontal axis shows total risk
+edthm|Sharpe :: \frac{R_p-R_f}{\sigma_p} :: the fund is all the investor's money
+3rleg|Treynor :: \frac{R_p-R_f}{\beta_p} :: the fund is part of a large portfolio
+vb7yr|M-squared :: (R_p-R_f)\frac{\sigma_m}{\sigma_p}+R_f :: compare it with the return of the market
+se4oc|Jensen's alpha :: R_p-[R_f+\beta_p(R_m-R_f)] :: above zero is better than the CAPM requires
+v6rvl|CAPM :: E(R_i)=R_f+\beta_i[E(R_m)-R_f] :: the part in brackets is the market risk premium
+ugrid|Market model :: R_i=\alpha_i+\beta_iR_m+e_i :: $e_i$ is news about the company itself
+q2fn3|Splitting the variance :: \sigma_i^2=\beta_i^2\sigma_m^2+\sigma_e^2 :: the first part is systematic
+00325|Systematic risk :: risk that affects the whole market; diversification does not remove it
+3qurd|Nonsystematic risk :: the risk of one company or industry; it almost disappears in a large portfolio
+w2xfg|Security market line :: the graph of the CAPM, with beta on the horizontal axis and expected return on the vertical axis
+5gtn4|Jensen's alpha :: how much higher the return of a portfolio is than the CAPM requires
+hwlho|Market portfolio :: all risky assets together, each weighted by its total value
+818ef|Lending portfolio :: a point on the CML to the left of the market: part of the money earns the risk-free rate
+iofhp|Borrowing portfolio :: a point on the CML to the right of the market: the investor took a loan and put more than their own money into the market
+uui77|Beta :: how much the return of a security changes on average when the return of the market changes by 1%
+nwybk|Return-generating model :: an equation that explains the return of a security with one or more factors
+an2go|Sharpe ratio :: the extra return above the risk-free rate per unit of total risk
+mjjoz|M-squared :: the return a portfolio would have if its risk were brought to the level of the market
+i5srn|Treynor ratio :: the extra return above the risk-free rate per unit of beta
+fmxj7|Information ratio :: alpha divided by the security's own risk
+j2r3q|Security characteristic line :: a straight line on a graph of the market's and the security's extra returns above the risk-free rate: the slope is beta, and the height where the market's extra return is zero is Jensen's alpha
+f3qrm|- With a risk-free asset, two investments are enough: a deposit and the risky portfolio at the tangency point. If everyone has the same forecasts, this is the market portfolio.
+ml9kp|- The market pays only for systematic risk. Diversification removes the risk of one company, so there is no extra return for it.
+uy06w|- Beta shows how much a security moves with the market. It is 1 for the market and 0 for the risk-free asset. For a portfolio it is a weighted average.
+kew9v|- CAPM: $E(R_i)=R_f+\beta_i[E(R_m)-R_f]$. If you expect more than that, the security is undervalued and lies above the SML.
+oq2fs|- The horizontal axis of the CML shows total risk. The horizontal axis of the SML shows beta.
+eosz9|- If the fund is all your money, use Sharpe and M². If it is a small part of a portfolio, use Treynor and Jensen's alpha.
+hjteg|> β is the correlation times the ratio of the stock's σ to the market's σ: 0.75 × 28/14 = 1.50. You get 2.00 if you forget the correlation, and 0.375 if you turn the ratio upside down.
+zzpru|> A point above the line means that investors expect more than this beta requires. The return is high because the price is low, so the security is undervalued. It is the return that is above the line, not the price.
+036re|> The CML shows the total risk of a portfolio, so σ is on its horizontal axis. Beta, which is only the systematic risk, is on the axis of a different graph, the SML.
+p62m2|> The CAPM requires 3% + 0.8 × (12% − 3%) = 10.2%. The fund returned 11%, which is 0.8% more. −1.0% is the difference from the market, and it ignores the fact that the fund's beta is below one. 0.44 is its Sharpe ratio, not a percentage.
+6g2ai|> The investor has no other investments, so nothing offsets the risk of individual companies. That is why total risk, σ, matters. Treynor and Jensen's alpha see only beta: they are for a fund that is a small part of a large portfolio.
+0r556|> At the market's level of risk the fund would earn (13% − 3%) × 15/25 + 3% = 9%, which is 1 percentage point less than the market. You get 6% if you forget to add the risk-free rate back. 13% is the return before the adjustment for risk.
+lqtgk|> The risk of one company disappears in a large portfolio, and getting rid of it costs nothing. So there is no extra return for it. Interest rate risk that affects all assets cannot be removed this way, so the market pays for it.
+jbt6e|> The return is 1.4 × 9% − 0.4 × 4% = 11%. You get 12.6% if you forget the interest on the loan. 9% is the return of the market without borrowing.
+7d1eh|> The CAPM requires 3% + 1.6 × 7% = 14.2%, but the expected return is only 13%. The point is below the SML, so the stock is overvalued. The market gives 10%, but you cannot compare the stock with it directly: the beta of this stock is 1.6, not 1.
+o21r5|> Sharpe divides the extra return by total risk, Treynor only by beta. If a fund has a lot of company-specific risk, the first measure falls and the second does not see it. That is why the ranks differ.
+99dn0|> 0.3 × 0 + 0.4 × 1.5 + 0.3 × 0.8 = 0.84. The risk-free asset has a beta of zero, but its weight is part of the calculation. If you leave it out and divide by 0.7, you get 1.20. 1.15 is the simple average of the two betas, without weights.
+xeb6o|> With the same forecasts, everyone holds the same risky portfolio, the market portfolio. In the model everyone invests for the same period, and there are no costs or taxes.
+7f6qx|> To the right of the market portfolio the investor borrows. The more the loan costs, the less extra return there is for each additional point of risk. The left part does not change, because nobody borrows there.
+eq35n|> The model expected 0.3% + 0.9 × 5% = 4.8%, but the stock returned 3%. You get −2.0% if you compare the stock with the market and ignore beta, and −1.5% if you forget alpha.
+nj2zd|%% A portfolio is built for the owner of the money. Here you will learn what steps this work has, how a pension fund differs from a bank as an investor, and what kinds of funds people invest through.
+srcn9|%+ explain why people invest in a portfolio, and read a diversification ratio
+s5cz5|%+ name the three steps of portfolio management and match any action to its step
+jibfq|%+ compare investors by time horizon, risk tolerance, income needs and liquidity needs
+334dt|%+ explain who bears the risk in DB and DC pension plans
+zf772|%+ tell active management from passive management, and say how the industry is changing
+ynw4c|%+ calculate NAV and compare an open-end fund, a closed-end fund and an ETF
+k54bw|## Why people invest in a portfolio and not in one security
+ubbt3|Marat worked for one company for ten years and kept all his savings in its shares. The company went bankrupt, and he lost his salary and his savings at the same time. If he had split the money equally among the shares of 25 companies, the bankruptcy of one would have cost him 4%.
+uprwt|This is the idea of the **portfolio approach**: you judge a security not on its own, but by how it changes the risk and return of the whole portfolio.
+4cyne|The **diversification ratio** shows how much risk diversification has removed:
+bpqbl|Here $\sigma_p$ is the risk of an equally weighted portfolio, and $\bar\sigma$ is the average $\sigma$ of its securities.
+qx3xn|>> 25 stocks have an average $\sigma$ of 35%, and a portfolio of them has 21%: $21/35=0.60$. The portfolio carries 60% of the risk of a typical stock.
+qgx8k|The lower the ratio, the better. A ratio of one means that diversification gave you nothing. The ratio falls when the correlations between the securities are lower.
+t0o3m|!! A portfolio protects you from trouble at one company, but not from a fall of the whole market. In a crisis correlations rise, and almost everything falls together.
+72y5e|## The three steps of portfolio management
+j25x8|A new client comes to a portfolio manager. Her work has three steps:
+lmq5l|| Step | What the manager does |
+ehupq|| **Planning** | learns the client's goals, time horizon and attitude to risk, and writes them down in an investment policy statement (IPS) |
+dpcov|| **Execution** | divides the money among asset classes, analyzes and chooses securities, and buys them |
+l8cvw|| **Feedback** | watches the market and the client, brings the weights back to the plan, measures the result and reports it |
+ajl5i|The weights of stocks, bonds and other classes are called the **asset allocation**. The result usually depends on them more than on the choice of individual securities. The next lesson, [[PC4]], is about the IPS.
+9hb8q|>> The plan is 60% stocks and 40% bonds. Stocks have risen, and the weights are now 68% and 32%. The manager sells some of the stocks, buys bonds and returns to 60/40. This is **rebalancing**, part of the feedback step.
+tkkgo|?? A client says that she is retiring. The manager writes down her new goals and sells some of the stocks. Which steps are these?
+lfasj|=> Learning about the change is feedback: the manager watches not only the market but also the client.
+4l9bz|=> Putting the new goals into the IPS is planning, and selling the stocks is execution. After the third step the work starts again.
+p39sl|## How investors differ
+wq6j9|There are four questions to ask about every investor. How long will the money stay invested (time horizon)? How big a loss can they bear (risk tolerance)? Do they need regular payments (income needs)? How soon might they need the money, and so how important is liquidity (liquidity needs)?
+2199p|| Investor | Time horizon | Risk tolerance | Income needs | Liquidity needs |
+9xto9|| Individuals | varies | varies | varies | varies |
+yjhh1|| DB pension plan | long | high | higher if there are many retirees | usually low |
+bgjd4|| Endowment, foundation | very long | high | to cover promised spending | usually low |
+dp6dt|| Bank | short | low | to pay interest to depositors | very high |
+d7njm|| Life insurer | long | low | low | high |
+qe9eh|| Property and casualty insurer | short | low | low | very high |
+l18re|| Investment funds | varies | varies | varies | high, because investors redeem shares |
+y7oqj|| Sovereign wealth fund | varies | varies | varies | varies |
+m0byk|Do not learn the table by heart. You can work out every row if you ask when the investor will have to pay, and whom.
+c3nde|## Where these differences come from
+vzjbd|- An **endowment** gives permanent support to one organization, for example a university. A **foundation** gives grants. Both spend a few percent of their capital a year and are usually meant to last forever, so they can wait and take risk.
+bwfmz|- A bank invests the money of its depositors, who can take it back tomorrow. It needs safe short-term securities.
+1pn6j|- A life insurer knows from statistics how many payments it will make each year, and many of them are far away. It buys long-term bonds.
+9h1b2|- A property and casualty (P&C) insurer pays for accidents and fires. Nobody knows when they will happen, so it keeps the money in liquid short-term securities.
+evqjv|- A **sovereign wealth fund** invests the money of a state, for example its income from oil. These funds have different goals: some smooth the government budget, others save for future generations.
+kb2xq|?? A stake in a tunnel is for sale. The income is good, but the stake cannot be sold for 20 years. Who does it suit: a bank, an endowment or a P&C insurer?
+2tjxf|=> The endowment. Its time horizon is very long, and it has few urgent payments. A bank or a P&C insurer may need the money any day.
+gz0ig|## Pensions: who is responsible for the result
+hewz1|A company can promise an employee two different things.
+smign|- A **defined benefit plan** (DB) promises the pension itself, for example 1.5% of the final salary for each year of work.
+zh4i0|- A **defined contribution plan** (DC) promises only a contribution, for example 8% of the salary a year into a personal account. The employee decides how to invest it.
+w40hf|>> The salary is USD 60,000, and the employee has worked for 30 years. DB: USD $0.015\times30\times60000=27000$ a year for life.
+nqijw|>> DC: a contribution of USD $0.08\times60000=4800$ a year. Nobody promises how much there will be by retirement.
+fq89e|Suppose the market falls. In a DB plan the company pays what is missing. It bears both the investment risk and the risk that retirees live longer than expected. In a DC plan the account itself gets smaller, and the employee bears both risks. Companies in many countries are moving from DB to DC, so the risk is moving to employees.
+s7ued|!! “Defined” is what is firmly promised. The benefit is the pension. The contribution is the money paid in.
+qpzkd|## Who manages other people's money
+asg24|**Active management** tries to beat an index. **Passive management** tries to copy it at the lowest cost. Between them is **smart beta**: securities are selected or weighted by a rule set in advance, for example a rule that picks stocks with a low P/E.
+rtgcv|>> You invest USD 100,000. An index fund charges 0.1% a year, which is USD 100. An active fund charges 0.9%, which is USD 900. For you to earn the same, the active fund must beat the index by 0.8 percentage points every year.
+c4ecm|Managers also differ in what they work with. Traditional managers work with ordinary stocks and bonds. Alternative managers work with hedge funds, private equity and real estate. **Buy-side** firms invest their clients' money. **Sell-side** firms are brokers and investment banks that sell them trades and analysis.
+mlol0|Most asset management companies are privately owned. Some have shares that trade on an exchange, and others belong to banks and insurance groups.
+03ozi|How the industry is changing (as of 2026):
+f9g5e|- the share of passive funds is growing, and fees are falling;
+nrqih|- managers look for an advantage in big data, from satellite images to card payments;
+6e24c|- a **robo-adviser**, an online service, chooses a portfolio from your answers to a questionnaire and charges less than a human adviser.
+uhe45|## A mutual fund and the price of a share
+ellc0|A **mutual fund** collects money from many people, and each of them owns part of one common portfolio. The price of one share is the **net asset value** (NAV):
+9fm9i|Here $A$ is the assets of the fund, $L$ is its liabilities, and $N$ is the number of shares.
+0t1wk|>> Assets are USD 520 million, liabilities are 20 million, and there are 20 million shares: the NAV is USD $(520-20)/20=25$. For USD 1,000 a new investor gets 40 shares.
+q7k0n|- An **open-end fund** itself issues new shares and buys back (redeems) old ones. The price is the NAV, which is calculated once a day after the exchange closes. The fund keeps some cash ready for redemptions.
+tkdhr|- A **closed-end fund** issues shares once, and then they trade on an exchange. The market sets the price. It can be above the NAV, which is a **premium**, or below it, which is a **discount**.
+iflgr|>> The NAV is USD 20, and on the exchange a share costs USD 18.60: $18.60/20-1=-7.0\%$. The discount is 7%.
+j7cyq|!! Calculate the discount from the NAV, not from the price on the exchange.
+jcelr|Besides the management fee, a **load fund** charges a commission when you buy or sell shares. A **no-load fund** charges only the management fee. Funds are also grouped by what they hold: money market funds with safe short-term securities, bond funds, stock funds and mixed funds.
+28am0|## ETFs and other forms
+bsv30|An **exchange-traded fund** (ETF) also trades on an exchange, but its price stays close to the NAV. Large dealers, called authorized participants, can bring the fund a basket of securities and get a large block of shares for it. They can also give shares back and take securities.
+zj38b|>> The securities behind one share cost USD 100, but the share costs 101. A dealer buys the securities, swaps them for shares and sells the shares at 101. Dealers do this until the gap disappears.
+6x4wx|This often saves tax too: to redeem shares, the fund does not have to sell securities at a profit.
+utbt3|| Where to buy | from the fund | on an exchange | on an exchange |
+j7vr0|| Price | NAV once a day | market price, can move far from the NAV | market price all day, close to the NAV |
+fidma|| Number of shares | changes | constant | changes when dealers swap shares for securities |
+b329u|| Cash for redemptions | needed | not needed | hardly needed |
+ddl5x|You can also invest without a common fund. A **separately managed account** (SMA) is the account of one client. The client owns the securities directly, and the manager can take the client's taxes and restrictions into account, but the minimum amount is large.
+75nk9|Hedge funds and private equity funds also collect money from many investors, but they accept only large and experienced ones. The topic “Alternative Investments” covers them.
+xtpp1|?? All year the shares of a fund trade 10% below the NAV. What kind of fund is it?
+h2ok0|=> A closed-end fund. An open-end fund sells and redeems shares at the NAV, so it has no discount.
+51rev|=> In an ETF such a gap would give dealers an easy profit, and they would close it at once.
+guf6s|Diversification ratio :: DR=\frac{\sigma_p}{\bar\sigma} :: lower is better; 1 means no diversification
+cyspb|NAV per share :: NAV=\frac{A-L}{N} :: assets minus liabilities, divided by the number of shares
+tl414|Premium or discount to NAV :: \frac{P}{NAV}-1 :: $P$ is the price on the exchange; a minus means a discount
+r2c2q|Defined benefit plan :: a pension plan that promises the pension itself; the employer bears the investment risk
+imnjs|Defined contribution plan :: a pension plan that promises only what the employer pays in; the employee bears the investment risk
+4kl2h|Net asset value :: a fund's assets minus its liabilities, divided by the number of shares
+2s30h|Separately managed account :: a portfolio of one client, who owns its securities directly
+835u9|Smart beta :: selecting or weighting securities by a rule set in advance
+i03xf|Diversification ratio :: the risk of an equally weighted portfolio divided by the average risk of its securities
+q81ss|Asset allocation :: how the money is divided among stocks, bonds and other classes
+63j1i|Rebalancing :: bringing the weights of a portfolio back to the plan
+17bn8|Endowment :: capital that gives permanent support to an organization, for example a university
+oeaj2|Sovereign wealth fund :: a fund that invests the money of a state
+49l9x|Passive management :: copying an index at the lowest cost
+ypl52|Robo-adviser :: an online service that chooses a portfolio from a questionnaire
+ndzvo|Open-end fund :: a fund that itself issues and redeems shares at the NAV
+d54cu|Closed-end fund :: a fund with a constant number of shares, which trade on an exchange
+5zko6|Load fund :: a fund that charges a commission when you buy or sell its shares
+06hvz|Exchange-traded fund :: a fund whose market price stays close to the NAV, because its shares can be swapped for securities
+fw727|- A portfolio removes the risk of one company, but not the risk that the whole market falls.
+s3192|- The three steps are planning (goals and the IPS), execution (asset allocation and the choice of securities) and feedback (monitoring, rebalancing, reporting).
+0vfie|- An investor is defined by time horizon, risk tolerance, income needs and liquidity needs. Ask when they have to pay, and whom.
+btpsg|- A DB plan promises the pension, and the employer bears the risk. A DC plan promises the contribution, and the employee bears the risk.
+m9ck8|- An active manager tries to beat an index. A passive manager copies it and charges less.
+ou1yg|- An open-end fund sells and redeems its shares at the NAV. Shares of a closed-end fund trade at a market price, with a premium or a discount. ETF shares trade all day close to the NAV.
+8lkin|> In a DC plan the employer promises only the contribution. How much there will be at the end depends on the market and on the employee's own choices, so any loss is also the employee's. The employer bears the risk in a DB plan, which promises the pension itself.
+e3v61|> Fires and accidents are unexpected, and the insurer has to pay at once, so it keeps the money in liquid short-term securities. An endowment and a young pension plan pay out a little at a time and can wait for decades.
+8xhs2|> Until you know the client's goals and constraints, you cannot decide what to buy. So planning comes first: understand the client and write the IPS. Asset allocation and the choice of securities are the second step, execution.
+jiy6y|> Shares of a closed-end fund trade on an exchange, and buyers and sellers set the price, so it differs from the NAV. An open-end fund redeems shares at the NAV every day. An ETF swaps shares for securities through authorized participants.
+is2d6|> Rebalancing brings the weights back to the plan after the market has moved them. It is part of watching the portfolio, which is feedback. Planning is the plan itself, and execution is buying securities to follow it.
+kgghc|> ETF shares trade on an exchange all day at market prices. An ordinary fund has only one price a day, the NAV. An ETF needs almost no cash for redemptions, because large dealers swap shares for securities.
+1rspy|> An endowment is created to give permanent support to one organization, for example a university. A sovereign wealth fund invests the money of a state, and a DB pension plan saves for the pensions of employees.
+7uhs5|> The ratio is the portfolio σ divided by the average σ of the securities. The lower the correlations, the lower the portfolio σ for the same average. If the σ of every security falls by the same percentage, the portfolio σ falls by as much, and the ratio does not change.
+6di6f|> Depositors can take their money back any day, so a bank needs safe short-term securities that are easy to sell. Capital growth and illiquid assets suit those who can wait, for example an endowment.
+aamrp|> A load is a commission for buying or selling fund shares. A no-load fund does not charge it, only the management fee. “Closed-end” is about something else: the number of the fund's shares is constant.
+w4mqb|> A passive manager copies an index and saves on costs. An active manager tries to beat the index by choosing securities or by guessing when the market will rise.
+wb1ws|> (640 − 40)/24 = 25.00. You get 26.67 if you forget the liabilities, and 28.33 if you add them.
+5bo7n|> The rule is set in advance, as in an index fund, but the weights are not based on market value: the fund deliberately holds more of the cheap stocks. Pure indexing would copy the market. In active stock picking the manager would decide on each stock separately.
+tc8s7|%% Before the first purchase, the manager and the client agree on goals and constraints. Here you will learn what to ask the client, how to write down the answers, and how to turn them into weights of stocks and bonds.
+7qhz2|%+ explain why a written IPS is needed and what parts it has
+m9dk4|%+ write a return objective and a risk objective, both absolute and relative
+ax74c|%+ judge a client's ability and willingness to take risk, and decide what to do if they differ
+xj951|%+ tell which constraint a fact about the client belongs to and how it changes the portfolio
+h7t2g|%+ compare the approaches to ESG and name their effects on the portfolio
+4u4jl|%+ choose asset classes and an SAA, and tell the SAA from TAA and rebalancing
+ucu7k|## One portfolio will not suit two clients
+p115t|Two people came to an adviser on the same day.
+3z1o5|| | Aigerim | Oleg |
+s7vy7|| Age, job | 36, a doctor | 61, retired |
+jy84b|| Savings | USD 300,000 | USD 400,000 |
+p6xgn|| Income per year | USD 90,000 | USD 6,000 |
+ln37s|| Spending per year | USD 70,000 | USD 30,000 |
+hrxc3|| When the money is needed | in 24 years | right now |
+qpy3f|| How they feel about losses | afraid: sold everything in the last crisis | likes to take risks |
+7j5up|Suppose both of them buy the same stock fund, and the market falls by 40%. Aigerim lives on her salary and can wait, but she gets scared and sells the fund at the very bottom. Oleg takes USD 24,000 from his savings every year. After the fall he has 240,000 left, and the same 24,000 is now one tenth of it.
+yk46w|The fund suits neither of them, though for different reasons. So first you get to know the client, then you agree on the rules, and only then do you buy securities.
+gvv1c|## Why the agreement is written down
+qbx2a|An **investment policy statement** (IPS) is a document written before the first purchase. It records the goals, the constraints and the rules for investing the money. There are four reasons to have one:
+wua9e|- the client and the manager understand the task in the same way;
+fgyns|- there is something to compare the result with;
+sehac|- it is easier not to panic when the market falls, because you decided in advance what to do;
+bn693|- in a dispute you can see what was agreed, and a new manager can take over quickly.
+ggudb|| Part of the IPS | What it contains |
+ybxn6|| Introduction, statement of purpose | who the client is and why the IPS is needed |
+budhq|| Duties and responsibilities | what the client, the manager and the custodian do (the custodian holds the securities) |
+v33kf|| Procedures | how to change the IPS and what to do if something unexpected happens |
+9cnfu|| Objectives | return and risk |
+x0pih|| Constraints | time horizon, liquidity, taxes, the law, unique circumstances |
+t25c7|| Guidelines | whether you may borrow and buy derivatives, and what is forbidden |
+xeu4v|| Evaluation and review | which benchmark to compare with and how often to report |
+fwuau|| Appendices | the weights of asset classes and the rebalancing rules |
+jeii0|The IPS is reviewed regularly, for example every year, and immediately when the client's life changes: after an inheritance, a divorce or retirement.
+s20e2|## The return objective and the risk objective
+ub5xn|You cannot check a goal such as “I want to earn more,” so objectives are written as numbers. An **absolute objective** is the number itself. A **relative objective** is a comparison with a benchmark.
+akwxx|| Return objective | 6% a year; inflation plus 3% | 1% a year more than the index |
+8shfc|| Risk objective | the chance of losing more than 10% in a year is no more than 5% | tracking error is no more than 2% |
+gfd2c|**Tracking error** is the standard deviation of the difference between the return of the portfolio and the return of the index.
+2ge5c|The return a client needs follows from the client's plans. Aigerim saves USD 20,000 a year and wants to have 2,000,000 when she retires.
+xn73g|A return of 5.4% a year is enough for her. Oleg wants to spend USD 24,000 a year and wants his capital to keep up with inflation of 3%. This takes $24/400=6\%$ for spending and 3% for inflation, about 9% together.
+ljx5u|You cannot get that much without a lot of risk. The return objective must fit the risk objective. Oleg will have to spend less or accept that his capital will shrink.
+8mo2s|## Ability and willingness to take risk
+9vem8|**Risk tolerance** depends on two things. **Ability to take risk** (also called risk capacity) is how big a loss the client can take and still carry out their plans. You can see it in the numbers: time horizon, income, spending, capital, debts. **Willingness to take risk** is how big a loss the client can bear calmly. You learn about it from a questionnaire, a conversation and past actions.
+1poez|| | Ability | Willingness | Risk tolerance |
+rrosp|| Aigerim | high: she has 24 years ahead and lives on her salary | low: she sold everything in the crisis | low |
+8g96b|| Oleg | low: he lives on this money | high | low |
+tw9s3|Take the lower of the two and explain the consequences. Aigerim learns that a cautious portfolio may not give her the amount she needs. Oleg learns that after a big loss he will not have enough to live on. High tolerance is also called above average, and low tolerance is called below average.
+qa9t0|!! Do not take the average of the two. And do not talk clients into more risk than they are willing to take.
+015c6|?? Timur is 27. He earns USD 40,000 a year, spends 39,000, has saved 3,000 and is paying off a loan. He says: “I am ready to lose half.” What is his risk tolerance?
+331rn|=> His willingness is high. His time horizon is long, but he has almost no reserve: if he loses his job, he will need the money at once. His ability is low.
+fl2sl|=> Take the lower one: his tolerance is low. Being young does not by itself give him a high ability.
+ukiiq|## The five constraints of a client
+k852m|An objective says what the client wants. A **constraint** sets the limits inside which you look for it. “6% a year” is an objective. “Do not buy bonds rated below BBB−” is a constraint.
+l0ie2|- **Liquidity**: how much money will be needed, and when. Oleg needs USD 24,000 a year and another 15,000 in spring for his roof. This money is kept in a deposit or in short-term bonds.
+0uonp|- **Time horizon**: how long the money can stay invested. Money that is needed in two years does not go into stocks, because there is no time to recover from a loss. Over 24 years Aigerim can wait out a fall, and she can keep part of the money in assets that are not easy to sell quickly.
+te4ex|- **Tax concerns**: if dividends and coupons are taxed more than price gains, securities with small payouts are better for the client. For a pension fund that pays no tax, this makes no difference.
+shv62|- **Legal and regulatory factors**: what the law requires. One example is a trust, which is property managed for someone else's benefit. If its rules give the income to one person and the capital to another, the portfolio must provide both. Another example is a director of a listed company: the law forbids them to trade its shares while they know news that is not public.
+jsiwb|- **Unique circumstances**: everything else, such as religion, personal views or a large stake in one company. If Aigerim owns part of a clinic, she should hold fewer other medical stocks.
+mevwx|## If the client cares about ESG
+f8ue0|Aigerim does not want to make money from tobacco. ESG stands for environmental, social and governance: nature, the treatment of people, and how well a company is run (see the lesson [[CF2]]). The client's wish goes into the IPS as a unique circumstance, and you can carry it out in different ways:
+lo2lc|| Approach | What investors do |
+05sm6|| **Negative screening** | exclude industries or companies, for example tobacco and weapons |
+uln2s|| **Best-in-class**, or positive screening | in every industry, even oil, take the companies with the best ESG scores |
+qmbbx|| **ESG integration** | include ESG risks in the usual analysis and valuation |
+izz54|| **Thematic investing** | invest in one theme, for example clean water |
+njqfc|| **Impact investing** | want both a return and a benefit you can measure, for example affordable housing |
+sasq7|| **Active ownership**, or engagement | hold the shares, vote and get managers to make changes |
+j5iuf|This selection has a price. There are fewer securities to choose from, so diversification is weaker, and the result differs more from a broad index. It is better to compare such a portfolio with an index built by the same rules.
+bwvc0|?? A fund bought an oil company because it pollutes less than other oil companies. Which approach is this?
+ofkhe|=> Best-in-class: the fund chose the best company in its industry. With negative screening there would be no oil companies in the fund at all.
+1zqb1|## Asset classes and strategic weights
+34kay|First the money is divided among **asset classes**. Securities inside a class should be similar and move together, but their link with other classes should be weak. One security should not belong to two classes, and together the classes should cover almost everything the client can invest in. Stocks and bonds work well. “Banks” and “insurers” are a poor division: they fall together, so the risk hardly goes down.
+5pyjp|Then you need **capital market expectations**: a forecast of the return, $\sigma$ and correlations of the classes. Take the funds from the lesson [[PC1]]: stocks earn 11% with $\sigma=20\%$, bonds earn 5% with $\sigma=8\%$, and the correlation is 0.2. With a normal distribution, in 5% of years the result is worse than $E(R)-1.645\sigma$ (see the lesson [[QM6]]).
+42vcb|| Stocks/bonds | E(R) | σ | Cutoff for the worst 5% of years |
+fcth6|Aigerim accepts a loss of more than 10% in no more than 5% of years. Both 30/70 and 40/60 fit this. The second mix has a higher return, and it is above the 5.4% she needs. These weights are the **strategic asset allocation** (SAA): the long-term weights of the classes that meet the objectives of the IPS under our forecasts. The result usually depends on the SAA more than on anything else.
+tmtx0|## What a manager adds to the plan
+j3hg8|You can hold the 40/60 plan through index funds. A manager tries to earn more in two ways.
+v5zx0|- **Tactical asset allocation** (TAA): move away from the SAA for a while because of a forecast.
+ewaku|- **Security selection**: inside a class, buy the securities that will beat the index of that class.
+c4149|>> In half a year stocks earned 6% and bonds 1%. The plan gave $0.4\times6\%+0.6\times1\%=3.0\%$.
+nxhnw|>> The manager held 45/55. TAA added $0.05\times(6\%-1\%)=0.25\%$.
+9a7j9|>> The manager's stocks rose by 7%, not by 6%. Security selection added $0.45\times(7\%-6\%)=0.45\%$. The total is 3.7%.
+9ig8m|The forecast may turn out wrong. So you decide in advance how much risk you can spend on such moves. This is called risk budgeting and is covered in the lesson [[PC6]].
+32cia|**Core–satellite** is a way to combine low-cost and active investing. The main part of the portfolio (the core) is in index funds, and small parts (the satellites) are with active managers.
+v71ib|>> Aigerim has 80% in index funds at 0.1% a year and 20% with active managers at 0.9%. She pays USD $300000\times(0.8\times0.001+0.2\times0.009)=780$ a year. If active managers had all her money, she would pay 2,700.
+i5ccx|There are also fewer offsetting trades, where one of the client's managers buys what another one sells.
+uxy5d|## When to bring the weights back to the plan
+peoqs|Aigerim has USD 120,000 in stocks and 180,000 in bonds. Stocks rose by 30%, and bonds did not change. Now she has 156,000 and 180,000, and the weight of stocks is $156/336=46.4\%$ instead of 40%. The risk is now higher than agreed.
+6b8hn|The IPS says when to bring the weights back. This can happen on fixed dates, for example once a quarter. It can also happen when a weight moves outside its **rebalancing range**. For Aigerim the range is $\pm5$ percentage points: from 35 to 45%. A narrow range keeps the risk closer to the plan, but there are more trades and commissions.
+t164j|>> 46.4% is more than 45%. Stocks should be USD $0.4\times336000=134400$, so the manager sells stocks for 21,600 and buys bonds.
+h66ne|!! TAA moves the weights away from the plan because of a forecast. Rebalancing brings them back to the plan and does not need a forecast.
+toyud|?? In another year the same USD 120,000 in stocks fell by 20%, and the 180,000 in bonds rose by 5%. What should you do?
+fbdzi|=> Now there are 96,000 and 189,000, which is 285,000 in total. The weight of stocks is 33.7%, below the limit of 35%.
+ga5nu|=> Stocks should be $0.4\times285000=114000$. Sell USD 18,000 of bonds and buy the stocks that have become cheaper.
+iljyw|Investment policy statement :: a document written before the first purchase, with the client's goals, constraints and rules for investing
+9kxen|Ability to take risk :: how big a loss the client can take and still carry out their plans; you see it in the numbers
+fb319|Willingness to take risk :: how big a loss the client can bear calmly; you learn about it from a questionnaire and a conversation
+6topg|Strategic asset allocation :: long-term weights of the asset classes that meet the objectives of the IPS
+rjikn|Tactical asset allocation :: a temporary move away from the long-term weights because of a forecast
+f08df|Core–satellite :: the main part of the portfolio is in low-cost index funds, and small parts are with active managers
+bi30b|Relative objective :: a goal written as a comparison with a benchmark, not as the number itself
+9tinu|Tracking error :: the standard deviation of the difference between the returns of a portfolio and an index
+6lkqw|Constraint :: a limit inside which you look for return: time horizon, liquidity, taxes, the law, unique circumstances
+0jzd8|Negative screening :: excluding industries or companies that do not fit the client's views
+pfo2k|Best-in-class :: choosing the companies with the highest ESG scores inside each industry
+r6ls7|Impact investing :: putting money where it brings both a return and a measurable benefit for society
+15j05|Capital market expectations :: a forecast of the returns, risk and correlations of asset classes
+fv0lf|Rebalancing range :: the limits for a weight; when it moves outside them, it is brought back to the plan
+ow8xz|- The IPS is written before the first purchase. It holds the goals, the constraints and the rules used later to judge the result.
+3cxzg|- An objective can be absolute (the number itself) or relative (a comparison with a benchmark). The return objective must fit the risk objective.
+25x3w|- You see the ability to take risk in the numbers, and the willingness in the client's character. Take the lower of the two and explain the consequences.
+cjt7n|- There are five constraints: liquidity, time horizon, taxes, the law and unique circumstances. Views on ESG are a unique circumstance.
+6ox3a|- The SAA is the long-term weights of the classes, based on the client's goals and on forecasts. TAA is a temporary move away from them because of a forecast. Rebalancing is the return to the plan.
+i8w31|- The link is strong inside an asset class and weak between classes. Otherwise dividing the money does not reduce risk.
+ikqqe|> Take the lower of the two. Here it is willingness: with a lot of risk the client will panic and sell when the market falls. The adviser explains that a cautious portfolio may not give the amount the client needs. The average of the two is not used.
+wajfm|> The result is compared with a benchmark, so the objective is relative. An absolute one would name the number itself, for example 7% a year. Risk is not mentioned here, only return.
+n6sli|> Ability depends on circumstances. Over a long period there is time to recover from a loss, and with a stable income you do not have to sell when the market falls. An interest in investing and good past results raise willingness, not ability.
+d36kj|> TAA moves away from the planned weights for a while because of a forecast. The SAA is the planned long-term weights themselves. Rebalancing does the opposite of TAA: it brings the weights back to the plan.
+komdq|> You know how much money will be needed and when: this is liquidity. The amount is kept where you can take it quickly without a loss. Unique circumstances are for things that do not fit the other four constraints.
+ou7z8|> If the classes move differently, dividing money among them reduces risk. That is why similar securities go into one class. If the link were weak inside classes and strong between them, all the classes would fall at once.
+xzm7r|> The investor excludes whole industries, which is negative screening. Best-in-class would do the opposite and take the best companies in every industry, even tobacco. Impact investing looks for investments with a measurable benefit.
+gd74c|> The IPS must fit the client's life today, so it is checked on fixed dates and right after an inheritance, a divorce or retirement. A market fall by itself does not change the client's goals.
+zkq97|> Most of the money is in low-cost index funds, so the average fee is lower. There are fewer offsetting trades among managers, not more. Tracking error remains, because the active parts create it.
+yfl15|> The rules of a trust are binding, and the manager cannot break them, so this is a legal and regulatory constraint. A trust also has a time horizon and taxes, but the question is about a requirement of the law.
+g00qs|> The limit is on the loss itself, 8% in 12 months, with no comparison with an index, so the objective is absolute. A relative one would be about falling behind a benchmark, for example about tracking error. Return is not mentioned here.
+7c4sl|> The SAA is the long-term weights of the classes. To choose them, you need the client's goals and constraints and a forecast of the return, risk and correlations of the classes. TAA is built on short-term forecasts, and security selection on the choice of securities.
+1aq68|> Without several industries the portfolio does not behave like a broad index, and tracking error rises. There are fewer securities left, so diversification is weaker. It is better to compare it with an index that excludes the same industries.
+7sax8|> The weights of the classes and the rules for returning to them usually go into the appendices, where you can update them without rewriting the whole document. The statement of purpose says why the IPS is needed, and the duties say who is responsible for what.
+ce6uv|%% People lose money not only because of the market but also because of their own habits of thinking and feeling. The exam describes an action and asks you to name the bias. Here you will learn to recognize each one by the reason behind the action.
+s9w3d|%+ tell a cognitive error from an emotional bias, and say which one you correct and which one you adapt to
+u62pj|%+ recognize nine errors of thinking and six errors caused by feelings from the description of an action
+4f1fs|%+ tell similar biases apart by the reason behind the action
+mbq6s|%+ say how each bias hurts a portfolio and what helps against it
+dsgj2|%+ explain how the biases of many people create momentum, bubbles and a tilt toward stocks of one's own country
+v7y47|## One stock and many reasons to go wrong
+59m9g|A year ago a share of the furniture maker Poplar cost USD 100. The company's profit has fallen, and now the share costs 70. The decision to sell should depend on the future: how much Poplar will earn and whether there is something better to buy. But three shareholders look at other things and do not sell:
+mj3ss|- Rustam: “A year ago it cost 100. So 70 is cheap.”
+ot4tt|- Vera: “I will wait until it returns to the price I paid. As long as I have not sold, there is no loss.”
+nudyz|- Dana: “My father left me these shares. They are special.”
+dnqh5|The action is the same, but there are three different mistakes.
+e87oh|Classical theory assumes that people think without mistakes: they learn everything they need, calculate correctly, and change their minds exactly as much as new data requires. **Behavioral finance** studies how people really decide and where they go wrong again and again. This constant tilt in one direction is called a **bias**. To name it, look in the text for the reason behind the action, not for the action itself.
+5yfva|## Errors of thinking and errors caused by feelings
+fwe7l|Dana believed that a fund with three good years would stay the best. She was shown what happened later to a hundred such funds, and she changed her mind. Vera saw the same data, agreed with it and still did not sell: “It hurts me to sell this fund at a loss.”
+0g05t|- A **cognitive error** is a fault in logic, calculation or memory. You can correct it: give people data, teach them, ask them to write the calculation down.
+agv3k|- An **emotional bias** means that feelings made the decision. Explanations help little, so you adapt to such a bias (accommodate it): you build a plan that the person can stick to.
+mc276|Cognitive errors are divided into two groups. **Belief perseverance** means that people hold on to an earlier opinion. A **processing error** means that they handle information in the wrong way. The lesson takes the biases in this order:
+5wgwe|| Group | Biases |
+v056d|?? A client knows that bonds are calmer, but the very thought of a loss keeps him awake. His adviser wants to show him one more table. Will it help?
+tvmj2|=> Probably not. The reason is a feeling, not a lack of knowledge: this is an emotional bias. It is better to offer a portfolio with less risk, one he will not abandon when the market falls.
+cch8c|## When people hold on to their opinion
+0h76x|The first group is belief perseverance. It is unpleasant when news goes against our opinion: we feel **cognitive dissonance**. To get rid of it, people ignore the news or explain it in their own favor.
+ckr7u|**Conservatism bias**: people give too little weight to new information. Poplar's profit has halved, but Rustam cut his forecast by only 5%. He does not argue with the report, but he changes his mind more slowly than he should and sells too late. This question helps: “What forecast would I make if I saw this company for the first time?”
+yyfoi|**Confirmation bias**: people look only for things that confirm their opinion. Rustam reads a forum of Poplar fans and closes a report that criticizes it. He puts too much money into one stock. It helps to look for arguments against your opinion on purpose.
+f42km|**Hindsight bias**: the past seems predictable. After the fall Rustam says: “I knew it all along.” A year ago he did not say that. People start to believe that they can predict, take more risk, and judge managers harshly for things nobody could have known. Written notes help: what I thought on the day I bought, and why.
+k1kqg|!! Conservatism: you saw the news but hardly changed your forecast. Confirmation: you did not even look at the unpleasant news.
+bjxlh|## When people judge by similarity or believe in their own power
+2l2ov|Here are two more biases from the same group.
+peh6l|**Representativeness bias**: people fit something new into a familiar type because it looks similar. “It is a young company with an app, so it will grow a hundred times.” This bias has two forms:
+p33o7|- **Base-rate neglect**: people forget how often such things happen at all (the prior probability from the lesson [[QM6]]). Suppose two out of 100 similar companies have grown. Then the similarity promises almost nothing.
+lnhaf|- **Sample-size neglect**: people judge by a few cases. Three good years of a fund do not prove skill.
+nwlvf|Such an investor chases recent winners and often changes funds. It helps to ask: “How many such cases were there in total, and how did they end?”
+es5wt|Conservatism is the opposite: there people trust new information too little, and here they trust it too much.
+jk3bu|**Illusion of control bias**: people believe that they influence something they do not influence. Rustam picks the day and hour of every trade himself and thinks that this lowers his risk. Another man keeps all his money in the shares of his employer: “I work there, everything is under control.” The result is unnecessary trades and poor diversification. A calculation helps: how much all the trades earned after commissions, and how much an index would have earned.
+lbmbn|## When a number from the past leads you
+8tpfb|Next come processing errors: the information is there, but it is handled in the wrong way.
+5tv00|**Anchoring bias** (the full name is anchoring and adjustment bias): your thinking is tied to the first number and moves away from it too little. Rustam remembers the price of 100, so 70 looks like a good deal to him. But Poplar's profit has halved, and its future does not depend on the old price. The sign of this bias: people judge value by a number from the past, such as the highest price of the year or the price they paid. Because of this they keep an overvalued security or buy more of it. This question helps: “How much would I pay for this share if I did not know the earlier price?”
+jg9lb|!! Anchoring and conservatism are similar: the opinion changes too little. If a person holds on to a number, usually a price, it is anchoring. If they hold on to an earlier opinion of a company although a new report is out, it is conservatism.
+winao|?? An investor thinks a share is expensive at USD 60: “A year ago it cost 25.” During that year the company's profit tripled. Which bias is this?
+4n76h|=> Anchoring: the investor compares with the earlier price, not with the profit.
+ahom5|=> The price is $60/25=2.4$ times higher, and the profit is 3 times higher. Compared with the profit, the share has even become cheaper.
+1tg1c|## When words, memory and mental envelopes decide
+fp2ot|**Framing bias**: the answer changes with the wording. A client hears that a fund made “a profit in 8 years out of 10,” and she agrees. She hears that the same fund made “a loss in 2 years out of 10,” and she refuses. The harm is that the adviser gets a wrong idea of her risk tolerance. It helps to ask the question again in other words.
+ky2fa|**Availability bias**: the easier something is to remember, the more likely it seems. A person buys the fund whose ad they saw in the morning, or is afraid of airlines after news of a crash. The choice narrows to familiar things. It helps to collect data first and decide later.
+b0149|**Mental accounting bias**: people sort money into mental envelopes. There is a deposit at 3% for the children's education, some risky stocks “to play with,” and next to them a loan at 15%. Nobody looks at how the envelopes are linked, so the total risk is unknown. It helps to put all assets and all debts in one table.
+9ilk7|!! Availability: you choose what is easy to remember. Representativeness: you choose by similarity to a familiar type.
+4fjgn|## When feelings decide: loss, confidence, desire
+qq960|This is where emotional biases begin. It is not enough to explain them to a person. You need rules that will hold the person back at the critical moment.
+2n7a3|**Loss-aversion bias**: losing hurts more than winning pleases. In experiments, losing USD 100 upset people about twice as much as winning the same amount pleased them. Vera has two stocks and bought both at 100. Now Cedar costs 130, and Poplar costs 70. She sells Cedar to lock in the profit and keeps Poplar. She is waiting for it to return to 100, so that there is no loss (to break even). This is the **disposition effect**: people sell winners too early and hold losers too long. A rule written in advance helps: at what loss you review the security again or sell it.
+f6p2n|!! The purchase price can be a sign of two biases. If people use it to judge what the share is worth, it is anchoring. If they wait for it so that they can get out without a loss, it is loss aversion.
+zfp0b|**Overconfidence bias**: people overestimate what they know. Rustam is sure that a share of Pine will cost from USD 48 to USD 52 in a year, and he puts 70% of his money into it. The range is too narrow, the risk is underestimated, and there is no diversification. It helps to compare old forecasts with what really happened. **Self-attribution bias** often goes with it: success is my own work, and failure is the market's fault.
+m9b1r|**Self-control bias**: pleasure today beats the plan. Dana wants to save for retirement, but every month she spends everything. Later she will take too much risk to catch up. An automatic transfer of part of her salary helps.
+8y81d|!! Illusion of control: “I influence the result.” Overconfidence: “I know the result exactly.”
+fn48x|## When people change nothing
+3ao3o|**Status quo bias**: people leave everything as it is, just because it already is that way. An employee was given a default pension fund at 25 and has never changed it. Now he is 60, and the risk is still the same. It helps to check the portfolio once a year on a fixed date.
+sm3d9|**Endowment bias**: your own things seem more valuable than other people's. The test is: “Would you buy this share today at this price?” If you would not, but you are also sorry to sell it, this is endowment. Securities that do not suit the client stay in the portfolio.
+4w3ix|**Regret-aversion bias**: people are afraid that they will regret a decision. Because of this, some keep their money in a deposit and choose nothing. Others buy what everyone buys: it hurts less to be wrong together. This kind of following the crowd is called **herding**. It helps to calculate the cost of doing nothing as well.
+yf96c|| Why the person does not sell | Bias |
+s0l1h|| “A year ago it cost 100, so 70 is cheap” | anchoring |
+lzt8k|| “When it returns to the price I paid, I will sell without a loss” | loss aversion |
+9tvv7|| “My father left me these shares, they are special” | endowment |
+jjrov|| “If I sell and it goes up tomorrow, I will not forgive myself” | regret aversion |
+tnmyc|| “I never find the time, let it stay there” | status quo |
+7vyjg|| “The report is bad, but I will cut my forecast just a little” | conservatism |
+tsmwp|?? An investor will not sell her grandmother's house for USD 200,000, although she herself would pay no more than 150,000 for a house like this. Which bias is this?
+zutty|=> Endowment: she puts a higher value on the same thing because she owns it. Status quo does not explain enough: the reason is attachment, not laziness.
+nb73q|## How the biases of many people show up in the market
+c46sf|If mistakes were random, they would cancel each other out. But many people make mistakes in the same direction, and the price moves away from the value. If such a gap keeps coming back and classical theory does not explain it, it is a **market anomaly**.
+mcvo7|- **Momentum**. Stocks that have beaten the market in recent months often keep beating it, but after a few years they fall behind. People remember the recent rise (availability), expect it to go on and are afraid of being late (regret).
+oeua5|- **Bubble**. Prices go far up and then crash. On the way up, people put the profit down to their own skill (self-attribution), do not listen to arguments against (confirmation) and underestimate the risk (overconfidence). After the fall they hold on to old prices (anchoring) and do not admit the loss (loss aversion).
+phyev|- **Value effect**. In the past, stocks with a low P/E and P/B earned more than stocks with a high one. One explanation is the **halo effect**, a form of representativeness: people take a good company for a good stock and overpay. Another explanation is that cheap stocks are riskier, and the higher return is payment for this risk.
+zttij|- **Home bias**. People hold mostly stocks of their own country, because familiar things seem safer. This makes diversification weaker.
+bie5g|It is hard to make money from other people's mistakes: you can be sure of a bubble only after the fall, and it can grow for years.
+hoxcx|## Rules you set in advance
+fu31d|Knowing about biases is not enough: in a moment of fear people do not think of them. Rules that were written down earlier help.
+ur71v|| Rule | What it helps against |
+snylt|| An IPS with goals and an acceptable loss | decisions made in panic, loss aversion |
+3rnt1|| A rebalancing range | status quo, disposition effect |
+98glm|| A note of the reasons on the day you buy | hindsight, self-attribution |
+gsnui|| A list of questions before a trade, one of them “What speaks against it?” | confirmation, availability |
+4d2vd|| One table for all assets | mental accounting |
+2guyn|| A maximum weight for one security | overconfidence, endowment |
+sysnm|Representativeness bias :: people judge something new by how similar it looks and forget how often such things happen
+7ju7v|Anchoring bias :: an estimate is tied to the first number, for example to an earlier price, and moves too little
+n3xst|Disposition effect :: people sell winners too early and hold losers too long
+2q7rp|Mental accounting :: people sort money into separate envelopes in their heads and do not see the portfolio as a whole
+dzqby|Endowment bias :: something you own seems more valuable than the same thing owned by someone else
+xn1s1|Regret-aversion bias :: people do nothing or follow the crowd because they fear being sorry about a decision
+szotc|Behavioral finance :: the study of how people really decide and where they go wrong again and again
+pkjwk|Cognitive error :: a fault in logic, calculation or memory; data and training correct it
+2pkql|Emotional bias :: feelings made the decision; usually the portfolio is adapted to it
+acj2y|Conservatism bias :: people hardly change an earlier forecast, although new data requires it
+5prsa|Confirmation bias :: people look for support for their opinion and do not notice arguments against it
+56lz0|Hindsight bias :: after an event it seems that it could have been predicted
+4fqhl|Illusion of control bias :: the belief that you influence a result that does not depend on you
+vadox|Framing bias :: the answer depends on the words used to describe the same fact
+u9747|Availability bias :: things that are easy to remember seem likely
+vnaer|Loss-aversion bias :: losing hurts more than winning the same amount pleases
+9dz68|Self-attribution bias :: people put success down to themselves and failure down to circumstances
+tjjyp|Overconfidence bias :: people overestimate how accurate their knowledge and forecasts are
+e29f6|Self-control bias :: what you want today beats the long-term plan
+pjpup|Status quo bias :: people leave everything as it is, just because it already is that way
+hzcv9|Halo effect :: people take a good company for a good stock
+f7umy|Home bias :: the portfolio has too many securities from the investor's own country
+50jgx|Cognitive dissonance :: the unpleasant feeling when new information goes against an earlier opinion
+yjc6a|Market anomaly :: a deviation in prices that keeps repeating, although classical theory does not explain it
+naqqv|- Name the bias by the reason behind the action, not by the action itself.
+ccgrn|- You correct cognitive errors with data and training. You adapt the portfolio to emotional biases.
+87em5|- Conservatism means trusting new information too little. Representativeness means trusting it too much.
+m7esn|- Anchoring: a number holds you. Framing: the wording changes the decision. Availability: you choose what is easy to remember.
+8wkto|- Status quo: too lazy to change. Endowment: sorry to part with your own. Regret aversion: afraid of being sorry later. Loss aversion: it hurts to admit a loss.
+v6lc4|- When many people are wrong in the same direction, you get momentum, bubbles and too high a price for “good” companies.
+hu74e|> It hurts to admit a loss, so people hold fallen stocks until they return to the purchase price, but they hurry to lock in a profit. The reason is loss aversion, and the habit itself is called the disposition effect. Conservatism means changing a forecast too little, and there is no forecast here.
+kdmn7|> A cognitive error is a fault in calculation or logic, so data and training help. Impulse and intuition lead to emotional biases. They are hard to correct, so the portfolio is adapted to them.
+pslt6|> The report is much better than expected, but the forecast has hardly changed: she trusts the new information too little. Representativeness would be the opposite: she would take one strong report for the new normal.
+uppk7|> The money is sorted into mental envelopes, and nobody looks at the total risk. With framing, the decision would depend on the wording. With status quo, the investor would change nothing.
+ovmv5|> He would not buy these shares at this price, but he is sorry to sell his own: owning them makes them more valuable to him. With status quo there would be no attachment. With anchoring he would hold on to a number, for example an old price.
+z51tt|> Success is put down to skill, and failure to chance. This is self-attribution, which often goes with overconfidence. Confirmation bias is different: people look only for arguments that support their opinion.
+zw4bj|> There was a lot of news about the accidents, so they are easy to remember, and the risk seems higher than it really is. With anchoring, the investor's thinking would be tied to a number. With illusion of control, the investor would believe that they can influence the result.
+pkxu6|> Three good years were taken as a sign of skill, although they are too few for that: this is sample-size neglect. The investor also forgot that most such funds return to the average: this is base-rate neglect. Both are forms of representativeness.
+zvra1|> The employee changes nothing although his life has changed, and the question does not mention attachment or fear. This is status quo. With endowment, he would think that his own fund is better than others.
+z83gs|> The investor is afraid of regretting a missed rise and follows the crowd: it hurts less to be wrong together. Hindsight is saying “I knew it all along” after the event, and conservatism is a weak reaction to news.
+i3zqp|> 90% success and 10% failure are the same thing. Only the words changed, and the decision changed with them: this is framing. With confirmation bias, the client would look for arguments for an opinion they already had.
+ma6rx|> A good impression of the company was carried over to its stock, but a stock is good only at a reasonable price. This is the halo effect, and it is used to explain the value effect. The disposition effect is about which securities people sell first, and home bias is about stocks of one's own country.
+osa73|> The risk of a portfolio does not depend on the hour of a trade, but the trader believes that it does. This is illusion of control. Self-control bias sounds similar, but it is about something else: a person spends today what they planned to save.
+h9ehg|> After an event it seems that it could have been foreseen. An old note shows what the person thought at the time. Endowment comes from attachment to your own things, and self-control bias from the wish to spend. Such a note hardly changes them.
+brzor|%% You cannot remove risk completely, but you can decide how much of it to take. Here you will learn who makes this decision in an organization, what kinds of risk there are, how they are measured and what people do about them.
+mcgb0|%+ explain what risk management is and why its goal is not the smallest possible risk
+1bdvs|%+ name the parts of a risk management system and the role of the board of directors
+ig4ny|%+ explain how risk tolerance and risk budgeting limit decisions
+4zwjk|%+ tell financial risks from non-financial ones and show how one risk makes another stronger
+jybvs|%+ read VaR and CVaR and name other measures of risk
+2vk0j|%+ choose a way to change a risk: avoid it, accept it, transfer it or shift it
+3ttzv|## Why take risk if you can avoid it
+31h3q|The airline Altair earns USD 40 million a year and burns 1.2 million barrels of fuel. A barrel costs USD 100. If the price rises by 10, the profit falls by 12 million. If it rises to 150, there is a loss of 20 million instead of a profit.
+e2xkj|**Risk exposure** shows how strongly an organization depends on a source of risk (a risk driver). For Altair it is USD 1.2 million for every dollar in the price of a barrel.
+du855|You can remove this risk completely: stop flying. But then there will be no profit of 40 million either. So risk management has a different goal.
+jpum6|**Risk management** is a process. An organization decides how much risk it wants to take, measures how much it has now, and makes the two match. It takes risk on purpose, where the risk is paid for, and no more than it can bear. Losses still happen, but the organization is prepared for them.
+syzds|A portfolio manager does the same, and so does a family that decides how much to save and what to insure.
+u77ob|## What a risk management system consists of
+a83ky|A decision should not depend on one person's mood, so organizations build a system, the **risk management framework**. It has seven parts:
+60cot|| Part | What it means for Altair |
+7uz1m|| Risk governance | the board of directors decides what loss is acceptable |
+p02l8|| Risk identification and measurement | people list the risks and calculate the size of each one |
+ua3ko|| **Risk infrastructure** | the people, data and software needed to calculate risk |
+wojuy|| Policies and processes | written rules say who may make which trades and for what amount |
+ggf01|| Risk monitoring, mitigation, and management | each risk is compared with its limit and reduced if it is higher |
+a0ekj|| Communications | reports go up, decisions go down, and everyone understands them in the same way |
+z3fsk|| Strategic analysis and integration | people check which routes earn enough for their risk |
+ssnp0|A small firm needs such a system too, but there one person will take care of almost all the parts.
+cmzyj|## Who decides how much risk is allowed
+rj8uk|**Risk governance** is the way decisions about risk go from the top down: from the board of directors to managers and departments. The board, also called the governing body, sets the goals of the organization and the acceptable risk. Then it makes sure that the risk stays within this limit. Good governance has these signs:
+n590d|- One separate person is responsible for risk: the chief risk officer (CRO). The CRO does not depend on the people who earn money by taking risk.
+jmkh6|- Senior managers regularly discuss risks in a risk management committee.
+vtef2|- The organization looks at all its risks together. This is **enterprise risk management**, ERM.
+thd5g|>> The maintenance department will pay EUR 30 million for parts, and the sales department will receive EUR 25 million for tickets. Separately, they would protect 55 million from changes in the exchange rate. For the whole company, only 5 million is exposed.
+v6kbi|Without a view of the whole company, you also miss the opposite case: five departments may all be taking risk on the same thing.
+dsw19|## What loss the organization is ready to bear
+dkz4y|**Risk tolerance** is the line between a loss that the organization is ready to accept and a loss that is unacceptable. Altair's board has decided that the airline may lose more than USD 5 million in no more than one year out of twenty. After a larger loss, the bank will demand its loan back.
+gf0ss|The company draws this line before a crisis. It looks inside: what loss would ruin its plans? It also looks outside: what could hit it? The decision should depend on the company's goals and experience, its reserve of capital, its ability to respond quickly to trouble, its competitors and the law.
+mw62n|The decision should not depend on the personal interests of the directors, managers' bonuses, the wish to show a profit this quarter, or the fact that the market is calm now.
+1fhge|?? A director suggests: “The market has been calm for three years. Let us allow a loss twice as big.” Is this a good argument?
+ad9gf|=> No. A calm market does not tell you what loss the company can bear. The capital and the debts are the same as before, so the limit is the same too.
+q02t2|## How to divide the acceptable risk
+zuhr2|**Risk budgeting** means dividing the acceptable risk between assets or departments. You divide not money but the risk that each of them carries, measured by $\sigma$, beta, duration or VaR.
+yoy3h|>> Altair keeps its reserve in the two funds from the lesson [[PC1]]: 60% in stocks with $\sigma=20\%$ and 40% in bonds with $\sigma=8\%$. The correlation is 0.2, and the variance of the portfolio is 0.01696.
+rlo3f|>> The part that comes from stocks is $0.6^2\times0.2^2$ plus half of the term that the two funds share, $0.6\times0.4\times0.0032$. This is 0.01517 in total, or 89% of the variance.
+zbjoy|Stocks have 60% of the money but almost all of the risk. If a department has used up its share of the risk, it can open a new risky trade only in place of an old one. Even a simple budget makes you ask: where will the same risk earn more?
+20q16|## Financial and non-financial risks
+lu8gb|**Financial risks** come from financial markets:
+957nn|- **Market risk**: prices, interest rates or exchange rates have changed. For Altair this is the price of fuel.
+mldv1|- **Credit risk**: a debtor has not paid. For example, a travel agency has not sent the money for the tickets.
+flnzi|- **Liquidity risk**: an asset cannot be sold quickly without a big discount.
+wltmm|All other risks are **non-financial**:
+cbb6a|| Risk | Where the loss comes from |
+ysv0q|| Settlement risk | you have done your part of a trade, but the other side has not |
+dirsk|| Legal risk | a lost court case or a contract that cannot be enforced |
+pjbuu|| Compliance risk | broken laws, tax rules or reporting rules |
+b7au4|| **Model risk** | a calculation is wrong or is used in the wrong place |
+vf52c|| **Tail risk** | extreme losses happen more often than expected |
+3roao|| **Operational risk** | human error, a system failure, fraud, hacking, a fire |
+dn26o|| **Solvency risk** | the cash has run out, and there is nothing to pay with |
+jtj6e|!! Liquidity risk is about an asset: you cannot sell it without a discount. Solvency risk is about an organization: it has run out of cash, even if its assets are larger than its debts.
+azhbk|In other lessons similar words mean something else. In the lesson [[FI14]], having no cash today is illiquidity, and insolvency is when debts are larger than assets. In the lesson [[DE3]], liquidity risk is having no cash for a margin payment. In questions about risk management, use the definitions from this lesson.
+qtc86|A person has two more risks. **Mortality risk** is the risk of dying early, while the family still lives on this person's income. **Longevity risk** is the risk of living longer than the savings last.
+lrle4|## How one risk makes another stronger
+sapfe|>> A fund has bought bonds for USD 20 million: 10 million of its own money and 10 million borrowed. Prices have fallen by 10%, so the loss is 2 million. A margin call comes: the fund must pay in 3 million at once. There are few buyers, and bonds worth 4 million are sold for 3. The loss has grown to 3 million, which is 30% of the fund's own money.
+ln4jk|Market risk has caused liquidity risk. If the fund does not find the money, the bank will suffer too, and this is credit risk. Together these risks cause a larger loss than you get if you calculate each one separately and add them up. This is what happens in a crisis.
+1foa0|**Wrong-way risk** means that the more a counterparty owes you, the more likely it is not to pay.
+755xw|>> A fuel dealer promised to pay Altair the difference if a barrel costs more than USD 120. A barrel now costs 160, so the dealer owes USD 40 for each one. But the dealer buys fuel at the same price, and this price makes the dealer bankrupt.
+2w1x5|## How risk is measured
+mgcmp|No single number fits every case:
+w38k8|- $\sigma$ shows how widely returns spread in both directions.
+stleh|- Beta shows how much a stock moves with the market (see the lesson [[PC2]]).
+e1spd|- Duration shows the percentage change in the price of a bond when its yield changes by 1% (see the lesson [[FI11]]).
+am9ep|- For options (see the lesson [[DE8]]), delta is the response to the price of the underlying asset, gamma is how delta itself changes, vega is the response to volatility, and rho is the response to the interest rate.
+o7qpv|- **Scenario analysis** shows what will happen if several conditions change at once. A **stress test** checks the hardest cases: a barrel at USD 150 and 20% fewer passengers.
+qjmev|Beta, duration and the option measures tell you how a price will respond to a small change. A stress test shows what a big change will do, even if nothing like it has happened before.
+2ea6i|Credit risk is measured by the probability of default and the expected loss (see the lesson [[FI14]]). Operational risk cannot be calculated exactly. Companies look at how often mistakes happened in the past and what they cost, both in their own company and in others.
+ctyty|## What VaR tells you
+gs07p|The annual $\sigma$ of the price of a barrel is USD 30. Then the $\sigma$ of Altair's profit is USD $1.2\times30=36$ million. With a normal distribution, in 5% of years the result is worse than $40-1.645\times36=-19.2$ million.
+qgojb|This is **value at risk**, VaR. It has three parts: an amount, a probability and a period. An annual 5% VaR of 19.2 million means that in 5% of years the loss is at least 19.2 million. The board allowed 5 million, so the risk is too high.
+7qrqt|!! VaR is not the largest loss. It is the smallest loss among the worst 5%. It does not say how much worse things can get.
+84za1|**Conditional VaR**, CVaR, answers this question: it is the average loss in these worst cases. Here it is about 34 million. A computer program calculates this number.
+q2jk6|The chart shows a portfolio with a daily $\sigma=2\%$. Its daily 5% VaR is $1.645\times2\%=3.29\%$. For USD 10 million, this is 329,000.
+z7k4d|VaR is too low if extreme days happen more often than in a normal distribution.
+vn74a|?? The daily 5% VaR of a portfolio is USD 1 million. How many times in 250 trading days should you expect a loss of at least 1 million?
+9sl1r|=> On 5% of the days: $250\times0.05=12.5$, that is, 12–13 times.
+kur6w|## What to do with risk
+tgcqg|| Method | Altair's example |
+h15qt|| **Risk avoidance** | do not fly to places where air traffic controllers are on strike |
+yjrbl|| **Risk acceptance** | pay for small repairs from the airline's own reserve: this is **self-insurance** |
+i9urh|| **Risk transfer** | insure the planes |
+qmgz3|| **Risk shifting** | fix the price of fuel with a derivative |
+otd5z|Diversification also reduces a risk that you have accepted: the airline flies many routes, not one.
+cxesb|>> Altair uses a forward to fix the price of a quarter of its fuel. This leaves 0.9 million barrels exposed, and the $\sigma$ of the profit is 27 million. In 5% of years the result is worse than $40-1.645\times27=-4.4$ million. This is within the limit set by the board.
+t0f5p|There is no need to reduce the risk further. Protection costs money, and together with the risk you give up the gain from cheap fuel.
+08vzx|!! Insurance is risk transfer. A derivative is risk shifting: it changes the set of possible outcomes.
+i18ae|## What protection costs
+na1tj|To choose a method, compare what it gives you with what it costs.
+df7r7|>> A plane crash: the probability is 0.1% a year, and the loss is USD 80 million. On average this is USD 80,000 a year, and insurance costs 200,000. The airline buys it anyway, because it would not survive a loss of 80 million.
+ryan1|>> Small repairs: 200 cases a year at USD 5,000 each, 1 million in total. Insurance costs 1.4 million. It is cheaper for the airline to pay for the repairs itself.
+b33z8|You transfer a rare, huge loss and keep a frequent, small one. After you add protection, calculate again how much risk is left and whether it is within the limit.
+chwdy|?? One company decided not to open a factory in a country where property is often seized. Another one built a factory there and bought insurance against this. Which methods did they choose?
+y27ys|=> The first company chose risk avoidance: there is no risk, but there is no income from the factory either. The second chose risk transfer: the insurer bears the risk and is paid for it.
+pqnso|Risk governance :: the way decisions about risk go from the board of directors down to the departments
+dkp0k|Risk tolerance :: the line between a loss that the organization is ready to accept and an unacceptable one
+bexgl|Risk budgeting :: dividing the acceptable risk between assets or departments
+ssdua|Value at risk :: the loss that is exceeded over a set period only with a given probability, for example 5%
+zdmpw|Wrong-way risk :: the more a counterparty owes you, the more likely it is not to pay
+w8n00|Self-insurance :: you keep the risk and pay for losses from your own reserve
+jwjjf|Risk exposure :: how strongly an organization depends on a source of risk
+3v7dm|Risk infrastructure :: the people, data and software needed to calculate risk
+jf750|Enterprise risk management :: dealing with the risks of the whole organization together, not department by department
+ocau7|Model risk :: a loss from a wrong calculation or from a calculation used in the wrong place
+h0u1w|Tail risk :: extreme losses happen more often than expected
+tq0pp|Operational risk :: a loss from human error, system failures, fraud or outside events
+m6i4f|Solvency risk :: an organization runs out of cash and cannot pay, even if its assets are larger than its debts
+eqmtg|Longevity risk :: a person lives longer than their savings last
+u5vj1|Mortality risk :: a person dies early, while the family still lives on this person's income
+v0hcm|Stress test :: a check of what will happen under the hardest conditions that are still possible
+gie3g|Conditional VaR :: the average loss in the worst cases, those that lie beyond VaR
+qqq9l|Risk transfer :: passing a risk to someone else for a fee, usually with insurance
+q653u|Risk shifting :: changing the set of possible outcomes with derivatives
+uuehi|- The goal of risk management is not the smallest risk but the risk that you accept on purpose and are paid for.
+n7s60|- The board of directors sets the acceptable risk before a crisis and for the whole organization at once.
+nibbq|- Risk budgeting divides risk between assets, not money.
+6an5o|- Financial risks are market, credit and liquidity risk. The rest, such as operational, model and solvency risk, are non-financial. In a crisis one risk leads to others.
+uux1y|- VaR is the smallest loss among the worst cases: an amount, a probability, a period. CVaR is the average loss in these cases.
+8ksno|- You can avoid a risk, accept it, transfer it with insurance or shift it with a derivative. To choose, compare the benefit with the cost.
+gkmjh|> Companies take risk to earn income, so they cannot remove all of it. The task is to take as much as the organization is ready to bear, and to take it where it is paid for. Risk management does not promise a life without losses.
+e97hs|> VaR is the smallest loss among the worst 5% of weeks: the loss is 2 million or more. VaR does not name the largest loss. In the other 95% of weeks, the result is better than minus 2 million.
+2btau|> For a fee, the insurer takes the loss on itself, so the risk has been transferred to someone else. Shifting changes the set of possible outcomes with derivatives. With avoidance, you do not do the risky business at all.
+au0ig|> The acceptable risk is one of the organization's goals, and the board of directors sets the goals. Portfolio managers work within this limit, and external auditors check the financial statements.
+f2cey|> Operational risk comes from people, processes and systems: errors, failures, fraud. Credit risk and market risk come from financial markets, so they are financial.
+y4t6j|> Here you divide not money but the acceptable risk, according to how much of it each investment carries. This is risk budgeting. Governance decides what risk is acceptable at all, and shifting changes a risk with derivatives.
+c7uyx|> VaR is only the border of the worst cases. The average loss beyond this border is shown by conditional VaR, also called expected shortfall. Beta and vega measure something else: the response to the market and to volatility.
+kd3sb|> Longevity risk is living longer than the money lasts. Mortality risk is the opposite case: dying early, while the family lives on this income. Solvency risk is about a company that has run out of cash.
+hftqn|> The company has kept the risk and set aside money for the losses in advance. With transfer, an insurer would pay for them. With avoidance, the company would give up the activity that causes the losses.
+ggzy9|> Prices fell and a margin call came, and then the urgent sale of illiquid securities added a second loss. Market risk caused liquidity risk. Model risk is an error in a calculation, and compliance risk is a broken rule.
+bi07b|> Departments may take opposite risks that cancel each other out, or they may all depend on the same thing. You can see this only if you look at the whole organization. Non-financial risks count too.
+4y0gr|> If the government does not pay, the insurer will owe the bank the most and will go bankrupt itself, because its money is in the same bonds. The risk of the counterparty grows together with its debt. With settlement risk, one side does not do its part when a trade is settled.
+tmc4k|> The limit depends on what loss the company can bear: on its capital, its loan terms and its ability to respond quickly to trouble. Bonuses are the personal interest of the managers. Because of them, the limit could be moved to a level that is dangerous for the company.
+n7wu2|> The organization itself has run out of cash, although its assets are larger than its debts. In risk management this is solvency risk. Liquidity risk here means something else: an asset cannot be sold quickly without a big discount. In credit analysis, such a lack of cash is called illiquidity.
+kvgrs|Alpha also tells you what to add to an index fund: securities with a positive alpha. The higher the alpha and the lower the security's own risk $\sigma_e$, the larger the weight it gets. The ratio $\alpha/\sigma_e$ is called the **information ratio**. The idea is the same as in the lesson [[QM3]]: there the average difference from the index took the place of alpha, and tracking error took the place of $\sigma_e$.
+n4tum|A security in a foreign currency has two risks: its own and the risk of the exchange rate. They are added with the same formula, but without weights:
+jkj80|$\sigma_{LC}$ is the risk of the security in its own currency, $\sigma_{FX}$ is the risk of the exchange rate, and $\sigma_D$ is the risk in your currency. The bonds have 5%, the exchange rate has 10%, and $\rho=0.2$: $\sigma_D=\sqrt{0.0145}=12.0\%$.

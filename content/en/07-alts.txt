@@ -1,247 +1,811 @@
-pz618|%% How alternatives differ, three ways to get in, and how managers are paid.
-1hthx|## What they are
-p1661|Private capital (private equity, private debt), **real assets** (real estate, infrastructure, natural resources), **hedge funds**, digital assets.
-qh3d0|**In common**: narrow specialization of managers, low **liquidity**, high fees, little data and transparency, a large minimum investment, special taxes and structures, **low correlation** with equities and bonds (partly because of appraisals, not reality).
-f6lj2|## Three ways to invest
-0wino|| Who chooses the assets | the manager | together with the fund | the investor |
-pkn9t|| Fees | full | reduced | none |
-n68pq|| Expertise needed | low | medium | high |
 i9v38|| Control | none | partial | full |
-vatj4|| Diversification | better | less | worse |
-nfkw0|| Drawback | expensive | **adverse selection**: not the best deals are offered | a team and capital are needed |
-z9ay5|## Fund structure
-tg8qb|**Limited partnership**: the **general partner (GP)** manages and has full liability, the **limited partners (LP)** provide money and risk only what they invest. Documents: the **limited partnership agreement**, a **side letter** (special terms for one LP). A **master limited partnership (MLP)** trades on an exchange.
-wf003|## Fees
-nsduf|- **Management fee** 1–2%: hedge funds charge it on **AUM**; private equity on **committed capital** (promised, not invested).
-5bumi|- **Performance fee (carried interest)**: usually 20% of profit.
-gpah0|- **Hurdle rate** (preferred return), for example 8%. **Hard hurdle**: 20% only on the excess. **Soft hurdle**: 20% on the whole profit once the threshold is passed.
-l6gfk|- **Catch-up**: after the hurdle the GP gets 100% until it catches up to its 20%.
-sw2ah|- **High-water mark**: a fee only for a new maximum. **Clawback**: the overpayment goes back to the LPs if later deals lose money.
-36m6x|**Waterfall**: **deal-by-deal (American)**, the GP is paid on each deal (good for the GP); **whole-of-fund (European)**, after all LP capital is returned (good for the LP).
-vhnut|!! In private equity the management fee is charged on **committed** capital: you also pay for money that has not been invested yet.
-k6a9f|General partner :: the fund's manager with full liability
-dr5a8|Limited partner :: an investor with limited liability
-n12tc|Carried interest :: the manager's share of profit
-uaamb|Hurdle rate :: the minimum return before a performance fee is paid
-bg3gu|High-water mark :: the previous maximum value from which the fee is counted
-x0i0b|Clawback :: the return of a fee paid earlier
-3dnb3|> Hedge funds charge on AUM.
-lqpi0|> But you need your own team.
-fh05v|> A soft hurdle means a fee on the whole profit.
-c1nx3|> First all the capital and the hurdle are returned.
-v50df|> It matters with deal-by-deal.
-fkq00|> They will keep the best for themselves.
-zl5a4|> That is what the premium is expected for.
-5hvp0|> The main terms are in the partnership agreement.
-9oxe5|%% Why IRR misleads and how to compute hedge fund fees. Fee calculation is the most common question of the topic.
-mjs9g|## Stages of an investment
-mum7j|**Capital commitment** → money is called (**drawdown**), the return is negative; **deployment** → investments; **distribution** → exits. The result is a **J-curve**.
-knhtu|| Measure | Pro | Con |
-5hzhk|| **IRR** | takes time into account | assumes reinvestment at the IRR, depends on when money is called |
-x7hyo|| **MOIC** = (Realized + Unrealized) / Paid-in | simple | **ignores time** |
-pnmx6|>> Invested 10, got back 18 after 4 years: MOIC 1.8×, IRR 15.8%. After 8 years the MOIC is the same and the IRR is 7.6%.
-nm5qf|>> Asset 6%, debt 4%, leverage 2 to 1 → 6 + 2×2 = 10%. If the asset earns −2% → −2 + 2×(−6) = −14%.
-uxhvv|## Fees: the order of steps
-l7j7x|1. Management fee: on what (beginning or **ending** AUM). 2. The hurdle and the high-water mark. 3. Performance fee: **independently** (without subtracting the management fee) or **after** it. 4. Net return = (ending value − all fees) / beginning value − 1.
-3eory|>> AUM 100, growth to 130. 2/20, management fee on ending value. Management 2.6. Independently: 20%×30 = 6; 8.6 in total, net 21.4%. After management: 20%×27.4 = 5.48; net 21.92%.
-djszd|With a **hard hurdle** of 5% (after management): 20%×(27.4 − 5) = 4.48; net 22.92%.
-p2its|**High-water mark**: the previous maximum after fees was 121, now 118 → no performance fee.
-bo5ck|**Fund of funds**: a double layer of fees, for example 1/10 on top of 2/20.
-npi5w|**Exit terms**: **lockup** (no withdrawal), **notice period**, **redemption fee**, **gate** (a limit on payouts). The first investors get **founders' shares** at a lower cost, or lower fees for a long lockup.
-myfpk|!! Read the terms twice: “fees calculated **independently**” and “**net of management fee**” give different answers, and both will be among the options.
-hx30o|## Data problems
-nffd8|**Appraisal valuation** smooths fluctuations → understates volatility and correlation, overstates Sharpe. **Survivorship bias** (closed funds disappeared) and **backfill bias** (funds enter the database with a good history) → overstate returns. **Fair value levels**: Level 1 is quotes, Level 2 is indirect data, Level 3 is a model.
-nyjyd|MOIC :: \frac{\text{Realized}+\text{Unrealized}}{\text{Paid-in capital}} :: ignores time
-x3exu|Leveraged return :: r_L=r+\frac{V_b}{V_c}(r-r_b) :: V_b is borrowed, V_c is own capital
-s43zh|J-curve :: first a loss because of investments and fees, then a profit
-sa31u|MOIC :: how many times the invested money came back
-l25j3|Survivorship bias :: only surviving funds remain in the database
-ah941|Backfill bias :: history is added after the fact, usually a good one
-htmo7|Lockup period :: a period without the right to withdraw money
-bd7l3|> Ending 230; management 4.6; performance 6. (30 − 10.6)/200 = 9.7%.
-vuy10|> The investor does not pay twice for the same growth.
-tawc2|> This is a property of IRR: the assumption about reinvestment.
-zqa7y|> An appraisal changes smoothly, the market does not.
-lng2c|> The left part of the J-curve.
-vhjg7|%% Stages of venture capital, LBO, exit routes and types of private debt.
-lgi3f|| Strategy | What it is |
-jwl28|| **Leveraged buyout (LBO)** | buying a mature company mostly with borrowed money; **MBO**: the current team buys it, **MBI**: a new team comes in |
-1u0qh|| **Venture capital** | young companies, a minority stake, high risk |
-ij4t6|| **Growth (minority) equity** | expansion of an established company |
-l7q2i|VC stages: **pre-seed (angel)** → **seed** → **early stage (Series A)** → **later stage (expansion)** → **mezzanine** (before an IPO).
-ifigj|A good LBO target has a **stable cash flow**, low debt, tangible assets and weak current efficiency. Value comes from operations, leverage and a higher multiple.
-iyue8|## Exits
-on2it|| | Pro | Con |
-0yccc|| **Trade sale** (to a strategic buyer) | synergies, speed, a premium | few buyers, information leaks to a competitor |
-a02h4|| **IPO** | a high price, prestige | expensive, long, volatile, lockup |
-xnv59|| **SPAC** | faster, the price is known in advance | dilution, regulation |
-iwmyo|| **Recapitalization** | a dividend paid with debt; **not a full** exit | debt grows |
-q9vv3|| **Secondary sale** | to another fund | the price |
-m2ve4|| **Write-off** | — | recognizing a loss |
-f4oyn|| Type | Feature |
-igzib|| **Direct lending** | a loan to a mid-sized company, senior, secured; **unitranche** blends senior and junior debt |
-z2kjd|| **Leveraged loans** | the fund borrows in order to lend: leverage |
-s67nz|| **Mezzanine** | junior, often with **warrants** |
-a0c68|| **Venture debt** | for a young company without profit, together with equity |
-sackf|| **Distressed debt** | debt on the edge of default, needs restructuring expertise |
-yg4ur|Risk and return in ascending order: infrastructure debt → senior direct lending → unitranche → mezzanine → distressed → private equity.
-6bwek|**Vintage year** is the year a fund started investing. Crisis years often give the best results: assets were bought cheaply. It is useful to spread across different years.
-uz9td|Private equity is in a portfolio for **return**, private debt for an illiquidity premium and protection.
-rgiuw|!! A recapitalization is not an exit but a way to take money out while staying an owner.
-7npbx|Leveraged buyout :: buying a company mostly with borrowed money
-hfllc|Mezzanine debt :: junior debt, often with a right to shares
-r98u4|Unitranche :: one loan instead of senior and junior ones
-dzops|Vintage year :: the year of a fund's first investments
-hkrcl|Trade sale :: a sale to a strategic buyer
-dhoaw|> The debt has to be serviced.
-1hbvn|> The buyer is a strategic one.
-awupp|> Do not confuse it with mezzanine debt.
-q49xa|> The profit comes from the outcome of the restructuring.
-pp3kx|> It remains an owner.
-ydxof|> One buyer and fewer formalities.
-phoi8|> A share in the growth instead of a place in the queue.
-u5685|> Entry prices depend on the cycle.
-6ki9g|%% Four quadrants, strategies by risk, brownfield against greenfield.
-86jsw|## Real estate
-x3i1j|Every property is unique, indivisible, expensive to trade and manage, and illiquid.
-bg8ki|| **Private** | a mortgage, a construction loan | direct ownership, partnerships, funds |
-41ppj|**REIT**: no corporate tax if it distributes almost all income (in the US ≥ 90%); liquid, but its correlation with equities is **higher** than for direct ownership.
-jrq7f|| Strategy | Risk and return |
-akldn|| **Core** | high-quality leased properties, stable rent |
-x8soc|| **Core-plus** | minor improvements |
-jroag|| **Value-add** | renovation, re-leasing, more debt |
-48jqq|| **Opportunistic** | development, distressed properties |
-1dlku|Return: rent + price growth. It hedges inflation if rents can be revised. Valuation: **income**, **cost**, **sales comparison**.
-vuwdg|>> NOI 1.2 million, cap rate 8% → 15 million. The cap rate rose to 10% → 12 million.
-6vhtn|**Risks**: interest rates, vacancy, leverage, management, environment, liquidity.
-3ihyt|## Infrastructure
-abvdw|Long-lived, capital-intensive assets important to society; a monopoly or a **concession**. **Economic** (transport, energy, communications) and **social** (schools, hospitals).
-sxxsp|| What | built and working | construction from scratch |
-ruu6d|| Cash flow | stable at once | later, uncertain |
-sym9p|| Risk and return | lower | higher |
-vaisy|| Investor | a pension fund, an insurer | a developer, who later sells |
-vvclv|**How income is earned**: **availability payment** (paid for being available), **usage-based** (a toll: demand risk), **take-or-pay**.
-9dz8j|Models: **BOT, DBFOT, PPP**. The lowest risk is **core brownfield with an availability payment**, the highest is greenfield without demand guarantees.
-kck86|Pros: a long cash flow, often indexed, low correlation. Risks: regulation, construction, politics, leverage, revenue.
-dbog3|!! Returns on direct real estate based on appraisals look calm. Part of this is **smoothing**, not truly low risk.
-bifcc|Direct capitalization :: V=\frac{NOI_1}{\text{Cap rate}} :: the cap rate rises, the price falls
-3zlwm|REIT :: a public real estate fund without corporate tax
-6kl6u|Core real estate :: high-quality leased properties with low risk
-7mbv3|Brownfield :: an investment in an existing facility
-dd7e5|Greenfield :: an investment in construction from scratch
-ed62d|Availability payment :: payment for the facility being available, not for its use
-yh6f5|Concession agreement :: the right to build and operate a facility
-eeq4o|> It is built, and payment does not depend on demand.
-b1sgj|> Core means changing nothing.
-ydq5a|> The exchange price reacts to the equity market.
-684ig|> It trades and pays interest.
-nnfya|> The cap rate is in the denominator.
-ts3p4|> Demand risk stays with the government.
-heged|> The cash flow is predictable and starts at once.
-uwesd|%% Land, timber, farmland, commodities. The return on commodity futures has three parts.
-lfurp|## Land
-5z06a|| | Income | Feature |
-p7yry|| **Raw land** | price growth only | no cash flow |
-l9j39|| **Farmland** | a harvest or rent | the harvest is gathered **at once**: there is no choice of timing |
-x897o|| **Timberland** | tree growth, timber price, land price | **biological growth** and **flexibility**: if prices are low, let it grow |
-pufy0|Farmland and timberland absorb carbon, which interests ESG investors. Risks: weather, price, liquidity, disease.
-mlx3c|A commodity itself brings no income and is expensive to store. So the usual way in is **futures**, ETPs, shares of producers (not a pure exposure), CTAs.
-tei7r|$$\text{Futures return}=\text{Spot return}+\text{Roll yield}+\text{Collateral return}$$
-lqrwr|- **Spot return**: the change in the commodity's price.
-v9n2e|- **Roll yield**: from moving into the next contract. **Backwardation** (F < S) → plus, **contango** (F > S) → minus.
-zqmtk|- **Collateral return**: interest on margin.
-vlejm|>> Spot +4%, the curve is in contango: each roll −3%, collateral +2% → 3% in total. Oil rose while the fund hardly did.
-n0s7n|!! An investor in a commodity ETF can lose money while spot rises if the market stays in contango for long.
-g0qfm|Why hold commodities: low correlation with equities and bonds, protection against **unexpected** inflation. But volatility is high, and they have no real income.
-7rgke|**Supply and demand**: supply changes slowly (a new mine takes years), demand moves with the cycle, so prices jump. Storage and inventories smooth them.
-frvyj|Commodity futures return :: Spot+Roll+Collateral :: roll > 0 in backwardation
-x3apm|Commodity forward price :: S_0(1+r)^T+\text{Storage}-\text{Conv. yield} :: costs raise it
-522d9|Roll yield :: the gain or loss from moving into the next contract
-hgwi4|Collateral return :: interest on cash collateral
-3mgmd|Timberland :: forest land with income from tree growth
-irj72|Contango :: futures cost more than spot, roll yield is negative
-3ts0g|> A grain harvest will not wait.
-xw4tw|> It sells the expensive near contract and buys the cheap distant one.
-ut4g9|> A commodity pays no dividends.
-mlzn1|> Raw materials are themselves part of inflation.
-ga2qn|> In a shortage, goods now are worth more than goods later.
-qblga|> Business risk and equity market risk.
-3yn1b|> A tree grows regardless of the market.
-gv49g|%% Four groups of strategies and forms of participation. You need to recognize a strategy from its description.
-qf9mh|## How they differ
-ucttl|Less regulation, short selling and leverage, derivatives, performance fees, restricted exit, qualified investors. The goal is an **absolute** or risk-adjusted return.
-2gx9p|Compared with private equity: investments are **more liquid**, the horizon is shorter, the fee is on AUM.
-p4t4g|## Strategies
 hyece|| Group | Strategy | How to recognize it |
-11w25|| **Equity hedge** | Fundamental L/S | long undervalued, short overvalued |
-pebwi|| | Fundamental growth / value | focus on one style |
-dm9w1|| | **Market neutral** | β ≈ 0, return only from selection |
-3mynb|| | **Short bias** | mostly short |
-z25mj|| **Event-driven** | **Merger arbitrage** | long the target, short the acquirer; the risk is that the deal fails |
-m7tof|| | **Distressed / restructuring** | debt near bankruptcy |
-mr64t|| | **Special situations, activist** | buybacks, spin-offs, pressure on the board |
-7kj8k|| **Relative value** | **Convertible arbitrage** | long the convertible, short the share |
-n6fyq|| | Fixed income (general, ABS, high yield), **multi-strategy** | differences in spreads |
-mn79c|| **Opportunistic** | **Global macro** | top-down: currencies, rates, indexes |
-lj5l3|| | **Managed futures (CTA)** | trends in futures; good in strong moves |
-nldx3|>> Company A is buying B at 40 a share, and B trades at 37. The fund buys B: +3 if the deal closes; if it fails, B goes back to 28: −9. The probability of closing must be above 75%.
-2yn00|## Forms of investment
-8nw8h|- **Commingled fund**: a common pool. **Separately managed account**: tailored to the client, more expensive to run but more transparent and with lower fees; the drawback is that the GP has less of its own money at stake.
-euloi|- **Fund of hedge funds**: diversification and access, but **double** fees.
-wsbd9|- **Master–feeder**: an onshore and an offshore fund invest in one master, for economy and tax reasons.
-gh4gz|## Risk and return
-1qcqa|Sources: **market beta**, **strategy beta** (systematic risk of the style), **alpha**. Most indexes are inflated: survivorship, backfill. Low correlation rises in a **crisis**, when everyone closes leverage at once.
-qs941|Leverage magnifies both gains and losses; a **margin call** and **redemptions** force sales at the bottom.
-l6irr|!! Market neutral ≠ without risk. Market risk is removed, but leverage, model and liquidity risk remain.
-ov4v1|Market neutral :: a strategy with a beta close to zero
-0rljt|Merger arbitrage :: a bet on the completion of an announced merger
-lfxmd|Convertible arbitrage :: long a convertible bond, short the share
-753v5|Global macro :: bets on macroeconomic movements
-jgkif|Master–feeder structure :: several funds invest in one common fund
-7z8fu|Strategy beta :: the systematic risk of a fund's style
-jlyxc|> Event-driven, and the risk is that the deal fails.
-btv35|> The return comes only from stock selection.
-ci0g6|> More diversification, but expensive.
-ehi05|> Top-down, based on macroeconomics.
-q8wvc|> Everyone reduces leverage at the same time.
-pu1of|> Traded securities and derivatives.
-wxuzp|%% Blockchain, consensus, tokens. An easy module for you: most of the terminology is familiar.
-25zhv|A shared database with copies held by participants; changes are agreed through a **consensus protocol**. Pros: accuracy, transparency, fast settlement, fewer intermediaries. Cons: scaling, energy, privacy, regulation.
-arhve|**Blockchain**: blocks are linked by a cryptographic **hash**, so changing the past is almost impossible.
-wzk2w|| Protocol | How | Risk |
-a9lyw|| **Proof of work (PoW)** | miners solve a problem | energy; an attack with 51% of the power |
-8sqw4|| **Proof of stake (PoS)** | validators post collateral | concentration with large holders |
-x93gm|**Permissionless** (Bitcoin, open to all) and **permissioned** (participants with different rights, faster).
-ey1f3|**Smart contracts** are code that executes when conditions are met.
-q7og8|## Types of assets
 elxff|| Type | What it is |
-oarnp|| **Cryptocurrencies** | Bitcoin (supply limited to 21 million), altcoins |
-0sdsz|| **Stablecoins** | linked to a currency or an asset; the risk is the quality of the reserve |
-cletm|| **Meme coins** | no purpose, speculation |
-r2t3q|| **CBDC** | a central bank digital currency |
-eht15|| **Tokens** | **NFT** (unique), **security token** (a share in an asset), **utility** (a service), **governance** (a vote) |
-76sfn|**Tokenization** puts the right to a real asset on a ledger: cheaper record keeping, fractional ownership.
-jgg85|## How they differ from traditional assets
-bkgot|| Value | no fundamental cash flows; demand and expectations | earnings, coupons |
-8rphb|| Record keeping | decentralized | a central register |
-rdypo|| As a means of payment | limited | accepted |
-u1nou|| Regulation | unclear, varies by country | established |
-5uavs|## How to invest
-djga0|**Direct**: a centralized exchange (exchange risk) or a decentralized one (**DEX**), your own wallet (lose the key and you lose the money). **Indirect**: trusts, futures, ETPs, shares of crypto companies, hedge funds.
-vlxm6|**DeFi** is financial services built on smart contracts.
-r7nov|**Risks**: huge volatility, fraud, hacking, liquidity (“whales”), regulation. Correlation with equities has historically been **low** but rose in periods of stress.
-64hdp|!! A stablecoin is not risk-free: without transparent liquid reserves the peg collapses.
-vev80|Distributed ledger technology :: a distributed register with agreed records
-vekz8|Proof of stake :: blocks are validated by participants who post collateral
-cny1y|Smart contract :: a program that executes conditions automatically
-356bl|Tokenization :: representing rights to an asset on a digital ledger
-152hh|Stablecoin :: a crypto asset pegged to a currency or an asset
-d8vfe|Permissioned network :: a network with restricted access and roles
-03zcd|> Solving problems is proof of work.
-j5tgp|> The process is simpler; the asset's risk remains.
-g0b2v|> There is nothing to value with a DCF.
-659nw|> Convenient for banks.
-g5edz|> Without liquid reserves the peg does not hold.
-a6zrw|> An indirect investment.
-20cxx|> Non-fungible.
-4ivlr|> The basis of DeFi.
+o0ytz|%% You cannot buy a private clinic, a port or a forest on a stock exchange. Investors usually get into them through funds, and the fees decide how much of the profit reaches the investor. Here you will learn what kinds there are, how to invest in them and how the manager works out its share.
+3msop|%+ name the types of alternative investments and explain how each one makes money for the investor
+kf3gz|%+ explain why the reported returns of private funds look calmer than the real ones
+3jnfx|%+ compare fund investing, co-investing and direct investing
+ir30i|%+ explain how a general partner differs from a limited partner and what a side letter is for
+l8sci|%+ calculate the management fee and the performance fee with a hurdle, a catch-up and a high-water mark
+gwvi1|%+ split a fund's money under the two types of waterfall and find the clawback amount
+fog3a|## How alternatives differ from stocks and bonds
+b371p|A university endowment wants to invest USD 10 million for about ten years. It is offered a stake in a private chain of clinics. The chain is not listed on an exchange, the stake cannot be sold in a day, and only someone who knows the business can value it.
+95u3o|Listed stocks, bonds and cash are called traditional investments. Almost everything else belongs to **alternative investments**. They usually share these features:
+41rbf|- **Illiquidity**: you cannot sell quickly without a large discount.
+8cae8|- **Low transparency**: often only the investors see the reports, the return history is short, and regulation is lighter.
+tazmr|- Specialized knowledge: few people can value a port or a forest, and they charge a lot for it.
+xbt79|- A high minimum investment, a long holding period, and complicated contracts and taxes.
+uwwn4|- **Low correlation** with stocks and bonds: the risk of the whole portfolio can fall. In a crisis, though, this link usually gets stronger.
+yejtk|Investors expect to be paid extra for these drawbacks. This is the same liquidity premium as in [[QM1]]. How much of it you keep depends on what you buy, how you get in and how much the manager takes.
+93662|## Types of alternatives and how they make money
+m342o|Each type has its own source of income and its own drawback.
+sxps5|| What you buy | Where the money comes from | The drawback |
+yz9h1|| **Private equity**: stakes in companies that are not listed | the stake is sold for more than it cost | you usually wait about 10 years |
+kjnj9|| **Private debt**: loans to companies from lenders other than banks | interest | the loan is hard to resell |
+ozgsw|| **Real estate**: housing, offices, warehouses | rent and price growth | a deal takes a long time, and a building cannot be sold in parts |
+pawrm|| **Infrastructure**: roads, ports, power grids | payments from users or from the government | the investment lasts for decades, and prices depend on the authorities |
+7ulk4|| **Natural resources**: commodities, farmland, forests | price growth, crops, land rent | commodities are expensive to store, and crops depend on the weather |
+2lehq|| **Hedge funds**: complex strategies, often with borrowed money | securities they bought go up, securities they sold short go down | high fees, and money is returned on a schedule |
+wh8gs|| **Digital assets**: cryptocurrencies and tokens | mostly price growth | sharp price swings, hacks, unclear rules |
+bymfq|The first two rows together are called **private capital**. Real estate, infrastructure and natural resources are **real assets**. Hedge funds are a third, separate group. Digital assets are sometimes treated as a group of their own and sometimes placed with other real assets, next to paintings and patents.
+ig8ls|## Why reported returns are smoother than real ones
+xbbp3|A private fund owns a warehouse. In a year the price of such warehouses fell from USD 100 million to 80 million, and a year later it was back at 100. The fund sold nothing. The figure for its report came from an **appraiser**. Similar deals are rare, so the appraiser moves the last valuation, say, halfway toward the new price: from 100 to 90, then from 90 to 95.
+qpef4|| Year | Sale price (millions) | Return | Appraisal (millions) | Reported return |
+vsxbk|The warehouse and the risk are the same, but the reported fall is half the size. This is **appraisal smoothing**. It understates volatility and correlation with stocks: the stock market falls at once, while the appraisal falls later and by less.
+lhmo3|The same thing happens wherever a manager or an appraiser sets the price: in private equity, private debt, real estate, infrastructure and land. In a hedge fund, only the prices of rarely traded securities are smoothed. Exchange-traded commodities and cryptocurrencies have market prices, so every swing is visible.
+y3tnq|!! Calm figures from a private fund do not prove that the risk is low.
+huo93|## Three ways to invest
+wp79b|A fund is buying a chain of clinics for USD 60 million but can put in only 50 million. It offers one of its investors the chance to add the other 10 million. This is **co-investing**. With **fund investing**, you hand your money to the fund. With **direct investing**, you buy the asset yourself.
+f6q1p|| Who chooses the assets | the manager | the fund proposes, the investor decides | the investor |
+8lcqy|| Fees | full | lower or none | none, but you need your own team |
+n4z57|| **Due diligence**, the checks before buying | you check the fund | you check the deal, and fast | you check everything yourself |
+0kflv|| Capital needed | the least | more | the most |
+era8a|| Diversification | many deals | one deal | usually few assets |
+jr1r7|!! Co-investing carries a risk of **adverse selection**: the fund knows more about the deals than you do and may offer you the ones it likes less.
+jr2wb|?? An investor has USD 5 million and one analyst. What is the best way for this investor to get into private equity?
+jip73|=> Through a fund. Direct investing takes large sums and a team of your own, while a fund gives you a stake in many companies at once. In return, the investor pays full fees.
+ol8mr|## Who runs the fund and who provides the money
+rduk9|A fund is usually set up as a **limited partnership**, the legal form from [[CF1]]. A **general partner** (GP) runs it. The money comes from investors, and each of them is a **limited partner** (LP).
+9srl5|| Who it is | a management company | a pension fund, an insurer, a wealthy family |
+l5deb|| What it does | finds, buys and sells assets | provides money and stays out of the deals |
+62fyn|| What it risks | it is liable for the fund's debts without limit | only the amount invested |
+tve23|The rules are written in the **limited partnership agreement (LPA)**: where to invest, what the fees are and how to split the money. Special terms for one LP go into a **side letter**: for example, a discount or the right to stay out of certain deals. Under a **most favored nation (MFN)** clause, the fund must also offer this LP the benefits it has given to others.
+ihhml|Usually only the accredited investors from [[CF1]] can become LPs. An LP promises a sum (**committed capital**), and the GP calls the money in parts as it finds deals. Money that has been promised but not yet called is known as **dry powder**.
+svmbb|A similar form is the **master limited partnership (MLP)**. Its units trade on an exchange, so it is easier to get out.
+g08xj|## Management fee: what the percentage is taken from
+gelv5|The **management fee** is the payment for the manager's work, usually 1–2% a year. It is charged even in a losing year.
+b6jdk|LPs have committed USD 100 million to a private equity fund, and the rate is 2%. The fund buys companies gradually.
+jt5u3|| Year | Total invested (millions) | Fee (millions) | Fee as a percentage of the amount invested |
+8vd2i|While the fund is buying companies (the **investment period**), the base is all of the committed capital. This way the GP has no reason to hurry: new purchases do not raise the fee. Later the base is often reduced, for example to the money still invested in companies.
+sice0|A hedge fund charges its percentage on **assets under management (AUM)**, the value of the assets it manages. If the assets grow to 120 million, the same 2% brings in 2.4 million.
+h2cy7|?? You have committed USD 5 million to a private equity fund and paid in 2 million so far. The management fee is 1.5%. How much will you pay for the year?
+gop76|=> The base is the 5 million you committed, not the 2 million you paid in: USD $5000000\times0.015=75000$. That is 3.75% of the amount paid in.
+pjme3|## Performance fee: which profit the 20% is taken from
+6uxob|The **performance fee** is the manager's share of the profit, usually 20%. In hedge funds it is also called an **incentive fee**, and in private equity **carried interest**.
+rgh9y|Often the GP first has to clear a **hurdle rate**, a minimum return. A fund with USD 100 million earned 15 million in a year. The hurdle is 8%, which is 8 million. We leave out the management fee.
+5k1o6|- **Hard hurdle**: 20% of the excess only, $0.2\times(15-8)=1.4$ million.
+zr6sk|- **Soft hurdle**: the hurdle is cleared, so 20% is taken from the whole profit, $0.2\times15=3$ million.
+9xrax|The third version is a **catch-up**: the GP “catches up” to its 20%. The profit is split in steps:
+24jit|1. The LP receives the whole hurdle, 8 million.
+f6n4v|2. After that, everything goes to the GP until it has 20% of the total paid out. At that point the LP's 8 million is 80%, the total paid out is $8/0.8=10$ million, and the GP has received 2 million.
+zrjn1|3. The remaining $15-10=5$ million is split 80/20: 4 million to the LP and 1 million to the GP.
+s0qy5|In total the GP gets 3 million and the LP 12 million, the same as with a soft hurdle: the profit was large enough for the full catch-up. If the hurdle is not cleared, the GP gets nothing.
+wsr3q|?? The same fund earned 9 million. How much does the GP receive with a hard hurdle, and how much with a full catch-up?
+easxf|=> Hard hurdle: $0.2\times(9-8)=0.2$ million.
+t3v1v|=> Catch-up: the LP takes 8 million, and the last 1 million goes entirely to the GP. That is less than 20% of the whole profit, which would be 1.8 million.
+2jfbo|## High-water mark: not paying twice for the same gain
+c6s0r|A hedge fund's assets fell and then recovered. To keep the investor from paying twice for the same gain, the fund records a **high-water mark**, the highest past value after fees. The performance fee is charged only on what lies above it:
+s1iek|Here $p$ is the manager's share, $V$ is the value before the fee, and $HWM$ is the previous high. The higher it is, the lower the fee. If $V$ has not reached it, there is no fee.
+8s6g5|You invested USD 100 million. The performance fee is 20%, and there are no other fees. At first the high-water mark equals the amount you put in.
+3lq0w|| Year | Value before the fee (millions) | High-water mark | Fee | After the fee |
+pg7vz|- Year 1: the fee is $0.2\times(120-100)=4$. The new high is 116, not 120, because the fee has been taken out.
+6lzn9|- Year 2: the assets fell below 116, so there is no fee.
+yirzx|- Year 3: they grew by 10 million but did not reach 116. Without a high-water mark, the fund would have charged $0.2\times10=2$ million.
+v185g|- Year 4: $0.2\times(126-116)=2$, only for the gain above 116.
+hflh3|Each investor has their own high-water mark, which depends on the date they joined.
+wn6qe|## Waterfall and clawback: who gets paid first
+sx0e8|The order in which a fund pays out the money from selling companies is called a **waterfall**. A fund invested USD 100 million and sold everything a year later for 115 million. The hurdle is 8%:
+r5p3v|1. The LPs get back the 100 million they invested.
+dgxo0|2. The LPs receive the hurdle for all the years, called the **preferred return**: here it is 8 million.
+tz0pd|3. The GP receives the catch-up, 2 million.
+88ndx|4. The remaining 5 million is split 80/20.
+v7lnb|The split can be calculated for each deal or for the whole fund. Suppose the LPs put USD 50 million into each of two companies, A and B. A was sold in the third year for 90 million, and B in the sixth for 30 million. There is no hurdle here.
+bidhu|- **Deal-by-deal** (American): A earned $90-50=40$, and the GP takes $0.2\times40=8$. B made a loss, so the GP gets nothing.
+g5b00|- **Whole-of-fund** (European): the LPs first get back all 100 million: 90 in the third year and 10 in the sixth. The other 20 million is profit, and the GP takes $0.2\times20=4$.
+kvjpm|| Paid to (millions) | Year 3 | Year 6 | Total |
+7p0hf|The first method favors the GP, the second favors the LPs. With deal-by-deal, the GP took 8 million, although only 4 million of the fund's profit belongs to it. It will return the extra 4 million under a **clawback**: the LPs' right to take back the part of the performance fee that turned out to be too much.
+pkj08|?? Suppose Company B was sold for only 5 million. How much will the GP return under the clawback?
+vbzv4|=> The fund received $90+5=95$ million, less than the 100 invested. There is no profit, so the GP returns all 8 million.
+l1t72|Management fee in private equity :: MF=m\times\text{Committed capital} :: m is the rate; a hedge fund uses AUM instead of committed capital
+blh3o|Hard hurdle :: \text{Fee}=p\times\max(0,\ \text{Profit}-H) :: p is the GP's share, H is the hurdle in money
+j1h0f|Soft hurdle :: \text{Fee}=p\times\text{Profit} :: if Profit is greater than H, otherwise 0
+ecamy|Full catch-up :: \text{Fee}=\min(\text{Profit}-H,\ p\times\text{Profit}) :: if Profit is greater than H, otherwise 0
+vueku|Performance fee with a high-water mark :: \text{Fee}=p\times\max(0,\ V-HWM) :: V is the value before the fee, HWM is the previous high after fees
+14vi6|General partner :: runs the fund and is liable for its debts without limit
+h746l|Limited partner :: gives the fund money and risks only the amount invested
+dw45w|Carried interest :: the manager's share of a private equity fund's profit, usually 20%
+oqojr|Hurdle rate :: the minimum return below which the manager gets no share of the profit
+wbv7i|High-water mark :: the highest past value after fees; the manager's share is taken only from what lies above it
+03q81|Clawback :: the investors' right to take back excess profit share that the manager has already received
+7622u|Real assets :: real estate, infrastructure and natural resources
+9g8x0|Appraisal smoothing :: reported swings are smaller than real ones because an appraiser, not the market, sets the price
+fe97z|Adverse selection :: the side that knows more offers the other side the worst of what it has
+2sdpc|Co-investing :: an investor in the fund also invests directly in one deal alongside the fund
+53ng3|Side letter :: a separate agreement between the manager and one investor: a discount, special reports, the right to stay out of some deals
+sm4fm|Committed capital :: the amount investors have promised the fund, even if it has not been called yet
+t4bl6|Catch-up :: after the hurdle, the manager receives 100% of the money until it has its full share of the whole profit
+0a55y|Waterfall :: the order in which the fund's money is divided between the investors and the manager
+pjqha|Illiquidity :: the asset cannot be sold quickly without a large discount
+r11db|Management fee :: the yearly payment for running the fund, charged even when there is no profit
+9iddz|Dry powder :: money that investors have promised the fund and the fund has not called yet
+s682n|- Alternatives are less liquid, less transparent and more expensive to manage than listed securities. Investors expect a premium for this.
+9ciqf|- When an appraiser rather than the market sets the price, reports understate both volatility and correlation with stocks.
+39atd|- The more you do yourself (fund → co-investing → direct), the lower the fees and the more money, knowledge and time you need.
+9ml43|- The GP runs the fund and is liable without limit. An LP risks only what it invested. Special terms for one LP are written in a side letter.
+vpx1f|- Management fee: private equity charges it on committed capital, a hedge fund on AUM.
+4k1v9|- With a hard hurdle, the share is taken only from the excess over the hurdle. With a soft hurdle, it is taken from the whole profit. A full catch-up gives the GP as much as a soft hurdle, provided the profit is large enough.
+7wmgh|- A high-water mark keeps you from paying twice for the same gain, and each investor has their own.
+t3s9b|- Whole-of-fund is better for LPs, deal-by-deal is better for the GP. Under a clawback, the GP returns to the LPs whatever it received in excess.
+mrthp|> While the fund is buying companies, the percentage is taken from the whole amount committed, so the GP has no reason to rush purchases for the sake of the fee. Invested capital often becomes the base later, and profit is the base for the performance fee.
+jq8cq|> In direct investing, the investor finds, checks and buys the asset. In co-investing, the investor only accepts or declines a deal the fund has proposed. In fund investing, the manager makes the choice.
+zxlqn|> A hard hurdle is subtracted from the profit first: if the fund earned 15% and the hurdle is 8%, the share is taken from only 7%. With a soft hurdle, once the hurdle is cleared, the share is taken from the whole profit. Committed capital is the base for the management fee.
+twsgn|> The LPs first get back all their capital and the hurdle for the whole fund, and only then does the GP receive its share. With deal-by-deal, the GP takes its share from the first successful deal, even if later deals lose money.
+vbf6g|> A clawback obliges the GP to return part of its share if it turns out to be too much for the fund as a whole. A catch-up does the opposite: it speeds up payments to the GP. A high-water mark prevents a second fee on the same gain, but it does not return a fee already paid.
+m27cn|> The fund knows more about its deals than the investor and may offer the ones it likes less: this is adverse selection. With moral hazard, a person takes more risk because someone else will pay. Survivorship bias is about databases that contain only the funds that survived.
+v18p9|> A private asset is hard to sell quickly, and reports on it are seen mainly by the fund's investors. Fees are also higher than in ordinary funds, and regulation is lighter than for exchange-traded securities.
+zcfbi|> A side letter is a separate agreement with one LP: for example, a fee discount or the right to stay out of some deals. The strategy and the terms that apply to everyone are in the limited partnership agreement.
+kww2h|> The LPs receive the hurdle of 8 million, the GP receives the catch-up of 2 million, and the remaining 10 million is split 80/20. The GP gets 2 + 2 = 4 million in all, which is 20% of the whole profit. A hard hurdle would give 20% × (20 − 8) = 2.4 million, and without the last step the GP would have only 2.0 million.
+hi7d8|> The GP took 20% × 30 = 6 million from the first deal, but the whole fund earned 70 + 25 − 80 = 15 million, so it is entitled to 3 million. It returns the extra 3 million. All 6 million is returned only if the fund earned nothing.
+0032p|> An exchange sets the futures price every day, so every swing is visible. An office building and a private company are not traded on an exchange: an appraiser or the fund itself sets their value, and the figures change more smoothly than the real prices.
+5qcci|%% A fund earned 25%, but its investor received 17.5%. Another fund has lost money two years in a row, although everything is going to plan. Here you will learn to find your own result behind a fund's figures, taking time, debt and fees into account. You will also see where the figures themselves look better than the truth.
+59oqa|%+ explain why a private equity fund starts with a loss
+sw0a0|%+ calculate IRR and MOIC and say what each measure misses
+ik7ys|%+ calculate a return with leverage
+ou0r5|%+ calculate both hedge fund fees for one year and for several years, and the investor's return before and after them
+sbzbs|%+ split the money under a waterfall when the hurdle builds up over several years
+r1oig|%+ name the distortions in fund data and say what they do to return and risk
+hytcb|## How much of a fund's profit reaches the investor
+41p49|A pension fund put USD 100 million into each of two funds. The hedge fund reports +25% for the first year. The private equity fund reports that 100 million has turned into 160 in three years.
+u2k6q|These are the results of the funds themselves. After fees, the investor is left with 17.5% instead of 25% and with 148 million instead of 160. You will see below where these numbers come from.
+5tvpo|To find your own result, check four things:
+i9cam|- Time: when the money was taken and when it was returned.
+cq5rh|- Debt: it makes both gains and losses larger.
+zz4j7|- Fees: the manager takes its part before you do.
+nt85m|- The data itself: appraisals are smoothed, and funds that closed have disappeared from the databases.
+s5km2|## Why the first years bring a loss
+24xsp|Investors have committed USD 100 million to a new private equity fund, and the management fee is 2% of that sum. In the first year the fund called 20 million: it took 2 million as its fee and bought a stake in a company for 18 million. A year later the stake was valued at the same 18 million. The investors paid in 20 and have 18, a return of −10%. And yet nothing bad has happened.
+47oyg|The life of a fund has three stages:
+emnvw|1. **Capital commitment**. Investors have promised the money, and the GP looks for deals and calls the first sums. This request is known as a **capital call** or drawdown. Fees are already being charged, but there is no income.
+vo8iy|2. **Capital deployment**. The money is invested, and the GP is restructuring the companies. Costs are high, and almost nothing is being sold.
+boqyw|3. **Capital distribution**. The companies are sold, the money goes back to the investors, and the return rises.
+crttq|Drawn year by year, the line of returns first goes down, then climbs above zero, and it looks like the letter J. This is the **J-curve**.
+mra97|!! A loss in a young fund does not yet mean that the manager is bad. Compare the fund with others of the same age.
+iltyn|## IRR and MOIC: the speed and the multiple
+omjwp|Two funds each took in USD 10 million and returned 18 million, but the first did it in 4 years and the second in 8. **MOIC** (multiple of invested capital) shows how many times the money has multiplied:
+tg1ye|Realized is the money already received, unrealized is the estimated value of what has not been sold yet, and paid-in is how much the investors put in. The more has been received and the higher the estimate, the higher the MOIC. Both funds gave $18/10=1.8$, which is written as 1.8×. MOIC ignores time.
+te9mv|Time is captured by the IRR from [[CF5]], which is the same thing as the money-weighted return from [[QM3]]. For private equity it is the main measure, because the GP decides when to call the money and when to return it. If the money was paid in once and returned once after $n$ years, IRR is calculated like this:
+0jeug|The longer the wait, the lower the IRR: the first fund earned 15.8% a year, the second 7.6%.
+n4k8o|If there are many payments, enter them in the `CF` worksheet. IRR has weaknesses of its own. It assumes that interim payouts are reinvested at the same IRR. The GP can also raise it without earning more, by taking a short-term loan and calling the investors' money later. That is why people look at both measures.
+3js0l|?? A fund has called 20 million, has already returned 14 million, and estimates its unsold companies at 22 million. What is the MOIC, and how far can you trust it?
+fk7ba|=> Only 14 million of the 20 has come back in cash. The rest is an estimate, and an actual sale may bring less.
+tx92s|## How debt changes the return
+rb703|A fund invested USD 100 million of its own money and borrowed 200 million at 4%. The assets of 300 million earned 6%, or 18 million. Interest on the debt is 8 million. That leaves 10 million on 100 million of its own money: 10% instead of 6%. If the assets had lost 2%, or 6 million, the result with interest would have been −14 million, or −14%.
+wnsul|This is the leveraged return from [[QM2]], only with different letters:
+armvo|Here $r$ is the return on the assets, $r_b$ is the interest rate on the debt, $V_b$ is the debt, and $V_c$ is the fund's own money. Check: $6\%+2\times(6\%-4\%)=10\%$. The larger $V_b/V_c$ is, the stronger the effect. It helps as long as the assets earn more than the debt costs, and it hurts when they earn less.
+rfdth|There is a second danger. When the assets lose value, the lender demands more money. This is the margin call from [[EQ3]]. The fund then has to sell at the worst moment.
+y1lsw|?? The assets earned 7%. For every 100 of its own money, the fund borrowed 40 at 10%. What is the investor's return?
+48m8z|=> $7\%+0.4\times(7\%-10\%)=5.8\%$. The debt costs more than the assets earn, so the investor would have been better off without it.
+ybhzs|## Fees for one year: read the terms
+mbsut|A hedge fund started the year with USD 100 million and ended it with 125 million before fees. The terms are “2 and 20”: a management fee of 2% and a performance fee of 20%. First find out which assets the 2% is taken from. Here it is the assets at the end of the year: $0.02\times125=2.5$ million. Then find out which profit the 20% is taken from:
+fs7ch|| Terms | Performance fee (millions) | Total fees | To the investor |
+u5rsv|| **Independently**: from the whole profit | $0.2\times25=5$ | 7.5 | 17.5% |
+eh7ld|| **Net of management fee**: after the management fee | $0.2\times22.5=4.5$ | 7.0 | 18.0% |
+c3iu5|| The same, plus a 6% hard hurdle | $0.2\times16.5=3.3$ | 5.8 | 19.2% |
+solvf|The investor gets the profit minus all the fees: $(25-7.5)/100=17.5\%$. The two bottom rows of the table follow this formula:
+s8eat|$p$ is the manager's share, $P_0$ is the assets at the start of the year, $P_1$ is the assets at the end, before fees, $MF$ is the management fee, and $h$ is the hurdle. The larger $MF$ or $h$ is, the smaller the fee. If the question says “independently,” do not subtract $MF$ inside the parentheses.
+irne1|In the chart, the 2% is taken from the assets at the start of the year, and the 20% is net of the management fee.
+0dv9a|?? A fund grew from 50 to 60 million. The management fee is 1% of the assets at the start of the year, the performance fee is 10% net of the management fee, and the hard hurdle is 4%. What is the investor's return?
+7bk77|=> Management fee $0.01\times50=0.5$, hurdle $0.04\times50=2$.
+rtesm|=> To the investor: $(10-0.5-0.75)/50=17.5\%$.
+3mxms|## “2 and 20” over three years
+11ahj|The pension fund stayed in this hedge fund for two more years. Fees are calculated independently, and the performance fee is charged only on gains above the high-water mark from [[AL1]].
+zonvs|| Year | Before fees (millions) | 2% | 20% | After fees (millions) |
+j8m34|- Year 1: the high-water mark equals the amount paid in, 100.
+y96hf|- Year 2: 115 is below the previous high of 117.5. There is no performance fee, but the management fee is charged even in a losing year.
+4ph66|- Year 3: $0.2\times(135-117.5)=3.5$. Nobody pays a second time for the climb from 112.7 back to 117.5.
+6m28b|Each year's return is measured from the amount at the start of that year:
+stgnw|| Year | Before fees | After fees |
+wjft3|| Average per year | 13.6% | 8.8% |
+2iykk|The average here is geometric, as in [[QM2]]. Before fees it is $(1.250\times0.979\times1.198)^{1/3}-1=13.6\%$, and after fees it is $(128.8/100)^{1/3}-1=8.8\%$. The fees took almost 5 percentage points a year.
+pa5v5|## A waterfall when the hurdle builds up over several years
+5baox|A private equity fund invested USD 100 million of a pension fund's money and sold everything three years later for 160 million. The hurdle is 8% a year, there is a full catch-up, and the GP's share is 20%. To keep things simple, we leave out the management fee.
+fu3em|The hurdle grows with compound interest, like a bank deposit: 108 million after the first year, 116.64 after the second, 125.97 after the third. So the preferred return is 25.97 million.
+lvc7m|| Step | LP (millions) | GP (millions) | Left |
+u2rmp|| 1. Return the amount invested | 100 | 0 | 60 |
+kip39|| 4. Remainder 80/20 | 22.03 | 5.51 | 0 |
+a0ixk|| Total | 148 | 12 | 0 |
+3v3vb|Catch-up: the LP's 25.97 million has to become 80% of the profit paid out, so the GP receives $25.97\times0.2/0.8=6.49$. Check: 12 million is 20% of the 60 million profit.
+wozs6|Before fees, the return would have been $1.6^{1/3}-1=17.0\%$ a year. The investor received $1.48^{1/3}-1=14.0\%$.
+wxppd|!! An 8% hurdle over three years is not 24 million but 25.97: the hurdle for past years earns interest too.
+6m23y|?? Everything was sold for 128 million. How much does the GP receive, and what is the LP's return?
+swu6p|=> The LP takes 125.97 million. The remaining 2.03 million goes entirely to the catch-up. The GP falls short of 20% of the profit, which would be 5.6 million.
+1qi1i|=> The LP received exactly the hurdle, 8% a year.
+1mnne|## When money is returned and who gets a discount
+jk4n3|A hedge fund often holds securities that cannot be sold in a day. If half of the investors left at once, it would have to sell everything at very low prices. So the way out is restricted:
+5rhcz|- **Lockup period**: an initial period, for example a year, when you cannot take your money out. With a soft lockup you can, but you pay a fee.
+rvaoo|- **Notice period**: you announce in advance that you are leaving, often 30–90 days ahead.
+7bhcb|- **Gate**: the fund pays out no more than a certain part of its assets at one time, for example 20%. Investors who miss out wait for the next date.
+gi1py|- **Redemption fee**: a charge for leaving.
+dzeps|Patience can earn the investor a discount: lower fees in exchange for a long lockup. The first investors are offered **founders' shares**, which carry reduced fees. There is also an **either-or fee**: the manager takes the larger of two amounts, for example 1% of assets or 30% of the profit above the hurdle.
+s7fiy|A private equity fund keeps the money until it has sold its companies. You can sell your stake in the fund to another investor, but often at a discount.
+70f8n|## Why average fund figures look too good
+okif5|A database holds 10 hedge funds with an average return of 8%. At the start of the year there were 12, but two of them lost 40% each, closed, and were removed from the database. With them, the average would have been $(10\times8\%-2\times40\%)/12=0\%$.
+rv0bc|- **Survivorship bias**: only the survivors are left in the database. The return is overstated, the risk is understated.
+dw3x0|- **Backfill bias**: a fund enters the database together with its history of past years. Mostly successful funds join, so the average return is overstated again.
+fhhf4|- Appraisal smoothing from [[AL1]]: volatility and correlation are understated.
+75h51|Smoothing also overstates the **Sharpe ratio**: the return above the risk-free rate, divided by the standard deviation. A fund earned 9%, and the risk-free rate is 3%. The reported volatility is 6%, so the Sharpe ratio is 1.0. With the real volatility of 12%, it would be 0.5.
+msepc|The **fair value** level shows how far you can trust a valuation. Level 1 is the price of the same security on an exchange. Level 2 is other market data, for example the prices of similar assets. Level 3 is a model based on the fund's own assumptions. Stakes in private companies are usually at Level 3.
+cmibb|MOIC :: \frac{\text{Realized}+\text{Unrealized}}{\text{Paid-in}} :: money received plus the value of what is unsold, divided by money paid in; it ignores time
+j6s5x|Leveraged return :: r_L=r+\frac{V_b}{V_c}(r-r_b) :: V_b is the debt, V_c is your own money, r_b is the interest rate on the debt
+o2ija|Performance fee (net) :: \text{Fee}=p\times\max(0,\ P_1-P_0-MF-hP_0) :: net of management fee, h is the hard hurdle; if fees are charged independently, MF is not subtracted
+d901n|IRR from MOIC :: IRR=MOIC^{1/n}-1 :: if the money was paid in once and returned once after n years
+jt24x|Investor's return after fees :: \frac{P_1-P_0-MF-\text{Fee}}{P_0} :: P_0 and P_1 are the assets at the start and at the end of the year before fees
+3qrmp|Preferred return over several years :: C\times[(1+h)^n-1] :: C is the amount invested, h is the hurdle per year, n is the number of years
+anju8|J-curve :: a fund's return is negative at first because of fees and costs, then rises as the companies are sold
+tfchr|MOIC :: how many times the invested money has multiplied, regardless of time
+70tq4|Survivorship bias :: only surviving funds are left in the database, so the return is overstated and the risk is understated
+x659z|Backfill bias :: a fund entered the database together with its past results, which are usually good
+sl0ed|Lockup period :: the time after investing when the money cannot be taken out
+rxvzo|Capital call :: the fund's demand that investors pay in part of the money they promised
+dytj1|Notice period :: how far in advance the fund must be told that an investor is leaving
+7bxjr|Gate :: a limit on the share of assets the fund pays out to departing investors at one time
+03mvf|Founders' shares :: the stakes of a fund's first investors, with reduced fees
+1nvpm|- In its first years a private equity fund already charges fees but is not yet selling companies. That is why there is a loss at the start, the J-curve.
+hwwri|- MOIC shows how many times the money has multiplied, and IRR shows how fast. Look at both measures. A time-weighted return does not suit private equity, because the GP chooses when payments are made.
+enaal|- Debt raises the return as long as the assets earn more than the debt costs, and lowers it when they earn less.
+vxm4b|- Before you calculate fees, look for the terms in the question: whether the 2% is taken from assets at the start or the end of the year, whether the fees are independent or net of the management fee, and whether there is a hurdle and a high-water mark.
+sx7c8|- The management fee is charged even in a losing year. The performance fee is charged only on gains above the previous high.
+ij641|- Over several years, the hurdle grows with compound interest. Until the LPs have received it, the GP receives nothing.
+ujpbs|- Survivorship and backfill bias overstate fund returns. Using appraisals instead of market prices understates risk and overstates the Sharpe ratio.
+pcbz4|> At the end of the year there is 200 × 1.15 = 230, so the management fee is 2% × 230 = 4.6 and the performance fee is 20% × 30 = 6. The investor is left with (30 − 4.6 − 6)/200 = 9.7%. You get 10.2% if you take the 20% after subtracting the management fee, and 12.7% if you forget the performance fee.
+c09k1|> The performance fee is charged only on gains above the previous high. The investor has already paid for the rise up to that level, so the climb from the low back to the old high is free. A loss does not mean that management fees are returned.
+2l8ts|> MOIC treats 1.8× in 4 years and 1.8× in 8 years as the same, although the second investment is much slower. The reinvestment assumption is a weakness of IRR. The estimated value of unsold companies is part of MOIC: it is the unrealized value.
+psed8|> An appraiser starts from the last valuation, so the figures change more smoothly than real prices. Reported volatility comes out lower, and so does correlation with stocks: the market falls at once, while the appraisal falls later and by less.
+r4ewf|> For every 100 of your own money there is 50 of debt, a ratio of 0.5: 9% + 0.5 × (9% − 5%) = 11%. You get 13% if you add the whole difference of 4% and forget the 0.5. The 9% is the return on the assets without debt.
+79db2|> The management fee is 1% × 80 = 0.8 and the performance fee is 15% × (20 − 0.8) = 2.88, which makes 3.68 together. You get 3.80 if you do not subtract the management fee from the profit, and 4.00 if you also take 1% of the final 100 million.
+50g5a|> The funds that close are usually the ones with poor results. Without them, the index's average return is higher than the real one, and the losses and the spread of results are smaller. This is survivorship bias: the return is overstated and the risk is understated.
+3quhj|> In the first years, fees and costs are already being paid, while the companies the fund bought have not yet grown or been sold. This is the left side of the J-curve. Payments to investors, including the preferred return, come later and do not cause a loss.
+70igv|> The hurdle for two years is 200 × (1.10² − 1) = 42 million. Of the 50 million profit, 8 is left, and all of it goes to the GP's catch-up. There was not enough money to reach 20% of the profit, which would be 10 million. A hard hurdle would give 1.6 million: 20% × 8.
+xxgcp|> The management fee is 2% × 120 = 2.4, and the performance fee is charged only on the gain above 110: 20% × 10 = 2. That leaves 115.6, which is +15.6% on 100. You get 13.6% if you take 20% of the whole gain from 100, and 17.6% if you forget the performance fee.
+42dii|> The GP itself decides when to call the money and when to return it, so timing is part of its job, and the measure should capture it. IRR takes into account both the size and the timing of every payment. A time-weighted return does the opposite: it removes the effect of cash flows, so it suits a fund where clients decide when to add and withdraw money. Either measure can be negative.
+jf4kf|%% Most companies are not traded on an exchange. Here you will learn how funds buy such companies and lend to them, how they make money, how they get it back, and what all this adds to a portfolio of stocks and bonds.
+a577y|%+ compare buyout, growth equity and venture capital
+kw509|%+ calculate the result of an LBO and say where it came from
+l6p8l|%+ name the stages of venture capital in order
+a5zc2|%+ compare the ways to exit a company and choose the right one
+rpxvo|%+ tell the types of private debt apart and rank them by risk
+c8t9w|%+ explain what private capital gives a portfolio and why investors need different vintage years
+efpun|## Why buy a company that is not listed
+xqwas|A family is selling a pharmacy chain called Shifo. It is not listed on an exchange, so a buyer is hard to find. A private equity fund buys the whole chain, spends several years restructuring it and sells it for more. This differs from buying listed shares in several ways:
+o1p4b|- The fund is in charge: it replaces the CEO, closes weak pharmacies and decides how much to borrow. A shareholder with a hundred shares cannot do that.
+3i2x3|- The money is locked up for years, and there is no daily market price.
+zokne|- Almost all of the income comes at the end, from the sale.
+95nbx|- The deal usually involves a lot of debt, so both gains and losses are larger.
+b5131|You can invest in Shifo in two ways: buy a stake, which is private equity, or make a loan, which is private debt. Together they are called private capital.
+00y75|## Three strategies: buyout, growth equity, venture capital
+92q7h|| What kind of company | mature, with stable income | already profitable and growing | young, often with no profit |
+71xil|| What the fund gets | control, usually the whole company | a minority of the shares | a minority of the shares |
+1fy6e|| Who receives the money | mostly the previous owners | usually the company itself, for growth | the company, for growth |
+8m18c|| Debt | a lot | a little | almost none |
+l4j81|| What can go wrong | there is no money to pay the debt | the growth does not happen | the company closes |
+nipje|You know the **leveraged buyout (LBO)** from [[CF1]]: a company is bought mostly with borrowed money. If its own management buys it, this is a management buyout (MBO). If a new team comes in from outside, it is a **management buy-in (MBI)**.
+tu5oh|**Growth equity** is also called minority equity: the owner stays in charge, and the fund provides money for a new plant or for entering another country. If the company is already listed, a stake like this is bought through a PIPE, described in [[EQ1]].
+3v6b5|## An LBO in numbers: where the profit comes from
+skpm5|Shifo brings in EBITDA of USD 10 million a year. The fund bought it at an EV/EBITDA of 8 (see [[EQ7]]), that is, for 80 million: it borrowed 48 million and put in 32 million of its own. Over four years the chain used its own income to pay the interest and part of the debt, and 28 million of debt was left. EBITDA grew to 12 million, and the new buyer agreed to an EV/EBITDA of 9 and paid 108 million.
+14iob|The fund repaid the debt and received $108-28=80$ million on the 32 it had invested. The MOIC is 2.5×, and the IRR is $2.5^{1/4}-1=25.7\%$. The profit of 48 million came from three sources:
+kcagn|| Source | Calculation | USD million |
+8i6e0|| The company earns more | $(12-10)\times8$ | 16 |
+7aayl|| The buyer pays more for each dollar of EBITDA | $(9-8)\times12$ | 12 |
+3nz1c|| Debt has been paid down | $48-28$ | 20 |
+v3j0t|The company itself pays the interest and the debt. So for an LBO, funds look for a company with a **stable cash flow** and little debt before the deal. It helps if the company has assets to use as collateral and costs that can be cut.
+01js2|?? A year after the purchase, Shifo was valued at USD 64 million, and the debt was still 48 million. How much of its value did the company lose, and how much of its own money did the fund lose?
+bfkde|=> The company's value fell by $1-64/80=20\%$.
+tl0nb|=> The fund has $64-48=16$ million left out of 32, which is a loss of 50%. Debt made the loss 2.5 times larger.
+94nzl|## The stages of venture capital
+e2cdg|**Venture capital** (VC) is money for young companies in exchange for a stake. A startup has invented a sensor for greenhouses. On its way to the stock exchange it goes through five stages:
+akg19|| Stage | What already exists | What the money is for |
+rp89e|| Pre-seed, or angel | an idea | testing the idea; the money comes from the founders, people they know and wealthy private investors (**angels**) |
+bt5jq|| Seed | a first prototype | finishing the product, studying the market |
+c162k|| Early stage, or Series A | a finished product, but almost no sales yet | starting production and sales |
+a67of|| Later stage, or expansion | growing sales | expanding production and advertising |
+csnkp|| **Mezzanine stage** | a company getting ready for the exchange | reaching the IPO |
+t24ej|The earlier the stage, the higher the risk. A fund gave USD 1 million to each of ten startups: six closed, three returned 1 million each, and one grew to 20 times its value. In total $3+20=23$ million came back, a MOIC of 2.3×. Almost all of it came from one startup, which is why VC funds invest in many at once.
+q6qqj|Instead of common shares, the fund often takes the convertible preferred shares from [[EQ1]]. If the startup closes, these are paid before the common shares. If it grows, they are exchanged for common shares.
+qou9o|!! The mezzanine stage is a stage in a company's life before the IPO. Mezzanine debt is a type of debt, covered below. These are different things.
+38m41|## How a fund exits a company
+aa9jm|A company that the fund has invested in is called a **portfolio company**. The profit appears when the fund sells it. This is the **exit**.
+prx7z|| Method | Who buys | What is good | What is bad |
+4h5od|| **Trade sale** | a company in the same industry | fast, cheaper than an IPO, and the buyer may pay extra for **synergy**: two companies together spend less | few buyers, management is often against it, and a competitor sees internal data |
+mspkf|| IPO | investors on the exchange | often the highest price | expensive, slow, depends on the mood of the market |
+ou17y|| Direct listing from [[CF1]] | investors on the exchange | no underwriter, cheaper than an IPO | the company receives no new money |
+iq8b7|| SPAC | a listed shell company | faster than an IPO, and the price is known in advance | the stake is diluted |
+3mfjc|| **Secondary sale** | another fund | the buyer knows how to handle such deals | it will not pay extra for synergy |
+uui4e|| **Write-off** | nobody | nothing | the money invested is lost |
+ichad|A **recapitalization** is not an exit. Shifo borrows another USD 20 million and pays it to the fund as a dividend. The fund has recovered part of its money and is still the owner, but the company's debt has grown.
+cuzqk|?? The fund needs money in six months, the stock market is falling, and two large pharmacy chains want to buy Shifo. Which exit should it choose?
+p0d17|=> A trade sale. The buyers are already there, the deal is faster than an IPO, and a pharmacy chain may pay more because the two can buy supplies together. In a falling market, an IPO will bring a low price or fall through.
+1l4qa|## Private debt: a loan that does not come from a bank
+v3f22|Buying Shifo took USD 48 million of debt. A bank would have lent less and taken longer to decide. So the money came from a private debt fund. It earns interest and, with some types of debt, a share of the growth as well.
+slofe|| Type | Who gets the loan and how |
+3qt7o|| **Direct lending** | the fund itself, without a bank, lends to a company; this is usually senior debt with collateral, covenants and a floating rate |
+2kvwz|| Leveraged loan | a loan to a risky company, described in [[FI4]]; the fund itself often borrows part of the money so that it can lend more |
+up0pr|| **Unitranche** | one loan instead of senior and junior debt, with a single interest rate |
+2t417|| **Mezzanine debt** | junior debt: it is repaid after senior debt |
+wfwoj|| **Venture debt** | a loan to a startup that has no profit or collateral yet |
+uktxp|| **Distressed debt** | the debt of a company close to default, bought at a discount |
+xjztc|A senior lender would ask for 7%, a junior lender for 12%. If 60% of the debt is senior, the unitranche rate will be about $0.6\times7\%+0.4\times12\%=9\%$.
+wp2k3|In return for standing at the end of the line, a mezzanine lender usually gets not only higher interest but also **warrants**: the right to buy the company's shares at a set price. Venture debt lenders often ask for the same. Distressed debt calls for skill in **restructuring**: agreeing with the debtor and the other lenders, often through a court, how much will be repaid and when. The return depends on it.
+knxzh|## Who loses first
+sk2ry|Shifo did badly, and the chain was sold for only USD 40 million. It had 30 million of senior debt and 18 million of mezzanine debt. The senior lenders are paid first: they get 30 million, all they are owed. The mezzanine lenders get 10 million out of 18. The owner, the private equity fund, is left with nothing.
+4s5if|?? What if Shifo had been sold for USD 70 million?
+mqjld|=> The senior lenders get 30 million, the mezzanine lenders get 18 million, and the fund gets the rest, $70-30-18=22$ million. Everything above the 48 million of debt belongs to the fund.
+lw1zp|This explains the usual order. Risk and expected return rise from left to right:
+477pp|Infrastructure debt comes first: its interest is paid by roads and power grids, and their income is steady. Senior real estate debt is a senior loan secured by a building. Private equity comes last: it gets what is left after all the debts, but it also gets all of the growth in value.
+h0oxl|Venture debt and distressed debt are also near the right end: their risk is high, like that of mezzanine debt, and sometimes higher. This is the usual order, not a law: a senior loan to a weak company can be more dangerous than mezzanine debt of a strong one.
+jclc1|## What private capital gives a portfolio
+3amgi|Private equity is added for a return above that of the stock market, and private debt for higher interest than similar bonds pay. The price is lower liquidity. There is also a diversification benefit: the portfolio gains companies that are not listed. But it is moderate, because a crisis hurts both private and listed companies. Reports exaggerate the benefit because the valuations are smoothed.
+x5zus|The result depends heavily on the **vintage year**, the year when the fund made its first investments. Two funds each bought a company with EBITDA of USD 10 million. The first bought in an economic expansion, at an EV/EBITDA of 12, and the second in a downturn, at 7. A few years later both companies were sold at 9:
+qi7wb|- The first fund paid 120 million and received 90 million: −25%.
+9t91d|- The second fund paid 70 million and received 90 million: +29%.
+agtck|Strategy matters too: funds that started in an expansion usually do better with young companies, and funds that started in a downturn do better with distressed ones. The best year is hard to guess. So investors spread their money across funds with different vintage years, and a fund's result is compared with funds of the same year.
+2a3p9|?? A 2021 fund has an IRR of 9%, and a 2009 fund has an IRR of 14%. Can you say that the second manager is better?
+41u50|=> No. The funds bought companies in different economic conditions and at different prices. Each one is compared with funds of its own year.
+u0o3d|Owner's equity in an LBO :: \text{Equity}=\text{EBITDA}\times\text{Multiple}-\text{Debt} :: the multiple is EV/EBITDA; everything left after the debt goes to the fund
+nfjm5|Leveraged buyout :: buying a company mostly with borrowed money; the company itself pays the interest
+zj51i|Mezzanine debt :: junior debt: it is repaid after senior debt and often comes with warrants
+les9j|Unitranche :: one loan instead of senior and junior debt, with a single interest rate
+zzuu9|Vintage year :: the year when the fund made its first investments
+en66t|Trade sale :: the sale of a company to a buyer in the same industry
+cnlw8|Growth equity :: buying a minority of the shares in a company that is already profitable and wants to grow
+i3l39|Venture capital :: money for young companies in exchange for a stake
+qk5pw|Secondary sale :: the sale of a company to another fund
+9m26v|Recapitalization :: the company takes on new debt and pays the money to the fund as a dividend, and the fund remains the owner
+i1si8|Direct lending :: a fund itself lends to a company, without a bank
+rr5ys|Venture debt :: a loan to a startup with no profit, often with warrants
+yidle|Portfolio company :: a company that a private equity fund has invested in
+g8ymx|Distressed debt :: the debt of a company close to default, bought at a discount
+t6nr8|- A buyout means control of a mature company and a lot of debt. Growth equity and venture capital mean a minority of the shares and money for growth.
+zo1vv|- The profit of an LBO comes from higher EBITDA, a higher EV/EBITDA at the sale, and debt that has been paid down. An LBO needs a company with a stable cash flow and little debt.
+0ogeg|- VC stages: pre-seed (angel) → seed → early → later → mezzanine. The earlier the stage, the higher the risk.
+zf6tf|- A trade sale is faster and cheaper than an IPO, but there are few buyers. A recapitalization is not an exit: the fund remains the owner.
+anj4r|- Risk rises in this order: infrastructure debt, senior real estate debt, senior direct lending, unitranche, mezzanine debt, private equity. Venture debt and distressed debt are among the riskiest loans.
+722kp|- Mezzanine and venture debt often come with warrants: the lender gets a share of the growth in return for more risk.
+o437f|- A fund's result depends on its vintage year. Spread your money across different years and compare funds of the same year.
+x579n|> The company that was bought pays the interest and the debt itself, so it needs predictable cash and room for new debt. If cash flow is negative or revenue jumps up and down, there may be nothing to pay the lenders with.
+5wsgl|> The buyer works in the same industry, so it is a strategic buyer, and the deal is a trade sale. In a secondary sale, another fund buys the company. In a recapitalization, the owner does not change: the company borrows and pays its owner a dividend.
+l72tj|> At the mezzanine stage, the money helps a company reach its IPO. The seed stage is for finishing the product, and the early stage is for starting production and sales. Do not confuse this stage with mezzanine debt, which is junior debt.
+vkww0|> Distressed debt is the debt of a company close to default. The return depends on how much the lenders get back after the restructuring, so you need to know how to handle one. Direct lending and infrastructure debt are provided with ordinary scheduled payments in mind.
+bfhxc|> The company borrows money and pays it to the fund as a dividend, and the fund remains the owner. If the fund sells its entire stake, that is an exit. Writing the investment down to zero is a write-off, which means accepting the loss.
+jkoqg|> There is only one buyer, and no prospectus or offering on an exchange is needed, so the deal is faster and cheaper. A broad pool of buyers is exactly what an IPO has. As for existing management, a new owner often replaces it.
+pikkf|> Mezzanine lenders are paid after senior lenders. For this risk they ask for warrants: if the company grows, they can buy its shares at the old price. A first lien, the first claim on the collateral, belongs to the senior lender, and the government does not usually guarantee such loans.
+s0lq5|> A fund that bought in an expansion paid high prices, and a fund that bought in a downturn paid low ones. The right year is hard to guess, so money is divided among funds of different years. The number of LPs and the form of the fund do not affect company prices.
+9no32|> The fund's own money was 120 − 70 = 50 million. After repaying the debt, it had 140 − 40 = 100 million, which is 2.0×. The 1.2× shows how much the price of the company itself rose, and you get 2.8× if you forget to repay the debt.
+pxkbe|> Mezzanine debt is repaid after senior debt, so in a bankruptcy this lender loses money sooner and asks for more. Senior direct lending stands first in line. Unitranche is a mix of senior and junior debt, and its risk lies between the two.
+0hesv|> The company is already profitable, the fund takes a minority of the shares, and the money goes into growth: this is growth equity. Venture capital goes to young companies, often with no profit. In a leveraged buyout, the fund would have gained control and borrowed most of the price.
+2kaie|%% A building or a road brings in money for decades. Here you will learn how people invest in them, work out the price of a building from its rent, and see why a working hospital paid for by the government is a calmer investment than a new toll road.
+xvh92|%+ explain how real estate differs from listed securities and name four ways to invest in it
+2yoqk|%+ compare buying a building with buying REIT shares
+faw4m|%+ rank strategies from core to opportunistic by risk
+uuiu1|%+ calculate the value of a building from its NOI and cap rate
+m08cs|%+ compare brownfield and greenfield, and the three ways of paying for infrastructure
+juoma|%+ say what real estate and infrastructure give a portfolio and what risks the investor takes
+od4ib|## How a building differs from a share
+6gy7i|An investor is choosing between an office building for USD 15 million and shares for the same amount. All shares of one company are alike, and you can buy them in a second. **Real estate** is different:
+dc2pi|- Every property is unique: the building next door has a different price.
+pbsu7|- You cannot sell a building in parts. A deal takes months, and its fees and taxes are not small.
+bgcxy|- It has to be managed: someone must find tenants and fix the roof.
+nisdo|- There is no daily market price: people judge the price from rare deals or ask an appraiser.
+2fw60|The money comes from two sources: rent and price growth. Real estate can be residential, which means housing, or commercial: offices, stores, warehouses, hotels.
+uj8y1|## Four ways to invest in real estate
+es8cx|You can own a building or make a loan secured by it. You can do either one yourself or through securities. The best known of these is a share in a **REIT** (real estate investment trust). This is a company that owns buildings or mortgages, and its shares usually trade on an exchange. An equity REIT receives rent, a mortgage REIT receives interest, and a hybrid REIT receives both.
+md0a9|| | Private | Public, through securities |
+mk5j5|| Equity: rent and price growth | buy a building, join a partnership or a fund | shares of an equity REIT |
+yq3uu|| Debt: interest | make a mortgage loan or a construction loan | MBS from [[FI19]], a mortgage REIT |
+oxobj|If a REIT pays out almost all of its income to shareholders (at least 90% in the United States), it pays no income tax on that money. The double taxation described in [[CF1]] does not arise.
+ga2gv|| | Owning a building directly | Equity REIT shares |
+camy0|| Selling | months | at once, on the exchange |
+fsep7|| Link to the stock market | weaker | stronger: the price moves with the market, especially in a downturn |
+r43ju|| Control over the building | full | none |
+1bqjo|| Money needed | millions | the price of one share |
+6yvoj|| Taxes | interest and depreciation reduce the tax | the REIT itself pays no tax on the income it pays out |
+3v6ge|The value of buildings affects both choices: a REIT is easier to sell, but it does not protect you from falling real estate prices.
+2kc1l|## Core, value-add, opportunistic: how much work and risk
+hmi1u|| Strategy | What is bought | Where the money comes from | Risk |
+tv14f|| **Core real estate** | a good building, almost all of it leased for a long time | mostly rent | low |
+1bvly|| Core-plus | a good building that needs small improvements | rent and a little price growth | slightly higher |
+bm0z7|| **Value-add** | an old shopping mall: renovation, new tenants | the rent will rise, and the price will follow | medium |
+7j2a8|| **Opportunistic** | land to build on, an empty or abandoned building | almost all of the income comes from the sale | high |
+zxtek|The lower the row, the more has to be done before any money appears, and the more often a large loan is taken. Core is like a bond: the rent comes in evenly. Opportunistic is closer to a stock: everything depends on the future price. A core fund usually has no end date (open-end), while the others are set up for a fixed number of years (closed-end). You can tell the strategy by what the buyer does. If the buyer changes nothing and collects rent, it is core. If the buyer renovates and charges higher rent, it is value-add. If the buyer builds from scratch, it is opportunistic.
+ud7k7|## What a building is worth: NOI and cap rate
+b4hj5|An office building brings in USD 2 million of rent a year. Insurance, repairs, management and property tax cost 0.8 million. The remaining 1.2 million is **net operating income (NOI)**. Loan interest, depreciation and income tax are not subtracted here: they depend on the owner, not on the building.
+ghr4d|A similar building nearby has NOI of 1 million, and it was bought for 12.5 million. $1/12.5=8\%$ is the **capitalization rate (cap rate)**, NOI as a percentage of the price. If buyers want 8% from our building too, its price is:
+8luj5|$V$ is the value, and $NOI_1$ is next year's NOI. The higher the NOI, the higher the price. The higher the cap rate, the lower the price: at 10%, the building is worth $1.2/0.10=12$ million. This happens when interest rates or risk go up. The NOI is still the same, but buyers are willing to pay less for it.
+734x8|This is the **income approach**, a valuation based on income. There are two more. The **sales comparison approach** looks at the prices of similar deals. The **cost approach** asks what the land and a new copy of the building would cost, minus wear and tear.
+x1moo|?? The rent is USD 500,000 a year, and expenses are 150,000. A similar building with NOI of 420,000 was sold for 6 million. What is the first building worth?
+k4kl9|=> The value is USD $350000/0.07=5$ million. You divide, not multiply: $350000\times0.07=24500$ is less than one month's rent.
+zu5d3|?? An old building with NOI of USD 0.8 million was bought for 10 million. The renovation cost 2 million, and NOI rose to 1.2 million. The cap rate stayed at 8%. How much did the investor earn?
+6f6g4|=> The new price is $1.2/0.08=15$ million, and the investor spent $10+2=12$. The profit is 3 million, which is $3/12=25\%$. This is how value-add makes money.
+8ctiw|## What real estate gives a portfolio and what risks the owner takes
+btcxt|A building was bought for USD 15 million, and 9 million of that was borrowed. The cap rate rose from 8 to 10%, and the price fell to 12 million, by 20%. The debt is still the same, so the owner has 3 million left out of 6, a loss of 50%.
+wnlhd|The owner's risks are:
+pz7yd|- Interest rates: the cap rate rises, and loans get more expensive.
+880lz|- **Vacancy**: space stands empty, and NOI falls.
+byp5v|- Debt: it makes losses larger.
+dy9g3|- Management: it takes a long time to find tenants, and repairs get more expensive.
+y18u0|- Environment and law: polluted land has to be cleaned up, and the rules may change.
+rrk3n|- Liquidity: in a downturn there may be no buyer.
+2hy9o|Investors add real estate to a portfolio for its regular rent and partial protection against inflation: a new lease can set a higher rent. Building prices are only weakly linked to stocks, but reports make the link look even weaker than it is. This is the appraisal smoothing from [[AL1]].
+97xi1|## What counts as infrastructure
+67uc2|**Infrastructure** means expensive facilities that serve for decades and that a city cannot work without. Nobody builds a second water system next to the first, so there are few competitors, and the government often sets or limits the price.
+cbjab|- **Economic infrastructure**: roads, ports, airports, power grids, water, waste treatment, communications.
+qu3fu|- **Social infrastructure**: schools, hospitals, courts, prisons.
+89pyh|Instead of building a facility itself, the government can sign a **concession agreement**: a company builds the facility, operates it for, say, 30 years, gets paid for this, and then hands it over to the government. This is a type of **public–private partnership (PPP)**. The letters in contract names show what the company has to do: BOT means build, operate, transfer, and DBFOT adds design and finance.
+jlhkt|## Brownfield and greenfield: already working or still to be built
+bdse4|A fund can buy a bridge that people have been driving across for ten years, or it can build a new one.
+lcj4k|| What it is | the facility is built and working; it is expanded or bought from the government | construction from scratch |
+0dzi0|| When the money comes | at once | years later |
+hhw8k|| How clear the income is | there is a track record | there is only a forecast |
+ei9g3|| Risk and expected return | lower | higher |
+qtzda|| Who it suits | a pension fund, an insurer | a developer, who often sells the facility once it is built |
+bxr4e|One kind of brownfield is called **secondary-stage**: the facility is completely finished, and no more money has to be put into it. The risk here is the lowest, and so is the expected return.
+yhyq4|## Who pays for the facility
+kmxab|A bridge brings in USD 10 million a year. Then traffic falls by 30%. How much the investor receives depends on the contract:
+xos51|| Payment method | How the money is paid | Who loses if demand falls |
+frq4p|| **Availability payment** | the government pays a fixed sum as long as the facility is ready for use | the government: the investor gets the same 10 million |
+kk95o|| **Usage-based payment** | drivers pay for each trip; a power plant that sells electricity at the market price (merchant pricing) takes the same risk | the investor, who gets 7 million |
+mjxvh|| **Take-or-pay** | the buyer pays for a minimum volume even without taking it | the buyer; gas, for example, is sold this way |
+0h696|The calmest investment is a working facility with availability payments. The riskiest is a greenfield project whose revenue depends on demand.
+72to4|?? A toll road has been working for 15 years. A hospital is still being built, but the government has promised availability payments. What is the main risk of each?
+edmtj|=> The road has demand risk: people may drive less. Construction ended long ago.
+5vz1p|=> The hospital has construction risk: the work may take longer and cost more. The government has taken on the demand risk.
+hd14i|## What infrastructure gives a portfolio
+glv5y|A pension fund has to pay pensions for another 30 years, and pensions rise along with prices. A working power grid brings in money for just as long, and the price it charges is often tied to inflation. So **core brownfield** is a good match for long-term obligations: it is a reliable working facility with predictable income.
+elatm|Water and electricity are needed in a crisis too. So the income depends little on the economy, and the link with stocks is weak.
+9qhw3|There are risks as well: the government may lower the price or change the contract, construction may cost more, revenue may fall short of the forecast, and a large debt may get more expensive.
+lwm0r|You can invest directly, through a fund, with a loan (infrastructure debt) or on an exchange: shares of infrastructure companies, ETFs, or the MLPs from [[AL1]]. These are easy to sell, but they swing together with the stock market.
+ps9wj|Direct capitalization :: V=\frac{NOI_1}{\text{Cap rate}} :: uses next year's NOI; when the cap rate rises, the price falls
+7sxsq|Net operating income :: NOI=\text{Rent}-\text{Operating expenses} :: loan interest and income tax are not subtracted
+g90aa|Cap rate from a sale :: \text{Cap rate}=\frac{NOI}{\text{Sale price}} :: taken from sales of similar buildings
+vjl31|REIT :: a company with real estate or mortgages that pays out almost all of its income and pays no income tax on it
+qm81y|Core real estate :: good buildings that are almost fully leased, with low risk
+1748t|Brownfield :: an investment in a facility that is already built and working
+brkim|Greenfield :: an investment in construction from scratch
+jbvdf|Availability payment :: a fixed payment as long as the facility is ready for use, no matter how many people use it
+enuuj|Concession agreement :: a contract: a company builds a facility, operates it for many years, then hands it over to the government
+vcesq|Net operating income :: rent minus the building's expenses, before loan interest and income tax
+vr7wx|Capitalization rate :: NOI as a percentage of the building's price
+a3mev|Value-add :: buying a building, improving it and leasing it out for more
+n98j0|Opportunistic :: construction, empty or troubled buildings: almost all of the income comes from the sale
+3290h|Usage-based payment :: users pay for each trip or kilowatt-hour, and the investor bears the demand risk
+xds59|Take-or-pay :: the buyer pays for a minimum volume even without taking it
+er63e|Public–private partnership :: a private company builds or maintains a facility for the government
+php7v|Secondary-stage :: a completely finished, working facility that needs no more investment
+5advm|- Real estate earns money from rent and price growth. Every building is unique, takes a long time to sell and has to be managed.
+03zrr|- REIT shares are easy to sell, but they are linked to the stock market more closely than the building itself. MBS are public debt.
+73djg|- By risk: core → core-plus → value-add → opportunistic.
+bsl3l|- The value of a building is NOI divided by the cap rate. When the cap rate rises, the price falls.
+ikiqx|- Brownfield is already working and brings in predictable money, and secondary-stage is the calmest of all. Greenfield still has to be built, so its risk and expected return are higher.
+tv8il|- With an availability payment, the government bears the demand risk. With a usage-based payment, the investor does.
+bel9x|- Working infrastructure suits long-term obligations: the income lasts for decades and often rises with inflation.
+rrici|> The value is NOI divided by the cap rate: 0.9/0.075 = 12 million. You get 6.75 if you multiply 0.9 by 7.5, and 8.4 if you add these two numbers.
+sdemv|> The facility is already built, and the government pays a fixed sum no matter how many people use it. There is no construction risk and no demand risk. The other two projects have both: they are still being built, and their income depends on the number of cars or on the market price of electricity.
+ci339|> An old building is renovated and leased out for more. The improvement creates the income, so this is value-add. With core, the investor buys a finished, leased building and changes nothing. A mortgage REIT does not renovate buildings: it receives interest on mortgages.
+wqoo3|> REIT shares can be sold at once, but their price moves with the whole market. A building takes months to sell, and its link with the stock market is weaker. Real estate prices affect both investments, and a REIT cannot remove this risk.
+500tc|> An MBS is a security that can be resold on the market, so it is public. The investor receives interest on mortgages, not a share in the houses, so it is debt. A mortgage itself, held by a bank, is private debt, and REIT shares are public equity.
+bquik|> The cap rate is in the denominator. With NOI of 1.2 million, a rise from 8 to 10% lowers the building's price from 15 to 12 million. NOI itself does not depend on the cap rate: it comes from rent and expenses.
+inj8k|> The payment is for having the hospital ready, not for the number of patients, so the demand risk stays with the government. With a usage-based payment, the income would depend on the number of users. A performance fee is a fund manager's share of the profit.
+crgjy|> Pensions are paid for decades, and they rise along with prices. A working facility brings in predictable income at once, and that income is often tied to inflation. With greenfield and opportunistic investments, something has to be built or rebuilt first, and the income is still only a forecast.
+697i6|> The new price is 1.6/0.10 = 16 million, but the debt is the same, 12 million. The investor has 4 million left out of 8, which is −50%. The building itself lost 20% of its price, and you get 33% if you divide the loss of 4 million by the 12 million of debt instead of the investor's own 8.
+6nwfn|%% Oil rose 4% in a year, but an investor in oil futures earned 3%. Here you will learn where the difference went, how a field differs from a forest, and why a portfolio might need land and commodities.
+g2tf1|%+ compare raw land, farmland and timberland: where the income comes from and whether you can wait for a good price
+rr258|%+ name the ways to invest in commodities and the drawback of each
+tg4hp|%+ calculate the return on commodity futures from its three parts
+1zq9g|%+ explain contango and backwardation and say which sign the roll yield has
+m6g5d|%+ explain how storage and convenience yield affect the futures price
+0vs65|%+ compare land and commodities by source of income, risk and diversification benefit
+3a0uh|## What belongs here: land and commodities
+iaaqi|An investor is worried that food and gasoline will get more expensive. This investor can buy a field, a forest or oil contracts. All of these are **natural resources**. They fall into two groups:
+i76l1|- Land: empty plots, fields, forests. Its price depends on location, soil, water and climate.
+amvel|- **Commodities**: oil, gas, metals, grain, coffee. Goods of the same grade are identical, no matter who sells them.
+1bc2w|A field or a forest earns income every year. A commodity brings in no money by itself: a barrel of oil is the same barrel a year later, and you have to pay to store it. That is why people invest in land and commodities in different ways.
+v8gpt|## Raw land, farmland, timberland: where the money comes from
+y42vh|| | Source of income | Can you wait for a good price? | Main risk |
+utadi|| **Raw land**, empty land | almost only price growth, sometimes rent | yes, but there is almost no income all that time | nobody will ever need the plot |
+rlq6e|| **Farmland**, fields and orchards | crops or rent, growth in the land price | no: a ripe crop has to be harvested | weather, crop prices |
+7hwft|| **Timberland**, forests | tree growth, the timber price, the land price | yes: the trees keep growing | fire, pests, the timber price |
+dyeqt|Farmland has the steadiest income: crops or rent every year. You do not have to work the field yourself. An investor bought a field for USD 5 million and leased it to a farmer for 150,000 a year, and the land gained 2% in value over the year. The return is $150000/5000000+2\%=5\%$.
+na5cp|## Why a forest can wait and wheat cannot
+bhau6|A forest holds 100,000 m³ of timber. The price fell from USD 60 to 45 per cubic meter. Right now all the timber would sell for USD 4.5 million. The owner decided to wait. The trees grow 5% a year, and two years later there were 110,250 m³ of timber. The price was back at USD 60, and the timber now sold for 6.6 million.
+5so4u|The growth of the trees themselves is called **biological growth**. It does not depend on the stock market. In all, timberland has three sources of income: biological growth, changes in the timber price and changes in the land price.
+djbo0|You cannot do this with wheat. Once it is ripe, it has to be harvested, even if the price is bad. The grain can be kept in storage for a while, but this costs money, and the grain spoils over time.
+gt7g3|!! The owner of a forest can choose when to sell (flexibility of harvest). The owner of a field cannot.
+vktbf|?? The timber price has not changed for three years, and neither has the land price. Could the forest owner have made money?
+yiy98|=> Yes. The trees have grown, so there are more cubic meters to sell. With growth of 5% a year, that is $1.05^3-1=15.8\%$ over three years before expenses.
+qh40e|## What land adds to a portfolio and why it is inconvenient
+mf79k|- People and companies spend money on food and timber. When prices rise, the income from land rises too. This is an **inflation hedge**, partial protection against inflation.
+o4fzq|- Crops and tree growth depend on the weather, not on the stock market, so the link with stocks is weak.
+3rdpn|- Forests and soil absorb carbon dioxide. That is why investors who care about the climate buy them.
+xv8hn|The drawbacks are familiar from real estate. Land takes a long time to sell, an appraiser sets the price, and the reports are smoothed. Weather and plant diseases add to these problems. In some countries, foreigners are not allowed to own farmland.
+hkt2k|You can buy the land itself, a stake in a fund, or shares of a REIT that owns forests or fields. The forests of large investors are usually managed by a specialized company, a **TIMO** (timberland investment management organization).
+ghxz2|## How to invest in commodities if you have nowhere to store them
+lmlfr|| Method | What it gives you | Drawback |
+s3hmc|| The commodity itself | the return follows the commodity price exactly | storage and insurance; practical mostly for gold |
+1rxvs|| Futures | the return is close to that of the commodity, and no warehouse is needed | a contract expires and is replaced with a new one |
+mbwqh|| **Exchange-traded product (ETP)** | you buy it on an exchange like a share; it usually holds futures, and for gold more often the metal itself | a fee, and the same replacement of contracts |
+7wh7n|| Shares of a company that produces the commodity | dividends and part of the rise in the commodity price | the price also depends on management, debt and the whole stock market |
+bei4q|| A fund with a manager (**commodity trading advisor, CTA**) | the manager decides what to buy and what to sell short | high fees |
+89wiy|The most common method is futures, covered in [[DE1]]: the deposit is small, and the contracts are easy to sell.
+gk9mp|?? Oil rose 15%, but the shares of an oil company rose only 2%. Why?
+vhaha|=> A share is a stake in a business, not in oil. It depends on management's decisions, costs, debt and the mood of the whole market.
+xdxwd|## The return on futures: three parts
+fea75|An investor holds long futures on oil. The return is made up of three parts:
+h5f6y|- **Spot return**: how much the price of oil itself has changed.
+ig7yl|- **Roll yield**: the gain or loss from moving out of the old contract into a new one, explained in the next section.
+g1owh|- **Collateral return**: interest on the money held as collateral. If the full value of the contract has been set aside, the position is called **fully collateralized**.
+2irq1|Oil rose 4%, the roll yield was −3%, and the collateral earned 2%. The total is $4-3+2=3\%$, less than the rise in oil.
+n8ru4|!! There is no dividend yield here: oil does not pay dividends.
+x3bbr|?? Oil fell 2%, the roll yield was +5%, and the collateral earned 3%. How much did the investor earn?
+yk5jg|=> $-2+5+3=6\%$. Oil fell, but the investor still made money: the roll yield and the interest helped.
+9lk4q|## Roll yield: contango and backwardation
+5udw7|Oil costs USD 80 a barrel today. This is the spot price from [[DE1]]. A contract for delivery in six months costs USD 82. A market where futures cost more than spot is in **contango**.
+3gc5o|You bought a contract at 82. By the end of its term, its price meets the price of oil. If oil still costs 80, you have lost USD 2: $80/82-1=-2.4\%$. To stay invested in oil, you sell the old contract at 80 and buy a new one, again at 82. This replacement is called a roll. The new contract will also sink to 80, and you will lose again.
+zhetx|When futures cost less than spot, this is **backwardation**. A new contract costs 78, and if the price of oil stays the same, the contract reaches 80 by the end of its term: $80/78-1=+2.6\%$.
+yxvh7|| Price | $F>S$ | $F<S$ |
+kgb4d|| Later contracts | cost more than nearer ones | cost less than nearer ones |
+g3vdl|| Roll yield for a long position | negative | positive |
+qrf1q|!! If a market stays in contango for a long time, an oil fund can lose money even while oil is rising.
+ltk2k|## Why futures cost more or less than spot
+t1zh7|You can buy next year's oil today and store it. Then you pay interest on the money and rent for the storage. In return, the oil is at hand: your plant will not stop if deliveries are interrupted. This benefit is the convenience yield from [[DE4]].
+xs7bj|$S_0$ is today's price, $r$ is the interest rate, and $T$ is the time in years. Storage and convenience yield are in USD per barrel at the end of the term. When $r$ or storage goes up, futures cost more. When the convenience yield goes up, they cost less.
+p5szp|>> Oil is at USD 80, the rate is 5%, storage is 3, and the convenience yield is 2: $84+3-2=85$. This is above spot, so it is contango.
+wrlw0|>> Inventories are almost gone, everyone needs oil right now, and the convenience yield has risen to 12: $84+3-12=75$. This is below spot, so it is backwardation.
+2ijlm|So backwardation often points to a shortage of the commodity today.
+ge57m|?? Copper costs 100, the rate is 6%, the term is one year, storage is 2, and the convenience yield is 11. What is the futures price, and which sign does the roll yield have?
+00bwf|=> $100\times1.06+2-11=97$. The futures price is below spot. This is backwardation, so the roll yield is positive.
+ri7ib|## Why prices jump and what commodities give a portfolio
+376de|A new mine takes years to build, and a harvest comes once a season. But demand changes quickly, along with the economy. When demand is greater than supply, the price rises sharply. Inventories soften the jump until they run out. Prices also depend on weather, wars and the decisions of producing countries.
+t6fzv|Why hold commodities in a portfolio:
+qywpd|- Commodities are themselves part of inflation and rise along with it. This is especially useful during **unexpected inflation**: the market did not see the price rise coming, and bonds and stocks fall.
+be8tj|- Their correlation with stocks and bonds is usually low.
+3vrsf|- The drawback is high volatility, and a commodity itself pays no interest or dividends. The return depends on prices, the shape of the futures curve and the interest on collateral.
+jfv0m|| | Land | Commodities through futures |
+pkq5e|| Income | crops, rent, price growth | spot, roll, collateral |
+1v42h|| Selling | slow | fast |
+t4du0|| Volatility in reports | smoothed by appraisals | fully visible |
+bzbka|Return on commodity futures :: \text{Spot return}+\text{Roll yield}+\text{Collateral return} :: roll yield is above zero in backwardation and below zero in contango
+7r9ag|Commodity forward price :: F_0=S_0(1+r)^T+\text{Storage}-\text{Convenience yield} :: interest and storage raise the price, convenience yield lowers it
+afek7|Roll yield :: the gain or loss from moving from one futures contract to the next
+1r45n|Collateral return :: interest on the money held as collateral for futures
+190n7|Timberland :: forest as an investment: income from tree growth, the timber price and the land price
+5522z|Contango :: futures cost more than spot, and the roll yield is negative for the buyer
+y7ljw|Raw land :: empty land: almost all of the income comes from price growth
+qyyad|Farmland :: fields and orchards: income from crops or rent and from growth in the land price
+q8xc8|Biological growth :: the growth of trees, which adds timber whatever prices are doing on the exchange
+75y50|Spot return :: the change in the price of the commodity itself
+b1hwx|Inflation hedge :: an investment that rises along with prices and protects against inflation
+tltui|Commodity trading advisor :: a manager who trades futures for a fee
+fpg83|- Raw land earns money mainly when its price rises, farmland earns crops or rent, and timberland has tree growth as well. Farmland has the steadiest income.
+ddj4a|- A forest owner can put off the sale while the price is low. A crop in the field cannot wait.
+s3fqj|- The return on commodity futures is spot, roll and collateral. A commodity pays no dividends.
+iresx|- Contango: futures cost more than spot, and the roll yield is negative. Backwardation: futures cost less than spot, and the roll yield is positive.
+t2s22|- A shortage of a commodity raises the convenience yield and pushes the market toward backwardation.
+b7nl0|- Shares of a producer are not the same as the commodity: they also depend on management and the stock market.
+u644s|- Land and commodities protect against inflation and have a weak link with stocks. Land is hard to sell, and commodity prices swing sharply.
+1zmps|> You do not have to cut down a tree while the price is low: it will keep growing. Crops on farmland have to be harvested when they are ripe, whatever the price is. On raw land there is nothing to sell except the land itself.
+ig5ax|> In backwardation, futures cost less than spot. The investor sells the old contract at about the spot price and buys the new one for less, and by the end of the term its price climbs to spot. The roll yield is negative in contango.
+nicqg|> The return on such futures consists of spot, roll and collateral return. A company pays dividends out of its profit, and a commodity has no profit.
+ghxvm|> Oil, gas and food are themselves part of inflation, and their link with stocks and bonds is usually weak. Corporate bonds lose value when inflation rises, and small-company stocks move with the stock market.
+39koj|> The convenience yield rises when a commodity is scarce and needed right now. Then today's price is above the price for later delivery: futures cost less than spot, which is backwardation. High interest rates and expensive storage lead to contango.
+cyjyh|> A share is a stake in a business. Its price depends on management's decisions, costs, debt and the mood of the whole market, not only on oil. Storage and collateral return matter to those who hold the oil itself or futures.
+31898|> The three parts are added with their own signs: 5 − 4 + 3 = 4%. You get 12% if you drop the minus sign from the roll yield, and 1% if you forget the collateral return.
+cxpl2|> A forest makes money in three ways: the trees themselves grow, the timber price changes, and the land price changes. An annual crop belongs to farmland, and raw land gets almost all of its income from the land price.
+dvreh|> Interest and storage are added, and the convenience yield is subtracted: 50 × 1.04 + 2 − 6 = 48. The futures price is below spot, so this is backwardation. The 52 includes only the interest, and you get 56 if you mix up the signs of storage and convenience yield.
+4knks|%% A hedge fund can make money when the stock market falls, and it can lose money on a trade that looked safe. Here you will learn to recognize a fund's strategy from a description, calculate two typical trades, and see where the return comes from and why it falls together with the market in a crisis.
+42wqv|%+ explain how a hedge fund differs from an ordinary stock fund and from private equity
+ir0vn|%+ recognize a strategy from the description of a trade and name its group
+c0s0p|%+ calculate the result of a market neutral trade and the probability of success in merger arbitrage
+1zc2h|%+ compare the ways to invest and calculate two layers of fees
+148gm|%+ split a return into market beta, strategy beta and alpha
+3qrwj|%+ explain why diversification gets weaker in a crisis
+cev5u|## How a hedge fund differs from other funds
+8a279|The stock market fell 20%. An ordinary stock fund lost 19% and calls it a good year: it compares itself with the market. A **hedge fund** has a different goal: to make money in any market. This is called **absolute return**.
+6k51v|| | Stock fund | Hedge fund | Private equity |
+w3oeo|| What it buys | listed stocks | stocks, debt, currencies, derivatives | whole companies |
+2bck4|| Short selling and debt | almost none | often | the company that was bought takes on the debt |
+2aook|| Fees | a small percentage of assets | a percentage of assets and a share of the profit | a percentage of committed money and a share of the profit |
+vuo29|| How to get your money back | on any business day | on a schedule, after the lockup | after the companies are sold |
+ogln2|A hedge fund can usually sell its securities in days or weeks. So its investments are more liquid than those of private equity, and it holds them for a shorter time. Hedge funds face lighter rules than ordinary funds, but usually only the accredited investors from [[CF1]] can invest in them.
+gu9c9|## Four groups of strategies: how to recognize them from a description
+dszkf|Look in the description for what the fund makes money on.
+keux2|| **Equity hedge**: stocks | fundamental long/short | buys undervalued stocks and sells overvalued ones short |
+9c3ol|| | fundamental growth, value | keeps to one style: growing companies or cheap ones |
+if1gf|| | market neutral | long and short are equal, beta is about zero |
+zjjmj|| | short bias | mostly short |
+mgwd9|| **Event-driven**: events | merger arbitrage | long the company being bought, short its buyer |
+gr26l|| | distressed, activist, special situations | a bankruptcy, pressure on the board, a company split |
+ro3yi|| **Relative value**: price differences | convertible arbitrage | long a convertible bond, short the stock of the same issuer |
+6riru|| | fixed income, multi-strategy | similar bonds have different prices; several strategies at once |
+dry1w|| **Opportunistic**: the economy and trends | **global macro** | bets on the currencies, interest rates and commodities of whole countries |
+3kdxe|| | **managed futures** | trades futures, often following a trend |
+28ofx|Global macro works top-down: first the economy, then the securities. Equity hedge works from the bottom up: first the company.
+yizdl|?? Name the strategy. The first fund bought the bonds of an airline that is going bankrupt, at 30% of par. The second expects interest rates in a country to rise and buys its currency. The third bought 5% of a store chain and demands that it sell the stores that lose money.
+a6nxv|=> The first is distressed, from the event-driven group. It makes money on how the bankruptcy ends.
+phnxi|=> The second is global macro, from the opportunistic group. It is a bet on the economy of a whole country.
+ke7ky|=> The third is activist, from the event-driven group. It makes the event happen itself.
+69hy3|## Market neutral: making money without betting on the market
+18jf2|A fund is sure that Bank A is stronger than Bank B. It bought USD 50 million of A's shares and sold 50 million of B's shares short. The two stocks have the same beta. The market fell: A lost 8%, and B lost 13%.
+5ac3v|- Long: $-8\%\times50=-4$ million.
+67vc4|- Short: B fell, so this is a gain, $13\%\times50=6.5$ million.
+lbj0a|- Together: +2.5 million, although both stocks fell.
+d1cdg|The general fall hurt the long position and helped the short one. What is left is the difference: A did better than B by 5 percentage points. This strategy is called **market neutral**. Long minus short is called **net exposure**, and here it is zero.
+bkmg9|!! Market neutral does not mean “no risk.” The market risk is gone, but the fund can choose the wrong stocks, and debt will make the loss larger.
+rhmuj|?? The market rose: A gained 4%, and B gained 10%. What is the result for the same fund?
+yidyi|=> Long: $4\%\times50=2$ million. Short: $-10\%\times50=-5$ million. Together, −3 million.
+51isb|=> The market rose, but the fund lost money: B turned out to be stronger than A.
+eltyi|## Merger arbitrage: the deal closes or falls through
+cvxuy|Company A announced that it will buy Company B for USD 40 per share. Before that, B's shares cost 28, and now they cost 37. Why not 40? A regulator may block the deal, or the buyer may change its mind. A fund buys B at 37:
+xwipv|- The deal closes: a gain of USD 3, a return of $3/37=8.1\%$.
+wmsy2|- The deal falls through: the shares go back to 28, a loss of USD 9.
+83j71|This is **merger arbitrage**. If A pays with its own shares instead of cash, the fund also sells A short to lock in the difference.
+4gs5u|At what probability of success $p$ will the fund break even? When $p\times3=(1-p)\times9$, that is:
+gqcuo|$P$ is the price now, $P_{fail}$ is the price if the deal fails, and $Offer$ is the deal price. The closer $P$ is to $Offer$, the more confident the market is in the deal. It is worth buying if you think the probability is higher.
+7hopw|?? The offer is USD 60 per share, the shares cost 57, and they will drop to 45 if the deal fails. The fund thinks the probability of the deal is 90%. Is it worth buying?
+ufliv|=> The market price implies $(57-45)/(60-45)=80\%$. The fund is more confident than that.
+zouof|=> The expected profit is USD $0.9\times3-0.1\times12=1.5$ per share. If the fund is right, it is worth buying.
+9y2ir|## Relative value: a small difference and a large debt
+e6s8t|Two almost identical bonds cost 99.8 and 100.2. A fund buys the first, sells the second short and waits for the two prices to meet. The gain is 0.4 for every 100. That is not much, so the fund borrows: with USD 10 million of its own, it opens a position of 100 million. The money, and the securities to sell short, come from its **prime broker**, usually a large bank. The same bank will send a margin call if the fund starts losing money. If the prices meet, the fund gains 0.4 million, or 4% on its own money before interest on the debt. If the difference doubles, the fund loses the same amount.
+hb864|**Convertible arbitrage** works in a similar way. The convertible bond from [[FI2]] is a bond plus the right to exchange it for shares. If the market has priced this right too low, the fund buys the bond and sells the issuer's shares short. The movement of the shares has almost no effect on the result, and the profit comes from the undervalued right.
+noqi4|## How to get into a hedge fund
+fz8xl|| Form | What it is | Advantage | Drawback |
+o7emj|| **Commingled fund** | the money of many investors in one portfolio | you need less money | the terms are the same for everyone |
+10plb|| **Separately managed account (SMA)** | a separate portfolio for one investor | you see every security, and the fee can be negotiated | you need a large sum, and the manager's own money is not invested alongside yours |
+xtvem|| **Fund of hedge funds** | a fund that invests in other hedge funds | access and diversification | two layers of fees |
+prxd9|A **master–feeder structure** is a way to set up a fund. One feeder collects money from Americans, for example, and another from foreigners: their taxes are different. Both invest in a common master fund, and only the master fund trades. This is cheaper than running two portfolios.
+1ujqd|?? In [[AL2]], a hedge fund turned 100 million into 125 before fees and 117.5 after them. You invested through a fund of hedge funds. It takes another 1% of assets at the end of the year and 10% of the profit, independently. How much will be left?
+dqx3w|=> The second layer is $0.01\times117.5=1.175$ and $0.1\times17.5=1.75$ million.
+3tj0r|=> That leaves $117.5-1.175-1.75=114.575$ million. Out of 25%, only 14.6% reached you.
+gbztr|## Where the return comes from: beta and alpha
+faxwe|A fund earned 9%, and the market rose 10%. To see what you are paying for, split the return into three parts:
+p9f1z|- **Market beta**: the fund's beta to the market is 0.3, so the rise in the market gave $0.3\times10\%=3\%$. You would get the same with 30% of your money in a cheap index fund.
+gpla7|- **Strategy beta**: the return of the strategy itself. All funds of this type earned another 4% on average.
+c392v|- **Alpha**: the rest, $9\%-3\%-4\%=2\%$. This is the result of the manager's own choices.
+jof6b|A high performance fee is justified for alpha. For beta, you can pay much less. That is why funds often remove market beta by selling short and use debt to increase strategy beta and alpha.
+1xx73|## Why hedge funds fall together with the market in a crisis
+2p1ml|Normally the link between hedge funds and stocks is weak, and that is why investors add them to a portfolio. In a crisis, it gets stronger:
+ld1rh|1. Prices fall, and funds with debt receive margin calls.
+xr05o|2. Investors ask for their money back (**redemptions**).
+8df0f|3. Funds sell whatever can be sold, all at the same time.
+mdjph|4. Prices fall even lower, and everything starts again.
+hep4a|So diversification gets weaker exactly when you need it. And a gate may stop you from taking your money out.
+dv8h0|There is a second reason to read the figures with care. Hedge fund indexes overstate returns: this is the survivorship and backfill bias from [[AL2]]. Funds give their figures to an index voluntarily, and weak funds more often stay silent. Index providers also choose funds and assign them to strategies in different ways. This is **selection bias**, and it makes indexes hard to compare.
+x3y37|Probability of the deal in merger arbitrage :: p=\frac{P-P_{fail}}{Offer-P_{fail}} :: P is the price now, P_fail is the price if the deal fails; at this probability the expected profit is zero
+5jd58|Net exposure :: \text{Long}-\text{Short} :: in money or as a percentage of the fund's capital
+oxon2|Market neutral :: long and short are balanced, beta is about zero, and the return comes only from the choice of securities
+7aleo|Merger arbitrage :: buying shares of a company that is being taken over, expecting the deal to close
+rlvii|Convertible arbitrage :: long a convertible bond, short the stock of the same issuer
+178an|Global macro :: bets on the currencies, interest rates and markets of whole countries
+vfryc|Master–feeder structure :: several funds collect money and invest it in one common fund
+1onhj|Strategy beta :: the return that comes from the strategy itself, not from the manager's choices
+fdr6u|Absolute return :: the goal of making money in any market rather than beating an index
+5wtw1|Managed futures :: a strategy that trades futures, often following a trend
+x3mjm|Net exposure :: long minus short: how much of a bet on the market is left
+b4pn9|Fund of hedge funds :: a fund that invests in other hedge funds and charges its own fees on top of theirs
+hy9ko|Separately managed account :: a separate portfolio that a manager runs for one investor
+qxmcx|Prime broker :: a bank that lends a hedge fund money and the securities it sells short
+41rgw|- A hedge fund aims for absolute return and uses short selling, debt and derivatives. Its investments are more liquid than those of private equity, but getting out is restricted.
+ms177|- The groups are equity hedge, event-driven, relative value and opportunistic. Recognize them by what the fund makes money on.
+9ihb2|- Market neutral removes the risk of the market, but not the risk of a wrong choice or of debt.
+fmuaw|- In merger arbitrage, the gain is small and the loss from a failed deal is large, so everything depends on the probability of the deal.
+qis5f|- A fund of hedge funds provides diversification but takes a second layer of fees.
+8b671|- Pay for alpha, not for beta. In a crisis, the link between hedge funds and stocks gets stronger.
+657ux|> The fund expects the announced deal to close: it buys shares of the target and sells the buyer's shares short. Convertible arbitrage sets a convertible bond against the stock of the same issuer, and global macro bets on the economy of whole countries.
+krunv|> Equal amounts of long and short cancel out the movement of the market, so the return depends only on the choice of stocks. Short bias, by contrast, is mostly short and waits for a fall, while fundamental growth usually has more long than short.
+lmhl7|> Every hedge fund charges a fee, and the fund of hedge funds adds its own on top. In exchange, the money is divided among many funds, so concentration is lower, not higher. Getting out is still restricted: the money sits in the same hedge funds.
+qhola|> Top-down means starting with a country's economy and then choosing currencies, interest rates and commodities: this is global macro. Distressed debt starts with the debt of one weak company, and relative value starts with the price difference between two similar securities.
+qp0of|> In a crisis, funds with debt receive margin calls, investors take their money out, and everyone sells at the same time. Hedge funds fall together with stocks, and diversification gets weaker when it is needed most.
+0iso2|> This is convertible arbitrage: the fund makes money on the price difference between two securities of one issuer, so the group is relative value. Event-driven funds wait for an event, for example a merger, and opportunistic funds bet on the economy and trends.
+jl31a|> A hedge fund mostly holds stocks, bonds and derivatives that can be sold in days. Private equity buys whole companies and sells them years later. Control through a majority of the shares is also a sign of private equity.
+2egxg|> Success gives +1, and failure gives −6. The fund breaks even when p × 1 = (1 − p) × 6, so p = (24 − 18)/(25 − 18) = 86%. The 75% is 18/24, and the 96% is 24/25: these fractions do not compare the gain with the loss.
+kqa91|> The market gave 0.5 × 8% = 4%, and the strategy itself gave 3%, so the manager's alpha is 11 − 4 − 3 = 4%. You get 7% if you forget strategy beta, and 3% if you just subtract the market return: 11 − 8.
+fkm3t|> Two feeder funds collect the money, and one common master fund does the trading. A fund of hedge funds invests in funds run by different managers and adds its own fee on top. A separately managed account is the portfolio of a single investor.
+hhjra|> The fund lost 5% × 40 = 2 million on X and earned 12% × 40 = 4.8 million on its short position in Y. Together that is +2.8 million. You get a loss of 6.8 million if you count the fall in Y as a loss, and 4.8 if you forget about X.
+m9i02|- Merger arbitrage is event-driven, convertible arbitrage is relative value, and global macro is opportunistic.
+vh6uz|%% Bitcoin, a coin priced at USD 1 and a token for a share in a building are recorded in similar ledgers, but their owners take very different risks. Here you will learn how a shared record works with nobody in charge, what it gives to finance, and what risks the buyer of a digital asset takes.
+f7cdm|%+ explain how a distributed ledger and a blockchain work
+dfjam|%+ compare proof of work with proof of stake, and a permissionless network with a permissioned one
+rpyl1|%+ name the uses of the technology in finance: smart contracts, tokenization, settlement
+ithac|%+ tell apart cryptocurrency, stablecoin, CBDC and four kinds of tokens
+avf5a|%+ compare digital assets with stocks and bonds
+1rv9c|%+ compare direct and indirect ways to invest and name the main risks
+t5m06|## A shared record with nobody in charge
+2z9ll|You send USD 100 to a friend abroad. Your bank records that the money has left, your friend's bank records that it has arrived, and there are one or two more banks in between. Each bank has its own database, the databases are checked against each other, and the transfer takes days.
+dm6d8|**Distributed ledger technology (DLT)** works differently. The ledger, which is the list of all transactions, is the same for everyone, and every participant has a copy. A new record appears in all the copies once the participants have agreed on it. The rule they use to agree is called a **consensus protocol**.
+d3rl6|- Advantages: everyone's records match, the history is visible, settlement is faster, and there are fewer middlemen.
+nzlep|- Drawbacks: the larger the network, the harder it is to keep it fast; some networks use a lot of energy; others can see the transactions; the laws are still taking shape.
+mnis1|## Blockchain: why an old record is hard to fake
+x0ufk|A **blockchain** is the best-known type of DLT. Transactions are collected into blocks, and the blocks are linked into a chain. Every block has a **hash**: a short code that a program calculates from the block's contents. Each new block also records the hash of the previous one.
+yf3xb|Suppose block 5 said “Anna sent 10.” A fraudster changed the 10 to 1,000. The hash of block 5 is now different, and it no longer matches the one recorded in block 6. The fake is visible at once. To hide it, the fraudster would have to redo all the following blocks faster than the rest of the network builds new ones. That is why the records are called **immutable**: they cannot be changed.
+1nl8s|You cannot spend other people's coins either. They are protected by **cryptography**: the network accepts a transfer only if it is signed with the owner's secret key.
+hfig4|## Proof of work and proof of stake
+f6pb6|Who can be trusted with the next block if nobody is in charge? There are two main methods:
+xtpfr|| Who adds the block | a miner: the first one to solve a hard computing problem | a validator: someone who has locked up their own coins as a stake |
+8f6gv|| What prevents cheating | the energy spent will be wasted | the stake will be taken away |
+yc2cb|| Reward | new coins and fees | income on the stake, also in coins |
+7vb59|| Drawback | enormous use of energy | those who have more coins have more weight |
+bkjcw|| Example | Bitcoin | Ethereum, since September 2022 |
+cpw6u|Either kind of network can be taken over by someone who gathers more than half of the computing power or of the stake. This is a **51% attack**. In a large network it is very expensive, but it has happened in small ones.
+nw26m|Networks also differ in whom they let in:
+0y8us|- **Permissionless network**: anyone can join and check transactions. Bitcoin and Ethereum work this way.
+sxydd|- **Permissioned network**: only approved participants can check and see transactions, and each one has a role. It is faster, and it is easier to run within the law. That is why banks choose it.
+yjsia|?? Five banks want to keep a bond ledger together. Clients must not see other people's trades. Which network is suitable?
+9x358|=> Permissioned: the participants are known in advance, and access can be restricted.
+0ctd2|## What the technology gives to finance
+1dg4g|- **Smart contract**: a program in the ledger that carries out the terms of a contract by itself. Example: a flight is more than 3 hours late, and the insurance is paid without a claim.
+vpppk|- **Tokenization**: the right to an ordinary asset, such as a house or gold in a vault, is recorded in the ledger as tokens. A building worth USD 10 million is divided into 10,000 tokens of USD 1,000 each.
+f9k8d|- Settlement of trades: the security and the money change hands at the same time, and there are no databases to compare.
+lqc6g|- Client checks and reporting: the whole history of transactions is in one place.
+vfi7a|Tokenization lets you buy a small share and makes it simpler to record who owns what. But the building has not become safer: if the rent falls, the token will lose value.
+0leab|Smart contracts are the basis of **decentralized finance (DeFi)**: lending and exchanging coins without a bank, through open applications (dApps). If the program has a mistake in it, the money can be stolen, and there is nobody to return it.
+xdwf3|## Kinds of digital assets
+ap7yw|**Digital assets** are created, stored and transferred only in electronic form.
+ejt8i|| **Cryptocurrency** | a coin that no government issues: bitcoin (there will never be more than 21 million) and all the others, called altcoins |
+5jw09|| Meme coin | a coin made as a joke; its price rests on public interest |
+808c3|| **Stablecoin** | a coin whose price is tied, for example, to USD 1 |
+89htm|| **Central bank digital currency (CBDC)** | the digital money of a central bank |
+yfd36|| **Non-fungible token (NFT)** | a token for a single item, such as a picture; no two NFTs are equal |
+5e92p|| Security token | a right to a security or to a share in an asset |
+x4inn|| Utility token | payment for services inside the network |
+v3fyl|| Governance token | a vote on changes to the network's rules |
+axgou|Coins of one kind are interchangeable, like two USD 10 bills. The word for this is fungible. An NFT is the opposite. New tokens are sometimes sold to the public to raise money: this is an **initial coin offering (ICO)**. Investors are often less protected than in an IPO.
+bbtvn|## What a stablecoin rests on
+zes04|A company sold 100 million coins at USD 1 each. It spent 60 million on short-term government bonds and put 40 million into risky loans. The loans lost half of their value. The reserve now holds $60+20=80$ million against 100 million coins, which is USD 0.80 for each. The owners rush to exchange their coins before others do, and the price falls.
+258lz|So the **peg**, the fixed price of the coin, rests on the quality of the reserves and on trust in them. TerraUSD was held at USD 1 by an algorithm, not by a reserve of dollars. In May 2022 it lost almost all of its value. The rules are stricter now: the EU has applied the MiCA law since 2024, and the United States passed a law on stablecoins in 2025.
+dzo9d|!! A stablecoin is not money in a bank account, and it is not a risk-free asset.
+byrbl|## How digital assets differ from stocks and bonds
+w4x6i|| | Cryptocurrency | Stocks and bonds |
+c5bm0|| Where the value comes from | demand and expectations | profit, dividends, interest |
+nuwf7|| Who keeps the records | the network's participants | an exchange, a bank, a central depository |
+vwklc|| Can you pay with it? | it is rarely accepted | they are not meant for this |
+srx80|| Rules | differ from country to country and keep changing | settled long ago |
+qwshz|| Price | can become several times higher or lower in a year | usually calmer |
+sgxqh|A share can be valued: you discount its dividends, as in [[EQ6]]. A cryptocurrency has no profit and no cash flows, so there is nothing to discount. A security token is a different matter: it is worth as much as the asset it gives a right to.
+1owbd|## How to invest: directly or through an intermediary
+15o3o|| | Direct: the coins themselves | Indirect: through securities |
+milig|| Where to buy | a cryptocurrency exchange, a trade with another owner | an ordinary broker |
+zwk0x|| What you buy | coins | ETPs, futures, shares of crypto companies, stakes in hedge funds, or a trust that holds the coins |
+alust|| Who holds the coins | you or the exchange | the fund, or nobody: a futures contract has no coins |
+kyffy|| Main risk | losing the key, the collapse of the exchange | fees; the price of the security may differ from the price of the coin |
+03k3m|Whoever knows the **private key**, a secret code, controls the coins. The key is kept in a **wallet**. If you are the only one who has the key, this is self-custody: lose the key and you lose the coins, because nobody can restore them.
+i4w5i|Most often, people buy coins on a centralized exchange (CEX). A company runs it, and the clients depend on that company. FTX went bankrupt in November 2022, and its clients lost access to their money for a long time. A decentralized exchange (DEX) runs on smart contracts, without a company. Hacking one computer will not stop it, but it is also harder to regulate.
+egvjp|You need no keys for ETPs and futures. You buy shares of a fund through an ordinary brokerage account and pay a fee for this. In the United States, exchange-traded funds that hold bitcoins themselves were approved in January 2024. Before that, funds based on futures traded there.
+vwc8u|## Where return and risk come from, and whether crypto diversifies
+t2w0b|Most coins pay no interest and no dividends, so the return comes mainly from price growth. Demand, news about the rules and the limited number of coins move the price. The risks are high:
+gj8rp|- Volatility. From November 2021 to November 2022, bitcoin lost about three quarters of its price.
+w9xpm|- Hacks and fraud: stolen coins are almost never returned. There is also **pump and dump**: a coin is praised, its price goes up, and the organizers sell.
+fqqkp|- Few buyers for small coins. A large owner, called a **whale**, can bring the price down with a single sale.
+tbw88|- Laws: a country can ban trading or close an exchange.
+twfkg|Cryptocurrencies used to move almost independently of stocks, and that promised diversification. But in the crises of 2020 and 2022, they fell together with stocks. Low correlation in the past does not guarantee protection.
+qdv9n|?? An investor put 2% of a portfolio into cryptocurrency, and it fell 70%. How much did the portfolio lose?
+3klue|=> $0.02\times70\%=1.4\%$. What limited the loss was the small share, not the safety of the asset.
+2t8c9|Distributed ledger technology :: a shared ledger of transactions; every participant has a copy
+4zssr|Proof of stake :: a block is added by someone who has locked up coins as a stake; for cheating, the stake is taken away
+khtq9|Smart contract :: a program in the ledger that carries out the terms of a contract by itself
+acweh|Tokenization :: recording the right to an ordinary asset in a digital ledger, where it can be divided into small shares
+obp2n|Stablecoin :: a coin whose price is tied to a currency or another asset; it rests on reserves
+wpncp|Permissioned network :: a network where only approved participants can check transactions
+p9op3|Blockchain :: a ledger made of blocks: each one records the hash of the previous block, so the history is hard to fake
+ru4i0|Consensus protocol :: the rule that participants in the network use to agree on a new record
+4dh6k|Proof of work :: a block is added by the first one to solve a hard computing problem
+pldx9|Permissionless network :: a network that is open to everyone
+39kni|Cryptocurrency :: a digital coin that no government issues
+6pcsb|Central bank digital currency :: the digital money of a central bank
+xahkr|Non-fungible token :: a token for a single item; it cannot be replaced by another one like it
+uxcrh|Private key :: a secret code; without it, nobody can use the coins
+hx22m|- DLT is a shared ledger, and every participant has a copy. A blockchain links blocks through hashes, so an old record is hard to change.
+f4o1j|- Proof of work spends energy, and proof of stake requires a stake. A permissionless network is open to everyone, a permissioned one only to approved participants.
+rk260|- Tokenization divides an asset into small shares and makes record keeping simpler, but it does not remove the risk of the asset itself.
+mnbol|- Cryptocurrencies have no profit and no cash flows. Their price depends on demand and expectations.
+v58vr|- A stablecoin rests on the quality of its reserves and on trust in them.
+1qxzn|- Owning coins directly means looking after a private key. ETPs and futures are simpler, but they add fees and an intermediary.
+em9wn|- Volatility is very high, and in times of panic cryptocurrencies fell together with stocks.
+by5xo|> In proof of stake, a participant locks up their own coins and loses them by cheating. Solving computing problems belongs to proof of work. No central bank appoints the participants in such a network.
+vp4s9|> The right to the asset is recorded in a shared ledger, where it is easy to divide into small shares and transfer. The asset itself has not changed: its price moves as before, and nobody guarantees it.
+1w7jk|> A share is a stake in a company's profit, and its dividends can be discounted. There is no business behind a cryptocurrency, and its price rests on demand. No central bank issues it, and its volatility is usually higher than that of stocks.
+n2nru|> Only approved participants can check transactions, so this is a permissioned network. Anyone can join a permissionless one. Proof of work is needed where the participants do not know each other.
+7jab6|> A coin is worth USD 1 as long as its owners believe that it will be exchanged for USD 1. This takes a reserve of safe assets for the full amount. Miners do not hold the peg, and the issuer's profit does not replace a reserve.
+kgti8|> ETP shares and futures are bought through a broker, and the investor needs no keys. With a self-custody wallet, the investor keeps the key. Mining brings in the coins themselves, and they need a key too.
+yfh6w|> Fungible means interchangeable, like two identical bills. A token for a single item has nothing to replace it, so it is non-fungible. A stablecoin is tied to the price of a currency, and a utility token gives a right to the network's services.
+r11sp|> A smart contract is a program in the ledger: once the condition is met, the payment goes through by itself. A consensus protocol is the rule the network uses to agree on a new record, and a hash is a short code of a block's contents.
+mwx6q|> If you change an old record, the hash of its block changes and no longer matches the one recorded in the next block. The fake is visible at once. Such a network has no central authority, and many participants have copies of the ledger, so secretly changing one copy is useless.
+oahwx|> In 2020 and 2022, bitcoin fell together with stocks, so you cannot count on protection in a crisis. As for the supply, it is limited to 21 million coins. You can also buy bitcoin through a broker: ETPs and futures exist for that.
+5frm6|>> If the contract has both a hurdle and a high-water mark, there are two thresholds, and the larger one is used. The year starts at 100 million, the previous high is 110, and the hurdle is 6%, which means 106. So the threshold is 110. The year ends at 125, the management fee is 2.5, and the performance fee is calculated net of the management fee: $0.2\times(125-2.5-110)=2.5$. The investor is left with 120 million.
