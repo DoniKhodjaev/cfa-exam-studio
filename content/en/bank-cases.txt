@@ -156,7 +156,7 @@ ltjp1|## What to include in the cash flow
 cf06o|## Will the loan be repaid?
 cg15w|> Total cash flow is 155 against a loan of 50 plus interest: there is enough for the debt. The shortfall falls on the owner, whose return will be below 30%. The bank does not share in the upside, only in a failure.
 oq392|- Ask for the model, not a slide with an IRR, and check the discount rate.
-cii3s|- First of all move the launch by half a year and by a year. A delay is more dangerous than raw materials costing a couple of per cent more.
+cii3s|- First of all move the launch by half a year and by a year. A delay is more dangerous than raw materials costing a couple of percent more.
 e3xiw|- A negative NPV does not forbid the loan, but it says that the owner is destroying value: he will have less money for the next project.
 65d0b|@@ B7 | Collateral: why 125% coverage is not enough | 20 | A furniture factory and a pledged workshop
 y3iw4|%% Lumeri is a furniture factory with a loan of 80 billion soums. A workshop with a market value of 100 is pledged. Coverage is 125%, so everything seems covered. Let us work out what remains after a sale.

@@ -12,7 +12,7 @@ const noCache = { name: "no-cache", enforce: "post", config: (c) => void (c.opti
 const start = (broken) =>
   createServer({
     root,
-    plugins: [noCache, broken && { name: "broken", enforce: "pre", load: (id) => { if (id.endsWith(broken)) throw new Error("нет связи"); } }],
+    plugins: [noCache, broken && { name: "broken", enforce: "pre", load: { order: "pre", handler: (id) => { if (id.endsWith(broken)) throw new Error("нет связи"); } } }],
     server: { middlewareMode: true, hmr: false, ws: false, watch: null },
     appType: "custom",
     logLevel: broken ? "silent" : "error",
@@ -37,6 +37,7 @@ export async function loadApp({ lang = "ru", saved = {}, text = state(lang, save
   return {
     disk,
     lib,
+    vite: (file) => vite.ssrLoadModule(file),
     async close() {
       window.dispatchEvent(new Event("pagehide")); // отложенная запись не должна попасть в следующий тест
       await vite.close();
@@ -45,7 +46,8 @@ export async function loadApp({ lang = "ru", saved = {}, text = state(lang, save
 }
 
 // Весь сайт в jsdom: страницы, кнопки, поля
-export async function openApp({ lang = "ru", saved = {}, hash = "#/", broken } = {}) {
+// prepare — изменить браузер до запуска сайта
+export async function openApp({ lang = "ru", saved = {}, hash = "#/", broken, prepare } = {}) {
   const { JSDOM, VirtualConsole } = await import("jsdom");
   const errors = [];
   const log = new VirtualConsole();
@@ -58,6 +60,7 @@ export async function openApp({ lang = "ru", saved = {}, hash = "#/", broken } =
   window.scrollTo = () => Promise.resolve();
   window.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
   window.ResizeObserver = class { observe() {} disconnect() {} };
+  prepare?.(window);
   const old = {};
   for (const k of ["window", "document", "location", "localStorage", "history", "navigator", "matchMedia", "HTMLElement", "HTMLIFrameElement", "Node", "getComputedStyle", "ResizeObserver", "requestAnimationFrame", "cancelAnimationFrame"]) {
     old[k] = Object.getOwnPropertyDescriptor(globalThis, k);

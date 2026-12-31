@@ -1,22 +1,28 @@
 @@ EC1
 == quiz
-? A perfectly competitive firm faces a price of 20. At an output of 100 units its marginal cost is 20, its average variable cost is 14, and its average total cost is 23. In the short run the firm should *most likely*:
-* continue to produce at a loss.
-- shut down immediately.
-- raise its price above 20.
-> Цена выше AVC, поэтому часть постоянных затрат покрывается. Остановка обошлась бы дороже.
+? At its profit-maximizing output, a firm has total revenue of 500, total variable cost of 540, and total fixed cost of 200. In the short run the firm should *most likely*:
+* shut down production.
+- continue to produce at a loss.
+- raise output to spread its fixed cost.
+> Выручка 500 не покрывает даже переменные издержки 540. Работая, фирма теряет 540 + 200 − 500 = 240, а остановившись — только постоянные 200. Работать в убыток стоит, лишь когда выручка больше переменных издержек.
+#= 540+200-500 ~ 240
 ? A monopolist faces demand P = 100 − 2Q and has a constant marginal cost of 20. Its profit-maximizing price is *closest* to:
 * 60
 - 20
 - 80
-> MR = 100 − 4Q = 20, откуда Q = 20. Цену берём с кривой спроса: 100 − 2 × 20.
-#= 100-2*((100-20)/4) ~ 60
+> MR падает вдвое круче спроса: 100 − 4Q = 20, выпуск Q = 20. Цену берут с линии спроса: 100 − 2 × 20 = 60. Ответ 20 — это MC, а 80 получится, если забыть двойку перед Q.
+#= (100-20)/4 ~ 20
+#= 100-2*20 ~ 60
+#= 100-20 ~ 80
 ? Two competitors with market shares of 10% and 15% merge. With shares written as decimals, the HHI of the industry increases by:
 * 0.0300.
 - 0.0625.
 - 0.0325.
-> Было 0,10² + 0,15² = 0,0325, стало 0,25² = 0,0625. Прирост 2 × 0,10 × 0,15.
+> HHI складывает квадраты долей. Было 0,10² + 0,15² = 0,0325, стало 0,25² = 0,0625, прирост 0,0300, или сразу 2 × 0,10 × 0,15. Остальные два ответа — уровни до и после слияния, а не прирост.
+#= 0.1**2+0.15**2 ~ 0.0325
+#= 0.25**2 ~ 0.0625
 #= 0.25**2-0.1**2-0.15**2 ~ 0.0300
+#= 2*0.10*0.15 ~ 0.0300
 
 @@ EC2
 == quiz
@@ -24,17 +30,17 @@
 * nowcasting.
 - a lagging indicator.
 - trend extrapolation.
-> Nowcast обновляется с каждой новой цифрой и описывает настоящее, а не будущее.
+> Квартал ещё идёт, статистики по нему нет, и рост оценивают по свежим дневным и недельным данным. Lagging indicator меняется после экономики, а trend extrapolation просто продлевает прошлый рост и новых данных не учитывает.
 ? Sales fall unexpectedly and the inventory–sales ratio of manufacturers jumps. Firms will *most likely* respond by:
 * producing less than they sell.
 - producing more than they sell.
 - hiring additional staff.
-> Сначала распродают накопленное. Поэтому выпуск в спаде падает сильнее продаж.
+> Склад переполнен, и лишнее надо распродать. Для этого делают меньше, чем продают, поэтому в спад выпуск падает сильнее продаж. Если делать больше, склад вырастет ещё, а новые люди при таком выпуске не нужны.
 ? Which development *most likely* signals weakening demand in the housing sector?
 * Mortgage rates rising faster than incomes
 - An increase in the rate of household formation
 - A fall in mortgage rates with stable incomes
-> Доступность жилья зависит от платежа по ипотеке относительно дохода.
+> Ставка растёт быстрее доходов, и платёж по ипотеке забирает всё большую их часть. Жильё могут купить меньше семей. Рост числа семей и дешёвая ипотека, наоборот, поддерживают спрос.
 
 @@ EC3
 == quiz
@@ -42,17 +48,19 @@
 * rise.
 - fall.
 - not change.
-> Balanced budget multiplier: расходы попадают в спрос целиком, а налог сокращает потребление только на 0,8 от суммы.
+> Расходы добавляют к спросу все 50. Из-за налога люди тратят меньше только на 0,8 × 50 = 40, ещё 10 они и так бы отложили. Поэтому спрос растёт уже в первом круге: balanced budget multiplier больше нуля.
+#= 0.8*50 ~ 40
+#= 50-0.8*50 ~ 10
 ? A country's real interest rate on debt is 5%, its real growth rate is 2%, and its primary budget is balanced. The debt-to-GDP ratio will *most likely*:
 * rise.
 - fall.
 - stay constant.
 > Долг растёт на 5% за счёт процентов, а экономика только на 2%. Чтобы удержать отношение, нужен первичный профицит.
-? Which of the following is an automatic stabilizer?
-* Unemployment benefits that increase in a recession
-- An infrastructure program approved by parliament
-- A one-off tax rebate announced by the government
-> Работает само, без нового решения властей. Остальные варианты — discretionary policy.
+? During a strong expansion, a progressive income tax collects a growing share of household income without any change in the law. This effect will *most likely*:
+* slow the growth of aggregate demand.
+- increase the government budget deficit.
+- raise the size of the fiscal multiplier.
+> Доходы растут, с них берут всё большую долю, и на покупки остаётся меньше. Так automatic stabilizer сдерживает спрос в подъём. Налогов собрали больше, поэтому дефицит уменьшается, а мультипликатор при более высоком налоге ниже.
 
 @@ EC4
 == quiz
@@ -60,18 +68,19 @@
 * 3%
 - 7%
 - 5%
-> MV = PY: 5% + 0% = инфляция + 2%.
+> MV = PY. Скорость не меняется, поэтому рост денег 5% — это инфляция плюс рост выпуска 2%. Инфляция 5% − 2% = 3%. Число 7% получится, если их сложить, а 5% — если забыть, что товаров тоже стало больше.
 #= 5-2 ~ 3
+#= 5+2 ~ 7
 ? The *most likely* direct effect of large-scale central bank purchases of long-term government bonds is:
 * lower long-term yields.
 - a higher policy rate.
 - a smaller monetary base.
-> Quantitative easing: спрос на длинные бумаги поднимает их цену и опускает доходность. Денежная база растёт.
+> Это quantitative easing. Большой спрос на длинные облигации поднимает их цену и опускает доходность. Платят за них новыми деньгами, поэтому денежная база растёт, а не сокращается. Ключевую ставку при этом не повышают: она уже около нуля.
 ? A central bank's credibility is *most* important because it:
 * anchors inflation expectations.
 - removes the need for a policy rate.
 - guarantees full employment.
-> Если рынок верит в цель, разовый скачок цен не переходит в зарплаты и новые цены.
+> Если рынок верит в цель, после скачка цен работники не требуют большей прибавки, фирмы не поднимают цены впрок, и инфляция возвращается сама. Ставка всё равно нужна, а полную занятость доверие не гарантирует.
 
 @@ EC5
 == quiz
@@ -79,17 +88,17 @@
 * cabotage restrictions.
 - nationalization.
 - a financial sanction.
-> Cabotage — перевозки внутри страны иностранной компанией. Это экономический инструмент ограничения.
-? A regional power that sets rules and uses its influence over the trade and politics of its neighbours is *best* described as practising:
+> Cabotage — право иностранной фирмы возить людей и грузы внутри страны, и здесь его ограничили. Nationalization значила бы, что государство забрало авиакомпанию себе. Financial sanction касается денег: платежей, валюты, инвестиций.
+? A regional power that sets rules and uses its influence over the trade and politics of its neighbors is *best* described as practicing:
 * hegemony.
 - autarky.
 - multilateralism.
-> Autarky — закрытая самодостаточность. Multilateralism — участие в общих правилах, а не диктовка своих.
+> Страна влияет на соседей и сама задаёт им правила: это hegemony. При autarky она закрылась бы от них, а при multilateralism жила бы по общим правилам вместе со всеми.
 ? When ranking geopolitical risks for a portfolio, an investor should give the highest priority to risks that are:
 * likely and have a large portfolio impact.
 - unlikely and have a small portfolio impact.
 - widely known and already reflected in prices.
-> Оценивают вероятность, скорость и размер влияния. То, что уже в цене, вторично.
+> Важны вместе вероятность и размер удара: такой риск в среднем обойдётся дороже всего. Маловероятный и мелкий можно отложить. То, о чём все знают, цена обычно уже учла.
 
 @@ EC6
 == quiz
@@ -97,18 +106,23 @@
 * shirts only.
 - chairs only.
 - both goods.
-> Рубашка в A стоит 0,5 стула, в B — 1 стул. Стулья относительно дешевле в B.
+> Рубашка в A стоит 3/6 = 0,5 стула, в B — 4/4 = 1 стул, поэтому рубашки дешевле обходятся A. Стул в A стоит 2 рубашки, в B — одну, и стулья выгоднее делать B. Иметь comparative advantage сразу в обоих товарах нельзя.
+#= 3/6 ~ 0.5
+#= 4/4 ~ 1
+#= 6/3 ~ 2
 ? A small country imposes a tariff of 2 per unit, and its imports fall from 100 to 70 units. The government's tariff revenue is *closest* to:
 * 140
 - 200
 - 60
-> Пошлину платят только с того, что ввезли: 2 × 70.
+> Пошлину платят только с того, что ввезли после её введения: 2 × 70 = 140. Ответ 200 посчитан по прежним 100 единицам, а 60 — по тем 30, которые больше не ввозят.
 #= 2*70 ~ 140
+#= 2*100 ~ 200
+#= 2*(100-70) ~ 60
 ? A monetary union goes beyond an economic union because its members adopt:
 * a common currency.
-- free movement of labour.
+- free movement of labor.
 - a common external tariff.
-> Лестница: зона свободной торговли, таможенный союз, общий рынок, экономический союз, валютный союз.
+> Последняя ступень добавляет к общей политике единую валюту. Общая внешняя пошлина появляется ещё в customs union, а свободный переезд работников — в common market, поэтому в economic union они уже есть.
 
 @@ EC7
 == quiz
@@ -116,18 +130,20 @@
 * 0.1%
 - 8.1%
 - −1.9%
-> 1,04 × 1,02/1,06 − 1. Рост курса почти целиком съеден более высокой инфляцией дома.
+> 1,04 × 1,02/1,06 − 1 = 0,1%: рост курса почти целиком съела более высокая инфляция дома. Если поменять инфляции местами, выйдет 1,04 × 1,06/1,02 − 1 = 8,1%. Если забыть чужую — 1,04/1,06 − 1 = −1,9%.
 #= (1.04*1.02/1.06-1)*100 ~ 0.1
-? A country that adopts another country's currency as its legal tender *most likely* gives up:
-* independent monetary policy.
-- independent fiscal policy.
-- participation in foreign trade.
-> Dollarization: печатать деньги и задавать ставку больше нельзя. Бюджет остаётся своим.
+#= (1.04*1.06/1.02-1)*100 ~ 8.1
+#= (1.04/1.06-1)*100 ~ -1.9
+? A country wants to keep its exchange rate fixed and to set its own interest rates. It will *most likely* need to:
+* restrict international capital flows.
+- adopt the currency of another country.
+- maintain a permanent trade surplus.
+> Из трёх желаний вместе возможны два. Постоянный курс и своя ставка требуют ограничить капитал, иначе деньги пойдут туда, где процент выше, и сломают курс. Перейдя на чужую валюту, страна потеряла бы свою ставку.
 ? A depreciation of the domestic currency is *most likely* to improve the trade balance when demand for traded goods is:
 * price-elastic.
 - price-inelastic.
 - unrelated to prices.
-> Marshall–Lerner: объёмы должны измениться сильнее, чем цена импорта.
+> После удешевления валюты импорт в местных деньгах дороже. Баланс улучшится, если покупатели сильно изменят объёмы: иностранцы купят больше наших товаров, а мы меньше чужих. При неэластичном спросе объёмы почти прежние, и счёт за импорт только растёт.
 
 @@ EC8
 == quiz
@@ -135,17 +151,21 @@
 * 13,745
 - 11,550
 - 13,797
-> 12 600 × 1,140/1,045. Ставка валюты цены — в числителе. 13 797 — приближение через разность ставок.
+> Сверху сум, и его ставка стоит сверху: 12 600 × 1,140/1,045 = 13 745. На форварде доллар дороже, сум дешевле. Если поменять ставки местами, выйдет 11 550. Число 13 797 — приближение: к споту прибавили разницу ставок 9,5%.
 #= 12600*1.14/1.045 ~ 13745
+#= 12600*1.045/1.14 ~ 11550
+#= 12600*(1+0.14-0.045) ~ 13797
 ? The USD/AUD rate moves from 0.6500 to 0.6760. Over this period the US dollar has:
 * depreciated by 3.8%.
 - depreciated by 4.0%.
 - appreciated by 4.0%.
-> Австралийский доллар вырос на 4,0%. Для доллара США переворачиваем курс: 0,6500/0,6760 − 1.
+> Внизу австралийский доллар, он подорожал: 0,6760/0,6500 − 1 = 4,0%. Доллар США сверху, он подешевел, и его цену даёт перевёрнутый курс: 0,6500/0,6760 − 1 = −3,8%. Ответ 4,0% относится к другой валюте.
+#= (0.676/0.65-1)*100 ~ 4.0
 #= (0.65/0.676-1)*100 ~ -3.8
 ? The spot CHF/EUR rate is 0.9500 and the one-year forward rate is 0.9310. The euro is trading at a forward:
 * discount of 2.0%.
 - premium of 2.0%.
 - discount of 1.9%.
-> 0,9310/0,9500 − 1 = −2,0%. Значит, ставка по евро выше ставки по франку.
+> Внизу евро: на форварде за него дают 0,9310 франка вместо 0,9500, то есть меньше. 0,9310/0,9500 − 1 = −2,0%, это дисконт. 1,9% получится, если разницу 0,0190 прочитать как проценты. Ставка по евро выше, чем по франку.
 #= (0.931/0.95-1)*100 ~ -2.0
+#= 0.95-0.931 ~ 0.0190

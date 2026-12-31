@@ -2,12 +2,13 @@ import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { loadApp } from "./app.mjs";
 
-let app, S, C;
+let app, S, C, numOf;
 const SEEDS = 150;
 before(async () => {
   app = await loadApp();
   S = await app.lib("session");
   C = await app.lib("content");
+  ({ numOf } = await app.lib("t"));
 });
 after(() => app.close());
 
@@ -24,6 +25,14 @@ test("целый ответ с ошибкой на единицу не прин�
   assert.equal(S.checkNum(q, "15"), "ok");
   assert.equal(S.checkNum(q, "14"), "no");
   assert.equal(S.checkNum(q, "16"), "no");
+});
+
+test("в задачах основ число можно ввести по-русски и по-английски", () => {
+  const q = { q: "", opts: ["1\u00a0100,00 USD", "1\u00a0299,86 USD", "3\u00a0077,25 USD"], ok: 1, val: 1299.8628 };
+  for (const x of ["1299,86", "1 299,86", "1\u00a0299,86 USD", "1299.86", "1,299.86", "1.299,86", "USD 1,299.86", "$1,299.86"]) assert.equal(S.checkNum(q, x), "ok", x);
+  assert.equal(S.numPlaces(q), 2);
+  assert.equal(S.checkNum(q, "1100"), "no");
+  for (const x of ["−1299,86", "−USD 1,299.86"]) assert.equal(S.checkNum(q, x), "sign", x);
 });
 
 test("ответ, совпавший с неправильным вариантом, не принимается", () => {
@@ -45,7 +54,7 @@ test("погрешность от округления в промежуточн
   each((q, name) => {
     for (const k of [0.999, 1.001]) {
       const typed = (q.val * k).toFixed(S.numPlaces(q));
-      const isWrongOption = q.opts.some((o, j) => j !== q.ok && parseFloat(o.replace("−", "-").replace(/[,%]| bps/g, "")) === +typed);
+      const isWrongOption = q.opts.some((o, j) => j !== q.ok && numOf(o) === +typed);
       if (isWrongOption) continue;
       n++;
       if (S.checkNum(q, typed) !== "ok") bad.push(`${name}: ${q.id}, верно ${q.opts[q.ok]} (точно ${q.val}), введено ${typed}`);

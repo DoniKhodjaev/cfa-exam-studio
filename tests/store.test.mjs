@@ -102,6 +102,16 @@ test("поля неожиданного типа в файле не роняют
   assert.equal(s.lessons.QM1.passed, 1);
 });
 
+test("термин переименовали: карточка сохраняет прогресс", async () => {
+  const { card } = await app.lib("cards");
+  const x = { b: 3, due: "2027-01-01" };
+  St.importData(JSON.stringify({ app: "cfa-exam-studio", state: { v: 1, cards: { "t:ET6:Independent practice": x, "t:QM1:Nominal rate": x } } }));
+  const ids = Object.keys(St.get().cards);
+  assert.equal(ids.length, 2);
+  assert.deepEqual(St.get().cards["t:ET6:Independent business"], x);
+  assert.ok(card("t:ET6:Independent business"));
+});
+
 test("начать новый тест можно, даже если в старом остались вопросы, которых больше нет", () => {
   St.set({ run: { seed: 1, i: 0, picks: { 0: { p: 0, ok: true }, 1: { p: 0, ok: false } }, ids: ["QM1.1", "QM1.999"], fb: "end", done: false } });
   assert.ok(Se.startTraining({ codes: ["QM"], n: 10, timed: false, filter: "all" }));

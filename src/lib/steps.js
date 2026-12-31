@@ -1,36 +1,42 @@
-// Делит урок на шаги: вступление, разделы, своя задача, формулы, тест.
+// Делит урок на шаги: вступление, разделы, своя задача, итоги, тест.
+// Названия шагов известны сразу, их содержание — после загрузки теории (loadTheory).
 import { MODULES, topicOf, gensOf } from "./content.js";
 import { rng } from "./generators.js";
 
 const cache = {};
-const plain = (b) => [b.s, ...(b.p || []), ...(b.li || []), ...(b.rows ? b.rows.flat() : [])].filter(Boolean).join(" ").toLowerCase().replace(/[*`]/g, "");
+const raw = (b) => [b.s, b.q, ...(b.p || []), ...(b.a || []), ...(b.li || []), ...(b.rows ? b.rows.flat() : [])].filter(Boolean).join(" ");
+const plain = (b) => raw(b).replace(/[*`]/g, "");
 // «Annuity due», «Ex-dividend date» → ищем по самому узнаваемому началу термина
 const stem = (en) => en.toLowerCase().replace(/\s*\(.*\)/, "").replace(/s$/, "");
 
 export function stepsOf(id) {
-  if (cache[id]) return cache[id];
   const m = MODULES[id];
+  const key = id + (m.ready ? "" : "?");
+  if (cache[key]) return cache[key];
   const secs = [];
-  m.blocks.forEach((b, i) => {
-    if (b.t === "h") secs.push({ kind: "sec", title: b.s, blocks: [], at: i });
-    else {
-      if (!secs.length) secs.push({ kind: "sec", title: "Главное", blocks: [], at: i });
-      secs.at(-1).blocks.push(b);
-    }
-  });
-  // вопрос на память после раздела — по термину, который в этом разделе уже встретился
-  const free = [...m.terms];
+  for (const b of m.blocks) {
+    if (b.t === "h") secs.push({ kind: "sec", title: b.s, blocks: [] });
+    else secs.at(-1).blocks.push(b);
+  }
+  // Вопрос на память после раздела — по термину, который в нём объяснили: впервые выделили жирным.
+  // Невыделенный термин считаем объяснённым там, где он впервые встретился
   const text = secs.map((s) => (s.title + " " + s.blocks.map(plain).join(" ")).toLowerCase());
-  secs.forEach((s, i) => {
-    let k = free.findIndex((t) => text[i].includes(stem(t.en)));
-    // своего термина нет — спрашиваем встретившийся раньше
-    if (k < 0) k = free.findIndex((t) => text.slice(0, i).some((x) => x.includes(stem(t.en))));
-    if (k >= 0) s.recall = free.splice(k, 1)[0];
+  const bold = secs.map((s) => (s.blocks.map(raw).join(" ").match(/\*\*[^*]+\*\*/g) || []).join(" ").toLowerCase());
+  const at = (en) => {
+    const k = bold.findIndex((x) => x.includes(stem(en)));
+    return k < 0 ? text.findIndex((x) => x.includes(stem(en))) : k;
+  };
+  const free = m.terms.map((t) => ({ t, at: at(t.en) })).filter((x) => x.at >= 0);
+  if (m.ready) secs.forEach((s, i) => {
+    let k = free.findIndex((x) => x.at === i);
+    // своего термина нет — спрашиваем объяснённый раньше
+    if (k < 0) k = free.findIndex((x) => x.at < i);
+    if (k >= 0) s.recall = free.splice(k, 1)[0].t;
   });
   const steps = [{ kind: "intro", title: "О чём урок" }, ...secs];
   if (gensOf(id).length) steps.push({ kind: "try", title: "Реши сам" });
-  steps.push({ kind: "sum", title: m.formulas.length ? "Формулы и термины" : "Термины" }, { kind: "test", title: "Тест урока" });
-  return (cache[id] = steps);
+  steps.push({ kind: "sum", title: "Итоги урока" }, { kind: "test", title: "Тест урока" });
+  return (cache[key] = steps);
 }
 
 // Определение → термин, три варианта

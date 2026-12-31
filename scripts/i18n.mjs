@@ -2,15 +2,19 @@
 // node scripts/i18n.mjs ui         — напечатать непереведённые строки интерфейса: ключ|строка
 // node scripts/i18n.mjs content F  — напечатать непереведённые строки файла content/F
 // node scripts/i18n.mjs add F T    — T: переводы строк content/F по порядку; дописать в content/en/
-import { readFileSync, existsSync, readdirSync, appendFileSync } from "node:fs";
+//                                    F может указывать на один урок: 01-quant.txt:QM2
+// node scripts/i18n.mjs prune      — убрать переводы строк, которых больше нет
+import { readFileSync, existsSync, readdirSync, appendFileSync, writeFileSync } from "node:fs";
 import { transformSync } from "@babel/core";
 import plugin from "./i18n-plugin.mjs";
 import { hash } from "../src/lib/t.js";
 
 const files = (dir, ext) => readdirSync(dir, { recursive: true }).map((f) => `${dir}/${f}`.replace(/\\/g, "/")).filter((f) => ext.test(f));
 const CY = /[А-Яа-яЁё]/;
+// «content/01-quant.txt:QM2» → файл и урок
+const part = (f) => f.match(/^(.+?\.txt)(?::([A-Z]{2}\d+))?$/).slice(1);
 const dict = (f) => new Map(existsSync(f) ? readFileSync(f, "utf8").split("\n").filter(Boolean).map((l) => [l.slice(0, l.indexOf("|")), l.slice(l.indexOf("|") + 1)]) : []);
-export const enFile = (f) => "content/en/" + f.replace(/^content\//, "").replace(/\//g, "-");
+export const enFile = (f) => "content/en/" + part(f)[0].replace(/^content\//, "").replace(/\//g, "-");
 
 export function uiStrings() {
   const out = new Map();
@@ -28,13 +32,20 @@ export function uiStrings() {
   return out;
 }
 // Заголовок модуля «@@ QM1 | English | Русский | минуты» уже содержит оба языка
-const MODULE = /^@@ (QM|EC|CF|FS|EQ|FI|DE|AL|PC|ET)\d+ \|/;
-const cyLines = (f) => [...new Set(readFileSync(f, "utf8").split("\n").map((l) => l.trimEnd()).filter((l) => CY.test(l) && !MODULE.test(l)))];
+const MODULE = /^@@ [A-Z]{2}\d+ \|/;
+export const cyLines = (f) => {
+  const [file, id] = part(f);
+  const lines = readFileSync(file, "utf8").split("\n").map((l) => l.trimEnd());
+  const from = id ? lines.findIndex((l) => l === `@@ ${id}` || l.startsWith(`@@ ${id} |`)) : 0;
+  if (from < 0) throw new Error(`Урока ${id} нет в ${file}`);
+  const to = id ? lines.findIndex((l, i) => i > from && l.startsWith("@@ ")) : -1;
+  return [...new Set(lines.slice(from, to < 0 ? undefined : to).filter((l) => CY.test(l) && !MODULE.test(l)))];
+};
 export const contentFiles = () => files("content", /\.txt$/).filter((f) => !f.startsWith("content/en/")).sort();
 
 // Числа перевода должны совпасть с числами оригинала
 const nums = (s) => (CY.test(s) ? s.replace(/(\d),(\d)/g, "$1.$2") : s).replace(/(\d)[\u00a0 ](?=\d{3}(?!\d))/g, "$1").replace(/(\d),(?=\d{3}(?!\d))/g, "$1").replace(/(\d),(\d)/g, "$1.$2").match(/\d+(\.\d+)?/g)?.sort().join(" ") || "";
-const shape = (s) => (s.match(/^(@@|%%|##|>>|!!|KK|-|\d+\.|\||>|\?!?|\*(?!\*))\s?/)?.[1] || "") + "#" + (s.startsWith("|") ? s.replace(/\$[^$]*\$/g, "").split("|").length : "") + "#" + (s.split(" :: ").length);
+const shape = (s) => (s.match(/^(@@|%%|%\+|##|>>|!!|KK|\?\?|=>|-|\d+\.|\||>|\?!?|\*(?!\*))\s?/)?.[1] || "") + "#" + (s.startsWith("|") ? s.replace(/\$[^$]*\$/g, "").split("|").length : "") + "#" + (s.split(" :: ").length);
 
 const [cmd, a, b] = process.argv.slice(2);
 if (cmd === "ui") {
@@ -62,6 +73,16 @@ if (cmd === "ui") {
   if (bad) process.exit(1);
   appendFileSync(enFile(a), tr.map((t, i) => `${hash(src[i])}|${t}\n`).join(""));
   console.log(`${a}: добавлено ${tr.length}, осталось ${src.length - tr.length}`);
+} else if (cmd === "prune") {
+  for (const f of contentFiles()) {
+    const keys = new Set(cyLines(f).map(hash));
+    if (!existsSync(enFile(f))) continue;
+    const old = readFileSync(enFile(f), "utf8").split("\n").filter(Boolean);
+    const left = old.filter((l) => keys.has(l.slice(0, l.indexOf("|"))));
+    if (left.length === old.length) continue;
+    writeFileSync(enFile(f), left.join("\n") + "\n");
+    console.log(`${enFile(f)}: убрано ${old.length - left.length}`);
+  }
 } else if (process.argv[1].endsWith("i18n.mjs")) {
   const d = dict("src/i18n/en.txt");
   const ui = [...uiStrings()].filter(([k]) => !d.has(k));

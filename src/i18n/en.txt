@@ -17,7 +17,6 @@ pa16b|Search
 odx0k|Nothing found. Try another word.
 xkz5a|For example, duration
 nep1q|Language
-5in67|Continue watching
 47lqr|Next in the course
 pmy5f|Continue
 49sih|Start
@@ -70,14 +69,10 @@ cmk7h|Turn on
 ry8ae|opened
 gigas|read
 xu3lf|test passed
-mv0ar|‹0›, module ‹1›: ‹2›, ‹3›
-9ifip| not started
-5n0ny| read
-t6w61| test passed
 zhkx9|‹0› min
 cl78z|‹0› of ‹1› correct
 ho3kc|‹0› of ‹1› answered
-rd7hp|‹0› corporate banking deals and ‹1› exam-style questions. Answers count towards topic accuracy and the error log. Companies and figures are invented.
+rd7hp|‹0› corporate banking deals and ‹1› exam-style questions. Answers count toward topic accuracy and the error log. Companies and figures are invented.
 tunnf|Correct
 xwfq5|Incorrect. The question is now in your error log.
 m7cmy| Cases
@@ -132,7 +127,6 @@ rg2p6|Random form
 xl9zu|Above 70%: a comfortable margin. 
 kzo8p|Below 70%: no margin yet. 
 8pwun|Weakest topics: 
-qwnj2|. CFA Institute does not publish the passing score, so 70% is a guide, not a cut-off.
 f1rgc|Topic
 9w9up|Share
 c0e0r|Review
@@ -147,7 +141,6 @@ kuklv|day
 sqnzj|days
 h11ik|days
 or8pz|Exam day
-kgn53|, module 
 et3lo|Step ‹0› of ‹1›
 z349w|‹0› ‹1›, about ‹2› minutes
 6echu|step
@@ -155,8 +148,6 @@ d6h2u|steps
 osi5u|steps
 eg8pe|Continue the lesson
 2or6g|Start the lesson
-fiacx|All 
-bkttf| lessons passed
 tzai8|Today's plan
 o4lnm|Full plan
 61c60|Review
@@ -181,13 +172,10 @@ brjsg|Answer
 8z0hl|Solve ‹0› problems without choices
 48bgj|You type the number, so you practice the calculator
 q9de7|Solve
-h2ui5|Exam topics
 xnqqn|Course map
 pknjs|Recent lessons
-sp0bp|Next in the program
 8q2iu|Whole topic
 goswv|Course progress
-50t5p|modules passed
 f8w3m|Week 
 m8xks| You are ‹0› ‹1› behind the plan.
 8zi12|lesson
@@ -201,7 +189,6 @@ hjtyr|next
 biu0q|Day streak
 gco8m|Accuracy
 yb40a|Answers
-gwno4|Hours of video
 2j84o|Answers per day over two weeks: ‹0›
 gastq|Answers per day over two weeks
 c1wtr|It will come at ‹0›:00 if you have not studied that day.
@@ -210,15 +197,11 @@ wzx9y|Your phone can remind you if you have not studied that day.
 e02t3|This week
 a3a9a|test ‹0›
 q92d8|Readiness by topic
-78ozt|Accuracy over your last 60 answers in the topic. The mark on the scale is 70%: a margin worth reaching before the exam. CFA Institute does not publish the passing score.
 vtxxv|Weight
 sso82|no answers
-14pth|‹0› modules of the 2027 curriculum, about ‹1› hours of reading. The order assumes you start from zero: each topic builds on the previous ones.
-pyeq5|, weight 
 9rpgp|All topics
 tggwy|‹0›Exam weight ‹1›–‹2›%, session ‹3›.
 4kgmq|Topic test
-2txuv| questions from all modules, 90 seconds each. Answers and explanations come at the end.
 m1t0v| You have passed ‹0› of ‹1› lessons so far; it is better to finish them first.
 4iov0| Best result: ‹0›.
 ljgkn| Topic accuracy: ‹0›.
@@ -238,7 +221,6 @@ tel9c|Incorrect. Compare the solution:
 54sf2|Another problem
 o3v9p|One more
 33hso|The same idea in a bank deal
-mht74| in English, as on the exam. An explanation follows each answer. The lesson counts as passed from 70%.
 zui1d|Take the test again
 ewgb1|Take the test
 77olc|What this lesson covers
@@ -246,18 +228,15 @@ cln9o|Whole lesson
 t326n|Lesson steps
 cefxk|Why it matters
 qbccw|, about 
-vk7bb| minutes without the video. You can stop at any time: your place is saved.
-f54n4|Cover the right-hand side and try to recall it. All of this is already in your cards.
 adfz6|Next lesson
 uhnt6|Lesson contents
 bdc4k|Videos for this lesson
-fsikt|Module ‹0› of ‹1›. ‹2›About ‹3› minutes.
 bbf3h|Step by step
 rli5x|Formulas and terms
 kffc0|Terms
 t4tx2|Lesson test
 9egip|Mark as read
-zgmvd|Neighbouring lessons
+zgmvd|Neighboring lessons
 ztso4|Choose at least one topic.
 7r5zi|There are no logged errors in these topics. Choose another set of questions.
 74ofv|There are no questions for this selection. Add a topic.
@@ -317,7 +296,7 @@ uzy5d|Your answer
 pfgrr|Correct answer
 kv3u7|Enter a number.
 qhjrn|The number is right, check the sign.
-gamla|Answer in per cent
+gamla|Answer in percent
 ug7sa|Answer
 26am9|Round to ‹0› decimal ‹1›
 ny75t|place
@@ -393,9 +372,7 @@ e7emq|What to cover
 gc3m9|Reading
 1c3s4|, now
 i86tv|‹0› h
-zdjvr|What else needs doing
 c04k0|Check your international passport: it is the only ID accepted, and the name must match your registration letter for letter.
-tv1rm|Register by 20 January 2027: the early fee is USD 1,140 instead of USD 1,490.
 r1u4w|Choose the day and the Prometric center right after paying.
 p5apn|Courses and materials
 gmcjm|This platform covers theory and tests. Videos help you get used to spoken English, and official questions to the style of the exam.
@@ -408,7 +385,6 @@ qiei3|Progress loaded.
 100wa|Could not load the file: ‹0›.
 zl09b|the file is damaged
 1o2jy|Dates
-pw5mf|August 2027 window: 15–22 August.
 39oeo|Start of preparation
 9psyt|Language, appearance and cards
 3w94j|Русский
@@ -438,13 +414,11 @@ phfk8|Delete progress
 6eg22|CFA Level I Studio is an independent study aid. CFA Institute did not create, review or endorse it. All questions and texts were written from scratch following the public topic outline. CFA® and Chartered Financial Analyst® are trademarks owned by CFA Institute.
 m53mi|Error log and cards
 jqh75|DSCR, covenants, factoring and more from banking
-18f1a|Search across all 10 topics
 shfyn|Every interactive chart from the lessons
 gq5qa|Check answers and learn the keys
 42638|Weeks, modules and deadlines
 ecbak|By topic, free, in Russian and paid
 gqaq3|Dates, language, reminder, moving progress
-xf4s6|Errors and cards come back on their own at growing intervals. 15–20 minutes a day.
 mvfm1|Error log
 zc52i|A wrong answer in any test lands here and comes back the next day, then after 3, 7 and 21 days. After four correct reviews in a row the question leaves the log. Calculation problems come back with new numbers.
 xlhge| due today, in the log: 
@@ -470,7 +444,6 @@ w7v4i|Say the definition out loud, then check.
 fcgyr|Hard
 9cifj|Got it
 93xhq|Show the answer
-4oi42|‹0› YouTube videos for ‹1› modules, all in English. Your place in each video is saved.
 4y5b9|Open the lesson
 iki2d|Next module
 twu8n|Bookmarks
@@ -665,7 +638,6 @@ o2hmf|This is not a CFA Level I Studio file
 9pjv8|Up ‹0›% one year, down ‹1›% the next. The average is zero, yet the money melts away
 fufln|100 after 10 years
 2i3gm|Size of the swings
-1iaf0|The bigger the swings, the wider the gap between the means. That is why capital growth is measured with the geometric mean.
 omln5|years
 7vl57|capital
 2r70x|Capital after 10 years: ‹0›
@@ -701,7 +673,6 @@ jcsab|Critical value
 pkii7|Decision
 6bhvc|t-statistic
 8yp8e|Significance level
-cxmk9|Lower α: the red zone shrinks. Type I errors become rarer, but we miss a real effect more often, which is a Type II error.
 42zuc|The statistic is in the rejection region
 7sqa8|The statistic is outside the rejection region
 a7qha|Correlation changes a portfolio's risk but not its return
@@ -722,7 +693,7 @@ rjwt3|SSE now
 jags0|R² of the best line
 8jmaf|Slope b₁
 33x9v|Done: this is the regression line. Its slope equals Cov(X, Y) / Var(X).
-mhzk2|The red segments are residuals. Regression picks the line that minimises the sum of their squares.
+mhzk2|The red segments are residuals. Regression picks the line that minimizes the sum of their squares.
 9bw29|market, X
 yll85|stock, Y
 aytwz|Sum of squared errors ‹0›
@@ -738,13 +709,8 @@ obx3k|MC is above MR: the last unit reduced profit. Cut output.
 0suqs|output Q
 hhs1d|price
 07cxc|Profit ‹0› at output ‹1›
-olcn1|Output is below potential but has started to grow. Inflation is still falling. Firms add overtime and do not hire yet. Cyclical sectors do well.
-av08t|Growth is above average, unemployment falls, firms hire and build. Inflation rises moderately.
-vumd3|Growth slows although output is still high. Inflation keeps accelerating, and the spread between long and short rates narrows.
-vi05t|Output falls, inventories pile up, firms cut hours and then staff. Inflation declines. Utilities and consumer staples hold up.
 y3e3o|Tap a phase of the cycle
 gnmby|Phase
-9qdpv|Phase: ‹0›
 ewx6v|potential
 anv6w|peak
 ykpe4|trough
@@ -786,7 +752,6 @@ qlgw3|NPV of project B
 iwqne|We choose
 t2wwx|neither
 at57t|Cost of capital
-rskb3|A pays back late, B early. A line crosses zero at its IRR. B's IRR is higher, but at a low rate A creates more value. For mutually exclusive projects, trust NPV.
 zzopa|rate
 pqkrt|A little debt helps, a lot hurts
 auoln|Tax shield
@@ -1047,7 +1012,6 @@ d3ym0|This page did not open
 j7qj8|Your progress is saved. Reload the page, and if that does not help, open another section.
 0a4q8|Reload the page
 6xe1v|Register on the CFA Institute website: every window has its own deadlines, and early registration is cheaper.
-rh8s2|Register: 1,490 USD, the early price ended on 20 January 2027. See the CFA Institute website for the last day to register.
 vqjnl|Complete one Practical Skills Module in your CFA Institute account: without it you will not get a result. Two months before the exam is a good time.
 yd8hl|Take the official CFA Institute mock exams in the last month: they are the closest thing to the real questions.
 ehwb8|Read as: 
@@ -1068,3 +1032,230 @@ iuxsc|The chart did not load. Check your internet connection and reload the page
 w888a|There are no free places for reminders left.
 jnvh9|The notification service did not accept the message. Turn the reminder off and on again.
 03ijv|The server answered with error ‹0›. Try again later.
+w1cmd|negative, narrowing
+6rp1x|positive, widening
+pno3t|positive, narrowing
+w3fld|GDP is still growing, but more slowly than potential, so the line goes down. Inflation keeps accelerating, and the spread between long and short rates narrows.
+7a2zt|negative, widening
+i38ch|Output gap
+46aqx|GDP minus potential
+xcwhb|Phase ‹0›: the gap is ‹1›
+31pzg|The cycle is zero: customers pay exactly when it is time to pay the supplier.
+f5wd7|A pays back late, B early. A line crosses zero at its IRR. B's IRR is higher, but at a low rate A creates more value. For mutually exclusive projects, trust NPV.
+iwegm|The longer the term, the further compound interest pulls ahead
+nrb73|Simple interest
+1zudm|Compound interest
+vh4r1|Difference
+svb8u|Rate
+y5qzc|A deposit of USD 1,000. Simple interest adds the same amount every year, so it is a straight line. Compound interest adds a percentage of everything saved so far, so the line bends upward. Shorten the term: in the first years there is almost no difference.
+wm5cl|amount, USD
+wpdo2|After ‹0› years simple interest gives ‹1›, compound interest ‹2›
+w1m6j|simple
+cjikk|compound
+kz8in|a moves the line up and down, b changes its slope
+yui62|Equation
+kh5w8|x rises by 4
+pkn7u|y ‹0› by ‹1›
+snszn|rises
+ozehm|falls
+jc56u|y does not change
+d2qyt|A taxi: a is the starting fare, where the line begins, and b is the price of each kilometer. The slope is the same all the way: check it with any two points.
+ikyk2|The line goes down: x grows while y shrinks. A taxi does not charge this way, but a fuel tank empties like this: less fuel with every kilometer.
+kph94|The line is flat: however far you go, the price is the same. It does not depend on x.
+cn2y4|kilometers, x
+e4r78|price, y
+x6mzw|The line y = ‹0› + ‹1›x
+hvkym|Coffee gets dearer
+h6b32|a point on the curve
+gsutp|The price of coffee is on the axis, so the curve stayed where it was. The point moved along it: at a price of USD 3 people want 40 cups instead of 60.
+9ar0g|Wages rise
+bbsnp|demand, to the right
+tpl5k|Wages are on neither axis, so the whole demand curve D shifted. The intersection moved up and to the right: coffee costs more, and people buy more of it.
+uwmg4|Tea gets cheaper
+g8tbs|demand, to the left
+9kaom|Some people switched to tea, so less coffee is bought at every price. Curve D shifted left: both the price and the quantity fell.
+3zay2|A big harvest
+l0jx2|supply, to the right
+17iox|Sellers can offer more at every price. Curve S shifted right: the price fell, and people buy more.
+y7flm|Frost
+z2yzl|supply, to the left
+b0haz|The crop died, so sellers can offer less at every price. Curve S shifted left: the price rose, and people buy less.
+lgt19|When the price changes, the point moves. When anything else changes, the whole curve moves
+huhql|What shifted
+9y7gn|Price, USD
+r75dd|Cups
+0ppnz|What happened
+yigpj|cups of coffee a day, Q
+igjb3|price P, USD
+ams9p|‹0›. Price ‹1›, cups ‹2›
+8yi4u|Owner's contribution
+c1h3t|The owner put in 60,000. The business has cash, and so far all of it belongs to her.
+uejzs|Loan
+93nmo|The bank lent 40,000. There is more cash, and debt grew by the same amount. Equity is unchanged: borrowing does not make you richer.
+0mkey|Oven
+0few4|The oven cost 50,000. One asset turned into another, and the right-hand side did not notice.
+w5alu|Flour
+54j7p|The flour cost 20,000: 15,000 was paid at once and 5,000 is still owed. Both sides grew by 5,000.
+x9e18|Whatever happens, the two sides of the balance sheet are equal
+0affm|Assets
+2jlo4|Liabilities + equity
+y5mw4|Transaction
+mb2lu|What it owns
+2agra|Whose money it is
+mqm23|Equity
+tdkym|Fund A
+3d6nl|Fund B
+a5yid|The mean is the same, the risk is not
+j97sa|Standard deviation
+2qa2m|Fund
+pttyk|Fifth year
+d219u|One year changed, but both numbers moved. The further a point is from the others, the harder it pulls the mean toward itself and the wider the band.
+xqyl5|The red segments are distances from the mean. For Fund B they are long. The band shows the mean plus or minus one standard deviation.
+1078p|The red segments are distances from the mean. For Fund A they are short, and the band is narrow. Switch to Fund B: the mean is the same, but the band is ten times wider.
+v8nms|Mean ‹0›%, standard deviation ‹1›%
+p7vg7|Basics from scratch
+qt9m1|The exam
+0og3i|Section
+cgiit|Lesson summary
+6bv2d|. CFA Institute does not say how many correct answers you need on the real exam, so 70% is a guide, not a cut-off.
+8lx6d|All lessons of the course are passed
+0sybv|From the basics. If you do not know the answer, read the explanation
+5elrj|The whole course
+t7hru|lessons passed
+w64b1|Cards
+7wg9y|‹0› lessons, about ‹1› hours
+mwzk1|Percentages, graphs, the calculator, markets, financial statements and the language of the exam. You do not need to have studied finance.
+3neeb|Exam curriculum
+fee96|‹0› lessons, about ‹1› hours of reading
+ctm7q|The ten topics of 2027: explanations, examples, a test for every lesson, problems and three mock exams.
+tw9ib|How to register, how to answer the questions, what to do in the last weeks and on the day itself.
+a2tgj|CFA Level I from scratch
+gsklk|Already worked in finance? 
+vmo9c|Check yourself with the basics test
+1dgms| or go straight to the curriculum.
+rarox|I know the basics
+qme3u|Accuracy over your last 60 answers in the topic. The mark on the scale is 70%: a margin worth reaching before the exam. CFA Institute does not say how many correct answers you need on the real exam.
+61zjs|, weight ‹0›–‹1›%
+dij0f|The course runs from your first words of finance to exam day. Each lesson builds on the previous ones, so it is best to go in order.
+9m1y6|‹0› lessons, about ‹1› hours. Everything the CFA curriculum assumes you already know: percentages, graphs, the calculator, markets, financial statements and the language of the exam.
+2h39n|All introductory lessons
+e9le3|You have skipped the basics, so they are not in your plan.
+mjwp2|Put the basics back into the plan
+324ke|Already know this?
+xfjlq|Skip the basics
+iajv0|‹0› modules on the ten topics of 2027, about ‹1› hours of reading. Each ends with a test like the exam.
+1hvgq|‹0› lessons about the exam itself. Read the first one, on registration, right away: registration has its own deadlines.
+0ue7w|All lessons about the exam
+ardza|For anyone who has never studied finance. The last lesson teaches the language of exam questions.
+99903|Registration, answering technique, the last weeks and exam day.
+5ksfo|Basics test
+xq0y2| questions from all lessons, 90 seconds each. Answers and explanations come at the end.
+ijihl| If you know the basics, start with it: with 80% or more you can skip them.
+na61e|Start the basics test
+69lb8|Hide the answer
+wf3kt|After this lesson you will be able to
+8fvqa|Study this first
+ctd0u|This is an extra: you can pass the test without it.
+19qvp| in English, as on the exam
+jfu2o|. An explanation follows each answer. The lesson counts as passed from 70%.
+f15hg|The lesson text did not load. Check your internet and refresh the page.
+4q1l5| minutes. You can stop at any time: your place is saved. Already know the topic? 
+h6pjz|Go straight to the test
+x9aiw|Cover the right-hand side with your hand and recall it.
+gk8jx| All of this is already in your cards.
+eob7m|‹0› ‹1›About ‹2› minutes.
+j7okt|Module ‹0› of ‹1›.
+9sp6i|Lesson ‹0› of ‹1›.
+zi685|The questions on this page are at exam level. While you are working through the basics, take questions from them:
+0792o|Basics practice
+x88mn|You know the basics, so you can go straight to the exam curriculum. Your mistakes from the test are below.
+8cpex|You did not reach 80%. Go through the basics in order, or at least the lessons where you made mistakes.
+xceon|Errors and cards come back on their own at growing intervals. 10–20 minutes a day.
+nvkli|‹0› YouTube videos for ‹1› modules of the curriculum, all in English. They are an extra to the lessons, so you do not have to watch them.‹2›
+3oazb| Watched: ‹0› h.
+65nyj|Output is below potential but catching up. Inflation is moderate and may still be falling. Firms add overtime and do not hire yet. Cyclical sectors do well.
+qwwnw|Output is above potential and growing faster than it. Unemployment falls, firms hire and build. Inflation slowly picks up.
+234g0|Output falls behind potential and often shrinks. First inventories pile up, then firms cut hours and staff. Inflation slows, but not at once. Utilities and consumer staples hold up.
+ekghz| Here the rest is written off evenly toward the end: a fixed share of what is left would never bring the asset down to its salvage value.
+h8yz6|The bigger the swings, the wider the gap between the means. That is why capital growth is measured with the geometric mean.
+8ash4|Cash
+td3dz|Owed to supplier
+6gzml|Lower α: the red zone shrinks. Type I errors become rarer, but we miss a real effect more often, which is a Type II error. The limits shown are for a large sample; with a small one they sit a little farther from zero.
+k62a6|The price including ‹0› tax is USD ‹1›. What is the price without tax?
+1rvpf|The tax was added to the price without tax, so we divide: ‹0› / ‹1› = ‹2›. You cannot just take ‹3› off, which gives ‹4›: that is a percentage of a different number.
+t89br|A stock price rose by ‹0› and then fell by ‹1›. How did it change over the whole time?
+7hifr|Start with 100. After the rise it is ‹0›, and after the fall ‹1› × ‹2› = ‹3›. The total change is ‹4›. You cannot add the percentages: the second one is taken from the new price.
+ndm22|A portfolio is ‹0› bonds with a return of ‹1›, and the rest is stocks with a return of ‹2›. What is the return on the whole portfolio?
+9vw4b|The weights are ‹0› and ‹1›: ‹2› × ‹3› + ‹4› × ‹5› = ‹6›.
+cwd2z|A fund grew by ‹0› in ‹1›. What is the average growth per year if you count interest on interest?
+gxouh|The amount became ‹0› times larger. ‹1›^(1/‹2›) − 1 = ‹3›. If you just divide ‹4› by ‹5›, you get ‹6›: that forgets interest on interest.
+72ds6|A stock price was USD ‹0› and is now USD ‹1›. What is the continuously compounded return?
+6hady|ln(‹0›/‹1›) = ‹2›. The ordinary return is ‹3›/‹4› − 1 = ‹5›. The continuously compounded return is always lower than the ordinary one.
+032r8|How many years does it take USD ‹0› to become USD ‹1› if the deposit grows by ‹2› a year?
+4s6yf|ln(‹0›/‹1›) / ln(‹2›) = ‹3› / ‹4› = ‹5›. With simple interest it would take ‹6›.
+mld1b|Here is a formula: $P=\frac{D}{r-g}$. You know that $D$ = ‹0›, $r$ = ‹1›, $g$ = ‹2›. What is $P$?
+fziw9|First the denominator: ‹0› − ‹1› = ‹2›. Then ‹3› / ‹4› = ‹5›. Put percentages in as decimals, and treat the fraction bar like parentheses.
+zjzrd|Here is a formula: $r=r_f+\beta\times p$. You know that $r$ = ‹0›, $r_f$ = ‹1›, $p$ = ‹2›. What is $\beta$?
+doq3z|First subtract $r_f$: ‹0› − ‹1› = ‹2›. Then divide by what $\beta$ was multiplied by: ‹3› / ‹4› = ‹5›.
+bd6rc|A loan of USD ‹0› for ‹1› at ‹2› a year is repaid in equal payments at the end of each month. What is the monthly payment?
+fs15b|There are ‹0› months, and the monthly rate is ‹1›. ‹2› → −‹3›. The minus sign means that you pay. Without interest it would be ‹4›.
+t17u9|A project needs USD ‹0› today and brings in USD ‹1› in one year and USD ‹2› in two years. The rate is ‹3›. What is the NPV?
+rb1hx|‹0›/‹1› + ‹2›/‹3›² = ‹4›. Subtract the amount invested: ‹5› − ‹6› = ‹7›. If you forget the rate, you get ‹8›.
+i2fvh|You will be paid USD ‹1› in ‹0›. The rate is ‹2›. What is this worth today?
+snm4k|‹0› / ‹1›^‹2› = ‹3›. On the calculator: ‹4› → −‹5›.
+cc3nh|You will be paid USD ‹0› at the end of each year for ‹1›. The rate is ‹2›. What is this worth today?
+aznrx|‹0› → −‹1›. You cannot just add up the payments: USD ‹2› would be right only at a zero rate.
+52xlz|every six months
+udvr2|every quarter
+1upra|every month
+wt5cf|A bank states a rate of ‹0› a year and adds interest ‹1›. What is the effective annual rate?
+9fctc|The rate per period is ‹0›/‹1› = ‹2›. (1 + ‹3›)^‹4› − 1 = ‹5›. This is more than ‹6› because interest also earns interest.
+96eje|A line passes through the points (‹0›, ‹1›) and (‹2›, ‹3›). What is its slope?
+dak3v|Vertically ‹0› − ‹1› = ‹2›, horizontally ‹3› − ‹4› = ‹5›. The slope is ‹6›/‹7› = ‹8›. If you turn the fraction upside down, you get ‹9›.
+ngjl3|You bought a stock for USD ‹0›. A year later it is worth USD ‹1›, and the dividend for the year was USD ‹2›. What is the return?
+guftz|(‹0› − ‹1› + ‹2›) / ‹3› = ‹4›. Without the dividend it would be ‹5›. Always divide by the purchase price.
+v9dlk|A bond with a par value of USD 1,000 pays a ‹0› coupon once a year and matures in ‹1›. The market requires a yield of ‹2›. What is the bond worth?
+hhezo|The coupon is below what the market requires, so the bond is worth less than par.
+q28tl|The coupon is above what the market requires, so the bond is worth more than par.
+qla8l|In one year people spent USD ‹0› billion, companies invested ‹1›, and the government bought goods and services for ‹2›. Exports were ‹3› and imports were ‹4›. What is GDP in USD billions?
+02bok|‹0› + ‹1› + ‹2› + (‹3› − ‹4›) = ‹5›. We subtract imports because those goods were made in another country.
+w9x6n|A price index rose from ‹0› to ‹1› in a year. What is the inflation rate?
+7y2a0|‹0›/‹1› − 1 = ‹2›. The difference of ‹3› is in index points, not percent.
+mtftp|A company has assets of USD ‹0›. It owes USD ‹1› to a bank and USD ‹2› to suppliers. What is its equity?
+b54sh|Equity is everything that is left after the debts are paid: ‹0› − ‹1› − ‹2› = ‹3›.
+5vvzt|A balance sheet in USD shows cash of ‹0›, inventory of ‹1›, accounts receivable of ‹2›, machines worth ‹3› and accounts payable of ‹4›. What is working capital?
+psjm0|Current assets: ‹0› + ‹1› + ‹2› = ‹3›. Subtract the debt due this year: ‹4› − ‹5› = ‹6›. The machines last longer than a year, so we leave them out.
+gdw6r|Revenue is USD ‹0›, all the costs of the main business are ‹1›, interest on a loan is ‹2›, and the tax rate is ‹3›. What is net income?
+lup96|Profit from the main business: ‹0› − ‹1› = ‹2›. After interest: ‹3›. After tax: ‹4› × ‹5› = ‹6›.
+swc41|Net income is USD ‹0›, and depreciation is ‹1›. During the year accounts receivable rose by ‹2›, inventory by ‹3› and accounts payable by ‹4›. How much cash did the main business bring in?
+0bsx8|‹0› + ‹1› − ‹2› − ‹3› + ‹4› = ‹5›. We add depreciation back because no money was paid for it this year. Customers and the storeroom took cash, and suppliers agreed to wait.
+v72we|A fund's returns over three years were ‹0›. What is the sample standard deviation?
+7tlpi|The mean is ‹0›%. The deviations are ‹1›. The sum of squares is ‹2›; divided by 3 − 1 = 2, it gives ‹3›. The square root of that is ‹4›.
+bau4s|A deal will bring in USD ‹1› with a probability of ‹0› and USD ‹3› with a probability of ‹2›. Otherwise it will lose USD ‹4›. What result should you expect on average?
+9xk9h|That leaves ‹0› for the loss. ‹1› × ‹2› + ‹3› × ‹4› − ‹5› × ‹6› = ‹7›.
+tfxnm|One company will fail to repay its debt with a probability of ‹0›, and another with a probability of ‹1›. The companies do not affect each other. What is the probability that at least one fails to repay?
+h7vnw|Both repay: ‹0› × ‹1› = ‹2›. So at least one fails to repay: 1 − ‹3› = ‹4›. The simple sum, ‹5›, counts the case when both fail twice.
+01ej8|Answer in USD
+okt88|Take the test
+fzref|20 questions from the topics you have read
+rb68q|‹0›, module ‹1›
+yhip1|‹0›, lesson ‹1›
+51ahr|Register for the exam: registration opens on ‹0›. Until ‹1› it costs USD 1,140, then USD 1,490.
+a4n01|Register for the exam by ‹0›: the early price is USD 1,140 instead of USD 1,490.
+zwvrk|Register for the exam by ‹0›. The price is USD 1,490; the early price ended on ‹1›.
+okfqu|Registration closed on ‹0›. If you missed it, set the date of the next window in Settings.
+jggqj|Choose the day and the Prometric center right after you pay; the deadline is ‹0›.
+6c8lq|Register for the exam
+sjtc9|Until ‹0› it costs USD 1,140, then USD 1,490.
+562aa|The last day is ‹0›, and the price is USD 1,490.
+4r3rp|Choose a day and a test center
+zjyik|The last day is ‹0›.
+b3y8k|Complete a Practical Skills Module
+0bkga|Without it you will not get your result. It takes 10–20 hours.
+srhf1|How to do it
+0zz35|To do before the exam
+xaanc|In 2027 Level I is held on 11–17 May, 15–22 August and 13–19 November.
+1hgc0|Search the whole course
+26l0j|Reference
+unx6n|Buy a BA II Plus or HP 12C calculator and solve problems on it: no other calculator is allowed on the exam.
+6pd7q|Next: ‹0›

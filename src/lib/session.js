@@ -1,6 +1,7 @@
 // Наборы вопросов: тест урока, тест темы, тренажёр, повторение, пробный экзамен.
-import { MODULES, TOPICS, TOPIC, ORDER, testQs, mockQs, gensOf, genId, newSeed, getQ, optionOrder } from "./content.js";
+import { MODULES, TOPICS, TOPIC, ORDER, testQs, mockQs, gensOf, genId, newSeed, getQ, optionOrder, weight } from "./content.js";
 import { rng } from "./generators.js";
+import { numOf, plainNum } from "./t.js";
 import { set, get, record, dueErrors, accuracy, PASS, errKey } from "./store.js";
 
 const shuffle = (a, seed = newSeed()) => rng(seed).shuffle(a);
@@ -39,6 +40,17 @@ export function startModuleTest(m) {
   startRun({ kind: "module", m, ids: [...shuffle(text), ...gens], fb: "now", back: `#/m/${m}` });
 }
 
+// Прочитанные уроки. Если вопросов в них мало, добавляем ближайшие следующие
+const readFirst = (mods, n) => {
+  const { lessons } = get();
+  const out = mods.filter((m) => lessons[m]?.read);
+  for (const m of mods) {
+    if (out.length && out.flatMap(testQs).length >= n) break;
+    if (!out.includes(m)) out.push(m);
+  }
+  return out;
+};
+
 // Поровну по модулям темы: сначала те, что реже встречались
 function sample(mods, n, { calc = 0.35, filter = "all" } = {}) {
   const s = get();
@@ -53,14 +65,17 @@ function sample(mods, n, { calc = 0.35, filter = "all" } = {}) {
   return shuffle(out);
 }
 
+export const topicTestSize = (t) => Math.min(30, Math.max(20, t.n * 2));
 export function startTopicTest(code) {
   const t = TOPIC[code];
-  const n = Math.min(30, Math.max(20, t.n * 2));
+  const n = topicTestSize(t);
   startRun({ kind: "topic", topic: code, ids: sample(t.ids, n), fb: "end", limit: n * 90, back: `#/learn/${code}` });
 }
 
-export function startTraining({ codes, n, timed, filter, kind = "train" }) {
-  const mods = TOPICS.filter((t) => codes.includes(t.code)).flatMap((t) => t.ids);
+// known — брать вопросы из уроков, которые уже прочитаны
+export function startTraining({ codes, n, timed, filter, known = false, kind = "train" }) {
+  const ts = codes.map((c) => TOPIC[c]);
+  const mods = ts.flatMap((t) => t.ids);
   let ids;
   if (filter === "wrong") {
     const s = get();
@@ -69,14 +84,14 @@ export function startTraining({ codes, n, timed, filter, kind = "train" }) {
     const g = shuffle(mods.flatMap(gensOf));
     ids = Array.from({ length: g.length ? n : 0 }, (_, i) => genId(g[i % g.length], newSeed()));
   } else {
-    // доля темы — по весу на экзамене
-    const ts = TOPICS.filter((t) => codes.includes(t.code));
-    const W = ts.reduce((a, t) => a + t.w[0] + t.w[1], 0);
-    const parts = ts.map((t) => ({ t, x: (n * (t.w[0] + t.w[1])) / W }));
+    // доля темы — по весу на экзамене; у основ веса нет
+    const w = (t) => (t.w ? weight(t) : 1);
+    const W = ts.reduce((a, t) => a + w(t), 0);
+    const parts = ts.map((t) => ({ t, x: (n * w(t)) / W }));
     parts.forEach((p) => (p.k = Math.floor(p.x)));
     let left = n - parts.reduce((a, p) => a + p.k, 0);
     [...parts].sort((a, b) => b.x - b.k - (a.x - a.k)).forEach((p) => left > 0 && (p.k++, left--));
-    ids = shuffle(parts.flatMap((p) => sample(p.t.ids, p.k, { filter })));
+    ids = shuffle(parts.flatMap((p) => sample(known ? readFirst(p.t.ids, p.k) : p.t.ids, p.k, { filter })));
   }
   if (!ids.length) return false;
   startRun({ kind, ids, fb: timed ? "end" : "now", limit: timed ? ids.length * 90 : 0, back: "#/practice" });
@@ -84,8 +99,9 @@ export function startTraining({ codes, n, timed, filter, kind = "train" }) {
 }
 
 // Расчёты без вариантов ответа: число вводится с клавиатуры
-export function startNumeric({ codes, n }) {
-  const mods = TOPICS.filter((t) => codes.includes(t.code)).flatMap((t) => t.ids);
+export function startNumeric({ codes, n, known = false }) {
+  const { lessons } = get();
+  const mods = codes.flatMap((c) => TOPIC[c].ids).filter((m) => !known || lessons[m]?.read);
   let g = shuffle(mods.flatMap(gensOf));
   if (!g.length) g = shuffle(ORDER.flatMap(gensOf));
   const { seen } = get();
@@ -93,23 +109,26 @@ export function startNumeric({ codes, n }) {
   startRun({ kind: "num", ids: Array.from({ length: n }, (_, i) => genId(g[i % g.length], newSeed())), fb: "now", input: true, back: "#/practice" });
 }
 
-const plain = (s) => parseFloat(s.replace(/−/g, "-").replace(/[,%\u00a0 ]/g, ""));
-const places = (s) => (s.split(".")[1] || "").replace(/\D/g, "").length;
-export const numPlaces = (q) => places(q.opts[q.ok]);
+const places = (s) => (s.split(".")[1] || "").length;
+export const numPlaces = (q) => places(plainNum(q.opts[q.ok]));
 const SLACK = 0.0015; // округления в промежуточных шагах
 // ok — верно, sign — перепутан только знак, null — не число
 export function checkNum(q, text) {
-  const t = text.trim().replace(/[\s\u00a0%]/g, "").replace(/−/g, "-").replace(/(bps?|б\.?п\.?)$/i, "");
+  const t = text
+    .replace(/[\s\u00a0%$]/g, "")
+    .replace(/−/g, "-")
+    .replace(/^(-?)(?:usd|eur|gbp|jpy|chf)/i, "$1")
+    .replace(/(?:bps?|usd|eur|gbp|jpy|chf|б\.?п\.?)$/i, "");
   if (!/^-?[\d.,]*\d[\d.,]*$/.test(t)) return null;
   const need = numPlaces(q);
-  const wrong = q.opts.filter((_, k) => k !== q.ok).map(plain);
+  const wrong = q.opts.filter((_, k) => k !== q.ok).map(numOf);
   // верно, если точный ответ округляется до введённого числа и ни один неправильный вариант не ближе
   const near = (x, d) => {
     const gap = Math.abs(x - q.val);
     return gap <= 0.5000001 * 10 ** -Math.max(need, d) + Math.abs(q.val) * SLACK && !wrong.some((w) => Math.abs(x - w) < gap);
   };
   // запятая бывает и десятичной, и разделителем тысяч: подходит любое прочтение
-  const L = [t.replace(",", "."), t.replace(/,/g, "")].map((s) => [parseFloat(s), places(s)]);
+  const L = [t.replace(",", "."), t.replace(/,/g, ""), ...(/\..*,/.test(t) ? [t.replace(/\./g, "").replace(",", ".")] : [])].map((s) => [parseFloat(s), places(s)]);
   // 0.15 вместо 15%
   const share = (x, d) => q.opts[q.ok].includes("%") && Math.abs(x) < 1 && Math.abs(q.val) > 0.5 && near(x * 100, d - 2);
   if (L.some(([x, d]) => near(x, d) || share(x, d))) return "ok";
@@ -128,9 +147,10 @@ export function answerNum(i, text) {
 // Мини-пробный: темы по весам экзамена, 90 секунд на вопрос, разбор в конце
 export const startMini = (n) => startTraining({ codes: TOPICS.map((t) => t.code), n, timed: true, filter: "all", kind: "mini" });
 
-// Три темы с самой низкой точностью; пока ответов мало — те, что решал реже всего
-export const weakTopics = (s) =>
-  TOPICS.map((t) => ({ t, ...accuracy(s, t.code) }))
+// Три темы из codes с самой низкой точностью; пока ответов мало — те, что решал реже всего
+export const weakTopics = (s, codes) =>
+  TOPICS.filter((t) => codes.includes(t.code))
+    .map((t) => ({ t, ...accuracy(s, t.code) }))
     .sort((a, b) => (a.n >= 5 ? a.p : 0.5 + a.n / 100) - (b.n >= 5 ? b.p : 0.5 + b.n / 100))
     .slice(0, 3)
     .map((x) => x.t);

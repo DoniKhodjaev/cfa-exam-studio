@@ -1,64 +1,65 @@
-mnjez|> Management commentary (MD&A in the US): reasons for changes, liquidity, risks. This section is usually unaudited, so check it against the figures.
-8huo1|> Interim statements are condensed and not fully audited; at most they get a review.
-s5zjb|> 400 + 45 − 12 − 15 + 20 = 438. 450 leaves out OCI, 462 adds OCI with the wrong sign.
 qzj0t|> The first question is whether it is a loan, a share purchase or a deal. The purpose decides which data to collect and which ratios to compute.
-o1zpo|> The opinion can still be unqualified: the statements are fair, but the company may not survive until the next ones.
-yvatw|> A split is applied **from the start of the year**: 400 shares. (900 − 100) / 400 = 2.00. 2.67 comes from time-weighting the split like a new issue.
-z8at5|> Basic = (600 − 100) / 200 = 2.50. With conversion, 600 / 225 = 2.67, which is higher, so the security is **antidilutive** and is left out.
-ex9kt|> The contract price is allocated in proportion to standalone prices: 240 × 200/300 = 160. The other 80 is recognized over two years.
-z87m8|> All interest has to be paid: 90 / (20 + 10) = 3.0. Capitalization hides part of it in the cost of the asset, so a lender adds it back.
-fzh4p|> The same cash went out, but capitalized costs are shown in CFI. CFO looks better while the total does not change (ignoring tax).
-xx8wf|> A change in **policy** is retrospective; a change in an **estimate** (useful life) is prospective. Extraordinary items no longer exist under IFRS or US GAAP.
-83wr3|> Research is always an expense. Development may be capitalized only once the conditions are met. Under US GAAP the answer would generally be 0.
-aqvpp|> Interest income is 950 × 6.2% = 58.9, the coupon received is 50, and the difference of 8.9 increases the carrying amount. The market price does not affect it.
-3fmxs|> 300 / 250 = 1.20. Debt did not grow, but the current portion must be shown in current liabilities. This is one of the first adjustments in credit analysis.
-9jkw0|> Treasury stock is a deduction from equity, not an asset. No gain or loss is recognized on a company's own shares.
-yerfv|> Noncontrolling interest is part of the group's equity but does not belong to the parent's shareholders.
-bephh|> The liability grew, so part of it has not been paid yet: 85 − 5 = 80.
-l98vx|> 30 − 4 − 6 = 20. An increase in any tax liability is a postponed payment. 26 forgets the DTL.
-c76pz|> 500 + X − 40 = 560, X = 100. The simple difference in balances (60) misses what was sold.
-atl7x|> Declared: 80 − 50 = 30. Of that, 5 has not been paid yet, so 25 in cash.
-6umhw|> 100 + 40 + 20 × 0.75 − 60 − 10 = 85. 90 forgets the tax shield on interest, 70 forgets the interest altogether.
-yr34d|> FCFE = CFO − FCInv + net borrowing = 130 − 60 + 25 = 95. Interest is already deducted in CFO and needs no adjustment.
-l84ue|> CFO / Total debt = 0.25: the debt could be repaid from about four years of operating cash flow. 4.0 is the fraction upside down.
-gl724|> 90 / 750 = 12%. 30% is the cash return on equity; 40% is equity to assets.
-xn78o|> For a fast-growing company this can be normal, but only for a while. See what ate the cash: inventory, receivables, or profit on paper.
-iucrn|> The average is (200 + 460 + 260) / 40 = 23, and 15 are left: 15 × 23 = 345. 375 is FIFO: 10 × 26 + 5 × 23. 315 is LIFO: 10 × 20 + 5 × 23.
-9fh0n|> The increase in the reserve is how much LIFO COGS exceeds FIFO COGS. Pretax profit is higher by 30, after-tax profit by 22.5.
-4q5uo|> Allowed under IFRS, but not above the original cost. Not allowed under US GAAP.
-bh1fy|> NRV = 52 − 3 − 2 = 47, so the write-down is 50 − 47 = 3. 0 is what you get by comparing cost with the selling price and relaxing.
-g2566|> COGS = opening inventory + purchases − closing inventory. Overstated inventory understates COGS. That is why pledged stock is counted by hand.
-bas1l|> (90,000 − 10,000) / 40,000 × 6,000 = 12,000. 13,500 forgets the residual value.
-4novl|> The recoverability test comes first: 125 > 120, so there is **no** impairment, although fair value is lower. Under IFRS the result could differ.
-dlco6|> First reverse what previously went through profit (10); the remaining 4 goes to the revaluation surplus.
-786mx|> Depreciation is higher and the carrying amount lower, so revenue to assets is higher. Margins and profit are lower.
-u7jvv|> The carrying amount is 30, so the gain is 42 − 30 = 12. CFI will show the full 42, and this gain is subtracted from CFO.
-86d41|> 100 × 1.08 − 30 = 78. Of the payment, 8 is interest and 22 is principal. 70 treats all of it as principal.
-vudwe|> Under IFRS, lease expense is replaced by depreciation and interest, both below EBITDA. So Debt/EBITDA of two companies cannot be compared without adjustments.
-9jmxw|> (400 + 60) / 200 = 2.3. A plan deficit is an obligation to employees; for a lender it is debt.
-xh40p|> The expense is spread over the vesting period. No cash leaves, but shareholders are diluted, so “noncash” does not mean “free”.
-qxozq|> For a lessor, a finance lease resembles a sale on credit. In an operating lease the asset stays on the books and is depreciated.
-0j6ud|> Tax expense = 24 + 3 = 27. 27 / 120 = 22.5%. 20% uses only the tax payable.
-4jc20|> The temporary difference is 60 / 0.3 = 200. At the new rate the DTL is 40; the liability fell by 20, and so did the expense.
-w6d03|> Tax was paid before the revenue was reported, hence an asset: 50 × 20% = 10. The difference disappears next year, so it is temporary.
-13bb2|> 80 × 15% = 12 of future savings. If no profit is expected, the asset is not recognized (IFRS) or is reduced by an allowance (US GAAP).
-lp9hq|> This is a permanent difference: the income is in profit but not in the tax base. It creates no deferred tax.
-2ycb7|> Such an asset is worth something only if there will be profit. With constant losses it is removed from both assets and equity.
-bz044|> From best to worst: GAAP with sustainable earnings, GAAP with unsustainable earnings, biased choices, departures from GAAP, fictitious transactions.
-5myv1|> “Cookie jar” reserves: profit looks smoother than the business. Being conservative in good years is only the means here.
-lnkm1|> A covenant is an external limit and at the same time a reason to embellish. The closer the line, the more carefully you read the adjustments.
-s1f0d|> Without seasonality, a year-end spike is a red flag: early shipment, bill-and-hold, special return terms.
-rqupl|> The outflow moved to CFI: CFO is better, CFI is worse, the total is the same. So compare not CFO but CFO minus capex.
-ksrr7|> A longer life means lower depreciation and higher profit and assets. Recompute with 7 years and see what remains.
-oxp2i|> Assets / Equity = 400 / 160 = 2.5. The margin is 6%, turnover 1.5, ROE = 22.5%. 3.8 is revenue / equity.
-ze50z|> Purchases = COGS + increase in inventory = 520. 520 / 52 = 10. 9.6 uses COGS; 9.2 subtracts the increase in inventory.
-0xycg|> 90 × 0.8 / 600 = 12%. 15% ignores tax. 20.6% includes tax but divides by shareholders' equity only.
-c4w5y|> The difference between them is inventory. Current rises while quick falls: more and more of the liquidity sits in the warehouse.
-n77jk|> 300 / (300 + 500) = 37.5%. 60% is debt-to-equity. The two are easy to mix up in covenants.
-x25sx|> Consolidated ratios blend different businesses. Segment reporting gives revenue, profit and assets for each one.
-8l442|> It was 1,000 − 500 − 300 = 200 and becomes 1,100 − 550 − 300 = 250. This is operating leverage. It works the same way in reverse.
-7yjaw|> 1.05 × 0.98 − 1 = 2.9%. The simple difference of 3.0% is close, but the error grows with larger percentages.
-m9fkm|> Cannibalization: 30 were taken from your own product. The forecast gets 100 − 30 = 70.
-08x4u|> We start from a business unit and add up. Top-down starts from the economy and the market; hybrid combines both.
-zs5nk|> He looks for confirmation and discards the rest. The cure is to collect arguments against on purpose and talk to competitors and suppliers.
-sdfc5|> A hedge delays the blow but does not cancel it. In the model the higher cost goes into year two unless the company can raise its prices.
+iucrn|> The average is (200 + 460 + 260) / 40 = 23, and ending inventory is 15 × 23 = 345. The 375 is FIFO: 10 × 26 + 5 × 23. The 315 is LIFO: 10 × 20 + 5 × 23.
+4uygj|> In the management commentary (MD&A in the United States), management itself explains why the numbers changed, whether there is enough cash and what it is worried about. The auditor says only whether the statements are fairly presented. The statement of changes in equity shows amounts without explanations.
+grn2a|> A report for a quarter or half a year is condensed: the company shows the main numbers and what has changed. It does not go through a full audit, only a limited review at most. The company publishes detailed, audited statements once a year.
+99tfe|> Net income and new shares increase equity, and dividends and negative OCI reduce it: 400 + 45 − 12 − 15 + 20 = 438. You get 450 if you forget OCI, and 462 if you add it instead of subtracting it.
+6d3n9|> Going concern means the ability to stay in business. The paragraph warns that there may not be enough cash to pay the debts. It does not accuse anyone of fraud, and it is not a refusal to give an opinion: the statements can be correct while the company is weak.
+iy6lg|> A split is applied from the start of the year, as if there had always been 400 shares: (900 − 100) / 400 = 2.00. You get 2.67 if you weight it by time, like a new issue, and 4.00 if you forget the split.
+rg4ou|> Basic EPS is (600 − 100) / 200 = 2.50. After conversion there is no preferred dividend, but EPS would be 600 / 225 = 2.67, which is higher. Such a security is antidilutive, and it is left out. You get 2.22 if you add the shares but do not add back the dividends.
+rwlna|> The contract price is split in the same proportion as the separate prices: 240 × 200 / 300 = 160. The other 80 is support, which is recognized over two years. You get 140 if you subtract the full price of support: 240 − 100.
+xg2ta|> Interest that was added to the cost of an asset also has to be paid: 90 / (20 + 10) = 3.0. You get 4.5 if you take only the interest from the income statement. A lender counts all the interest.
+5gesa|> In the first year its profit was higher, but now it records amortization every year, and the competitor does not. So in the second year its profit is lower. The payment itself was made in the first year and does not affect CFI in the second.
+2bzpb|> An inventory method is an accounting policy. It is changed for all the years shown at once, otherwise they could not be compared. Only new estimates, such as a useful life, and a switch to LIFO under US GAAP are applied going forward. Neither IFRS nor US GAAP has a line for extraordinary items.
+04agg|> Only development after the conditions are met becomes an asset, and that is 60. The 40 of research is always an expense, so the answer is not 100. Under US GAAP the answer would be zero: there, development is usually expensed too.
+47n40|> Income at the purchase yield is 950 × 6.2% = 58.9, and the coupon is 50. The difference of 8.9 is added to the value: 958.9. You get 950 if you forget this difference, and 960 if you split the discount of 50 equally over five years.
+wh8qq|> The loan of 50 has to be paid this year, so it moves to current liabilities: 300 / 250 = 1.20. The 1.50 was the ratio before the move. You get 1.75 if you add 50 to assets instead of liabilities.
+fc7x8|> The company paid 50 in cash, and its own shares are not an asset but a deduction from equity. So equity falls by the full 50, whatever the par value is. Shares of another company would be an asset, but its own shares are not.
+qkekn|> In consolidation the group includes all the assets of the subsidiary, even if other people own some of its shares. Their part is called noncontrolling interest, and it is equity too. It is not a debt: nobody has promised to pay it back.
+i0wff|> The expense is 85, but 5 of it has not been paid to employees yet: 85 − 5 = 80. You get 90 if you add the increase in the liability. The rule is the same for any liability: if it has grown, a payment has been put off.
+aieph|> Both tax liabilities grew, the ordinary one and the deferred one, so part of the tax has not been paid yet: 30 − 4 − 6 = 20. You get 26 if you forget the deferred tax liability, and 40 if you add both increases.
+gn9bk|> There was 500, the company bought X, equipment that had cost 40 was removed, and the balance became 560: X = 100. The 60 is just the difference between the balances, and it misses what was sold. You get 20 if you subtract the 40 instead of adding it.
+tlt0n|> 300 + 90 − X = 340, so X = 50. The company borrowed 90, but debt grew by only 40: the rest was repaid. The 40 is the change in the balance, not a payment. You get 130 if you add 90 and 40.
+pi1y6|> Net income is 80 and retained earnings rose by 50, so 30 was declared. Dividends payable rose by 5, and this part has not been paid yet: 25 was paid in cash. You get 35 if you add this increase.
+f9oug|> Interest is added back after tax: 20 × 0.75 = 15. Then 100 + 40 + 15 − 60 − 10 = 85. You get 90 if you add back all 20 and forget that interest reduced the tax, and 70 if you do not add it back at all.
+hu3on|> After capital expenditures, 130 − 60 = 70 is left, and the bank provided another 25: 95 is available to shareholders. You get 70 if you forget the borrowing, and 45 if you subtract it. Interest has already been subtracted in CFO, so leave it alone.
+n40r7|> 90 / 360 = 0.25: in one year the company can repay a quarter of its debt, and all of it in about four years. The 4.00 is the same fraction upside down, debt ÷ CFO. It gives years, not the coverage ratio.
+l6p9s|> CFO is divided by average assets: 90 / 750 = 12%. The 30% is the same CFO divided by equity, which is the cash return on equity. The 40% is the share of equity in assets, and CFO plays no part in it.
+j95dh|> The business itself uses up cash, and new loans replace it. This happens at growing companies, but only for a time: lenders will not keep lending forever. Net income is positive here, but the cash behind it has not arrived yet.
+5llox|> COGS under FIFO is lower by the increase in the reserve, so pretax profit is 30 higher. Tax takes a quarter of it, and 22.5 is left. You get 30 if you forget the tax. Profit under FIFO would be lower if the reserve had fallen.
+jzzfp|> Under IFRS the write-down is reversed, but not above the cost of 90. Under US GAAP it cannot be reversed, so 75 stays there. The difference is 15. You get 21 if you raise inventory to 96, but it cannot go above 90.
+jok0o|> NRV = 52 − 3 − 2 = 47, so 50 − 47 = 3 is written off. You get 1 if you forget the costs to sell, and 0 if you compare the cost directly with the price of 52.
+il1ts|> COGS = beginning inventory + purchases − ending inventory. If the last number is too high, COGS is too low and profit is too high. Next year everything is reversed: the same inventory becomes the beginning inventory. This error cannot raise COGS and profit together.
+4y9ua|> Depreciation per unit is (90,000 − 10,000) / 40,000 = 2, so for 6,000 units it is 12,000. You get 13,500 if you do not subtract the salvage value.
+f1jtw|> The first step checks whether the asset will earn back its carrying amount: future cash flows of 125 are more than 120, so there is no loss. The 20 is the difference from fair value, and it is calculated only if the asset fails the first step. Under IFRS the answer could be different.
+dm3xj|> The increase first reverses the old decrease in the same place where it was recorded: 10 goes back to profit. The other 4 is a new increase, and it goes to OCI. The whole increase would go to OCI if there had been no write-down before.
+bdkkb|> In the first years depreciation is higher, the carrying amount is lower, and the same revenue is divided by a smaller number. The equipment works just as before, and only the ratio is higher. The margin is lower, because the expense is larger.
+9hoix|> The carrying amount is 100 − 70 = 30, the machine was sold for 42, and the gain is 12. The 42 is all the cash received, and it goes to CFI. You get −58 if you subtract the original cost and forget accumulated depreciation.
+q200u|> Interest for the year is 8, so only 22 of the payment of 30 reduces the debt itself: 100 − 22 = 78. You get 70 if you treat the whole payment as repayment of the debt, and 108 if you forget the payment.
+r0wv3|> Under IFRS, depreciation and interest replace the lease expense, and they come below EBITDA. The repayment of principal is in CFF, not in CFO. So you cannot compare debt/EBITDA of the two chains without adjustments.
+4cxco|> The plan is 60 short. The company owes this money to its employees, and for a lender it is debt like any other: (400 + 60) / 200 = 2.3. You get 2.0 if you forget the plan, and 1.7 if you subtract the deficit.
+ytcso|> The value on the grant date is divided by the years of the vesting period: 600 / 3 = 200. No cash goes out, but the shareholders pay: their share of the company becomes smaller. So “no cash” does not mean “free.”
+989tq|> The machine will work for the customer almost all its life, so in substance it was sold and is paid for in installments. The manufacturer removes the machine from its balance sheet, records a lease receivable and earns interest. Depreciation and equal rental income stay with the owner in an operating lease.
+8duw7|> Income tax expense is taxes payable plus the increase in the deferred tax liability: 24 + 3 = 27. The rate is 27 / 120 = 22.5%. You get 20% if you take only taxes payable, and 17.5% if you subtract the increase in the DTL.
+6tspd|> The difference between the two sets of accounts is the same, and only the rate has changed: 60 / 30% × 20% = 40. The liability is 20 smaller, and so is income tax expense. The 40 is the new balance, not the change.
+7db0p|> The tax is taken now, but revenue will be reported next year. The tax is paid in advance, so it is an asset: 50 × 20% = 10. In a year the difference will disappear, so it is temporary, not permanent.
+wl93j|> The loss of 80 will be subtracted from future profit and will save 80 × 15% = 12 of tax. A saving that is still to come is an asset. Nobody will pay back the 80 itself: the benefit is only the tax on it. If no profit is expected, there is no asset.
+q0jsi|> The interest increased accounting profit, but there is no tax on it. The same tax is divided by a larger profit, so the rate is below the statutory one. The difference is permanent and creates no deferred tax.
+r4n51|> A DTA is useful only if the company earns taxable income. After three years of losses it is hard to count on this. Without an allowance the asset is shown in full, so both assets and equity are overstated.
+30hcj|> Made-up transactions are the lowest: there is nothing behind them. An aggressive but permitted choice stays within the standards. An honest report about a one-time profit is almost at the top: the problem is the profit, not the report.
+ohmd6|> An extra reserve hides part of the profit of a good year and returns it in a bad one. In the report, profit is smoother than in reality. Conservative accounting alone would make profit lower, but would not improve the weak years.
+i1o2f|> If earnings fall below the level in the covenant, the bank can demand its money back, so management has a reason to overstate them. A larger allowance for bad debts would reduce earnings and only bring the breach closer.
+sh3kh|> The product is not seasonal, and there is no visible reason for the jump. Perhaps the company shipped too much at the end of the year or recorded revenue too early. It is too soon to be happy about growth, and if you average the quarters, the warning sign simply disappears from view.
+t59r7|> The same costs were recorded as assets, so the payment is in CFI: CFO is higher, CFI is lower, and the total cash paid out is the same. To compare with other companies, subtract capital expenditures from CFO.
+k44lc|> A smaller allowance means a smaller expense, so profit today is higher. Receivables on the balance sheet are overstated: some of them will not be paid. The new estimate brought in no cash, and CFO is the same.
+o2a4f|> Leverage is average assets ÷ average equity: 400 / 160 = 2.5. The 1.5 is asset turnover: 600 / 400. You get 3.8 if you divide revenue by equity. Together with a margin of 6%, this gives an ROE of 22.5%.
+29eew|> A company owes its suppliers for what it bought, not for what it sold. Inventory grew, so purchases were 500 + 20 = 520, and turnover is 520 / 52 = 10. You get 9.6 if you use COGS, and 9.2 if you subtract the increase in inventory.
+9292k|> Profit after tax but before interest is 90 × 0.8 = 72. It is divided by the money of all investors: 72 / 600 = 12%. You get 15% if you forget tax, and 20.6% if you divide only by shareholders' equity.
+99kio|> The quick ratio is the current ratio without inventory. The quick ratio falls and the current ratio rises, so inventory has grown, not cash. If customers paid faster, receivables would turn into cash, and the quick ratio would not fall.
+di1lz|> Debt-to-capital is debt ÷ (debt + equity): 300 / 800 = 37.5%. The 60% is debt-to-equity: 300 / 500. The 62.5% is the share of equity, not of debt. These ratios are easy to mix up in loan agreements.
+b3bmz|> The group's overall ratios mix different businesses. Segment data show the revenue, profit and assets of each one, so you can compare like with like. An adjustment for size does not help: the difference is in the business itself, not in its scale.
+c211m|> Operating income was 1,000 − 500 − 300 = 200 and will be 1,100 − 550 − 300 = 250, which is growth of 25%. You would get 10% if fixed costs also grew with revenue. The 20% is last year's margin, not growth.
+xorer|> Revenue is price × quantity: 1.05 × 0.98 = 1.029, that is, +2.9%. The 3.0% is a simple difference, and it is not exact. You get 7.1% if sales grow by 2% instead of falling.
+w5vlb|> Of the 100 of new revenue, 30 will be taken from the company's own products, so the real increase is 70. You get 100 if you forget this, and 130 if you add instead of subtracting.
+b6d8v|> The calculation starts with one store and adds up to the revenue of the chain: the number of stores × the sales of each one. Top-down would start with the market and the company's share of it. Hybrid would do both calculations and compare them.
+m3fqf|> The analyst collects evidence that management is right and ignores the rest. With conservatism bias, people see the new data but hardly change the forecast. The cure is to write down arguments against and to ask competitors and suppliers.
+wlngv|> The price of the raw material is fixed for 12 months, so costs do not change now. When the contract ends, the company will have to buy at the new price. A hedge delays the hit but does not cancel it: in the model, the cost increase goes into the second year.

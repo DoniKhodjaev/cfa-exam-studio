@@ -4,27 +4,35 @@
 * 200,000
 - 120,000
 - 80,000
-> База — committed capital, а не вызванные деньги.
+> База — вся обещанная сумма: 2% × 10 млн = 200 000. 120 000 — это 2% от уже вызванных 6 млн, 80 000 — от 4 млн, которые ещё не вызвали.
 #= 10000000*0.02 ~ 200000
+#= 6000000*0.02 ~ 120000
+#= 4000000*0.02 ~ 80000
 ? Compared with investing only through a fund, a co-investment *most likely* offers:
 * lower fees on the invested amount.
 - greater diversification.
 - less need for due diligence.
-> Комиссии ниже или их нет, зато сделка одна и решать нужно быстро.
+> С денег в отдельной сделке фонд обычно берёт меньше или не берёт ничего. Диверсификация, наоборот, ниже: сделка одна. Проверять её инвестору приходится самому и быстро, так что due diligence нужен.
 
 @@ AL2
 == quiz
-? A private equity fund calls capital in years 1–3 and sells its first company in year 5. Its early reported returns are *most likely* negative because:
-* fees and set-up costs come before exits.
-- appraisals overstate early gains.
-- the hurdle rate is deducted at the start.
-> Это J-curve: сначала расходы, потом прибыль от продаж.
-? A fund uses 100 of its own capital and borrows 60 at 5%. Its assets return 9%. The return on the fund's own capital is *closest* to:
-* 11.4%
-- 14.4%
-- 9.0%
-> 9% + 0,6 × (9% − 5%). 14,4% забывает проценты по долгу.
-#= 9+0.6*(9-5) ~ 11.4
+? In its first year, a private equity fund calls 40 million from investors. It spends 3 million on fees and set-up costs and buys a company with the rest. At year-end the company is still valued at cost. The fund's return for the year is *closest* to:
+* −7.5%
+- −8.1%
+- 0.0%
+> Внесли 40, осталось 37: −3/40 = −7,5%. Компания не подешевела, минус дали комиссии и расходы: так начинается J-curve. 0% выходит, если о них забыть, а −8,1% — если делить 3 на вложенные 37, а не на внесённые 40.
+#= 40-3 ~ 37
+#= -3/40 ~ -0.075
+#= -3/37 ~ -0.081
+? A hedge fund invests 80 million of its own capital and borrows another 120 million at 6%. Its assets return 3% for the year. The return on the fund's own capital is *closest* to:
+* −1.5%
+- 7.5%
+- 3.0%
+> На 80 своих приходится 120 долга, отношение 1,5: 3% + 1,5 × (3% − 6%) = −1,5%. Долг стоит дороже, чем приносят активы, поэтому вместо прибыли вышел убыток. 7,5% выходит, если перепутать знак разницы, 3% — доходность активов без долга.
+#= 120/80 ~ 1.5
+#= 3+1.5*(3-6) ~ -1.5
+#= 3+1.5*(6-3) ~ 7.5
+#= (200*0.03-120*0.06)/80 ~ -0.015
 
 @@ AL3
 == quiz
@@ -32,27 +40,32 @@
 * 14.9%
 - 20.0%
 - 40.0%
-> 2^(1/5) − 1. MOIC 2,0 говорит, сколько заработали, но не как быстро.
+> Деньги выросли вдвое за пять лет: $2^{1/5}-1=14.9\%$ в год. 20% выходит, если прибыль 100% просто разделить на 5 лет и забыть о сложном проценте, 40% — если разделить на 5 множитель 2.
 #= (2**(1/5)-1)*100 ~ 14.9
+#= 100/5 ~ 20.0
+#= 2/5*100 ~ 40.0
 ? A lender provides a new business with a loan plus warrants to buy its shares. This is *best* described as:
 * venture debt.
 - direct lending to a mature firm.
 - distressed debt.
-> У стартапа нет прибыли и залога, поэтому кредитор берёт ещё и долю в росте.
+> У новой компании ещё нет прибыли и залога, поэтому кредитор берёт warrants, право на долю в росте. Это venture debt. Direct lending зрелой компании обычно обходится без них, а distressed debt — долг того, кто уже на грани дефолта.
 
 @@ AL4
 == quiz
-? A property has net operating income of 2.4 million, and similar properties sell at a capitalization rate of 6%. Its value is *closest* to:
+? An office building earns rent of 3.4 million a year. Operating expenses are 1.0 million, and interest on the owner's loan is 0.6 million. Similar buildings sell at a capitalization rate of 6%. The value of the building is *closest* to:
 * 40.0 million
-- 14.4 million
-- 25.0 million
-> 2,4/0,06. Рост cap rate до 7% уронил бы оценку до 34,3 млн.
+- 30.0 million
+- 56.7 million
+> NOI — аренда минус расходы на здание: 3,4 − 1,0 = 2,4, а стоимость 2,4/0,06 = 40 млн. 30,0 выходит, если вычесть ещё и проценты, но они зависят от владельца, а не от здания. 56,7 — если забыть про расходы.
+#= 3.4-1.0 ~ 2.4
 #= 2.4/0.06 ~ 40.0
+#= (3.4-1.0-0.6)/0.06 ~ 30.0
+#= 3.4/0.06 ~ 56.7
 ? Compared with greenfield projects, brownfield infrastructure investments *most likely* have:
 * more predictable cash flows.
 - higher expected growth.
 - greater construction risk.
-> Объект уже построен и работает, история доходов известна.
+> Brownfield уже построен и работает, поэтому известны доходы прошлых лет. Риск стройки и больший ожидаемый рост — черты greenfield: деньги там придут позже, и пока есть только прогноз.
 
 @@ AL5
 == quiz
@@ -60,13 +73,14 @@
 * backwardation, with a total return of 11%.
 - contango, with a total return of 11%.
 - backwardation, with a total return of 8%.
-> Положительный roll yield бывает при backwardation. Складываем все три: 6 + 2 + 3.
+> Roll yield положительный, значит, фьючерс дешевле спота: это backwardation. Все три части складывают: 6 + 2 + 3 = 11%. 8% получается, если забыть collateral return.
 #= 6+2+3 ~ 11
+#= 6+2 ~ 8
 ? Farmland is *most likely* attractive to a pension fund because it offers:
 * a partial hedge against inflation.
 - daily liquidity at low cost.
 - returns that match technology stocks.
-> Цены на продовольствие растут вместе с инфляцией. Ликвидность у земли низкая.
+> Еда входит в инфляцию: когда цены растут, дорожают и урожай, и аренда, и сама земля. Продать поле за день нельзя, ликвидность низкая. Доходность акций технологических компаний земля не повторяет.
 
 @@ AL6
 == quiz
@@ -74,13 +88,14 @@
 * 6.4%
 - 6.0%
 - 3.0%
-> 3/47. Премия мала, потому что при срыве сделки цена упадёт гораздо сильнее.
+> Заработок 50 − 47 = 3 делят на цену покупки: 3/47 = 6,4%. 6,0% выходит, если делить на 50, а 3,0% — если принять 3 USD за проценты.
 #= 3/47*100 ~ 6.4
+#= 3/50*100 ~ 6.0
 ? A new fund adds its past good results to a hedge fund index when it joins. This *most likely* creates:
 * backfill bias.
 - survivorship bias.
 - look-ahead bias.
-> Историю показывают только удачные фонды, поэтому доходность индекса завышена. Survivorship — исчезли неудачники.
+> Фонд добавляет прошлые годы, когда они удачные, поэтому доходность индекса завышена: это backfill bias. При survivorship bias из базы исчезли закрывшиеся фонды. При look-ahead bias в расчёт берут данные, которых тогда ещё не было.
 
 @@ AL7
 == quiz
@@ -88,4 +103,4 @@
 * trade through an ordinary brokerage account.
 - control the private keys of the coins.
 - avoid paying any management fee.
-> Удобно и не нужно хранить ключи, но есть комиссия и посредник.
+> Доли ETP торгуются на бирже, поэтому хватает обычного брокерского счёта. Ключи хранит фонд, а не инвестор, и за управление фонд берёт комиссию.

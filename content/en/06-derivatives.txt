@@ -1,321 +1,1029 @@
-ww001|%% Definitions and a comparison of exchange and OTC. Easy marks if you do not confuse clearing with settlement.
-g0mge|## Definition
-n0k5s|A **derivative** is a contract whose value depends on an **underlying** asset. You do not need the asset itself. The contract states the underlying, **size (notional)**, price, **maturity**, and type of settlement: **physical delivery** or **cash settlement**.
-7lrio|Underlyings: equities and indexes, bonds and **interest rates**, currencies, commodities, **credit**, other (weather, crypto).
-minlf|| Class | Obligation | Examples |
-rvpmx|| **Forward commitment** | both sides are obliged | forward, futures, swap |
-n6cud|| **Contingent claim** | one side has the right, the other is obliged | option, credit derivative |
-wqz1u|**Hedging** reduces an existing risk, **speculation** takes on a new one.
-nubp2|## OTC and exchange
-0l2yg|| Terms | **standardized** | any, tailored to the client |
-d99id|| Counterparty | clearinghouse | a dealer (a bank) |
-e4ba2|| Transparency, liquidity | high | lower |
-mozxi|| Margin | required every day | by contract (**CSA**) or through clearing |
-ymvky|| Credit risk | minimal | present |
-i1a1r|**Market makers** earn the spread. **End users** are companies and funds.
-k11zz|Since 2008 many standard OTC swaps must go through a **central counterparty (CCP)**: the trade is made on a platform (**SEF**), then the CCP becomes the counterparty to each side, which is **novation**.
-bf5lt|Pro: lower counterparty risk, netting. Con: risk is **concentrated** in the CCP, which becomes systemically important.
-4g69p|!! Clearing does not turn OTC into exchange trading: the terms were still agreed by the parties, but the CCP guarantees them.
-8ep1k|>> A bank's floating-rate mortgages + a swap = fixed income without selling the loans. A derivative separates the **risk** from the **asset**.
-ryhk6|Underlying :: the asset on which the derivative's price depends
-t2jpq|Notional principal :: the amount on which payments are calculated
-5edfl|Contingent claim :: the payoff depends on an event and one side has a right
-w8809|Central counterparty :: an intermediary that guarantees both sides of a trade
-jpps3|Novation :: replacing the counterparty with a CCP
-5qdzp|> The buyer has the right. The others oblige both sides.
-41qlj|> Terms tailored to the client are the main advantage of OTC.
-4y63p|> The old contract is replaced with two new ones.
-0xavu|> It reduces an existing price risk.
-ptton|> The risk is gathered in one place.
-v898e|> The asset does not change hands.
-79gg7|> A premium is paid for a right, that is, for an option.
-04vm6|> The other two are OTC.
-vijse|%% Payoffs and profit for each instrument. You should be able to work out options without thinking.
-ea1aa|**Forward**: agree on the price $F_0(T)$ today, settle at T. The long payoff is $S_T-F_0(T)$, the short is the opposite. The value at the start is **zero**.
-ug59t|**Futures**: the same, but on an exchange, with standard terms and **mark-to-market** every day. **Initial margin** → if the account falls below **maintenance margin**, bring it back to **initial** (not to maintenance). **Price limits** restrict the daily move.
-fd3qj|>> Initial 5, maintenance 4. The account fell to 3.5 → deposit 1.5, up to 5.
-mwstf|**Swap**: an exchange of a series of payments. The most common is a fixed rate against a floating one (**MRR**); only the **difference** is paid, the notional is not exchanged.
-600oz|>> A swap on 10 million, semiannual: we pay 4%, receive an MRR of 5% → net receipt 10×(5% − 4%)/2 = 0.05 million.
-qywkq|## Options
-x54vv|**Call** is the right to buy at **X**, **put** is the right to sell. **European**: only at T, **American**: at any time. The buyer pays a **premium**.
-b9h5g|| Position | Payoff at T | Profit | Maximum profit | Maximum loss |
-lhld3|| **Long call** | max(0, S−X) | minus c | unlimited | c |
-my20p|| **Short call** | −max(0, S−X) | plus c | c | unlimited |
-wefab|| **Long put** | max(0, X−S) | minus p | X − p | p |
-5irpr|| **Short put** | −max(0, X−S) | plus p | p | X − p |
-p6guh|>> Call X = 50, premium 4. S_T = 58: payoff 8, profit 4. S_T = 52: payoff 2, profit −2, but it still pays to exercise.
-vekgs|!! You exercise when the **payoff** > 0, even if the profit is negative. The premium has already been spent.
-hyfn0|A rise in the asset's price benefits a long call and a **short put**, a fall benefits a long put and a **short call**.
-6k9ch|## Credit derivatives
-4r9g6|**Credit default swap (CDS)**: the **buyer** pays a spread, the **seller** covers LGD × notional in a default. The protection buyer is “short” the credit and gains if the spread widens.
-f04zd|>> Notional 20 million, duration 4.5, spread +50 bps → the buyer gained ≈ 0.45 million.
-sdu4w|Long forward payoff :: S_T-F_0(T) :: short has the opposite sign
-uery0|CDS :: \Delta s\times Notional\times ModDur :: the buyer gains when the spread widens
-a6j9v|Mark to market :: a daily recalculation of gains and losses
-zjb1b|Maintenance margin :: the threshold below which money must be added
-mskum|Premium :: the price of an option
-7jww5|Exercise price :: the price at which an option is exercised
-9k8ez|Credit default swap :: insurance against an issuer's default
-izgl1|> A payoff of 3 less the premium of 5. It is still better to exercise.
-hqlla|> Up to the initial level, not the maintenance level.
-3ammq|> The asset's price cannot go below zero: 40 − 3.
-o5syd|> The floating payment received offsets the loan payment.
-5s60e|> The insurance became more expensive but was bought at the old price.
-by05f|> 75 − 72: sold above the market.
-hg8aw|> The put will not be exercised and the premium is kept.
-v1toh|> X − p, the same for both sides.
-ux0ol|%% A qualitative module: benefits, risks, hedge accounting, who uses derivatives and how.
-7pp42|## Benefits
-ub4fr|- **Risk allocation, transfer, management**: they separate risk from owning the asset.
-6mg1z|- **Information discovery**: implied volatility tells about expected risk, forwards about rates.
-70g22|- **Operational advantages**: lower costs, easier to go short, less capital (margin), higher liquidity.
-bv7ho|- **Market efficiency**: arbitrage quickly brings prices back to fair value.
-m15je|## Risks
-r8ejs|| Risk | What it is |
-sk3tf|| **Implicit leverage** | a margin of 5% → a 5% move in the asset doubles the deposit or wipes it out |
-7xe5i|| **Lack of transparency** | complex structures hide a position |
-lsmr7|| **Basis risk** | the hedge does not move like the asset (another grade, another maturity) |
-xczul|| **Liquidity risk** | the hedge is right, but margin has to be paid **now** |
-mscl9|| **Systemic risk** | large players' positions are interconnected |
-zim5t|>> Hedging oil for 2 years with futures: the price moved against the futures, margin is due every day, while the oil has not been sold yet. Economically all is well, but there is no cash for margin.
-0zgvt|## How they are used
-dw03e|**Issuers** (companies) hedge the business: foreign currency revenue, the rate on debt, commodity prices. More often **OTC**: an exact date and amount are needed, and **hedge accounting** requires a match.
-fmq30|| Hedge accounting | What it protects | Example |
-csvqe|| **Cash flow hedge** | future cash flows | a floating rate turned into a fixed one |
-ij6sd|| **Fair value hedge** | the value of an asset or a debt | fixed-rate debt turned into floating; commodity inventory |
-5qj6s|| **Net investment hedge** | an investment in a foreign subsidiary | a currency forward |
-b2lj7|Without it a derivative's gains and losses go straight to P&L and create extra volatility.
-lfzwr|**Investors** replicate positions without cash, hedge, and change exposure. More often on an **exchange**: they need liquidity and speed.
-v5d1l|!! Derivatives do not reduce the system's risk by themselves. They **transfer** it to those who are ready to take it.
-egc8u|Basis risk :: the risk that the hedge and the asset move differently
-4oe05|Implied volatility :: expected volatility built into an option's price
-z2059|Hedge accounting :: accounting that shows the effects of the hedge and the asset at the same time
-hmey5|Cash flow hedge :: protection of future cash flows
-o17b2|Fair value hedge :: protection of fair value
-tulfe|> Future payments were stabilized.
-nuhdh|> For example, hedging jet fuel with crude oil futures.
-dnn8t|> A specific date and amount are needed.
-9txph|> The cash is needed today, while the gain on the asset comes later.
-lvu4u|> The invested capital is protected.
-tpwoi|> Counterparty risk is reduced but not removed.
-md6hw|> The loss can exceed the margin.
-z8837|%% The foundation of the whole topic: a forward price is not a forecast but the cost of carrying the asset.
-wvy7s|## Arbitrage
-ijeiw|Two no-arbitrage conditions: identical future cash flows → the same price; an asset with a known future price grows at the **risk-free** rate.
-0170b|>> S = 100, r = 5%, T = 1 → F = 105. If the market quotes 107: borrow 100, buy the asset, sell a forward. In a year receive 107, repay 105, earn 2 without risk.
-fyyx5|| Market F | Strategy |
-8m39v|| > S(1+r)^T | **cash-and-carry**: borrow, buy the asset, **short** the forward |
-vk7ke|| < S(1+r)^T | **reverse**: short the asset, invest the money, **long** the forward |
-wtgy4|!! A forward above spot does **not** mean that the market expects a rise. It is the interest you would pay to carry the asset.
-6vy5x|## Replication
-pplrz|Long forward = borrow S₀ at r + buy the asset. Short forward = short the asset + invest the money. **Long asset + short forward = a risk-free bond.** Hence the rate in the formula is risk-free and attitudes to risk do not matter: **risk-neutral pricing**.
-hvgzz|Owning an asset may bring something and cost something:
-hcr4q|| | Examples | F |
-tifog|| **Income I** | dividends, coupons, **convenience yield** | lower |
-xzp3v|| **Costs C** | storage, insurance | higher |
-8rzck|| Interest | r | higher |
-8ofe8|Continuously: $F_0(T)=S_0e^{(r+c-i)T}$.
-juc43|>> S = 50, a dividend of 2 in half a year, r = 6%, T = 1. PV(I) = 1.942. F = 48.058×1.06 = 50.94.
-wfwwl|**Convenience yield** is an implicit benefit of having the commodity at hand in a shortage.
-micv1|**Contango**: F > S (costs exceed benefits). **Backwardation**: F < S (income or convenience yield is higher).
-2n83l|**Currency**: the foreign rate is the asset's “income”:
-pzua5|$S_{f/d}$ is units of currency f per unit of d. The currency with the **higher** rate is **cheaper** in the forward market.
-6vojf|Forward without income :: F_0=S_0(1+r)^T :: r is risk-free
-v44q2|With income and costs :: F_0=[S_0-PV(I)+PV(C)](1+r)^T :: income lowers it, costs raise it
-2qxmy|Continuous :: F_0=S_0e^{(r+c-i)T} :: indexes, commodities
-et3om|Currency forward :: F_{f/d}=S_{f/d}e^{(r_f-r_d)T} :: f is the price currency
-18mt2|Arbitrage :: a profit without risk or investment
-bchkl|Replication :: recreating a payoff with other instruments
-fveo5|Cost of carry :: the net cost of holding an asset
-g7j4y|Convenience yield :: the benefit of physically holding a commodity
-68i74|Contango :: the forward is above spot
-oys41|Backwardation :: the forward is below spot
-asn2j|> Sell what is expensive: the forward.
-b2tos|> The owner has to recover the costs.
-v8jbx|> The selling price is fixed.
-midp8|> A shortage: it is better to have the goods now.
-wpm6s|> The risk is removed by replication.
-lvrii|> 1.20 × e^{0.02}. The dollar, with the higher rate, is cheaper in the forward market.
-l3x90|%% The main distinction of the topic: PRICE is fixed, VALUE changes every day.
-kv50b|## Price and value
-capyr|The **forward price** $F_0(T)$ is written in the contract and does not change. **Value** is what the contract is worth now.
-nanxv|| Moment | Value of the long |
-4vh30|| Start | 0 |
-4np9o|| During its life, t | $V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}}$ |
-ft0db|| Maturity T | $S_T-F_0(T)$ |
-bqzto|With income and costs: $V_t=[S_t-PV_t(I)+PV_t(C)]-\frac{F_0(T)}{(1+r)^{T-t}}$. For the short, with a minus sign.
-7q7j1|>> F₀ = 105 for a year. Half a year later S = 108, r = 5%. V = 108 − 105/1.05^{0.5} = 108 − 102.47 = 5.53.
-d7tkf|**The MTM of the long** rises when spot rises; a higher rate r also helps the long (the price F is cheaper in today's money).
-dvxjv|For a currency forward: $V_t=S_{f/d,t}-F_0\,e^{-(r_f-r_d)(T-t)}$ (in units of f, as of t).
-8nr09|## Forward rates
-qx3iz|From FI9: the rate “A by B−A” from spot rates:
-0czbm|**Forward rate agreement**: fix a rate for a future period. The long (**pay-fixed, fixed-rate payer**) gains when rates rise. Cash is settled **at the start** of the period, so it is discounted:
-iuvby|>> FRA 3×6 (in 3 months for 3 months), 10 million, rate 4%. MRR on the date is 5%, 90 days: a difference of 25,000, discount factor 1.0125 → 24,691.
-ymq20|A bank whose liabilities reprice before its assets fears rising rates, so it buys an FRA (pays fixed).
-zslk2|!! A floating-rate borrower → **long** FRA. A lender and a depositor → **short**.
-y4f74|Value of a long forward :: V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}} :: 0 at the start
-lfm3n|With income/costs :: V_t=S_t-PV(I)+PV(C)-PV(F_0) :: as of date t
-v67ss|FRA payment :: \frac{(MRR-FRA)\,N\,\frac{d}{360}}{1+MRR\frac{d}{360}} :: settled at the start of the period
-jrj2i|Forward price :: the fixed price in the contract
-swnyq|Forward value :: the market value of the contract now
-w3jbp|Forward rate agreement :: a contract on a future interest rate
-xflt3|Fixed-rate payer :: pays fixed and gains when rates rise
-4vuwz|> The price is chosen so that nobody has an advantage.
-8wmte|> The gain on the FRA offsets the rise in rates.
-3c4l1|> The PV of the fixed price became smaller.
-bbidy|> While interest on the loan is paid at the end.
-i6yrd|> 20 million × 0.5% × 0.5 = 50,000; / 1.015 = 49,261. The rate is lower, so the long pays.
-64ubw|%% The price is the same as for a forward, but the value is reset to zero every day. And why interest rate futures have a convexity bias.
-11p7x|## Price
-ssh1e|With a constant interest rate the futures price **equals** the forward price: $f_0(T)=S_0(1+r)^T$ with the same adjustments.
-l880b|## Value
-0drhe|| Price | fixed until maturity | changes every day |
-semjk|| Value | accumulates | **zero** again after each daily settlement |
-vqwa8|| Payment | at the end | every day |
-vo6x2|The sum of daily payments ≈ $S_T-f_0$, the same as for a forward.
-19xou|>> Bought at 100. Days: 102, 99, 104. Payments +2, −3, +5 = +4 = 104 − 100.
-t4yev|## Why the prices may differ
-xdu4o|A gain on futures can be invested at once, a loss must be financed.
-mqkcw|| Correlation of the futures price with rates | What is better for the long | Price |
-xprdi|| **Positive** | gains arrive when rates are high | futures > forward |
-vkkpk|| **Negative** | the reverse | futures < forward |
-kmver|| Zero, or rates are constant | no difference | equal |
-smutf|In practice the difference is small for short maturities.
-6r6v9|## Interest rate futures
-2vmfq|Quoted as $100-MRR$. A price of 96.50 → a rate of 3.50%. The rate **rises** → the price **falls**, so a borrower hedges with a **short**.
-kett3|>> 1 million for 3 months: BPV = 1,000,000×0.0001×0.25 = 25.
-4o3fo|A futures payoff is **linear**: 25 for every bp. An FRA payoff is discounted and therefore **convex**: the receiver gains more from a fall in rates than it loses from a rise. The difference is the **convexity bias**, noticeable for long maturities.
-fq281|!! A long interest rate futures position gains from a **fall** in rates, a long FRA (pay-fixed) from a **rise**. The signs are opposite.
-6xaya|**Central clearing** brings forwards closer to futures: OTC contracts now also have margin.
-yae8e|Interest rate futures :: f=100-(100\times MRR) :: price and rate move in opposite directions
-oriha|BPV :: Notional\times0.0001\times\tfrac{d}{360} :: money per 1 bp
-ryg04|Daily settlement :: a daily settlement of gains and losses
-m3g5x|Convexity bias :: the difference between futures and FRA caused by linear payoffs
-xo63c|Basis point value :: the change in value for a move of 1 bp
-fj5ed|> Everything has already been paid into the account.
-4z288|> Gains are reinvested at high rates.
-ywoe2|> A higher rate → a lower price → the short gains.
-z91ba|> 5 million × 0.0001 × 0.25.
-sdsph|> The timing of payments no longer matters.
-whyc2|> A linear payoff against a discounted one.
-s8tum|%% A swap is a bundle of forwards. The swap rate is computed with the same formula as the par rate.
-ckv5a|## A swap through forwards
-9ixv7|Swap = a series of FRAs with the **same** fixed rate. The separate FRAs have a nonzero value at the start (their “fair” rates differ), but the sum is **zero**. They are called **off-market forwards**.
-2o37v|Or through bonds: **receive-fixed** = buy a fixed-rate bond + sell an FRN.
-ovmpv|| Similar to | long bond | short bond |
 37eby|| Duration | positive | negative |
-um7su|| Gains when | rates **fall** | rates **rise** |
-5wh1h|The rate at which the value at the start is zero:
-xnqdf|>> Spot rates 2%, 3%, 4% → DF 0.9804; 0.9426; 0.8890. s₃ = 0.1110/2.8120 = 3.95%, the same as the par rate.
-rp74g|## Value later
-6q73a|For pay-fixed:
-ia3zz|$$V=PV(\text{expected floating})-PV(\text{fixed})$$
-0nd9p|Forward rates rose → pay-fixed has a gain.
-6kbem|**A simple recalculation**: some time later the new rate for the remaining years is 5% while we pay 4% on 10 million, 2 years are left, DF 0.952 and 0.907. V = 1%×10×(0.952 + 0.907) = 0.186 million.
-l9mz6|## Why
-rlozw|- A company: a floating loan → fixed. - A fund: change duration quickly without selling bonds. - A bank: match assets and liabilities.
-xsc75|**Swap and forward**: a forward has one settlement, a swap has several. Both have zero value at the start and oblige both sides.
-wrky9|!! With an upward-sloping curve a pay-fixed party first **pays** net and later **receives**. So its credit risk grows over time: the gain is at the end.
-q6ez2|**Other swaps**: equity (an index return against a rate), currency (notional amounts are exchanged too), commodity.
-slflz|Swap rate :: s_N=\frac{1-DF_N}{\sum DF_i} :: equals the par rate
-lhvzt|Value of pay-fixed :: PV_{float}-PV_{fixed} :: rises with interest rates
-iidb7|Par swap rate :: the fixed rate at which a swap is worth zero
-vfg2f|Off-market forward :: a forward with a nonzero initial value
-03wjw|Receive-fixed swap :: similar to a long bond
-zc5i8|> We receive more and pay the same.
-j52e7|> Receive-fixed behaves like a long bond.
-ak70s|> The separate values are not zero; the sum is zero.
-zxr3f|> The rate is chosen for exactly that purpose.
-4l6ed|> The short-term floating rate is below the fixed one.
-fu5c8|> The notionals are in different currencies and cannot be netted.
-bk3sk|%% Moneyness, time, six factors. The table of factors is almost a guaranteed question.
-nxdva|$$\text{Premium}=\text{Exercise value}+\text{Time value}$$
-3ek6f|Exercise (intrinsic) value: call $\max(0,S-X)$, put $\max(0,X-S)$; for a European option before maturity use $PV(X)$.
-ygnqj|**Time value** is largest at the money and melts toward maturity (**time decay**).
-m8cmb|>> S = 53, X = 50, the call costs 5: intrinsic 3, time value 2.
-z76rw|## Bounds
-47y9v|| | Minimum | Maximum |
-2u4wt|>> S = 60, X = 55, r = 4%, half a year: PV(X) = 53.93, the minimum of the call = 6.07.
-g0i32|**American** ≥ European. It does not pay to exercise a call early on a share **without dividends**: it is better to sell it. For a put deep in the money it sometimes pays.
 3iy3v|## Six factors
-zviyi|| What rises | Call | Put |
-bnxdu|| Asset price **S** | ↑ | ↓ |
-kcd0s|| Exercise price **X** | ↓ | ↑ |
-1sem0|| Time to maturity | ↑ | ↑ (rarely ↓ for a European put) |
-rlu4v|| Risk-free rate | ↑ | ↓ |
-i50ks|| Income on the asset (dividends) | ↓ | ↑ |
-vmud6|| Storage costs | ↑ | ↓ |
-7mmuq|Volatility helps **both**: the loss is limited to the premium while the gain is not.
-jcvho|!! The rate: a call is a “deferred purchase”, you pay X later. A higher rate → a lower PV(X) → a more valuable call. A put is a deferred sale, so it is the reverse.
-dlj2u|Replication: call ≈ part of a share + borrowing, and the part changes with the price. The deeper in the money, the closer to one.
-m8zf2|Lower bound of a call :: c_0\ge\max\left(0,S_0-X(1+r)^{-T}\right) :: European
-uhc3a|Lower bound of a put :: p_0\ge\max\left(0,X(1+r)^{-T}-S_0\right) :: European
-hens6|Premium :: \text{Exercise value}+\text{Time value} :: time value → 0 at maturity
-zxu8q|Moneyness :: the relationship between the asset price and the exercise price
-06eth|Exercise (intrinsic) value :: the payoff from immediate exercise
-r0llx|Time value :: the part of the premium above exercise value
-0pi22|Time decay :: the loss of value as time passes
-m1wto|> Intrinsic 2, the rest is time.
-n0pc2|> Losses are limited, the gain is not.
-5ni7i|> PV(X) becomes smaller.
-jvig5|> There is no point in buying at 70 what costs 64.
-kq9ov|> The share falls by the dividend, and the option holder does not receive it.
-6b3dl|> Less time is left for a move.
-er1vo|> By exercising you lose the time value.
-vd6ks|%% One equation from which everything follows. Remember it literally and rearrange the terms.
-7rykj|## Parity
-1fgcv|A **protective put** (share + put) and a **fiduciary call** (call + a risk-free bond paying X) give the same payoff: max(S, X).
-91tc4|| At maturity | Share + put | Call + bond |
-1pclh|Conditions: the same share, the **same** X and T, **European** options.
-03x2o|## Synthetic positions
-2atlm|| I want | I do |
-sf36t|| **Synthetic call** | S + p − PV(X): buy the share and the put, borrow |
-jxur7|| **Synthetic put** | c + PV(X) − S: buy the call, invest, sell the share |
-a5ssr|| **Covered call** | S − c = PV(X) − p: like a short put + a bond |
-uyqx1|!! The sign in front of an asset: plus means buy (long), minus means sell (short). Move it across the “=” and the sign changes.
-ok3h7|Compute both sides; buy the cheap one and sell the expensive one.
-he17w|>> S + p = 54.0; c + PV(X) = 54.6. Buy the share and the put, sell the call and borrow PV(X): 0.6 today without risk.
-fsfg5|A forward + a bond replaces the share: $S_0=\frac{F_0(T)}{(1+r)^T}$
-ir0py|When X = F₀(T), the call and the put cost **the same**.
-054od|## The value of a company as an option
-versr|Debt D (face value), assets V. Shareholders: $\max(0,V-D)$, a **long call** on the assets with X = D. Creditors: $\min(V,D)=D-\max(0,D-V)$, **risk-free debt minus a put**. Hence:
-8lyt5|The closer V is to D and the higher the volatility, the more the put is worth, that is, the higher the credit spread.
-ahy6m|Put–call parity :: S_0+p_0=c_0+\frac{X}{(1+r)^T} :: European, the same X and T
-l8wps|Put–call–forward :: c_0-p_0=\frac{F_0(T)-X}{(1+r)^T} :: a forward instead of the share
-u6lo8|A company :: V_0=c_0+PV(D)-p_0 :: equity is a call on the assets
-lweyw|Protective put :: a share plus a purchased put
-7uya3|Fiduciary call :: a call plus a risk-free bond with face value X
-ivbwe|Covered call :: a share minus a sold call
-scdlb|Synthetic position :: replicating an instrument with others
-ur3dc|> The last one is a protective put.
-04ctr|> They lose no more than they invested, and the growth is theirs.
-avkwz|> The numerator F − X is zero.
-6bhfy|> S + p = 32.50, c + PV(X) = 31.90. Buy the cheap side (the call and the bond) and sell the expensive one: 0.60 without risk.
-yoehb|> max(S, X) in both cases.
-kaagk|> If the assets are not enough, the creditor loses the difference.
-n6iyu|%% Three steps: u and d, risk-neutral probability, discounting. Actual probabilities are not needed.
-qg01m|## The setup
-s836e|One period later the price is either $S^u=uS_0$ or $S^d=dS_0$. Without arbitrage $d<1+r<u$.
-ecm1i|## Method 1: hedge ratio
-j50ll|Buy $h$ shares and sell 1 call so that the value of the portfolio does not depend on the outcome:
-0ar4k|The portfolio has no risk → it grows at r → we find c₀:
-9l3nh|>> S₀ = 100, u = 1.2, d = 0.9, X = 105, r = 5%. c^u = 15, c^d = 0. h = 15/30 = 0.5. Portfolio: 0.5×90 = 45 in both cases. c₀ = 50 − 45/1.05 = 7.14.
-rax8j|## Method 2: risk-neutral probability
-fnp6o|>> π = (1.05 − 0.9)/0.3 = 0.5. c₀ = (0.5×15)/1.05 = 7.14. The same.
-a7w3h|A put on the same data: p^u = 0, p^d = 15 → p₀ = 7.14. Check with parity: 100 + 7.14 = 7.14 + 105/1.05 = 107.14.
-krk2o|## What is important to understand
-ckede|- The **actual** probability of a rise and the share's expected return are **not** in the formula. The risk was removed by the hedge.
-3xeib|- **Volatility** enters through u and d: a wider spread makes the option more valuable.
-nnk8q|- π is not a forecast but a weight at which the share earns the risk-free rate on average.
-t9vpy|!! If the question gives you a “60% probability of a rise”, it is a trap. Compute π yourself.
-6shap|If the market price of the option is above the model price → sell the option and buy h shares. If it is below → the reverse.
-l5wah|Hedge ratio :: h=\frac{c^u-c^d}{S^u-S^d} :: shares per option; negative for a put
-83eq3|Risk-neutral probability :: \pi=\frac{1+r-d}{u-d} :: r is per period
-jbd8j|Option price :: c_0=\frac{\pi c^u+(1-\pi)c^d}{1+r} :: discounted at the risk-free rate
-mnsew|Hedge ratio :: the number of shares that makes a portfolio risk-free
-xjy2v|Risk-neutral probability :: a probability at which all assets grow at r
-jcbis|Up / down factor :: price multipliers for a rise and a fall
-nbszd|> It is already reflected in the share price.
-7ngal|> This is higher volatility.
-19zyq|> Sell what is expensive and hedge by buying shares.
-ly8xl|> The risk is removed through the probabilities.
+a8rla|%% The price of grain, the euro exchange rate or the interest rate on a loan can change and ruin your plans. A derivative is a contract that helps you pass this kind of risk to someone else. In the next lessons you will calculate the prices of such contracts. For that, you first need to know who pays whom under them, and when.
+8muy0|%+ explain what a derivative is and find the five main terms of a contract
+ubagc|%+ calculate how much each side gets at different prices at expiration
+8fz79|%+ tell a forward commitment from a contingent claim, and payoff from profit
+hl1mu|%+ tell cash settlement from physical delivery, and hedging from speculation
+h55qe|%+ compare exchange-traded derivatives with over-the-counter (OTC) ones
+942ej|%+ explain what a central counterparty changes and what risk remains
+jud4m|## Why a farmer and a mill sign a contract in advance
+a5t0k|A farmer will harvest wheat in September and is afraid that the price will fall by autumn. A mill will buy this wheat and is afraid that the price will rise. In April they signed the contract from the lesson [[ST10]]: in September the farmer will sell 100 tons at USD 200 a ton. Until September nobody pays or delivers anything. A contract like this is called a **forward**.
+80it4|In September the market will have its own price. It is called the **spot price**: the goods are handed over and paid for right away. The result of the contract in USD per ton:
+tcj7t|| Spot price in September | The farmer sells at 200 | The mill buys at 200 |
+b92ft|At a spot price of 170, the farmer sells for 200 what costs 170 on the market. The farmer gains USD $200-170=30$ a ton, or USD 3,000 on 100 tons. The mill loses the same amount: without the contract it would have bought at 170. At 230 it is the other way around. One side's gain equals the other side's loss.
+e7uw4|In return, both sides have known their price since April: USD 200, whatever the market does.
+z0om7|A **derivative** is a contract whose value depends on something else: a price, a rate or an event. This “something else” is called the **underlying**. Here the derivative is the contract, and the underlying is the wheat.
+ec1dj|## The five terms of any contract
+wwozd|The contract between the farmer and the mill has five main terms. Every other derivative has the same five.
+0b262|| Term | What it means | The farmer and the mill |
+8qd54|| **Underlying** | what the value depends on | wheat |
+i9jug|| **Contract size** | how much of the underlying the contract covers | 100 tons |
+utl8o|| **Price** | the price at which the trade will be made | USD 200 a ton (the **forward price**) |
+40yji|| **Maturity** (expiration) | when the contract ends | September 15 |
+trcnl|| **Settlement** | how the two sides will settle up | the farmer will deliver the grain |
+fg6yk|The size can also be an amount of money. This is the **notional principal**. Often it never changes hands and is only used to calculate interest.
+yohzo|The side that buys under a forward holds a **long** position and gains when the price rises. This is the mill. The side that sells is **short** and gains when the price falls. This is the farmer. Unlike a short position in a stock, nothing has to be borrowed here.
+i6jf5|The price of a contract and its value are two different numbers. The price, USD 200, is written in the contract and does not change. The **value** shows how much the contract itself is worth today. When a forward is signed, its value is usually zero, so nobody pays anybody. If wheat becomes more expensive, a contract to buy it at 200 becomes valuable: its value is positive for the mill and negative for the farmer (see the lesson [[DE5]]).
+9e5m2|## What can be an underlying
+t9c02|The underlying does not have to be a physical thing. It is enough that a payment can be calculated from it.
+5b2tw|| Class | Underlying | Who needs the contract |
+l1fq8|| Equities | a stock, a stock index | an owner of stocks |
+zvl5y|| Fixed income | a bond, a market interest rate | a borrower with a floating rate |
+fovmn|| Currencies | the exchange rate of the euro against the dollar | an exporter with revenue in euros |
+ew2nz|| Commodities | oil, gold (hard), grain, livestock (soft) | an airline that needs fuel |
+q8th2|| Credit | the risk that a borrower will not pay | a bank that makes loans |
+vacoo|| Other | weather, cryptocurrency | a ski resort with no snow |
+t5la7|For credit risk there is the **credit default swap (CDS)**. A bank makes regular payments to a protection seller. In return, the seller covers the bank's loss if the borrower (the **reference issuer**) has a **credit event**, for example a bankruptcy. The underlying here is the borrower's credit risk, not the price of its stock.
+9fveh|A derivative can also be part of another security. The issuer's right to repay a callable bond early (see the lesson [[FI2]]) is an **embedded derivative**. It cannot be sold separately from the bond.
+agner|## Deliver the goods or pay the difference
+rq5zd|There are two ways to settle a contract.
+m4oly|- **Physical delivery** (settlement in kind). The farmer brings 100 tons, and the mill pays USD 20,000.
+tjb75|- **Cash settlement**. Nobody delivers any grain. The contract price is compared with the spot price, and the losing side pays the difference.
+dqc2c|>> The spot price is USD 170. The mill pays the farmer USD 30 a ton. The farmer sells the grain on the market at 170 and ends up with 200 in total.
+pntry|>> The mill has paid 30 to the farmer and 170 for grain on the market: also 200.
+ul5jm|The result is the same as with delivery. Cash settlement is needed when the underlying cannot be delivered: a stock index, an interest rate, the weather.
+9n4qu|!! Cash settlement does not mean “cash in exchange for goods.” Only the net difference is paid.
+cjpun|?? In September the spot price is USD 245, and the contract is settled in cash. Who pays whom, and at what price has the farmer sold the grain in the end?
+76too|=> The market price is above 200, so the mill has gained. The farmer pays it USD $245-200=45$ a ton, or USD 4,500 on 100 tons.
+01pot|=> The farmer sells the grain on the market at 245. Take away the 45, and 200 is left.
+ioocu|## When both sides are bound
+s1lg2|At a spot price of 170, the mill would rather buy on the market, but it cannot walk away from the contract. At 230, the farmer cannot walk away. A contract that both sides must carry out is called a **forward commitment**. There are three of them.
+2eepf|- A **forward** is a private agreement to make a trade in the future at a price set today.
+8w1g4|- A **futures** contract is the same kind of trade, but on an exchange. The terms are standardized, and gains and losses are paid every day.
+l7vh8|- A **swap** is an exchange of payments on a schedule.
+w6kyr|Who needs a swap? For example, a company that pays a market rate on its loan and is afraid that the rate will rise. Every year the company pays a bank 4% of a notional principal of USD 10 million, and the bank pays the company the market rate. Only the difference changes hands. The result of the swap for one year in USD:
+026xa|| Market rate | Company | Bank |
+mhqej|Whatever the market rate is, the loan together with the swap costs the company 4%.
+4jyp2|There is usually nothing to pay for entering a forward, a futures contract or a swap. On an exchange, the two sides only put up a deposit, called margin.
+v6dm8|## An option: one side has a right, the other has an obligation
+luk5p|An investor owns a stock worth USD 50. The investor is afraid of a fall but wants to keep any rise. A forward will not do: it would force the investor to sell at 50 even if the price were 60. So the investor buys an **option**: the right to sell the stock in six months at 50. For this right, the investor pays the seller USD 3 up front. This is the **premium**.
+p19nz|Six months later the stock is worth 40, and the investor sells it at 50. The option has brought in USD 10. This is the **payoff**. Subtract the premium, and USD $10-3=7$ is left. This is the **profit**. At a price of 60 the option is not needed: the payoff is 0 and the premium is lost, but the stock itself has gained 10. The result on the option alone:
+l48y5|| Stock price at expiration | Buyer's payoff | Buyer's profit | Seller's profit |
+9bz0m|The right to sell, as here, is called a **put**, and the right to buy is called a **call**. The buyer decides, and the seller has to comply.
+tkglk|A contract that pays only if a condition is met is called a **contingent claim**. Options and CDS are contingent claims: without a credit event, the protection seller owes nothing.
+6vuss|?? Forward commitment or contingent claim: an oil futures contract, the right to buy a stock at 80, a swap, a CDS?
+yflti|=> The futures contract and the swap are forward commitments: both sides are bound.
+xe6w0|=> The right to buy a stock (this is a call) and the CDS are contingent claims: the seller pays only if a condition is met.
+v18ru|## Who hedges and who speculates
+m7c2v|The contract is the same, but people use it for different purposes.
+7a9ch|- **Hedging**: the risk is already there, and the contract reduces it. A fall in the price hurts the farmer, so the farmer sells a forward.
+xxrwp|- **Speculation**: there was no risk before, and it is taken on to make a profit. A trader with no grain and no mill buys a forward, expecting the price to rise.
+5kvdx|- **Arbitrage**: the same thing is bought at a lower price and sold at a higher one at the same moment, without risk (see the lesson [[DE4]]).
+kop09|?? Two funds have sold stock index futures. The first one owns stocks, the second one does not. Which of them is hedging?
+q7gkj|=> The first one: a fall in the market would hurt its stocks, and the short futures position would cover part of the loss.
+r5uxz|=> The second fund had no risk until it sold the futures. This is speculation.
+vs0qy|## Exchange or OTC: where the contract is made
+9pshj|An **exchange-traded derivative (ETD)** trades on an exchange. The exchange sets the size, the date and the quality of the goods, and the two sides agree only on the price and the number of contracts. The terms are the same for everyone, so there are many buyers and sellers.
+46xh1|**Over-the-counter (OTC)** is the market outside exchanges, where the two sides deal with each other directly. Usually they are a company or a fund (the **end user**) and a bank acting as a dealer (the **market maker**). The dealer earns the difference between its buying price and its selling price.
+h06jo|| | Exchange (ETD) | OTC |
+gl7q6|| Terms | standardized | customized for the client |
+8rjup|| The other side | the **clearinghouse**, which handles payments for the exchange | a dealer |
+wa2uo|| Trade prices | visible to everyone (transparent) | visible to few |
+wc7uf|| Getting out early | easy | harder |
+6c1zr|| The deposit (**margin**) | required, recalculated every day | as the two sides agree |
+0ny8n|| The risk of not being paid | very small | exists |
+fw53l|?? An exporter will receive EUR 3,730,000 on October 17 and wants to sell this money for dollars in advance. The exchange has contracts for EUR 125,000 each, with dates in September and December. Which market suits the exporter?
+pp982|=> OTC: a bank will sign a forward for exactly this amount and date. In return, the exporter takes the risk that the bank will not pay.
+tombq|=> On the exchange it would take $3730000/125000=29.84$ contracts, and the date would be wrong.
+5cwyc|## What a central counterparty does
+fbecb|Your contract has gained value, but the other side (your **counterparty**) has gone bankrupt and does not pay. This is **counterparty credit risk**. The larger the amount and the longer the term, the larger the debt that can build up.
+rz76o|On an exchange, the clearinghouse protects you from this. It becomes the other side of every trade, and every day it moves the loss from the loser's margin to the winner's account. An OTC contract may have no such intermediary. Then the two sides agree on **collateral** themselves: the losing side hands it over to the winning side. If one side goes bankrupt, only the loss of the last few days is not covered.
+9uvm9|After the 2008 crisis, regulators in many countries required financial firms to pass standard OTC swaps through the same kind of intermediary, a **central counterparty** (CCP). This is **central clearing**.
+pp47b|1. Banks A and B agree on a swap on an electronic platform (in the US, a swap execution facility, or SEF).
+4hxz1|2. The CCP receives the details of the trade and replaces one contract with two: one with A and one with B. It is now the seller for the buyer and the buyer for the seller. This is **novation**.
+erpkd|If B goes bankrupt, the CCP will pay A. To be able to do this, it takes margin from both sides in advance. The CCP also offsets debts that run in opposite directions: if you owe USD 5 million and are owed 4 million, you pay 1 million. This is **netting**.
+e51re|The risk has not disappeared. It is gathered in one place: if the CCP fails, the whole market will suffer. This is **systemic risk**.
+5395i|!! **Clearing** means checking the trade, recording it and taking margin. **Settlement** is the payment or delivery itself. After clearing, a swap is still an OTC contract: only the other side has changed.
+xjgfc|Underlying :: what the value of a derivative depends on
+9w6li|Notional principal :: the amount from which the payments are calculated
+ebn78|Contingent claim :: a contract that pays only if a condition is met: an option or a CDS
+x78xr|Central counterparty :: an intermediary that becomes the other side for every participant and guarantees payment
+rsril|Novation :: replacing one contract between two sides with two contracts with the CCP
+8xf6n|Forward commitment :: a contract that both sides must carry out: a forward, a futures contract or a swap
+d9t0u|Spot price :: the price at which goods are sold with immediate payment and delivery
+5lmaa|Cash settlement :: settlement in which only the net difference is paid, without the asset itself
+wy3u2|Embedded derivative :: a derivative inside another security, for example the right to repay a bond early
+md725|Hedging :: a trade that reduces a risk you already have
+5iokg|Exchange-traded derivative (ETD) :: a contract traded on an exchange: the terms are standardized, and margin is recalculated every day
+4llcd|Over-the-counter (OTC) :: a market where the two sides deal directly, without an exchange
+13fh8|Counterparty credit risk :: the risk that the other side of the contract will not pay
+oatko|Netting :: offsetting opposite debts so that only the difference is paid
+r1wgj|- A derivative is a contract whose value depends on an underlying. One side's gain equals the other side's loss.
+9c5vl|- In a forward, the long side gains when the underlying rises, and the short side gains when it falls.
+z1p7z|- The price of a forward is written in the contract and does not change. Its value is usually zero at the start and then changes with the market.
+8p08b|- A forward commitment binds both sides: forward, futures, swap. A contingent claim pays only if a condition is met: option, CDS.
+cslcx|- The payoff of an option is what it pays at the end. The buyer's profit is the payoff minus the premium.
+xyr4a|- In cash settlement, only the net difference is paid, and the asset itself stays with its owner.
+ua3qq|- ETD: standardized terms, open prices, margin recalculated every day. OTC: terms made for the client, and counterparty risk.
+8umjm|- After novation, the CCP is the other side for both parties. Counterparty risk is smaller, but it is gathered in one place.
+v5z2e|> A put gives its buyer a right: there is a payoff only if the price falls below the exercise price. In a futures contract or a swap, both sides must perform at any price, so these are forward commitments.
+zsjop|> In the OTC market, the two sides choose the amount, the date and the asset themselves. Open prices and a low risk of not being paid are advantages of an exchange: its terms are standardized, and margin is recalculated every day.
+kemfl|> One contract is replaced with two, and the CCP becomes the other side for every participant. Netting is the offsetting of opposite debts, and settlement in kind is the delivery of the asset itself.
+2jz04|> The farmer already has a risk: the crop may lose value. Selling futures reduces this risk. A speculator would take on a risk that was not there before, and an arbitrageur would earn a riskless profit on the difference between two prices.
+3j7sx|> All trades depend on one intermediary: if it fails, the whole market will suffer. The risk of any single counterparty goes down with clearing, not up, and margin becomes mandatory.
+qmmrn|> The contract price is compared with the market price, and only the difference is paid. An asset is exchanged for cash in physical delivery. In cash settlement, nobody pays the notional amount.
+kicgv|> In a forward, a futures contract or a swap, both sides are bound. A premium at the start and a payoff only if a condition is met are features of contingent claims, such as an option.
+adhci|> The exchange itself sets the terms and recalculates margin every day. Hidden terms and a maturity agreed between two parties are found only in the OTC market.
+vg99p|> The mill has to buy at 210 what costs 195 on the market, so it loses USD 15 a ton: 15 × 50 = 750. It would receive 750 if the price had risen to 225. The amount of 10,500 is the full price of the grain in physical delivery.
+pvyr1|%% A farmer, a borrower, an investor and a bank protect themselves from different risks, and each of them needs a different contract. After this lesson you will be able to calculate what each side gets under a forward, a futures contract, a swap, an option and a CDS, and to choose the right contract for the task.
+e1a2c|%+ calculate the payoff of a forward for the long and the short side
+dknoc|%+ keep the account of a futures position: the daily result and the deposit after a margin call
+9fk7c|%+ calculate the net payment on an interest rate swap
+cmg9x|%+ calculate the payoff, the profit and the breakeven price for the buyer and the seller of a call and a put
+6hr0g|%+ explain who pays whom under a CDS and who gains when the spread widens
+ak3tv|%+ compare a forward with an option and choose a contract for the task
+anenn|## Forward: the payoff in letters
+7mlg1|In the lesson [[DE1]] the farmer sold wheat to the mill at USD 200 a ton for delivery in September. To calculate the result at any price and for any goods, let's replace the numbers with letters.
+idapq|- $T$ is the day when the contract ends: September 15.
+h0amr|- $F_0(T)$ is the forward price. It was set today, on day 0, for a trade on day $T$: USD 200.
+9yv88|- $S_T$ is the spot price on day $T$. Today nobody knows it.
+5b2q7|The long side has to buy for $F_0(T)$ what is worth $S_T$ at the end. Its payoff is:
+b2fp2|The short side gets the same amount with the opposite sign: $F_0(T)-S_T$. The higher $S_T$ is, the more the long side gains and the short side loses.
+8zh57|>> In September wheat costs USD 212. The payoff of the mill (long) is USD $212-200=12$ a ton, and the payoff of the farmer (short) is −USD 12.
+fbrsf|There is nothing to pay for entering a forward, so here the payoff is also the profit.
+c4z8o|?? A fund sold a forward on a stock at USD 85. At expiration the stock is worth USD 91. How much will each side receive or pay?
+ukeu2|=> The fund sold, so it is short: USD $F_0(T)-S_T=85-91=-6$. It pays USD 6 for each share.
+vzjyd|=> The buyer (long) receives this USD 6: $91-85=6$.
+b8uto|## Futures: the result is paid every day
+ix0i5|A forward is settled once, at the end. If the losing side has gone bankrupt by then, there is nobody to pay. An exchange does not wait that long. At the end of every day it announces the **settlement price** and immediately moves the day's gain from the loser's account to the winner's account. This is called **mark to market**, or daily settlement.
+aagel|Suppose that instead of a forward the farmer sold two **futures** contracts of 50 tons each at USD 200 a ton. The farmer put the **initial margin** into the account: USD 500 per contract, USD 1,000 in total. This is not a price paid for the contract. The money still belongs to the farmer, and losses are covered from it.
+z6wx7|The farmer is short, so a rise in the price hurts. If the price goes up by USD 2, the farmer loses USD 200 on 100 tons. The farmer's account over three days, in USD:
+qipkw|| Day | Settlement price | Result of the day | Deposit | In the account |
+wwk5m|The result over three days is USD $-200-200+500=100$. A forward ending on the third day would have given the same: $(200-199)\times100=100$. The difference is when the money is paid: with futures, money left the account on the very first day.
+l1epa|The next section explains where the deposit of USD 400 on the second day comes from.
+anqkd|## Margin call: how much to add
+e9005|Margin has a lower limit, the **maintenance margin**. Here it is USD 350 per contract, or USD 700 for two. On the second day, USD $800-200=600$ is left in the account, less than the limit. The farmer gets a **margin call**, a demand to add money.
+gj832|You have to bring the account back to the initial margin, not just to the limit: USD $1000-600=400$. This deposit is called the **variation margin**. If you do not pay it in time, your position will be closed. Anything above the initial margin can be taken out: on the third day this is USD 500.
+bn022|!! A common mistake is to add USD 100, just enough to reach the limit of 700. The maintenance margin tells you when to pay. The initial margin tells you what level to reach.
+yhzah|For stocks bought with borrowed money (see the lesson [[EQ3]]), the limit is a percentage of the value of the stocks. For futures, it is an amount of money per contract.
+u13dk|Many exchanges also have **price limits**: within one day the price cannot move away from yesterday's settlement price by more than a set amount.
+7vvor|?? A mill bought one futures contract for 100 tons at USD 200. The initial margin is USD 1,200, and the maintenance margin is USD 900. In one day the settlement price fell to USD 196. How much must the mill add?
+7c780|=> The mill is long, so a fall hurts it: USD $(196-200)\times100=-400$. The account now holds USD $1200-400=800$.
+wpicl|=> This is below the limit of 900. The mill has to bring the account back to the initial margin: USD $1200-800=400$.
+96pvb|## Swap: payments on a schedule
+unh14|The company from the lesson [[DE1]] has borrowed USD 10 million at a market rate and is afraid that the rate will rise. It enters into an **interest rate swap** with a bank for several years. Now let the two sides pay every six months: the company pays the bank 4% a year, and the bank pays the company **MRR**, the market reference rate (see the lesson [[FI8]]). MRR for each period is known at its start, but the payment is made at its end.
+altmi|The notional principal of USD 10 million does not change hands, because the two amounts would be the same. The interest payments are netted, and only the side that owes more pays:
+v3ra7|$N$ is the notional principal, $s$ is the fixed rate of the swap, and $t$ is the fraction of the year (here $180/360=0.5$). If the result is positive, the company receives this amount. If it is negative, the company pays it. The higher MRR is, the more the company receives, and the more interest it pays on the loan itself.
+musqh|>> MRR for the six months is 5%: USD $10\times(0.05-0.04)\times0.5=0.05$ million. The bank pays the company USD 50,000.
+b66s4|?? For the next six months MRR is 3.5%. Who pays whom under the swap? How much do the loan and the swap cost the company together?
+3hxfj|=> MRR is below 4%, so the company pays: USD $10\times(0.035-0.04)\times0.5=-0.025$ million, that is, USD 25,000.
+sn26d|=> On the loan it pays USD $10\times0.035\times0.5=0.175$ million. Together with the swap this makes USD 200,000, the same 4% a year.
+98a2e|## Call: the right to buy
+r2m3k|A stock costs USD 50. An investor expects the price to rise but does not want to lose much if it falls. The investor buys a **call option**: the right to buy the stock in six months for USD 50. This price is called the **exercise price** (or strike price) and is written as $X$. For this right, the investor pays the seller a **premium** up front: $c_0=5$ dollars.
+89nfq|Six months later the buyer decides whether to exercise the option. The result per share, in USD:
+1slmj|| Stock price $S_T$ | Buyer's payoff | Buyer's profit | Seller's profit |
+k0l7s|At a price of 40, the right to buy at 50 is of no use. At 62, the buyer gets for 50 what is worth 62.
+rq75x|Here $\max$ means “the larger of the two numbers.” Nobody exercises an option that would bring a loss, so the payoff is never below zero. On the exam it is also called the value at expiration and written as $c_T$, or $p_T$ for a put.
+x61c7|The profit is zero at a price of $X+c_0=55$. This is the **breakeven** price. The higher the stock price, the larger the profit, and there is no limit to it.
+mq054|!! At 52 the option is exercised even though the profit is negative. The premium is already spent: you lose USD 3 if you exercise and 5 if you do not.
+knjhr|A **European option** can be exercised only on the last day, and an **American option** on any day until expiration. The names have nothing to do with geography.
+thpok|## Put: the right to sell
+fj1cr|A **put option** is the right to sell at a price of $X$. It brings in money when the price falls. Take a put on the same stock with $X=50$ and a premium of $p_0=5$ dollars.
+ebji9|Here the breakeven price is below the exercise price: $X-p_0=45$. A stock price cannot fall below zero. So the buyer of the put can earn no more than USD $50-5=45$, and the seller can lose no more than 45.
+dljpn|?? You sold a call with $X=80$ for a premium of USD 4. At expiration the stock is worth USD 90. How much have you gained or lost? At what price would the result have been zero?
+ewe50|=> The buyer will exercise the call, and you will have to sell for 80 what is worth 90. You lose USD 10 on this but keep the premium of 4: USD $4-(90-80)=-6$.
+v12du|=> The result is zero at USD $80+4=84$. The breakeven price is the same for the buyer and the seller.
+yu46s|## Four positions side by side
+w2cf1|The results for $X=50$ and a premium of USD 5. Long means that the option was bought, and short means that it was sold.
+zgb73|| Position | You expect the price | Max. profit | Max. loss | Breakeven |
+2rtgc|| **Long call** | to rise | unlimited | 5 | 55 |
+l8c3u|| **Short call** | not to rise | 5 | unlimited | 55 |
+f3ejo|| **Long put** | to fall | 45 | 5 | 45 |
+s3c2a|| **Short put** | not to fall | 5 | 45 | 45 |
+yf1az|A rise in the price helps a long call and a short put. A fall helps a long put and a short call.
+gdb65|!! A long put is a bet that the price will fall. Here the word long is about the option: it was bought. It says nothing about the stock.
+u2s4f|## CDS: protection against default
+l1qcb|A bank has lent a company USD 20 million and is afraid that the company will not repay the debt. The bank buys a **credit default swap (CDS)** on this company. It is the most widely used credit derivative. The bank is the protection buyer: every year it pays the protection seller the **CDS spread**, here 1% of 20 million, that is, USD 200,000.
+u9hce|As long as the company pays its debts, the seller simply receives the spread. If a credit event happens, the bank stops paying, and the seller covers the bank's loss: the notional principal multiplied by LGD (see the lesson [[FI14]]).
+3v6hj|>> The bank got back 40% of the debt, so LGD is 60%. The protection seller pays USD $20\times0.60=12$ million.
+xhyha|The value of a CDS changes even without a default. The company is now doing worse, and new protection already costs 1.5% a year. Under its old contract the bank pays 1%, so its CDS has become more valuable:
+3hayf|This is USD 0.45 million. Here $\Delta s$ is the rise in the spread (0.5%), $N$ is the notional principal, and $ModDur$ is the duration of the CDS (see the lesson [[FI11]]), in this case 4.5. The more the spread has risen and the longer the term, the larger the bank's gain.
+59b65|A wider spread is good for the protection buyer, and a narrower one is good for the seller. The buyer is in a position similar to that of someone who has sold the company's bond short. On the exam the buyer's position is called short credit risk, and the seller's position is called long credit risk.
+wnxdb|## Forward or option: which to choose
+dwftf|In April the farmer can do nothing, sell a forward at USD 200, or buy a put with $X=200$ for USD 10. This is what the farmer will get per ton in September:
+1einf|| Spot price | No contract | Forward | Put |
+pq7gk|The forward costs nothing at the start and removes the whole risk, but the farmer gets nothing from a rise in the price either. The put guarantees USD 190 and leaves the farmer the gain from a rise, but it costs USD 10 whatever happens.
+9ebxv|| Who is bound | both sides | only the seller |
+xjg6f|| Payment at the start | usually none | a premium; for a CDS, the spread is paid every year |
+37fli|| The buyer's loss | can be large | no more than the premium |
+xf2cf|The side that bought a forward at 200 will receive USD 30 at a spot price of 230 and pay 30 at a spot price of 170. A payoff like this is called **symmetric**. At the same prices, a call with $X=200$ will pay 30 and 0. This payoff is **asymmetric**.
+4qihg|?? A mill is choosing between buying a forward at USD 200 and buying a call with $X=200$ for USD 10. At what spot price will the call turn out better?
+053dr|=> At 185: the forward gives $185-200=-15$, the call gives −10. The call is better. At 195: the forward gives −5, the call gives −10. The forward is better.
+hqeui|=> They are equal where the loss on the forward equals the premium: USD $200-10=190$. Below 190 the call is better, above it the forward is.
+r2g6g|Long forward payoff :: S_T-F_0(T) :: $S_T$ is the spot price at expiration, $F_0(T)$ is the forward price. The short side has the opposite sign
+ipyqz|Long call profit :: \max(0,S_T-X)-c_0 :: breakeven $X+c_0$; the seller has the opposite sign
+y84ug|Long put profit :: \max(0,X-S_T)-p_0 :: breakeven $X-p_0$; the seller has the opposite sign
+jfawj|CDS :: \Delta s\times N\times ModDur :: the protection buyer's gain if the spread has risen by $\Delta s$
+ej2i6|Net payment on a swap :: N\,(MRR-s)\,t :: received by the side that pays the fixed rate $s$; $t$ is the fraction of the year
+6rzwp|Mark to market :: calculating and paying the gains and losses on a futures contract every day
+kpttk|Maintenance margin :: the lower limit of margin: below it there is a margin call, and the account must be brought back to the initial margin
+yltbz|Premium :: the price of an option, paid to the seller up front
+pch54|Exercise price :: the price at which an option gives the right to buy or sell
+uqece|Credit default swap :: protection against default: the buyer pays a spread, and the seller covers the loss
+9muhg|Settlement price :: the price of the day that the exchange uses to calculate gains and losses
+hen64|Variation margin :: the money added to the account after a margin call
+5kky1|Price limits :: how far a futures price is allowed to move within one day
+2b2hu|Call option :: the right to buy an asset at the exercise price
+42i4g|Put option :: the right to sell an asset at the exercise price
+kuwol|European option :: an option that can be exercised only on the last day
+eatkq|American option :: an option that can be exercised on any day until expiration
+1r6gu|CDS spread :: the price of protection as a percentage of the notional principal per year
+7u287|- The payoff of a forward is $S_T-F_0(T)$ for the long side and $F_0(T)-S_T$ for the short side.
+sful5|- Futures are settled every day. If the account falls below the maintenance margin, it must be brought back to the initial margin.
+kf49d|- In an interest rate swap, only the difference between the rates is paid. The notional principal does not change hands.
+66c95|- The payoff of a call is $\max(0,S_T-X)$, and the payoff of a put is $\max(0,X-S_T)$. The buyer's profit is the payoff minus the premium.
+daro5|- An option is exercised when its payoff is above zero, even if the profit is negative.
+btve5|- The buyer of an option loses no more than the premium. The loss of a call seller is unlimited, and the loss of a put seller is no more than $X-p_0$.
+wup2a|- The buyer of a CDS pays the spread and gains when the spread widens.
+m10k8|- A forward removes both the loss and the gain. An option removes only the loss, but it costs a premium.
+dnsc7|> It makes sense to exercise: the payoff is 63 − 60 = 3. But the option cost 5, so the profit is 3 − 5 = −2. The number 3 is the payoff without the premium, and −5 would be the result if the option were not exercised.
+5v0ly|> The account is below the limit of 4,500, and it always has to be brought back to the initial level: 6,000 − 4,000 = 2,000. You get 500 if you stop at the limit, and 1,500 is the difference between the two levels.
+5jevu|> The worst case for the seller is an asset that becomes worthless: the seller buys for 40 what is worth 0 but keeps the premium of 3: 40 − 3 = 37. It is the seller of a call who has an unlimited loss, because a price can rise without limit.
+ilqbn|> The floating rate received under the swap cancels out the floating interest on the loan, and only the fixed payment is left. If the company received fixed and paid floating, it would pay the floating rate twice.
+lpb0n|> New protection has become more expensive, but the buyer keeps paying the old, lower spread, so the buyer's contract is worth more. For the seller, the same change is a loss. There is no need to wait for a default: the value of a CDS changes together with the spread.
+md5nb|> The short side sells for 75 what is worth 72 on the market: 75 − 72 = 3. The other side, the long, gets −3: it overpays by the same 3.
+ae6sm|> If the price rises, the buyer of the put will not exercise it, and the seller keeps the whole premium. The seller of a call loses when the price rises, because the asset has to be sold below the market price. A long put earns money only when the price falls.
+w0wun|> The premium of 6 is recovered when the payoff 80 − S equals 6, that is, at a price of 74. The number 86 is the breakeven price for a call, where the premium is added. At 80 the payoff is zero, and the whole premium is lost.
+35p7k|> A put gives the right to sell at the exercise price. If the price rises, the farmer will not exercise the put and will sell the grain for more. A forward would also fix the price, but the gain from a rise would go to the buyer. A sold call does not give a minimum price: it only brings in the premium.
+5z763|%% The same futures contract can help a fund get through a market fall and can ruin a speculator. After this lesson you will be able to read about a situation, name the benefit or the risk, and say why a company uses a derivative and why an investor does.
+lvdef|%+ name the four benefits of derivatives and give an example of each
+08kd5|%+ calculate how a small margin deposit magnifies gains and losses
+uidbm|%+ tell basis risk and liquidity risk from counterparty risk and systemic risk
+a5j6w|%+ identify the type of hedge accounting from the description of a deal
+us8kp|%+ compare why companies use derivatives and why investors do
+vw00q|## Pass on the risk, keep the asset
+rexe6|A fund holds stocks worth USD 50 million. The manager expects the market to fall in the next two months but does not want to sell the stocks: that means commissions, tax on the gain and lost dividends. Instead, the manager sells stock index futures worth USD 20 million. The result in USD million, if the fund's stocks move together with the market:
+5c2qj|| Market | Stocks | Futures (short) | Together |
+dcj2m|The fund loses and gains as if it held stocks worth USD 30 million. The stocks themselves were never sold. The risk on 20 million now belongs to whoever bought the futures.
+dyyqy|This is the first benefit: risk can be separated from an asset and passed to someone who is willing to bear it. On the exam it is called risk allocation, transfer, and management.
+f855b|## What derivative prices tell you
+rxa4g|Tomorrow a court will settle a dispute between a company and its competitor. The stock price has not changed, but in a week the option premium has risen from USD 3 to 5. Buyers pay more because they expect a sharp move.
+2rfuf|The more the price of an asset can change, the higher the option premium. So from the premium you can work out what volatility (see the lesson [[ST14]]) the market expects. This is called **implied volatility**. It shows the size of the expected move, not its direction: the stock may rise or fall.
+14ovo|In a similar way, interest rate futures show which central bank decision is already built into market prices.
+ik8ri|The second benefit is **information discovery**: derivative prices reveal what the market expects.
+whpy9|## Cheaper and faster than buying the asset itself
+h709i|An investor wants to put USD 1 million into an index of 500 stocks. One way is to buy all 500 and pay a commission on each. Another way is to buy index futures in a single trade. The third benefit is **operational advantages**, which make trading itself easier:
+pwa4s|- lower costs: one trade instead of hundreds, and no goods to transport or store;
+1iprl|- less money at the start: only margin instead of USD 1 million;
+w8pp2|- easier short positions: there is no need to look for someone who will lend you the stocks;
+v3ojs|- higher liquidity: index futures are traded more actively than many of the stocks in the index.
+3zykr|The fourth benefit is **market efficiency**. As soon as the futures price gets out of line with the price of the asset, arbitrageurs buy whichever is cheap and sell whichever is expensive (see the lesson [[DE4]]). The gap disappears, and prices reflect news faster.
+38sky|?? A fund thinks that a stock is overpriced, but there is nobody to borrow it from for a short sale. What would you suggest, and which benefit is this?
+9slo7|=> Sell a futures contract on this stock or buy a put: both gain from a fall in the price.
+wfp52|=> This is an operational advantage: a derivative gives you a short position without borrowing the stock.
+m9evu|## A small margin deposit magnifies gains and losses
+kfdip|A trader bought futures worth USD 1 million. The margin is 5%, so the trader deposited USD 50,000. But the gains and losses are calculated on the full million:
+y1y6v|| Price change | Result, USD | In % of the margin |
+d7l1k|This is **implicit leverage**: the trader has not borrowed any money, but the effect is the same as with a loan. The result as a percentage of the margin is the price change divided by the margin percentage: $-8\%/5\%=-160\%$. The smaller the margin, the larger both the gain and the loss. That is why it is easy to speculate with derivatives: a small amount of money lets you take on a large risk. This is the first of their risks.
+nnkn1|!! Margin is not the limit of your loss. At −8% the trader loses the whole USD 50,000 and owes another 30,000.
+utvbx|?? The margin is 4% of the contract amount, and the price has fallen by 3%. What part of the margin has the buyer lost?
+7a6ow|=> $-3\%/4\%=-75\%$. Let's check with USD 100,000: the margin is 4,000 and the loss is 3,000, which is 75% of the margin.
+1rz6l|## Basis risk: the hedge does not move like the asset
+3lgno|A farmer protected the crop by selling futures at USD 200 a ton. But the wheat traded on the exchange is of a different grade, and the farmer's own grain is bought in a local port at a price of its own. What happened from April to September, in USD per ton:
+lq9ah|| | April | September | Change |
+4oak0|| Price in the local port | 195 | 160 | −35 |
+m82s9|| Futures | 200 | 170 | −30 |
+mpl65|The grain was sold for 160, and the futures brought in 30, which makes USD 190. Full protection would have given 195. The farmer is USD 5 short of that because the two prices fell by different amounts.
+vfdht|The difference between the spot price and the futures price is called the basis. The risk that it will change is **basis risk**. It appears when the hedge differs from the asset in grade, place or date.
+3aa8y|## Liquidity risk: cash is needed before the gain arrives
+s9irp|In July, wheat futures rose from USD 200 to 230. The farmer sold futures on 100 tons and has already paid USD 3,000. The crop has gained about the same amount in value, but the money for the grain will come only in September.
+7ln1g|If the farmer cannot find USD 3,000 now, the position will be closed, and the farmer will be left without protection. This is **liquidity risk**: the hedge is right, but there is no cash for a margin payment. In other topics the same words mean a different risk: an asset cannot be sold quickly without a large discount.
+4jly4|?? An airline is afraid that jet fuel will become more expensive, so it bought oil futures. Oil fell by 10%, but jet fuel fell by only 4%. Which two risks can you see here?
+99kj6|=> Basis risk: the loss on oil is 10%, but the fuel became only 4% cheaper. The hedge and the asset moved apart.
+z9ynv|=> Liquidity risk: the loss on the futures is paid right away, but the savings on jet fuel are spread over months.
+7pujn|## The risk of the other side and of the whole system
+zjk6u|There are three more risks that the exam asks about.
+eugr0|| Risk | What it is | Where it is greater |
+jt6e2|| **Counterparty credit risk** | the other side will not pay you your gain | OTC contracts without daily collateral |
+tmask|| **Lack of transparency** | with a complex contract, it is not clear how much you can lose | a derivative inside another security |
+t8agr|| **Systemic risk** | the problems of one large participant spread to the others | many participants hold the same positions with high leverage |
+tdwyd|To reduce systemic risk, regulators introduced central clearing and mandatory margin (see the lesson [[DE1]]).
+1a5qe|!! A derivative does not destroy risk. It passes the risk to someone who has agreed to take it.
+rd075|## A company: protect the business without spoiling the reports
+www3l|A company, or **issuer**, protects what it needs to do business: revenue in a foreign currency, interest on its debt, the price of raw materials. The exact amount and date matter to it, so an OTC contract usually suits it better.
+zh7fl|This creates a difficulty in the financial statements. The value of a swap changes every quarter and goes straight into profit, while the benefit on the loan is spread over years. The risk is now lower, but the reported profit jumps up and down. **Hedge accounting** shows the result of the hedge at the same time as the result of the hedged item. There are three types.
+8cbkz|| Type | What is hedged | Example |
+i3xcz|| **Cash flow hedge** | future payments | a swap turned the floating rate on a loan into a fixed rate |
+hgr1w|| **Fair value hedge** | the value of an asset or a debt | a swap turned fixed-rate debt into floating-rate debt; futures protected grain in storage |
+xz07q|| **Net investment hedge** | an investment in a foreign subsidiary | the subsidiary's currency was sold forward |
+i9oc8|To tell the first two apart, ask what changes with the market. If the future payments change, it is a cash flow hedge. If the payments are known but the market value changes, as with fixed-rate debt, it is a fair value hedge.
+aglk2|The accounting is different too. In a fair value hedge, both changes go straight into profit: the change in the derivative and the change in the hedged item. They cancel each other out. In the other two types, the result of the derivative first builds up in equity, in OCI (see the lesson [[FS1]]). It moves into profit later: together with the payments themselves or when the subsidiary is sold.
+vjlen|?? An exporter expects revenue of EUR 2 million in six months and has sold the euros forward. What type of hedge is this?
+tuvgt|=> The risk is in a future payment: how many dollars the exporter will get for EUR 2 million. This is a cash flow hedge.
+wk3m2|## An investor: change the risk of a portfolio
+aryvk|A pension fund has received a contribution of USD 30 million. It will take a month to choose the stocks, and the market may rise in the meantime. So the fund buys index futures worth 30 million today and then gradually replaces them with stocks.
+pv218|An investor uses a derivative to copy an investment without buying the asset, to hedge a portfolio or to change its risk quickly. Investors need speed and liquidity, so they more often go to an exchange.
+qvpg1|| | Company | Investor |
+on4v6|| Why | to protect revenue, debt, raw materials | to change the risk and return of a portfolio |
+l1twd|| Where, more often | OTC: an exact amount and date | an exchange: fast and liquid |
+n8hhx|| In the reports | hedge accounting is needed | a fund's portfolio is valued at market prices anyway |
+3k62h|Basis risk :: the risk that the price of the hedge and the price of the asset will change by different amounts
+92k11|Implied volatility :: the expected volatility worked out from an option premium
+h0nqv|Hedge accounting :: accounting in which the results of the hedge and of the hedged item are reported at the same time
+1iw5k|Cash flow hedge :: a hedge of future payments, for example when a floating rate is turned into a fixed one
+ex3d4|Fair value hedge :: a hedge of the value of an asset or a debt, for example when fixed-rate debt is turned into floating-rate debt
+9bw74|Net investment hedge :: a hedge of an investment in a foreign subsidiary against changes in the exchange rate
+9wsxp|Information discovery :: derivative prices reveal what the market expects
+lyqac|Operational advantages :: easier trading: lower costs, less money at the start, simple short positions, high liquidity
+o2lq4|Implicit leverage :: the margin is small, but gains and losses are calculated on the full contract amount
+u5x6a|Systemic risk :: the risk that the problems of one participant will spread to the whole market
+wl1k5|Liquidity risk :: a risk of hedging: cash for margin is needed before the gain on the asset arrives
+rguf8|- The four benefits: transfer of risk, information discovery, operational advantages, market efficiency.
+oiszl|- Implied volatility shows how large a move the market expects, but not its direction.
+mkhh9|- The result as a percentage of the margin is the price change divided by the margin percentage. The loss can be larger than the margin.
+9ns6e|- Basis risk: the hedge and the asset change by different amounts. Liquidity risk: cash for margin is needed now, but the gain comes later.
+lq3pe|- A derivative passes risk on. It does not destroy it.
+61z44|- A cash flow hedge protects payments, a fair value hedge protects value, and a net investment hedge protects an investment in a foreign subsidiary.
+5zxu2|- Companies more often use OTC contracts, because they need an exact amount and date. Investors more often trade on an exchange, because they need speed and liquidity.
+21nmf|> The risk was in the future payments: they changed with the rate, and the swap fixed them. A fair value hedge is the opposite case: the payments on the debt are known, but its market value changes.
+or6vj|> The basis is the difference between the price of the asset and the price of the hedge. If jet fuel is hedged with oil futures, and oil and jet fuel fall by different amounts, part of the loss remains. Counterparty risk is something else: the hedge is right, but the other side has not paid.
+7zve9|> The premium rises when the market expects large moves, so it is used to work out the expected volatility, called implied volatility. An option does not tell you the direction or the future price of the asset, only the size of the expected move.
+4q0qc|> A company needs to cover a specific payment, an exact amount on an exact date, and only an OTC contract gives it this. The speed of an exchange and index futures are more useful to investors, who often change their portfolios.
+59s2i|> Losses on futures are paid today, and the money for the asset comes later. Even a correct hedge has to be closed if there is no cash for a margin payment. Basis risk is when the prices of the hedge and the asset move apart, and nothing is said about that here.
+jg3sv|> The investment in a foreign subsidiary is hedged: its value in the parent company's currency changes with the exchange rate. A cash flow hedge would protect a single future payment, for example revenue in euros.
+c6sl7|> Derivatives do carry the risk that the other side will not pay. Margin and clearing reduce it but do not remove it. Low-cost trades and easy short positions are real advantages, so they do not fit “least likely.”
+racha|> Margin is a small part of the contract, but the result is calculated on the full amount: with a margin of 5%, a price move of 5% doubles the margin or wipes it out. With a larger move, the loss is greater than the margin.
+97all|> The loss is calculated on the full value of the contracts: 3% of 400,000 = 12,000. This is 60% of the margin of 20,000. The answer 3% is the change in the price itself, and 20 is how many times the contracts are larger than the margin, not a percentage.
+zcrjh|%% Why does the contract between the farmer and the mill say exactly USD 200? A forward price is not a guess. It is calculated from what it costs to buy the goods now and hold them until the contract ends. The pricing of all derivatives is built on this idea.
+hptdb|%+ explain why equal payoffs must have equal prices
+vabp0|%+ calculate the forward price of an asset with no income
+b0fmy|%+ write out an arbitrage step by step when a forward is too expensive or too cheap
+d2krx|%+ show replication: build a forward from an asset and a loan
+5njhk|%+ take into account storage, dividends, the convenience yield and a second currency
+rcr6h|%+ explain how the forward price differs from the expected price of the asset
+f5s3f|## The same thing has the same price
+mw1e7|A stock costs USD 100 on one exchange and 100.50 on another. You buy it on the first exchange and sell it on the second at the same moment. You keep USD 0.50, with no risk and none of your own money. This is **arbitrage**. Other people will do the same. The price will rise on the first exchange and fall on the second, and the gap will disappear.
+c0v4d|This gives us the first rule: equal future payoffs have the same price today. This is the **law of one price** from the lesson [[EQ7]].
+3nh4w|The second rule is about an asset whose future price is known for certain. A zero-coupon bond will pay USD 100 in one year, there is no risk, and money can be borrowed at 5%. The bond should cost USD $100/1.05=95.24$. Suppose it is selling at 94:
+ed0em|1. Today: you borrow USD 94 and buy the bond. You spend none of your own money.
+yeomh|2. In one year: you receive 100 and repay the loan of $94\times1.05=98.70$. You are left with USD 1.30 without any risk.
+ovfk0|Many people will want to do this, and the price will quickly rise to 95.24. So an asset without risk earns exactly the risk-free rate. All derivative prices are calculated on the condition that the market offers no such easy money: **no-arbitrage**.
+j7lpv|## How much to ask for a stock in one year
+y4b0n|A stock costs USD 100, it will pay no dividends, and the risk-free rate is 5%. A client asks a bank to sell this stock to the client in one year at a price set today. The bank does not guess what the stock will be worth. It takes four steps:
+xgdqj|1. It borrows USD 100 at 5%.
+9bdx7|2. It buys the stock and holds it for a year.
+bs64q|3. In one year it hands the stock over to the client and receives the forward price.
+d12t6|4. It repays the loan: USD $100\times1.05=105$.
+90d23|Less than 105 is not enough for the bank. The client will not pay more than 105, because the client can also borrow 100 and buy the stock. Only one price is left:
+8zr77|$S_0$ is the spot price today, $r$ is the risk-free rate per year, and $T$ is the time in years. The larger any of these three numbers, the higher the forward price: you have to borrow more or for longer.
+qdbre|>> A forward for six months: USD $100\times1.05^{0.5}=102.47$.
+rgaxl|## When the forward price is above or below 105
+1bqzw|The market buys forwards at 107. This is expensive, so we sell the forward and buy the stock with borrowed money. The cash flows at each step, in USD:
+433fh|| Action | Today | In one year, stock at 90 | In one year, stock at 130 |
+5r1id|| Borrow 100 at 5% | 100 | −105 | −105 |
+ww2dz|| Buy the stock | −100 | 90 | 130 |
+2zo8y|| Sell a forward at 107 | 0 | 17 | −23 |
+ct6vn|| **Total** | 0 | 2 | 2 |
+6e669|We put in none of our own money, and in one year we have USD 2 whatever the stock price is. This is **cash-and-carry arbitrage**. Arbitrageurs buy stocks and sell forwards until the forward returns to its fair price. In practice, commissions leave a small gap.
+vbg9y|?? The market sells a forward at 103. Write out the arbitrage: what do you do today, and what happens in one year?
+37rt6|=> The forward is cheap, so you buy it. You borrow the stock, sell it for USD 100 (short) and deposit the money at 5%.
+kzhni|=> In one year the deposit has grown to 105. You buy the stock for 103 under the forward and return it to the lender.
+uo4bt|=> You keep USD $105-103=2$ whatever the stock price is. This is **reverse cash-and-carry**.
+8wpq5|## Replication: build a forward yourself
+oxdzy|**Replication** means getting the payoff of one instrument with the help of others. Let's build a long forward: we buy a stock for USD 100 with money borrowed at 5%. In one year:
+rjjxe|| Stock price | Stock minus the debt of 105 | Long forward at 105 |
+ojiji|The payoffs are the same, and in both cases we put in nothing today. This gives us three equations:
+2btmf|- long forward = asset bought + money borrowed;
+kfuif|- short forward = asset sold short + money deposited;
+uw0kt|- asset bought + short forward = risk-free bond.
+4md4o|Let's check the third one: you bought the stock for 100 and sold a forward at 105. In one year you have USD 105 whatever the stock price is. There is no risk, so the return is also risk-free: 5%.
+8jek8|That is why the formula has the risk-free rate in it. Whether an investor likes risk or fears it, the forward price is the same, because replication removes the risk. This way of calculating is called **risk-neutral pricing**.
+44n82|## Storage: where the farmer's USD 200 comes from
+d0qep|In April a ton of wheat costs USD 192. The mill could buy it now and keep it until September. A loan for five months costs 2.5%, and the warehouse will charge USD 3.20 a ton at the end of the period. Let's add it up step by step:
+oii7y|- buying the grain: USD 192;
+m9pw3|- interest: USD $192\times0.025=4.80$;
+e60tc|- the warehouse: USD 3.20;
+cg2di|- total by September: USD $192+4.80+3.20=200$.
+gz15g|That is why the contract says 200. The difference between the forward price and the spot price comes from the **cost of carry**: interest plus storage costs minus the income that the asset brings.
+u3nyg|In formulas, the costs are discounted to today (see the lesson [[QM4]]): $PV(C)=3.20/1.025=3.12$. Check: $(192+3.12)\times1.025=200$.
+jlr89|## A dividend lowers the forward price
+l1bkt|A stock costs USD 50 and will pay a dividend of USD 2 in six months. The rate is 6%, and the forward is for one year. Again, the bank buys the stock with borrowed money and holds it:
+d30e4|1. It borrows USD 50 and buys the stock.
+mxbx1|2. In six months the debt grows to $50\times1.06^{0.5}=51.48$. The dividend of USD 2 comes in, and the bank uses it to repay part of the debt. This leaves 49.48.
+u9uf7|3. In one year the debt is USD $49.48\times1.06^{0.5}=50.94$. This is what the bank asks the client to pay.
+xssc5|Without the dividend it would be USD 53. The same in one formula:
+ph0f2|$PV(I)$ is today's value of the income, and $PV(C)$ is today's value of the costs. Income lowers the price, and costs raise it.
+1y8gz|>> $PV(I)=2/1.06^{0.5}=1.94$. The forward price is USD $(50-1.94)\times1.06=50.94$.
+bpfvn|?? A bond costs USD 980 and will pay a coupon of USD 30 in six months. The rate is 4%. What should the price of a one-year forward be?
+qpam3|=> The coupon is income: $PV(I)=30/1.04^{0.5}=29.417$.
+0hi96|## Contango and backwardation
+wlmnk|**Contango** means that the forward price is above the spot price, as with the farmer: 200 against 192. Interest and storage cost more than the asset brings in.
+ui1d5|**Backwardation** means that the forward price is below the spot price. With a stock, this happens if the dividends are larger than the interest. With a commodity, the reason is different: the harvest was poor, there is little wheat, and a mill without grain will have to stop. The mill pays extra for grain that is available now, and the spot price rises above the forward price. The benefit of having the goods at hand is called the **convenience yield**. In the formula it works like income.
+43zct|When everything is given in percent with continuous compounding (see the lesson [[QM4]]):
+4alzn|$c$ is storage, and $i$ is income or the convenience yield. If the sum in brackets is above zero, this is contango. If it is below zero, this is backwardation.
+exjh5|>> $S_0=100$, the rate is 5%, storage is 1%, the convenience yield is 2%: USD $100\times e^{0.04}=104.08$, contango.
+r3mzm|?? Oil costs USD 80, the rate is 4%, storage is 2%, and the convenience yield is 9%. What will the price of a one-year forward be, and what is a market like this called?
+989g6|=> $4\%+2\%-9\%=-3\%$, so the price is USD $80\times e^{-0.03}=77.64$. The forward price is below the spot price: this is backwardation.
+3uw8d|## Currencies: money also brings income
+wnhdu|The euro costs USD 1.10. The rate in dollars is 5% and in euros 3%, both with continuous compounding. A client wants to buy EUR 1 from a bank in one year. The bank does the same as with the stock:
+gyj7y|1. It buys EUR $e^{-0.03}=0.97045$ and deposits it at 3%: in one year this will be exactly EUR 1.
+04ekj|2. It pays USD $0.97045\times1.10=1.0675$ for this. It has borrowed these dollars at 5%.
+vkk2i|3. In one year it gives the client EUR 1 and repays the loan of USD $1.0675\times e^{0.05}=1.1222$.
+n0wtv|The interest on the euros is income, like a dividend. So the price grows only by the difference between the two rates:
+zy0xw|The notation $f/d$ means how many units of currency $f$ you pay for one unit of currency $d$. Here $f$ is the dollar, $d$ is the euro, and $r_f$ and $r_d$ are their interest rates.
+usjea|The dollar has the higher rate, so it is cheaper in the forward market: there a euro costs 1.1222. This is the same rule as in the lesson [[EC8]].
+hs6x3|## The forward price is not a forecast
+3ohvf|Investors require a return of 9% on a stock that costs USD 100: 5% is the risk-free rate and 4% is the reward for risk. So the price they expect in one year is, on average, USD $E(S_T)=109$. This is the expected price, but the forward price is 105.
+60tmq|If the forward price were 109, an arbitrageur would borrow 100, buy the stock, sell the forward and make USD $109-105=4$ without risk. That is why expectations are not part of the forward price.
+rh20h|Whoever buys the forward at 105 will make USD 4 on average. This is payment for risk: the stock may turn out to be worth 130 or 70.
+22gja|!! A forward price above the spot price does not mean that the market expects a rise. The forward price is higher because of interest and storage.
+u3na9|Forward with no income :: F_0(T)=S_0(1+r)^T :: $r$ is the risk-free rate per year, $T$ is the time in years
+7f292|With income and costs :: F_0(T)=[S_0-PV(I)+PV(C)](1+r)^T :: income $I$ lowers the price, costs $C$ raise it
+rumew|Continuous compounding :: F_0(T)=S_0e^{(r+c-i)T} :: $c$ is storage, $i$ is income or the convenience yield, as decimals per year
+z0mb3|Currency forward :: F_{f/d}=S_{f/d}e^{(r_f-r_d)T} :: $f$ is the currency in which the exchange rate is expressed, $d$ is the currency being bought
+icclm|Arbitrage :: a profit without risk and without your own money: buying something cheap and at the same moment selling the same thing at a higher price
+058mv|Replication :: getting the same payoff with the help of other instruments
+y8s0p|Cost of carry :: the net cost of owning an asset until the contract ends: interest and storage minus income
+fqy4v|Convenience yield :: the benefit of having the goods at hand when they are scarce
+3ljzm|Contango :: the forward price is above the spot price
+m3l5b|Backwardation :: the forward price is below the spot price
+jevrx|Cash-and-carry arbitrage :: the forward is expensive: borrow money, buy the asset, sell the forward
+ve0nz|Reverse cash-and-carry :: the forward is cheap: sell the asset short, deposit the money, buy the forward
+68vej|Risk-neutral pricing :: calculating a price with the risk-free rate, whatever the investor's attitude to risk
+p126u|- Equal future payoffs have the same price. Otherwise arbitrage is possible.
+au7lh|- The forward price is what it costs to buy the asset with borrowed money and hold it until the contract ends: $F_0(T)=S_0(1+r)^T$.
+bmopx|- If the forward is expensive: borrow, buy the asset, sell the forward. If the forward is cheap, do the opposite.
+ckm3t|- Long forward = asset + loan. Asset + short forward = risk-free bond, so the rate in the formula is risk-free.
+8q9fy|- Storage raises the forward price. Dividends, coupons and the convenience yield lower it.
+xucl5|- Contango: the forward price is above the spot price. Backwardation: it is below. In commodities, backwardation is explained by a high convenience yield.
+t966g|- A currency with a higher interest rate is cheaper in the forward market.
+mnxm3|- The forward price is not a forecast: it contains no risk premium.
+g1mqd|> The seller of the forward borrows 80, buys the stock and in one year repays 80 × 1.04 = 83.20. This is the price the seller asks for. You get 76.92 if you divide by 1.04, and 80.00 ignores the interest.
+4ryu7|> The forward is overpriced, so it is sold. To have something to deliver at the end, the arbitrageur buys the asset right away with borrowed money. Selling the asset short and buying the forward is right in the opposite case, when the forward is too cheap.
+qk31d|> The seller of the forward stores the goods until delivery and includes the storage in the price, so the forward price rises relative to the spot price. What lowers it is income from the asset or a high convenience yield.
+xu1bi|> The selling price is fixed, so at the end you will receive the same amount whatever the asset price is. This is how a risk-free bond behaves. The payoff of a call, by contrast, depends on the price at the end.
+yigu6|> In backwardation the forward price is below the spot price: buyers pay extra to have the goods now. This happens when goods are scarce and the convenience yield is high. Storage and interest work in the opposite direction: they push the forward price above the spot price.
+hztzb|> The seller of the forward receives the dividend while holding the stock, so the dividend is subtracted: (120 − 3) × 1.05 = 122.85. The answer 126.00 ignores the dividend, and 129.15 adds it instead of subtracting it.
+ahdfw|> An asset together with a forward sold on it gives a known amount, and without risk you can earn only the risk-free rate. The derivative itself is risky, and investors do not like risk, but this does not affect the calculation.
+952rq|> The exchange rate grows by the difference between the dollar rate and the euro rate: $1.20\times e^{0.04-0.02}=1.2242$. The dollar has the higher rate, so it becomes cheaper, and a euro costs more dollars. You get 1.1762 if you subtract the rates in the opposite order.
+sm1ux|> Buying the stock with borrowed money and holding it for a year costs 60 × 1.05 = 63, and the forecast plays no part in this calculation. If the forward price were 67, an arbitrageur would make 4 without risk. The answer 70.35 is the forecast with interest added on top.
+tb7bt|> The fair price is 40 × 1.06 = 42.40, so the forward is cheap. The stock is sold short, the 40 is deposited at 6%, and in one year the deposit gives 42.40, which buys the stock back under the forward for 41.50. This leaves 0.90. The answer 1.50 is the difference between the prices without interest, and 2.40 is the interest alone.
+j4nct|%% The farmer and the mill signed their contract in April, and by July wheat had become more expensive. What is the contract itself worth now? A similar contract, an FRA, lets a company fix the interest rate on a future loan.
+esn8i|%+ explain how the price of a forward differs from its value
+ia6s6|%+ calculate the value of a forward at the start, in the middle and at the end of its life for the long and the short side
+d088k|%+ include a dividend and a second currency in the value
+b1zyv|%+ calculate a forward rate from two of today's rates
+c9ucu|%+ calculate the payment on an FRA and explain why it is discounted
+z64fs|%+ choose the side of an FRA for a borrower, a depositor and a bank
+6wd41|## The price is the same, but the value has changed
+xvq1i|In April the mill agreed to buy wheat in September at USD 200 a ton. In July, new contracts for September are being signed at 212. The price in the old contract (the **forward price**) is still 200: it was written down once. But the contract itself is now worth something: under it, the mill will pay USD 12 less than a new buyer.
+kp286|The mill will get this benefit in two months. A loan for two months costs 1%, so today the contract is worth USD $12/1.01=11.88$ a ton, or USD 1,188 on 100 tons. This is the **forward value**. If the farmer wants to cancel the contract today, the farmer has to pay the mill USD 1,188, because the mill will not agree to less. For the farmer the value is negative.
+9csb1|| New price for September | Value for the mill (long) | Value for the farmer (short) |
+zfitc|$t$ is today, $F_t(T)$ is the price of a new forward for the same date, and $T-t$ is the time left until the end, in years. The higher the new price, the more the contract is worth to the long side.
+4uhml|## Finding the value from the spot price
+dl0df|Usually you know the spot price, not the new forward price. Take a forward on a stock without dividends: the price is 105, the term is one year, and the rate is 5%. Six months have passed, and the stock is worth USD 108. What does the long side have?
+tz3h0|- In six months it will receive the stock. There are no dividends, so a stock to be delivered in six months is worth the same today as the stock itself: 108.
+5jbnq|- In six months it will pay 105. Today this payment is worth $105/1.05^{0.5}=102.47$.
+aklp1|The value of the contract is the difference: USD $108-102.47=5.53$. For the short side it is −5.53.
+y95vr|!! Only the future payment $F_0(T)$ is discounted. The spot price $S_t$ is already today's money.
+u3l89|?? On the same day, the stock is worth USD 99 instead of 108. What is the forward worth to the long side and to the short side?
+ir82c|=> The payment is the same: 102.47. For the long side, the value is USD $99-102.47=-3.47$.
+92kg8|=> For the short side, it is the same number with the opposite sign: USD 3.47. The short side will sell for 105 something that has become cheaper.
+kfgy9|## The start, the middle and the end
+4zn51|The same forward: the price is 105, the term is one year, and the rate is 5%. What it is worth at three moments:
+5wku7|| Moment | Stock | Calculation | Value for the long side |
+9925k|| Start, one year to go | 100 | $100-105/1.05$ | 0 |
+b8ybo|| Six months later | 108 | $108-105/1.05^{0.5}$ | 5.53 |
+w63xm|| End | 112 | $112-105$ | 7 |
+cxxw4|At the start the value is zero: that is how the price $F_0(T)=105$ was chosen (see the lesson [[DE4]]). At the end there is no time left, and the value equals the payoff $S_T-F_0(T)$.
+mefpn|In the middle, two things help the long side. If the spot price rises, the value rises by the same amount. A rise in the interest rate is also good: the promised USD 105 is worth less today. At a rate of 7%, the value would be $108-105/1.07^{0.5}=6.49$.
+lzhfk|## Assets with income, and currencies
+po64q|The same forward: six months have passed, and the stock is worth USD 108. But now the company has announced a dividend: USD 2 in three months. The long side will receive the stock in six months, after the dividend has been paid, so we subtract the dividend:
+q38fu|$PV_t(I)$ and $PV_t(C)$ are the income and the costs that remain until the end of the contract. Anything that has already been paid does not count.
+3ack4|>> $PV_t(I)=2/1.05^{0.25}=1.98$. The value is USD $108-1.98-102.47=3.55$ instead of 5.53.
+6ksya|For a currency, the income is the interest on it. For a currency forward with continuous compounding, the exam uses this formula:
+xdm8t|$S_{f/d,t}$ is the spot exchange rate now, $F_0$ is the exchange rate in the contract, $r_f$ is the interest rate of the currency you pay with, and $r_d$ is the interest rate of the currency you buy.
+ptgg9|>> In the lesson [[DE4]] a euro was bought one year forward for USD 1.1222. Six months have passed, the spot rate is 1.15, and the interest rates are the same: 5% in dollars and 3% in euros. The value is USD $1.15-1.1222\times e^{-0.02\times0.5}=0.0390$ per euro.
+qf6p4|In an exact calculation this result is also discounted at $r_d$, because the long side will get the euros only in six months: $0.0390\times e^{-0.03\times0.5}=0.0384$. The exam formula does not have this step, and over a short period the difference is small.
+65h2y|## A forward rate from two of today's rates
+z955b|In three months a company will need money for three months. A bank can quote the rate right now. Today a 3-month loan costs 3.6% a year, and a 6-month loan costs 4.0%, both with simple interest. The bank takes these steps:
+11ezk|1. It borrows USD 10 million for six months. At the end it will repay $10\times(1+0.040\times0.5)=10.20$ million.
+vecvk|2. For the first three months it lends this money to someone else. It will receive $10\times(1+0.036\times0.25)=10.09$ million.
+zwqmx|3. In three months it lends the 10.09 million to the company. To repay its own loan, it has to receive 10.20 million when the six months are over.
+ofhjj|For the quarter this is $10.20/10.09-1=1.09\%$, and for a year it is four times as much: 4.36%. A lower rate does not suit the bank, and the company will not agree to a higher one, because it can take the same steps itself. This rate is called the implied forward rate (IFR). It comes from today's rates, not from a forecast. Forward rates are used to calculate FRAs, interest rate futures and swaps (see the lessons [[DE6]] and [[DE7]]).
+no0vs|For annual rates with compound interest the rule is the same (see the lesson [[FI9]]): $(1+z_A)^A(1+IFR)^{B-A}=(1+z_B)^B$, where $z_A$ and $z_B$ are today's rates for $A$ and $B$ years.
+xdakd|?? A 3-month loan costs 5.0%, and a 6-month loan costs 4.8%. What rate is built into the second three months?
+gtpgp|=> $(1+0.048\times0.5)/(1+0.05\times0.25)=1.024/1.0125=1.01136$, that is, 1.136% for the quarter.
+hu5yc|=> For a year this is $1.136\times4=4.54\%$. The longer rate is below the shorter one, so the forward rate is below both.
+y5l8v|## FRA: fixing a rate in advance
+5q8gt|The company is afraid that rates will rise within three months. It signs a **forward rate agreement (FRA)** 3×6 with a bank: the period starts in 3 months and ends in 6. The contract states a fixed rate. The fair one is the forward rate, 4.36%: with it, the contract is worth nothing at the start.
+58mox|The company promises to pay the fixed rate and to receive the market rate, MRR. It is the **fixed-rate payer**: this is the long side, the buyer of the FRA. The bank is the short side, the seller: it receives the fixed rate and pays MRR. The notional principal of USD 10 million does not change hands, and only the difference is paid. The company will take out the loan itself separately, wherever it likes.
+p4fpf|If rates rise, the loan becomes more expensive, but the FRA pays back the difference. If rates fall, the company pays the bank, but the loan becomes cheaper. In both cases the money costs the company 4.36%.
+7r25u|!! The second number in the name of an FRA is the end of the period, not its length. FRA 3×9 is a rate for six months that start in three months. In the notations 2y1y (see the lesson [[FI9]]) and $IFR_{3m,6m}$, the second number is the length, so the rate for FRA 3×9 is $IFR_{3m,6m}$.
+esxoz|## How much is paid on an FRA, and when
+dj1i4|Three months have passed, and MRR has turned out to be 5%. The difference for the quarter is $10\times(0.05-0.0436)\times0.25=0.016$ million, or USD 16,000. This is how much extra interest the company will pay on the loan, but only at the end of the period. An FRA is settled at the start of the period, so the amount is discounted at the same MRR: USD $16000/1.0125=15802$.
+ahzqs|Here $FRA$ is the rate in the contract, $N$ is the notional principal, and $d$ is the number of days in the period. The higher MRR is, the more the long side receives.
+vqfwx|| MRR in 3 months | Payment, USD | Who pays |
+zn1cm|| 4% | 8,911 | the company |
+z2rru|| 4.36% | 0 | nobody |
+bqddx|| 5% | 15,802 | the bank |
+edvfn|>> Let's check the fixed rate. On a loan at 5%, the company will pay USD 125,000 of interest after three months. It received 15,802, deposited this money at the same 5% and got back 16,000.
+d8030|>> This leaves USD 109,000: 4.36% a year on 10 million.
+kvu29|## Who goes long and who goes short
+bvmed|| Who | What they fear | What they do |
+8petn|| A borrower who will need a loan | a rise in rates | long FRA: pays fixed |
+7ad8g|| A depositor or a lender | a fall in rates | short FRA: receives fixed |
+svo8j|| A bank whose deposits are renewed before its loans | a rise in rates | long FRA |
+71j3m|The bank in the last row has taken deposits for 3 months and made loans for 6. In three months it will have to pay depositors a new rate, while its income on the loans stays the same.
+1aplh|!! A long FRA gains when the rate rises. The long side is not a lender but a borrower who pays fixed.
+81jcj|?? In three months a fund will deposit USD 5 million in a bank for 90 days, and it is afraid that rates will fall. The FRA rate is 4.2%, and MRR on the settlement day is 3.4%. Which side does the fund need, and how much will it receive?
+60c2g|=> It needs a short FRA. The rate has fallen, so the long side pays: $5\times(0.042-0.034)\times0.25=0.01$ million, or USD 10,000.
+wq3di|=> The payment is made at the start of the period: USD $10000/(1+0.034\times0.25)=9916$.
+ph55k|Value of a long forward :: V_t=S_t-\frac{F_0(T)}{(1+r)^{T-t}} :: an asset with no income; $T-t$ is the number of years left. The short side has the opposite sign
+7zyrs|With income/costs :: V_t=[S_t-PV_t(I)+PV_t(C)]-\frac{F_0(T)}{(1+r)^{T-t}} :: use the income $I$ and the costs $C$ that remain until the end of the contract
+bylhi|FRA payment :: \frac{(MRR-FRA)\,N\,\frac{d}{360}}{1+MRR\,\frac{d}{360}} :: received by the long side if MRR is above the FRA rate; paid at the start of the period
+rho2j|From the new forward price :: V_t=\frac{F_t(T)-F_0(T)}{(1+r)^{T-t}} :: $F_t(T)$ is the price of a new forward for the same date
+n1sn7|Value of a currency forward :: V_t=S_{f/d,t}-F_0\,e^{-(r_f-r_d)(T-t)} :: for the side that buys currency $d$ with currency $f$
+nlrpc|Forward price :: the trade price written in the forward: it does not change after signing
+ivlx6|Forward value :: what the contract itself is worth now: zero at the start, then it changes with the market
+c80nv|Forward rate agreement :: a contract on the interest rate for a future period: only the difference from MRR is paid
+5ps0o|Fixed-rate payer :: the side of an FRA or a swap that pays the fixed rate and gains when the market rate rises
+u2h8h|- The price of a forward is written in the contract and does not change. Its value is zero at the start and then changes with the market.
+s2epi|- The value for the long side is $S_t$ minus today's value of the payment $F_0(T)$. At the end it is $S_T-F_0(T)$. The short side has the opposite sign.
+j1nzh|- A rise in the spot price and a rise in the interest rate both increase the value for the long side.
+ueqn8|- The remaining dividends are subtracted: the long side will not receive them.
+gpk8o|- The forward rate follows from two of today's rates. It is also the fair rate for an FRA.
+89cyi|- An FRA is settled at the start of the period, so the payment is discounted at MRR.
+2ukuv|- A borrower goes long an FRA for protection from a rise in rates, and a depositor goes short.
+wg6r3|> The forward price is chosen so that neither side has an advantage at the start, so nobody pays anybody. The forward price and the spot price are prices of the asset, not of the contract itself.
+er1es|> In three months the long side will pay 52.50. Today this is worth $52.50/1.05^{0.25}=51.86$. The asset is worth 50, so 50 − 51.86 = −1.86. You get −2.50 if you do not discount, and 1.86 is the value for the short side.
+o5br8|> If the rate rises, the loan becomes more expensive, but the buyer of the FRA receives the difference. The seller of an FRA has to pay when the rate rises. An interest rate floor gains when rates fall, so it is useful for a depositor.
+w8nn9|> The long side will pay a fixed amount in the future. The higher the rate, the less this amount is worth today, while the asset is worth the same, so the difference grows. For the short side it is the other way around.
+vumz4|> Interest on a loan is paid at the end of the period, but the difference under an FRA is paid at its start. So the amount is discounted to the start of the period at MRR. Nothing is paid when the contract is signed, because its value is zero.
+kd9ye|> The trade price is written into the contract once. The spot price changes every day, and the value of the contract changes with it: it is zero at the start and can later become positive or negative.
+lorj7|> The long side has to pay 98 for what is worth 95: 95 − 98 = −3. For the short side the value is 3. It would be zero only if the spot price were 98.
+jkx7s|> MRR is below the fixed rate, so the fixed-rate payer pays: 20 million × 0.5% × 0.5 = 50,000, and today this is 50,000/1.015 = 49,261. The answer 100,000 is the difference for a whole year without discounting.
+vxt5n|> The exchange rate in the contract is brought to today using the difference between the interest rates: $1.2300-1.2000\times e^{-0.02\times0.5}=0.0419$. The answer 0.0300 ignores the interest rates, and you get 0.0179 if you subtract the rates in the opposite order.
+sbzt1|> In the notation 3×9, the first number tells you when the period starts, and the second tells you when it ends: $9-3=6$ months. It is easy to take the nine for the length of the period, because in the notation 2y1y the second number is the length.
+3wwhr|%% A futures contract is almost the same as a forward, except that money changes hands every day. Because of this, its value behaves differently, and sometimes its price is different too. After this lesson you will be able to fix a future interest rate with exchange-traded futures and calculate how much they bring in.
+817l0|%+ compare the price and the value of a forward and a futures contract day by day
+b2zxs|%+ explain when the futures price is above, below or equal to the forward price
+om6vz|%+ convert the price of interest rate futures into a rate and back
+x4xnt|%+ calculate the basis point value and the result of a hedge with interest rate futures
+19abd|%+ explain where convexity bias comes from
+5n0zh|## One crop, two contracts
+6rn3i|In April the farmer could sell the wheat with a forward or with futures, at the same price of USD 200. After that, the price for September changes every day. The farmer is short. This is what happens to the two contracts, in USD per ton:
+bmhqt|| Day | Price for September | Value of the forward | Payment on the futures | Value of the futures in the evening |
+if5di|With the forward, the value builds up: the contract is worth −USD 4 one day and USD 1 the next, but the money is paid only in September. (In the lesson [[DE5]] we discounted such amounts from September to today. Here we do not, to keep things simple.) With futures, the two sides settle up every evening. This is the **daily settlement** from the lesson [[DE2]]. After the payment the two sides owe each other nothing, and the futures contract is worth zero again.
+q2dfn|The payments add up to USD $-2-2+5=1$. The forward is worth the same on the third day. The total is the same, but the time of payment is different.
+wwkfa|?? A trader bought 3 futures contracts for 100 barrels each at a price of USD 80. The settlement price was 78.50 on the first day and 81 on the second. How much money came in or went out each day? What are the futures worth on the evening of the second day?
+x1zbu|=> The first day: USD $(78.50-80)\times100\times3=-450$. The second day: USD $(81-78.50)\times100\times3=750$.
+dtx0e|=> Together this is USD 300, the same as $(81-80)\times300$. In the evening the futures are worth zero: all the money is already in the account.
+k2z4j|## The price is the same as for a forward, but the value is not
+hx259|The fair price of a new futures contract is calculated in the same way as a forward price (see the lesson [[DE4]]):
+grczc|$f_0(T)$ is the futures price today, and the other letters mean the same as before. Income from the asset is subtracted, and costs are added.
+s0lyu|>> Gold costs USD 2,000, the rate is 5%, and there are three months until settlement: USD $2000\times1.05^{0.25}=2024.54$.
+djg9a|When the contracts are signed, the price is the same, but after that the two contracts behave differently.
+awx7y|| | Forward | Futures |
+mc4uj|| Price | the same until the end | a new settlement price every day |
+omw6n|| Value | builds up, as in the lesson [[DE5]] | zero again in the evening |
+gfqke|| Money | once, at the end | every day |
+ai2m5|| Counterparty risk | grows together with the value | usually no more than one day's move |
+r48f6|!! A futures value of zero does not mean that you have earned nothing. Your gain is already in the account.
+3sgrp|## Why the futures price can be different
+8lfy5|An investor bought a futures contract with one year left. Tomorrow the price will rise or fall by USD 10, with equal chances. This money will come in or go out right away. The investor will deposit a gain for a year and will have to borrow for a year to cover a loss. The interest rate matters here:
+kbpxe|| Price and rates | Gained 10, deposited it | Lost 10, borrowed it | On average |
+xypeq|| Rise and fall together: 8% and 2% | 10.80 | −10.20 | 0.30 |
+926qv|| The rate is always 5% | 10.50 | −10.50 | 0 |
+l5b7m|| Move in opposite directions: 2% and 8% | 10.20 | −10.80 | −0.30 |
+n3ozj|With a forward, the investor will receive or pay the same USD 10 at the end, which is zero on average. Let's compare.
+25381|- The price and interest rates are positively related (the correlation is above zero): the long side deposits at a high rate and borrows at a low one. Futures are better for the long side, so people pay more for them: the futures price is above the forward price.
+2jval|- The relation is negative: it is the other way around, and futures are cheaper than a forward. This happens with bond futures: when rates rise, the bond price falls.
+mlkvc|- Rates are constant or not related to the price: the two prices are equal.
+v8xy3|Over short periods the difference is very small.
+diryl|## Interest rate futures: 100 minus the rate
+ln63q|Interest rates are also traded on an exchange, for example the three-month MRR for a date in the future. The price of such a contract is written like this:
+dwdg1|>> A rate of 3.50% means a price of 96.50. When the rate rises to 3.90%, the price falls to 96.10.
+mp93z|It is written this way so that the price behaves like a bond price: when rates fall, the price rises. So the long side of the futures gains when rates fall, and the short side gains when they rise.
+alqns|!! With an FRA it is the other way around: the long side gains when rates rise. A borrower buys an FRA but sells interest rate futures.
+hyvf7|?? The futures price was 95.20, and now it is 95.60. What rates are built into these prices, and who has gained?
+wrgun|=> Before: $100-95.20=4.80$, that is, 4.80%. Now: $100-95.60=4.40$, that is, 4.40%.
+k6b1c|=> The rate has fallen, and the price has risen. The long side has gained.
+93gxr|## Basis point value: what one basis point is worth
+ks1ql|One contract is based on a loan of USD 1 million for 90 days. Suppose the rate changes by one basis point, 0.01%. The interest on this loan changes by USD 25:
+2bspq|This is the **basis point value (BPV)**: how much one contract brings in or takes away for one basis point. $N$ is the notional principal, and $d$ is the number of days in the period. The larger the notional principal and the longer the period, the larger the BPV. For a bond, a similar number was called the price value of a basis point (see the lesson [[FI11]]).
+wforx|>> The rate has moved by 40 bps. One contract gains or loses USD $40\times25=1000$.
+we559|## A borrower fixes a rate with futures
+1y0dg|In three months a company will borrow USD 10 million for 90 days. The rate built into the futures today is 3.50%. The company is afraid that rates will rise, so it sells futures at 96.50. One contract is based on 1 million, so it needs 10 of them. Three months later the rate is 3.90%, and the price is 96.10.
+ly5nf|1. The interest on the loan has gone up by $10\times0.0040\times0.25=0.01$ million, that is, by USD 10,000.
+pztlm|2. The futures have brought in USD $40\times25\times10=10000$.
+truiu|The extra interest is covered, and the loan has cost 3.50%. If the rate had fallen by 40 bps, the futures would have taken away USD 10,000, but the loan would have become cheaper by the same amount.
+6vjny|?? In three months a fund will deposit USD 5 million in a bank for 90 days, and it is afraid that rates will fall. What should it do? How much will the hedge bring in if the rate falls by 30 bps?
+wzh3u|=> It should buy 5 contracts, one for each million: the long side gains when rates fall.
+sohs7|=> The hedge will bring in USD $30\times25\times5=3750$. The deposit will earn less by the same amount: a quarter of a year at 0.30% on 5 million.
+w3r4e|## Convexity bias: an FRA and futures are not quite equal
+u8oud|Let's fix 4% on a loan of USD 10 million for 90 days in two ways. The result in USD:
+dyo2k|| MRR on the settlement day | Long FRA | Short 10 futures |
+b41hc|Futures pay exactly USD 25 per basis point in both directions. The payment on an FRA is discounted at MRR: at a low rate it is divided by 1.0075, and at a high rate by 1.0125. That is why the amounts are different when the rate rises and when it falls.
+0l0xt|Look at the other side of the FRA. It receives 24,814 when the rate has fallen, but it pays only 24,691 when the rate has risen. A bond has the same convexity (see the lesson [[FI12]]), and futures do not. The difference between an FRA and futures is called **convexity bias**.
+mal8s|Which is better for a borrower if both outcomes are equally likely? With futures, the borrower ends up at zero on average. With an FRA, the borrower loses about USD 60. So if the rate were the same, all borrowers would sell futures. That is why the futures price is slightly lower, and the rate in it slightly higher, than in an FRA. Over three months the difference is small, but over long periods it becomes noticeable.
+0kt7r|## Clearing brings forwards and futures closer together
+a1dxb|In the past, forwards and FRAs were more often held without collateral until the very end. Now many OTC trades between banks go through a central counterparty (see the lesson [[DE1]]). Both sides put up margin and add to it every day. The payments are almost the same as with futures, so the difference in prices almost disappears.
+7f0m2|A company that signs a forward with a bank may not have to put up collateral. But the bank puts up margin for its own trades and includes this cost in the client's price.
+iiwus|Interest rate futures :: f=100-(100\times MRR) :: when the rate rises, the price falls. MRR here is a decimal: 0.035 gives 96.50
+dtanl|BPV :: N\times0.0001\times\frac{d}{360} :: the result of one contract for one basis point; $d$ is the number of days in the period
+oyjf4|Futures price :: f_0(T)=S_0(1+r)^T :: an asset with no income and constant rates: the same price as for a forward
+773zu|Daily settlement :: the result of each day is moved from one account to the other, and the value of the futures is zero again
+yzy4a|Convexity bias :: the difference between futures and an FRA: futures pay the same for every basis point, but the payment on an FRA is discounted
+y2k1p|Basis point value :: how much a contract brings in or takes away when the rate changes by one basis point
+zl10p|- A forward builds up value until the end. Futures are settled every day, and in the evening they are worth zero again.
+t99ns|- When interest rates are constant, futures and forward prices are the same.
+bawxu|- If the price and interest rates rise together, futures are more expensive than a forward. If they move in opposite directions, futures are cheaper.
+q3atv|- The price of interest rate futures is 100 minus the rate. The short side gains when rates rise.
+5htdb|- A borrower sells interest rate futures or buys an FRA.
+h97jx|- BPV is the money for one basis point: notional principal × 0.0001 × fraction of the year.
+o1npz|- Convexity bias: futures pay the same amount in both directions, and an FRA does not. That is why the rate in futures is slightly higher than in an FRA.
+0mzep|> The result of the day has already been moved from one account to the other, and the two sides owe each other nothing. The accumulated gain is in the account, not in the contract. The futures price is the price of the asset, not of the position itself.
+f2rqb|> The price of interest rate futures is 100 minus the rate in percent, so the rate is 100 − 95.75 = 4.25%. The number 95.75 is the price, not the rate, and 5.75% is a mistake in subtraction.
+7flxt|> Gains arrive when rates are high and it pays to deposit them, and the money to cover losses is borrowed when rates are low. For this, the long side is ready to pay more than for a forward. The prices would be equal if rates were constant.
+0spw3|> If the rate rises, the futures price falls, and the seller gains. This is exactly when the loan becomes more expensive. Futures that you have bought lose when rates rise, so together with an FRA they take away the protection that the FRA gives.
+bhfdi|> One basis point is 0.0001, and three months are a quarter of a year: 5,000,000 × 0.0001 × 0.25 = 125. You get 500 if you forget that interest is paid only for a quarter, and 1,250 if you take 0.001 for one basis point.
+307fr|> With futures, the money arrives earlier than with a forward. If the rate does not change, gains are deposited and the money to cover losses is borrowed at the same rate, so the time of payment gives neither side an advantage.
+gfkjx|> The daily results are −3, +4 and +5, which add up to 6. The same comes from 256 − 250. You get 9 if you forget the loss on the first day, and 5 is the result of the last day only.
+bpzj7|> Futures pay the same amount for every basis point. The payment on an FRA is discounted at the current rate, so a rise and a fall give different amounts. These are the two ways of fixing a rate that the term compares.
+9v6pp|> The price fell by 0.30, that is, by 30 bps. One basis point is worth USD 25 per contract, so 30 × 25 × 20 = 15,000. The answer 60,000 forgets that the period is a quarter of a year, and 750 is the result of one contract.
+dot21|%% A company with a floating-rate loan can fix its rate for years with one contract, a swap. After this lesson you will be able to calculate what rate to write in a swap and what the swap is worth a year later. You will also know which side suits a company, a bank and a fund.
+5sf7j|%+ explain how a swap is similar to a series of forwards and how it is different
+d422l|%+ calculate the swap rate from discount factors
+sce0v|%+ explain why the single payments are not worth zero at the start but the whole swap is
+utcw4|%+ calculate the value of a swap at a later date for both sides
+s85xd|%+ compare a swap with a bond and choose pay-fixed or receive-fixed for the task
+vg5bh|## One contract instead of three
+dkpnc|A company has taken out a loan of USD 10 million for three years at a market rate and wants to pay a constant rate. It could fix each year separately at a forward rate, as in an FRA. We take the rates from the lesson [[FI9]]: a loan for one year costs 2%, for two years 3%, and for three years 4%. They give us a rate for each year:
+sjidr|| Year | Rate that can be fixed today |
+1iw62|Three contracts with three different rates are not convenient: the payment is different every year. A **swap** replaces them with one contract that has one fixed rate for all three years.
+dl65x|So you can think of a swap as a series of interest rate forwards that all have the same rate.
+8308a|| | Three FRAs | Three-year swap |
+6d5rf|| Fixed rate | a different one for each year | one for the whole term |
+na1eh|| When it is paid | at the start of the period, discounted | at the end of each period |
+eqgaj|| Value at the start | each is worth zero | the whole swap is worth zero |
+3ch5v|| Who is bound | both sides | both sides |
+iknek|| Counterparty risk | yes | yes |
+dq649|## Swap rate: which rate is fair
+xfmv0|Let $s$ be the fixed rate. The company will pay it every year and receive the market rate: this is the **pay-fixed** side (the fixed-rate payer). The bank receives the fixed rate and pays the market rate: this is the **receive-fixed** side. The fair rate is the one that makes the two streams of payments worth the same today.
+nf2m5|Nobody knows the future market rates. But today they can be fixed at 2.00%, 4.01% and 6.03%, so we use these numbers in the calculation. We work with USD 100 of notional principal. The discount factor (DF) is today's value of USD 1 that comes in one, two or three years (see the lesson [[FI9]]).
+qx1j3|| Year | DF | Market payment | Worth today |
+1n67g|| Total | 2.8120 | | 11.10 |
+7sj8s|The market payments are worth 11.10. The fixed payments are worth $s\times2.8120$. So $s=11.10/2.8120=3.95\%$. This is the **par swap rate**, or simply the swap rate: the rate at which a swap is worth zero at the start.
+df6xv|The amount of 11.10 can also be found without forward rates. A loan of USD 100 at a market rate is worth exactly 100 today. Subtract the principal, which is repaid in three years: it is worth $100\times0.8890=88.90$. Only the interest is left: 11.10. This gives us the formula:
+056cw|It is the same as the formula for the par rate of a bond. The higher the market rates, the smaller the last DF and the higher the swap rate.
+0ehxl|?? The DFs for one and two years are 0.96 and 0.91. What should the rate of a two-year swap be?
+xgu8u|## A single year is not worth zero
+d4csg|The company pays 3.95% every year. Let's compare this with the market rate for each year and discount the difference to today, for USD 100 of notional principal:
+uhk36|| Year | Received minus paid | Worth today |
+vtzdk|| Total | | 0.00 |
+ewnq0|On the notional principal of USD 10 million, the company pays a net amount of USD 195,000 in the first year. A contract for this year alone would be a bad deal for the company: the market offers 2%, and it pays 3.95%. A forward that is not worth zero at the start is called an **off-market forward**. A swap is a series of such forwards: some are below zero, others are above zero, and together they add up to zero.
+3zewy|As with a forward, the price and the value are different things. The price of a swap is its fixed rate, 3.95%, and it does not change. The value is zero at the start and then changes every day.
+w7775|!! If long-term rates are above short-term rates, the company (pay-fixed) first pays and only later starts to receive. All of its gain is still ahead, so it also faces a greater risk that the other side will not pay.
+9beft|## What a swap is worth a year later
+n92ay|In the lesson [[DE1]] the company promised to pay 4% on USD 10 million and to receive the market rate. Suppose this is a three-year swap and one year has passed. Rates have risen, and new two-year swaps are already signed at 5%. The company pays 1% less than new clients. On USD 10 million this saves USD 100,000 a year, two years in a row.
+5d3bs|Today these savings are worth USD $100000\times(0.95238+0.90703)=185941$. Here 0.95238 and 0.90703 are the DFs for one and two years at a rate of 5%.
+w9b09|$s_0$ is the rate in your swap, $s_t$ is the rate of a new swap for the remaining term, and $N$ is the notional principal. The formula is for the pay-fixed side, and the receive-fixed side has the opposite sign.
+i87qi|| New rate | Company (pay-fixed) | Bank (receive-fixed) |
+v0d37|On the settlement day itself, add the payment for the past year. Suppose the market rate for that year was 4.6%. The company receives the difference, 0.6% of 10 million, that is, USD 60,000. Together with the two remaining years, the swap gives it USD 245,941.
+44c21|In other words, the value for the pay-fixed side is today's value of the market payments minus today's value of the fixed payments. When rates rise, the first part is larger, and the company has a gain.
+xusm4|?? A fund receives 3.5% under a swap and pays the market rate. The notional principal is USD 20 million, and two years are left. New swaps are signed at 3.0%, and the DFs are 0.971 and 0.943. What is the swap worth to the fund?
+tfhe7|=> The fund receives 0.5% more than new swaps offer: USD $20\times0.005=0.1$ million a year.
+65bhy|=> The value is USD $0.1\times(0.971+0.943)=0.1914$ million, and it is positive: rates have fallen, and the fund receives the fixed rate.
+48f29|## A swap is like a bond
+4gu4w|Buy a bond with a fixed coupon and borrow the same amount at a market rate. Every year you receive the coupon and pay the market interest. The two principal amounts cancel each other out at the end. This is exactly what a **receive-fixed swap** is.
+9xs5o|| Similar to | a bond you have bought | a bond you have sold |
+2inej|| Rates rise | loses | gains |
+0qjdd|| Rates fall | gains | loses |
+0lroy|That is why swaps are used to change the duration (see the lesson [[FI11]]) of a whole portfolio without buying or selling bonds.
+gwenh|## Which side for whom
+nyw1l|| Who | Task | Swap |
+1n1su|| A company with a floating-rate loan | fix the interest before rates rise | pay-fixed |
+j6bxp|| A bond fund that expects rates to fall | increase duration without buying securities | receive-fixed |
+wsa78|| A bank with fixed-rate loans and floating-rate deposits | get protection from a rise in rates | pay-fixed |
+krjmi|The bank in the last row receives constant interest from its borrowers but pays depositors more and more when rates rise. Under the swap it pays the fixed rate and receives the market rate, and that money goes to the depositors.
+ts5ol|?? An insurance company has to pay out fixed amounts for many years, and it keeps its money in floating-rate bonds. What is it afraid of, and which swap does it need?
+2k755|=> A fall in rates: its income will drop, but the amounts it pays out will stay the same.
+l1ji5|=> Receive-fixed: it gives up the floating income and receives a fixed one.
+yrkth|## Other swaps
+forqb|- **Currency swap**: the interest and the debt are in different currencies. A company has borrowed euros but needs dollars. The notional amounts are exchanged at the start and at the end: EUR 10 million and USD 11 million do not cancel each other out.
+ok6ga|- **Equity swap**: one side pays the return on a stock index, and the other pays an interest rate. If the index falls, the side that receives its return pays both the fall and the interest rate.
+oil0k|- **Commodity swap**: a fixed price for a commodity against the market price, for example for oil every month.
+ho9k9|The rule is the same everywhere: at the start the payments of the two sides are worth the same, and later the value of the swap changes with the market.
+w43s4|Swap rate :: s_N=\frac{1-DF_N}{DF_1+DF_2+\dots+DF_N} :: $DF$ is the discount factor; the same formula as for the par rate
+6rfb1|Value of a pay-fixed swap :: V=PV_{float}-PV_{fixed} :: rises together with rates; the receive-fixed side has the opposite sign
+131a6|Swap value from the new rate :: V=(s_t-s_0)\times N\times\sum DF_i :: for the pay-fixed side; $s_0$ is the rate in the swap, $s_t$ is the rate of a new swap for the remaining term
+yvp7b|Par swap rate :: the fixed rate at which a swap is worth zero at the start
+mn6no|Off-market forward :: a forward that is not worth zero at the start, because its rate is not the market rate
+3y5lw|Receive-fixed swap :: a swap in which you receive the fixed rate and pay the market rate; similar to a bond you have bought
+ieifw|Currency swap :: an exchange of payments in different currencies; the notional amounts are exchanged too
+jn2mh|Equity swap :: an exchange of the return on stocks or an index for an interest rate
+eiszz|- A swap is a series of interest rate forwards with one common fixed rate.
+fsqzh|- The swap rate is the rate at which the market payments and the fixed payments are worth the same today: $(1-DF_N)$ divided by the sum of all the DFs.
+zkvzl|- The single payments are not worth zero at the start, but together they are.
+5zgko|- The price of a swap is its fixed rate, and it does not change. The value changes with the market.
+ck4mk|- When rates rise, the pay-fixed side gains. When rates fall, the receive-fixed side gains.
+pzkhe|- A receive-fixed swap is like a bond you have bought: its duration is positive. A pay-fixed swap is like a bond you have sold.
+rjke3|- In a currency swap, the notional amounts are exchanged too. In an interest rate swap, they are not.
+pee0z|> One minus the last DF is divided by the sum of all three: (1 − 0.88)/2.76 = 4.35%. The answer 12.00% is only the numerator, and 4.00% is the same numerator divided by three years, as if all the payments came today.
+zery5|> The pay-fixed side still pays the same fixed rate but receives more. When rates fall, the other side, receive-fixed, gains: it receives a constant rate and pays less.
+186mg|> A receive-fixed swap behaves like a bond you have bought: it becomes more valuable when rates fall, and it adds duration to the portfolio. A pay-fixed swap and interest rate futures that were sold gain when rates rise, so they reduce duration.
+d3rud|> Each payment under a swap is an interest rate forward, but the fixed rate is the same for all of them. The market rate is different for each year, so a single payment is not worth zero (off-market), but together they are. In a call only one side is bound, and in a swap both sides are.
+8kb8h|> The fixed rate is chosen so that the market payments and the fixed payments are worth the same today. One of the sides will have a gain later, when rates change.
+v3vg7|> The short-term market rate is below the fixed rate of the swap. For example, you pay 3.95% and receive 2%, so you have to pay the difference. You will start to receive later, if the market rate rises as the curve implies.
+tw2sh|> The company pays 0.6% less than new clients: 0.006 × 50 = 0.3 million a year. Two such years are worth 0.3 × (0.965 + 0.932) = 0.569 million today. Rates have risen, so the value for the pay-fixed side is positive, and 0.300 is the saving for one year only.
+4t6u1|> Notional amounts in different currencies do not cancel each other out, so they are exchanged at the start and returned at the end. In a plain interest rate swap the notional amounts are the same, and only the difference in interest is paid.
+njt8s|> The bank receives 1% less than new swaps offer: 0.01 × 30 million = USD 300,000 a year. Two such years are worth 300,000 × (0.952 + 0.907) = 557,700 today, and for the receive-fixed side this is a loss: rates have risen. The answer −300,000 is the loss for one year only, without discounting.
+axwf2|%% An option on the same stock costs USD 5 today and 3.73 two months later, although the stock has not moved. After this lesson you will be able to split a premium into its parts, find the bounds of the option price, and say what happens to a call and a put if the interest rate, the time left or the volatility changes.
+k3s3u|%+ split an option premium into exercise value and time value
+7ckxk|%+ tell whether an option is in, at or out of the money
+i6ii5|%+ find the lower and upper bounds of the price of a call and a put
+lhx5c|%+ explain how arbitrage and replication for an option differ from those for a forward
+0isvi|%+ say how each of the six factors changes the price of a call and a put
+kmcj8|## What a premium is made of
+cxz90|A stock costs USD 53. A call with an exercise price of $X=50$ and three months to expiration sells for USD 5. If it were exercised right now, it would give USD $53-50=3$. This is the **exercise value** (or intrinsic value).
+b9v5o|What are the other USD 2 for? In three months the stock may rise further, and if it falls, the buyer loses only the premium. The price of this chance is called the **time value**.
+9db8b|The exercise value is $\max(0,S-X)$ for a call and $\max(0,X-S)$ for a put. It is never below zero.
+mpukv|Here are the premiums three months before expiration, with $X=50$. This is an example: they were calculated with a model for an imaginary stock with a volatility (see the lesson [[ST14]]) of about 29% a year at a rate of 4%. For another stock the numbers will be different, but the pattern is the same.
+utpdx|| Stock price | Call premium | Exercise value | Time value |
+xlxz3|The time value is largest when the stock price is close to $X$: this is where it is hardest to guess whether the option will be exercised.
+pxpfj|## In, at and out of the money
+ogrm9|**Moneyness** shows whether it would pay to exercise an option right now, if you forget about the premium.
+jwo93|| **In the money** (it pays) | $S>X$ | $S<X$ |
+fmyea|| **At the money** (on the border) | $S=X$ | $S=X$ |
+t5bmf|| **Out of the money** (it does not pay) | $S<X$ | $S>X$ |
+qpfk2|At a stock price of 53, a call with $X=50$ is in the money, and a put with $X=50$ is out of the money: there is no point in selling for 50 what is worth 53.
+pj0m9|!! In the money does not mean “in profit.” You paid USD 5 for the call, and exercising it now gives you 3.
+m0wci|?? A stock costs USD 74, and a put with $X=80$ sells for 7.50. Is it in or out of the money? What is the premium made of?
+ceihb|## Time decay: time works against the buyer
+nm3qo|Suppose the stock stays at USD 53 the whole time. This is what happens to the same call (the numbers come from the same model):
+akdu0|| Time to expiration | Premium | Time value |
+yool2|| 3 months | 5.00 | 2.00 |
+wnre6|| 1 month | 3.73 | 0.73 |
+djwac|| 1 week | 3.10 | 0.10 |
+f0srf|| 0 days | 3.00 | 0 |
+4vctl|The less time is left, the smaller the chance of a large move. The time value goes down, and this is called **time decay**. On the last day, only the exercise value is left of the premium. The buyer loses from this, and the seller gains.
+u1dda|## A call cannot cost less than this
+dk9m4|A stock without dividends costs USD 60, and the rate is 4%. Someone is selling a European call with $X=55$ and six months to expiration for USD 5. This is too cheap. We sell the stock short, buy the call and deposit enough money to have exactly 55 in six months: $55/1.04^{0.5}=53.93$.
+16w2l|| Action | Today | In six months, stock at 40 | In six months, stock at 70 |
+bq609|| Sell the stock short | 60 | −40 | −70 |
+fqz3k|| Buy the call | −5 | 0 | 15 |
+p671o|| Deposit at 4% | −53.93 | 55 | 55 |
+kgaeh|| **Total** | 1.07 | 15 | 0 |
+vqcj5|We receive USD 1.07 right away, and later we will not have to pay anything, whatever the stock price is. The market will not allow this, so the call will rise to at least USD $60-53.93=6.07$:
+hdjzz|$X(1+r)^{-T}$ is today's value of the exercise price, $PV(X)$. The higher the rate or the longer the time, the smaller this value is, and the lower bound goes up.
+n8z0g|!! A European option can be exercised only at the end. That is why, on the exam, its exercise value before that day is calculated with $PV(X)$. For the call from the start of the lesson, it would be $53-50/1.04^{0.25}=3.49$ instead of 3, and the time value would be 1.51 instead of 2. If the question says “ignoring discounting,” simply use $X$.
+ydb26|## Bounds for a put and for an American option
+xr1jn|| European | At least | At most |
+22wau|| Put | $\max(0,\,PV(X)-S_0)$ | $X$, or more exactly $PV(X)$ |
+fqm6q|Where does the lower bound of a put come from? Buy a stock together with a put and borrow $PV(X)$. At the end you will sell the stock for at least $X$, on the market or with the put, and repay the loan. You will never have a loss. If the stock and the put cost less than the loan, you would get the difference for free. So $S_0+p_0\ge PV(X)$, and the put costs at least $PV(X)-S_0$.
+utpaw|The upper bounds are simpler. The right to buy a stock cannot cost more than the stock itself. A put will pay no more than $X$, so it cannot cost more than $X$. This is the bound that the CFA curriculum gives. A European put pays only at the end, so its bound is even lower, $PV(X)$.
+yrj2x|An American option can also be exercised earlier, so it costs at least as much as the same European option. Is this right of any use?
+dinhb|- A call on a stock without dividends is not exercised early. Exercising it gives USD $60-55=5$, but the call can be sold for at least 6.07.
+saag3|- With a put deep in the money, it sometimes pays to exercise at once. The stock costs USD 1, and $X=50$: it is better to get USD 49 today than in six months.
+9zhvj|?? A stock costs USD 45, and the rate is 4%. Between which two prices must a European put with $X=50$ and one year to expiration be?
+tgoy0|=> $PV(X)=50/1.04=48.08$. The put costs at least USD $48.08-45=3.08$.
+93yx4|=> It costs at most $X=50$ dollars. More exactly, at most 48.08, because it will pay its USD 50 only in a year.
+2563p|## Replication: once for a forward, every day for an option
+6ed8w|The forward from the lesson [[DE4]] was built once: we bought a stock with borrowed money and waited. This does not work with an option. A call with $X=50$ will almost certainly be exercised at a stock price of 80, so it behaves like a whole share. At a price of 20 it is worth almost nothing and does not react to moves in the stock. At 53 it is similar to about 0.7 of a share: when the stock rises by USD 1, the call rises by 0.70. When the price changes, this fraction has to change too: you buy more shares when they rise and sell some when they fall.
+5p8v9|| | Forward | Option |
+cl7ny|| What makes up the copy | the asset and a loan | for a call, part of the asset and a loan; for a put, a short position in part of the asset and a deposit |
+jpag3|| Fraction of the asset | always 1 | from 0 to 1, changes with the price |
+tbywx|| Cost at the start | 0 | the premium |
+h2bva|| What arbitrage gives without a model | the exact price | only the bounds of the price |
+ic338|| Volatility | does not affect the price | has a strong effect on the price |
+phwdh|The rule is the same in both cases: a derivative costs as much as its exact copy. But to build a copy of an option, you have to make an assumption about how the stock price can move. This is how we will find the fraction of the asset and the exact price in the lesson [[DE10]].
+80rgs|| If this rises | Call price | Put price | Why |
+4tq9g|| Asset price $S$ | higher | lower | a call buys something that has become more expensive |
+ulkze|| Exercise price $X$ | lower | higher | you will have to buy at a higher price, but you will also sell at a higher price |
+d6wwu|| Time to expiration | higher | usually higher | more time for a move |
+an48h|| Risk-free rate | higher | lower | $X$ is paid at the end, and $PV(X)$ is smaller |
+7fnvr|| Volatility | higher | higher | the possible gain grows, but you can lose only the premium |
+hi0zw|| Dividends | lower | higher | the stock falls by the dividend, and the owner of the option does not receive it |
+yqw2g|Storage costs work the opposite way to dividends: the call price is higher, and the put price is lower.
+rho9j|For a put, the effect of time has one exception. A European put deep in the money may be worth less if there is more time: the money for the asset comes only at the end, and a longer wait does not pay.
+6hjfq|?? The interest rate has risen, and the company has announced a higher dividend. What happens to the call price?
+5igy3|=> The higher rate raises the call price, and the higher dividend lowers it. Without numbers, you cannot tell what the total effect is.
+yqixf|## Why volatility helps both a call and a put
+id87k|A stock costs USD 50. Let's compare a calm stock and a restless one. In each case the two outcomes are equally likely:
+4h26f|| Stock at expiration | Call, $X=50$ | Put, $X=50$ |
+510m5|| 45 or 55 | 0 or 5, on average 2.50 | 5 or 0, on average 2.50 |
+yglby|| 30 or 70 | 0 or 20, on average 10 | 20 or 0, on average 10 |
+ml4on|The average stock price is 50 in both cases. But an option pays only if the price has moved in the right direction, and the further it has moved, the larger the payoff. If the price has moved in the other direction, the payoff is zero, even after a large move. A forward gains and loses equally, so its price does not depend on volatility.
+53jp6|Lower bound of a call :: c_0\ge\max\left(0,S_0-X(1+r)^{-T}\right) :: European call on an asset with no income; the upper bound is $S_0$
+24wf1|Lower bound of a put :: p_0\ge\max\left(0,X(1+r)^{-T}-S_0\right) :: European put on an asset with no income; the upper bound is $X$, or more exactly $X(1+r)^{-T}$
+fv3pg|Premium :: \text{Exercise value}+\text{Time value} :: on the last day the time value is zero
+11j7f|Moneyness :: whether it would pay to exercise an option right now: the asset price is compared with the exercise price
+lh44i|Exercise (intrinsic) value :: what the option would give if it were exercised now; never below zero
+ym0le|Time value :: the part of the premium above the exercise value: payment for the chance that the price may still change
+6cudi|Time decay :: the fall in time value as expiration gets closer
+8wuxc|In the money :: it pays to exercise the option now: $S>X$ for a call, $S<X$ for a put
+9rf28|At the money :: the asset price is equal to the exercise price
+lqais|Out of the money :: it does not pay to exercise the option: $S<X$ for a call, $S>X$ for a put
+7b06e|- Premium = exercise value + time value. On the last day the time value is zero.
+rxapa|- The time value is largest when the asset price is close to $X$, and it goes down as time passes.
+v45yz|- A European call costs at least $S_0-PV(X)$, and a European put costs at least $PV(X)-S_0$. The upper bound is the stock price for a call and $X$ for a put.
+9ec20|- An American option costs at least as much as a European one. A call on a stock without dividends is not exercised early.
+xdxlz|- A forward is replicated once. To replicate an option, you have to keep changing the fraction of the asset.
+y6xzi|- A rise in the asset price or in the interest rate helps a call and hurts a put. Dividends and a rise in $X$ do the opposite.
+bmscy|- A rise in volatility raises the price of both a call and a put.
+zv2br|> Exercising the put now means selling for 45 what is worth 43: the exercise value is 2. The remaining 4 − 2 = 2 is paid for time. The answer 6 adds these numbers together, and 4 is the whole premium.
+bu4cb|> The wider the range of possible prices, the larger the possible gain, while the buyer can lose only the premium. A jump up matters for a call and a jump down for a put, and volatility makes both larger.
+1i86w|> The exercise price is paid at the end, and at a high rate it is worth less today. This is good for the buyer of a call, who pays X. The owner of a put receives X, so the right to sell becomes less valuable.
+c7gk5|> The exercise price will be paid in one year, so it is discounted: 100 − 95/1.05 = 100 − 90.48 = 9.52. You get 5.00 if you do not discount. The bound would be zero only if the stock cost less than 90.48.
+jznb4|> There is no point in buying for 70 what costs 64 on the market: exercising now gives nothing. A put with the same exercise price would be in the money, because it gives the right to sell for 70.
+an9b2|> After a dividend is paid, the stock becomes cheaper, and the owner of a call does not receive the dividend. So the right to buy the stock is worth less. A put becomes more valuable because of the same fall, so both options are affected.
+p6qtn|> The fewer days are left, the smaller the chance of a large move, and time value is the price of this chance. On the last day it is zero, and only the exercise value is left.
+valzs|> Exercising gives only S − X, but the market pays at least S − PV(X) for the call, which is more. A high rate makes this difference even larger: it pays to put off paying X until expiration.
+abnnq|> In the copy of an option, the fraction of the asset changes with the price: the more likely it is that a call will be exercised, the closer the fraction is to one. A forward needs one whole unit until the end and costs nothing at the start, while an option costs a premium.
+p6hhm|> The exercise price is discounted to today: 100/1.04 = 96.15. The exercise value is 104 − 96.15 = 7.85, so 11 − 7.85 = 3.15 is left for the time value. The answer 7.00 uses 100 without discounting, and 7.85 is the exercise value itself.
+7mqa4|%% If you know the stock price, the interest rate and the call premium, you can find the put premium exactly, without a forecast or a complex model. The same equation is used to build one instrument from others and to value a company's stock and debt.
+kxww2|%+ show that a protective put and a fiduciary call have the same payoff
+layen|%+ find the put premium from the call premium, and the other way around
+3pf5q|%+ write out the arbitrage when parity does not hold
+nfac0|%+ build a put, a call, a stock and a bond from one another
+978mx|%+ use put–call–forward parity
+cjv72|%+ describe the claims of a company's shareholders and creditors as options
+luqyi|## Two portfolios with the same payoff
+gkwu7|The first investor holds a stock and is afraid of a fall. This investor buys a put on the stock with $X=50$ and one year to expiration. A stock together with a put is called a **protective put**.
+ogu3i|The second investor also wants to gain if the stock rises and not to lose if it falls, but does it in a different way. This investor buys a risk-free bond that will pay exactly USD 50 in one year, and a call with $X=50$. This is a **fiduciary call**.
+chtux|What each of them will have in one year:
+y1enb|| Stock price | Stock + put | Bond + call |
+pm6or|Let's look at the first row. The stock has fallen to 38. The first investor exercises the put and sells the stock for 50. The second investor does not exercise the call, but the bond has paid 50. Now the last row: the stock has risen to 62. The first investor does not need the put and has a stock worth 62. The second investor uses the 50 from the bond to buy the same stock with the call.
+g9q93|Both get the larger of two amounts: the stock price or 50. The portfolios are different, but the result is the same at any price.
+lf0e4|## Parity: the two portfolios cost the same
+ml72w|Equal payoffs have the same price today (see the lesson [[DE4]]). So:
+te6ya|The stock and the put are on the left, and the call and the bond are on the right. $S_0$ is the stock price, $p_0$ and $c_0$ are the put and call premiums today, $r$ is the risk-free rate per year, and $T$ is the time in years. The fraction is today's price of the bond, also written as $PV(X)$. This is **put–call parity**. Let's rearrange the terms: $c_0-p_0=S_0-PV(X)$. The more expensive the stock and the higher the rate, the more expensive the call is compared with the put.
+bkrjs|Parity holds for European options on the same asset with no income, with the same $X$ and the same expiration date. An American option can be exercised earlier, and then the payoffs of the two portfolios may differ.
+n48tk|>> A stock costs USD 52, $X=50$, there is one year to expiration, the rate is 5%, and the call costs 6.50. The bond costs $50/1.05=47.62$.
+tvm17|>> The put costs USD $6.50+47.62-52=2.12$. Check: $52+2.12=54.12$ and $6.50+47.62=54.12$.
+abwyc|!! Only $X$ is discounted. The stock price and the premiums are already today's money.
+gob5o|?? A stock costs USD 30, a put with $X=32$ and one year to expiration costs 3.50, and the rate is 4%. How much does a call with the same terms cost?
+r9nio|## Arbitrage when the two sides are not equal
+aniic|Suppose the same put sells for USD 3.12 instead of 2.12. Let's calculate both sides:
+4fi8n|- the stock and the put: $52+3.12=55.12$;
+yeofc|- the call and the bond: $6.50+47.62=54.12$.
+c6hh3|We buy the cheap portfolio and sell the expensive one. All amounts are in USD:
+c55q9|| Action | Today | In one year, stock at 38 | In one year, stock at 62 |
+yjnl8|| Sell the stock short | 52 | −38 | −62 |
+9ogio|| Sell the put | 3.12 | −12 | 0 |
+8eibb|| Buy the call | −6.50 | 0 | 12 |
+1080a|| Deposit at 5% | −47.62 | 50 | 50 |
+2k3r8|| **Total** | 1.00 | 0 | 0 |
+xik6p|What happens in one year? Stock at 38: the buyer of your put exercises it, and you have to buy the stock from the buyer for 50. The money comes from the deposit, and you return the stock to the lender. Stock at 62: you exercise your call, pay 50 from the deposit and return the stock you have received.
+k2d0k|You keep USD 1 today, and in one year the payments cancel each other out at any price. Many people will do this, and the put will fall to 2.12.
+8dlgf|## Building one instrument from others
+fpahd|Sometimes the put you need is not on the market, but there is a call on the same stock. Then you can build the put from other instruments. Rearrange the terms in the parity equation, and you get a replacement for any of the four. It is called a **synthetic position**. The sign shows what to do: plus means buy, minus means sell. Buying a bond means lending money, and selling a bond means borrowing.
+5hs41|| What you need | What it equals | What to do |
+ykyra|| Put | $c_0+PV(X)-S_0$ | buy a call, lend $PV(X)$, sell the stock short |
+5daky|| Call | $S_0+p_0-PV(X)$ | buy the stock and a put, borrow $PV(X)$ |
+arsfe|| Stock | $c_0+PV(X)-p_0$ | buy a call, lend $PV(X)$, sell a put |
+amvha|| Bond | $S_0+p_0-c_0$ | buy the stock and a put, sell a call |
+npjhu|!! When a term moves across the equals sign, its sign changes, and so does the action: buying becomes selling.
+e3s0q|?? Check a synthetic put with $X=50$: what will it give if the stock price is 38, and if it is 62?
+4uavr|=> At 38: the call gives 0, the deposit gives 50, and the stock has to be bought back for 38. Together this is $0+50-38=12$, the same as for an ordinary put.
+fdnum|=> At 62: $12+50-62=0$. A real put would also give zero.
+qxq6d|## Covered call: a stock and a sold call
+mczea|The owner of a stock sells a call on it with $X=50$ and receives USD 6.50 right away. This position is called a **covered call**. In one year:
+gti51|| Stock price | Sold call | Together |
+eledq|The rise above 50 has gone to the buyer of the call, and the fall stays with the owner of the stock. In return, the owner has received a premium. With the premium, the total is USD 44.50 at a price of 38, and 56.50 at 50 and above. People do this when they do not expect a large rise and are ready to sell the stock at 50.
+5vfh4|By parity, $S_0-c_0=PV(X)-p_0$. On the left is the covered call: $52-6.50=45.50$. On the right are a bond and a sold put: $47.62-2.12=45.50$. So a covered call is the same as a bond and a sold put.
+aug8p|## A forward instead of the stock
+6yfxv|The stock in the parity equation can be replaced. Let $F_0(T)$ be the price of a forward on it with the same expiration date (see the lesson [[DE4]]). Enter a long forward and buy a bond that will pay $F_0(T)$ at the end. On the last day, the money from the bond pays for the stock under the forward, and you have the same stock. So we replace $S_0$ with $F_0(T)/(1+r)^T$:
+x68wy|This is **put–call–forward parity**. It is easier to use in this form:
+u8x9h|>> For our stock, $F_0(T)=52\times1.05=54.60$. The right side is $(54.60-50)/1.05=4.38$, and the left side is $6.50-2.12=4.38$.
+79oun|Two things follow from this. First: buying a call and selling a put with the same $X$ is the same as a long forward at a price of $X$.
+na0tk|| Stock price | Bought call | Sold put | Together | Long forward |
+gzb39|Second: if $X=F_0(T)$, this forward is worth nothing at the start, so the call and the put cost the same.
+z8mgr|?? The one-year forward price is USD 84, the rate is 5%, and a put with $X=80$ costs USD 3. How much does a call with $X=80$ cost?
+0akrs|## A company's stock and debt as options
+kt5tj|In one year a company has to repay USD 80 million to its creditors. They are paid first, and the rest goes to the shareholders. In USD million:
+wmnf8|| Assets in one year | To the creditors | To the shareholders |
+qqck9|Let $V$ be the assets and $D$ the debt. The shareholders receive $\max(0,V-D)$. This is a long call on the company's assets with an exercise price of $D$.
+keflp|The creditors receive $D-\max(0,D-V)$: risk-free debt minus a put on the assets. It is as if they had sold a put: if there are not enough assets, they are the ones who lose.
+i29hm|$V_0$ is the assets today, $c_0$ is the value of the stock, and $PV(D)-p_0$ is the value of the debt.
+jwwj2|If the assets become less predictable, both the call and the put become more expensive. The shareholders gain: any growth in the assets goes to them, and they can lose only what they have invested. The debt becomes cheaper, and the credit spread widens (see the lesson [[FI14]]).
+h18dl|?? In one year the assets are worth USD 65 million, and the debt is still 80. How much will each side receive? How much would a put on the assets with an exercise price of 80 bring in?
+3wk5s|=> The creditors will receive all of the 65 million, and the shareholders will receive $\max(0,65-80)=0$.
+2cd70|=> The put would give $80-65=15$ million. This is exactly the amount that the creditors are missing: $80-15=65$.
+ovqex|Put–call parity :: S_0+p_0=c_0+\frac{X}{(1+r)^T} :: European options, one asset, the same $X$ and the same time $T$
+kl1yt|Put–call–forward :: c_0-p_0=\frac{F_0(T)-X}{(1+r)^T} :: a forward in place of the stock; if $X=F_0(T)$, the premiums are equal
+nz052|Company :: V_0=c_0+PV(D)-p_0 :: the stock is a call on the assets $V$ with an exercise price equal to the debt $D$; the debt is $PV(D)-p_0$
+zjqhr|Covered call :: S_0-c_0=PV(X)-p_0 :: a stock and a sold call cost as much as a bond and a sold put
+p2ubn|Protective put :: a stock and a put bought on it: a fall below $X$ does no harm
+ktuc2|Fiduciary call :: a call and a risk-free bond that will pay $X$
+zfmgw|Covered call :: a stock and a call sold on it: the rise above $X$ is given up for a premium
+kcu0n|Synthetic position :: a set of other instruments that replaces an instrument and has the same payoff
+ctcuz|Put–call parity :: an equation: a stock and a put cost as much as a call and a bond that pays $X$
+6avwt|Put–call–forward parity :: the same parity with a forward and a bond in place of the stock
+yffn6|- A protective put and a fiduciary call give the same result at the end: the stock price or $X$, whichever is larger.
+jjzx8|- Parity: $S_0+p_0=c_0+PV(X)$. It holds for European options with the same asset, $X$ and expiration date.
+9sw9f|- If the two sides are not equal, buy the cheap portfolio and sell the expensive one.
+rqwls|- Plus in the formula means buy or lend, and minus means sell or borrow.
+4pyde|- A covered call is the same as a bond and a sold put.
+jlxrl|- A bought call and a sold put with the same $X$ make a long forward. If $X=F_0(T)$, the premiums are equal.
+7k1qc|- Shareholders own a call on the company's assets. Creditors own risk-free debt minus a put.
+ysw4t|> The put equals the call plus PV(X) minus the stock: 5 + 40/1.04 − 42 = 5 + 38.46 − 42 = 1.46. You get 3.00 if you use 40 without discounting, and 8.54 if you mix up the signs of the stock and PV(X).
+3fcgl|> At the end the bond will pay X, and the call will add any rise above X. A stock together with a bought put gives the same payoff, but it is called a protective put.
+sutp5|> Parity gives p = c + PV(X) − S. Plus means buy or lend, and minus means sell. The same trades in reverse (sell the call, borrow, buy the stock) would give a sold put, not a bought one.
+gk8tl|> Shareholders receive what is left after the debt, but not less than zero: max(0, assets − debt). This is the payoff of a call. A bought put would gain from a fall in the assets, and a sold call would give away their growth to someone else.
+z2e0h|> The difference between the call and put premiums is PV(F − X). If X is the same as the forward price, the difference is zero. A call is more expensive than a put only when X is below the forward price.
+bea7z|> The stock and the put cost 32.50, and the call and the bond cost 31.90. You buy the cheap portfolio and sell the expensive one, and 0.60 is left today without risk. The opposite trades would lose this 0.60.
+pea41|> At the end both portfolios give the larger of two amounts: the stock price or X. A stock with a sold call, by contrast, limits the gain from a rise. A long forward together with a sold put loses twice when the price falls.
+m1a10|> Creditors will receive the whole debt if there are enough assets, and if not, they will lose the difference. The seller of a put loses in the same way. A bought put would, by contrast, cover their loss, and a call on the assets is the position of the shareholders.
+o2ngx|%% How much does an option cost if nobody knows whether the stock will rise or fall? Here you will calculate its price in two ways, get the same number, and see why you do not need the probability of a rise for this.
+lm4cx|%+ build a tree: the stock prices and the option payoffs in two outcomes
+1gapi|%+ find the hedge ratio and use it to calculate the price of a call
+t638j|%+ calculate the same price with the risk-neutral probability
+yn6qc|%+ value a put on the same tree and check the answer with parity
+7rgjh|%+ explain why the actual probability of a rise is not needed
+1peen|%+ say what to do if the market price of an option is above or below the model price
+7vfwk|## Two outcomes in one year
+kfmd9|A stock costs USD 100. In one year only two prices are possible: 120 or 90. The risk-free rate is 5%. How much does a call with $X=105$ cost today?
+pio1g|This is a one-period **binomial model**: one period and two outcomes. In reality many prices are possible, but with two of them the rule is easy to see, and larger models are built from the same steps.
+sd4ks|| | Today | The stock rises | The stock falls |
+mgmbz|| Stock | $S_0=100$ | $S^u=120$ | $S^d=90$ |
+97gta|The letter $u$ stands for up, and $d$ stands for down. The **up / down factor** is the number by which the price is multiplied: $u=120/100=1.2$ if it rises and $d=90/100=0.9$ if it falls. On the exam they may be written as $R^u$ and $R^d$.
+77zd3|A deposit at 5% turns USD 100 into 105. This number has to be between 90 and 120: $d<1+r<u$. Imagine that the stock will be worth 120 or 110. Then you could borrow 100 at 5%, buy the stock and get USD 5 for free even in the worst case. The market will not leave an arbitrage like this.
+inttk|## Hedge ratio: how many shares remove the risk
+z21r1|A bank has sold this call to a client. If the stock rises, the bank will pay USD 15. If it falls, the bank will pay nothing. To remove this risk, the bank buys $h$ shares. Let's choose $h$ so that the bank has the same amount in both outcomes:
+begib|Between the two outcomes, the stock price differs by USD 30 and the payoff of the call by 15. So half a share is enough: $h=15/30=0.5$. Let's check:
+l7gd3|| | Stock at 120 | Stock at 90 |
+nupxn|| Half a share | 60 | 45 |
+insi6|| Sold call | −15 | 0 |
+twkxa|| **Together** | 45 | 45 |
+mlhk4|The number $h$ is called the **hedge ratio**: how many shares you need per option so that the result does not depend on the price. The same method was used in the lesson [[QM4]].
+4meo0|At the top is the difference between the option payoffs, and at the bottom is the difference between the stock prices. The deeper a call is in the money, the closer $h$ is to one: the bank needs almost a whole share.
+3f094|!! The option payoffs go in the numerator, not the stock prices. You divide one difference by the other.
+ih21p|## The call price from the hedge ratio
+taee0|Half a share and a sold call will give USD 45 in one year in either case. There is no risk, so today this portfolio is worth $45/1.05=42.86$ (see the lesson [[DE4]]). Half a share costs USD 50. The difference is the premium that the call has to bring in:
+9l0j9|Look at what the bank does:
+gef56|1. It sells the call for USD 7.14 and borrows 42.86 at 5%. Together this is 50.
+zlbkt|2. It uses this money to buy half a share.
+5pxtc|3. Stock at 120: it sells the half share for 60, pays 15 on the call and repays the debt of 45. Nothing is left: 0.
+yh08h|4. Stock at 90: it sells the half share for 45 and repays the debt of 45. Again, 0 is left.
+68n6j|With this premium, the bank has no risk, no profit and no loss. This is the fair price.
+jlp6a|## The same price from the risk-neutral probability
+tcahm|There is a shorter way. Let's find the probability of a rise $\pi$ that makes the stock earn exactly the risk-free 5% on average:
+fz65e|On the left is the weighted average of the two prices (see the lesson [[ST14]]), and on the right is USD 100 with interest. This gives $\pi=15/30=0.5$. This is the **risk-neutral probability**. (The letter $\pi$ is also used for inflation, but here it is a probability.) In general form:
+hf6yz|Now take the average payoff with these weights and discount it to today at the risk-free rate:
+adn68|This is the same USD 7.14 as with the hedge ratio. If your two results are different, look for a mistake in the calculation.
+y3n2n|!! The rate $r$ is for the same period as one step of the tree. If the step is six months and the rate is 5% a year, first convert it to a six-month rate: $1.05^{0.5}-1=2.47\%$.
+u6omh|## Try it on another option
+icibo|The chart builds the same kind of tree for a stock that costs USD 100 and a call with $X=100$. Change the rise, the fall or the rate and see how the premium changes.
+nqbhg|?? The rise is 20%, the fall is 10%, and the rate is 5%, as the chart shows at the start. Find the price of a call with $X=100$ in both ways.
+gl6gt|=> The payoffs are $c^u=20$ and $c^d=0$. The hedge ratio is $h=20/30=0.6667$, and this many shares cost USD 66.667.
+aox8n|=> In one year the portfolio will give $0.6667\times90=60$, and today this is worth $60/1.05=57.143$. The premium is USD $66.667-57.143=9.524$.
+xgd7w|=> The second way: $\pi=0.5$, and the premium is USD $0.5\times20/1.05=9.524$.
+bwbrd|?? A stock costs USD 80 and will be worth 100 or 72 after one period. The rate for the period is 3%. Find $\pi$ and the price of a call with $X=85$.
+h9ry7|=> First, the factors: $u=100/80=1.25$, $d=72/80=0.9$.
+mfuuf|=> The probability is $\pi=(1.03-0.9)/(1.25-0.9)=0.3714$.
+muwpx|=> The payoff is 15 if the stock rises and 0 if it falls. The price is USD $0.3714\times15/1.03=5.41$.
+wuprh|## A put on the same tree
+7ew7e|Let's go back to $X=105$. A put pays when the stock falls: $p^u=0$, $p^d=105-90=15$. The probability $\pi$ is the same, because it depends only on the stock and the rate:
+w63r6|The hedge ratio of a put is negative: $h=(0-15)/30=-0.5$. The minus means that the stock is sold short, not bought. The bank sells a put for 7.14 and half a share for 50, and deposits the 57.14 at 5%. In one year it has USD 60. Stock at 120: it spends the 60 to buy back the half share. Stock at 90: it spends 45 to buy it back and pays 15 on the put. In both outcomes, zero is left. An investor who has bought a put does the opposite and buys half a share to go with it. That is why some questions give $h$ for a put without the minus.
+ccymc|Let's check with the parity from the lesson [[DE9]]: the stock and the put cost $100+7.14=107.14$, and the call and the bond cost $7.14+105/1.05=107.14$. They match.
+1tve3|The call and put premiums are equal here because the forward price of this stock, $100\times1.05=105$, is the same as $X$.
+2x0am|## Why the actual probability is not needed
+50pzh|One analyst is sure that the stock will rise with a probability of 60%, and another says 80%. For both of them the call costs USD 7.14: the bank has covered the risk with half a share and receives the same amount in both outcomes. What the market thinks about a rise is already included in today's stock price, USD 100.
+bg9tw|This way of calculating is called risk-neutral pricing. We calculate as if investors did not care about risk and every asset earned the risk-free rate. In reality they do care about risk, but the price comes out right, because the hedge has removed the risk.
+2zfke|So $\pi$ is not a forecast. It is the weight that makes the stock earn the risk-free rate on average. The actual probability is needed for a different question: how much the stock and the option will bring in on average, and whether the risk is worth taking. It does not change the price of the option.
+7c20d|!! Does the question say “the probability of a rise is 60%”? You do not need this number. With it, you would get $0.6\times15/1.05=8.57$ instead of 7.14.
+eybki|## If the market pays a different price
+euyiu|Clients pay USD 8 for the same call, but the model gives 7.14. We sell what is expensive, so we sell the call and hedge it right away with half a share. We still need USD 42 to pay for the half share, so we borrow at 5% the 42.86 that we will be able to repay in either outcome:
+4zr18|| Action | Today | In one year, stock at 90 | In one year, stock at 120 |
+nmljq|| Sell the call | 8.00 | 0 | −15 |
+k88jn|| Buy half a share | −50 | 45 | 60 |
+9pa3z|| Borrow at 5% | 42.86 | −45 | −45 |
+pm69v|| **Total** | 0.86 | 0 | 0 |
+sa2vh|We keep USD 0.86 today, and at the end the payments cancel each other out. If the call is cheaper than in the model, do the opposite: buy it, sell half a share short and deposit the money at 5%.
+mwqno|?? In the model a put is worth USD 6, and its hedge ratio is −0.4. On the market this put sells for 5. What should you do with the put and with the stock?
+x8cjl|=> The put is cheaper than in the model, so you buy it.
+81ura|=> A put gains when the stock falls. Buying 0.4 of a share covers the risk: what one part loses, the other part brings in.
+skwnk|=> The gain today is USD $6-5=1$ on each put.
+kkuo8|## What volatility changes
+32g6y|Volatility in this model is the distance between the two future prices. Let's move them further apart and keep everything else the same: the stock costs 100, $X=105$, and the rate is 5%.
+fyol2|| Stock in one year | The call pays | The call costs today |
+xdiry|| 110 or 100 | 5 or 0 | 2.38 |
+b01l7|| 120 or 90 | 15 or 0 | 7.14 |
+57rkt|| 130 or 80 | 25 or 0 | 11.90 |
+3enew|In every row $\pi=0.5$. The payoff after a rise gets larger, and after a fall it is still zero. So the call becomes more expensive. The same is true of a put.
+d0s58|Hedge ratio :: h=\frac{c^u-c^d}{S^u-S^d} :: how many shares are needed per option; negative for a put
+rydr7|Risk-neutral probability :: \pi=\frac{1+r-d}{u-d} :: $r$ is the rate for one period, $u$ and $d$ are the numbers by which the price is multiplied
+eft7u|Option price :: c_0=\frac{\pi c^u+(1-\pi)c^d}{1+r} :: the same for a put, with the payoffs $p^u$ and $p^d$
+auwuj|Call price from the hedge ratio :: c_0=hS_0-\frac{hS^u-c^u}{1+r} :: the numerator is the amount that is the same in both outcomes
+lly33|Hedge ratio :: how many shares are needed per option so that the result does not depend on the price
+vkdrw|Risk-neutral probability :: the weight of a rise that makes the stock earn the risk-free rate on average; it is not a forecast
+e25b3|Up / down factor :: the number by which the price is multiplied if it rises ($u$) and if it falls ($d$)
+snfp6|Binomial model :: a model in which the price can reach only two values at the end of a period
+smf1u|- In one period the stock price is multiplied by either $u$ or $d$. The growth of a deposit, $1+r$, is between them.
+2obmr|- The hedge ratio is the difference between the option payoffs divided by the difference between the stock prices.
+bj4rg|- $h$ shares and a sold call give a known amount, so this amount is discounted at the risk-free rate.
+6xvo1|- The second way: find $\pi$, take the average payoff and discount it. The answer is the same.
+8oh7d|- The actual probability of a rise is not needed. $\pi$ is not a forecast.
+zt70d|- If the market price of an option is above the model price, sell the option and buy $h$ shares. If it is below, do the opposite.
+qz3dg|- The larger the difference between $u$ and $d$, the more expensive the option.
+hfmdc|> First, the factors: u = 60/50 = 1.2, d = 45/50 = 0.9. Then (1.04 − 0.9)/(1.2 − 0.9) = 0.467. The number 0.533 is the probability of a fall, and you would get 0.500 if you took both outcomes as equally likely.
+w7zb9|> The call will pay 8 or 0, and the risk-neutral probability of a rise is (1.04 − 0.9)/0.3 = 0.4667. The average payoff is 0.4667 × 8 = 3.73, and today this is worth 3.73/1.04 = 3.59. The answer 3.73 is not discounted, and 4.00 also uses a probability of 0.5.
+twsr9|> A portfolio of shares and the option gives the same amount after a rise and after a fall, so it does not matter which is more likely. You do need the rate and the size of the moves: the hedge ratio and the risk-neutral probability are calculated from them.
+8tp56|> The difference between the payoffs is divided by the difference between the stock prices: (12 − 0)/(90 − 70) = 0.60. The answer 1.67 is the same fraction upside down, and you get 0.17 if you divide by the price of 70 itself instead of the difference.
+ddd7b|> The difference between u and d is volatility. The larger it is, the larger the payoff after a rise, while after a fall the call still gives zero. The average payoff grows, and the premium grows with it.
+a4vbt|> The market pays more for the call than it is worth in the model, so you sell it. A sold call loses when the stock rises, and buying h shares covers this risk. If you sold the shares too, both trades would lose from a rise.
+e86yu|> The factors are 1.25 and 0.8, so π = (1.05 − 0.8)/0.45 = 0.5556. The put gives 16 only after a fall: 0.4444 × 16/1.05 = 6.77. The answer 7.11 is not discounted, and 8.47 uses the probability of a rise instead of a fall.
+swht6|> The probabilities are chosen so that every asset earns the risk-free rate on average, and the same rate is used for discounting. No extra return for risk is needed: the hedge has removed the risk, and the stock price already takes it into account.

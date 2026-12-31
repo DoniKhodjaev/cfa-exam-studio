@@ -1,15 +1,13 @@
 import { useMemo } from "react";
-import { BookOpen, Calculator, Check, RotateCcw, Target } from "lucide-react";
-import { MODULES, TOPICS, ORDER, COUNTS, weight, topicOf } from "../lib/content.js";
-import { VIDEOS } from "../lib/videos.js";
-import { useStore, dayKey, addDays, daysBetween, dueErrors, accuracy, moduleState, PASS } from "../lib/store.js";
-import { buildPlan, currentWeek } from "../lib/plan.js";
+import { BookOpen, Calculator, CalendarDays, Check, RotateCcw, Target } from "lucide-react";
+import { MODULES, TOPIC, TOPICS, BASICS, EXAM, ORDER, COURSE, weight, topicOf, placeOf, gensOf } from "../lib/content.js";
+import { useStore, dayKey, addDays, daysBetween, dueErrors, accuracy, moduleState, setSettings, setTodo, PASS } from "../lib/store.js";
+import { buildPlan, currentWeek, knowsBasics, nextDue, nextLesson, skipBasics, todoKey } from "../lib/plan.js";
 import { startErrorReview, startNumeric, startTraining } from "../lib/session.js";
 import { stepsOf } from "../lib/steps.js";
 import { dueCards } from "../lib/cards.js";
-import { usePush, support, nextLesson } from "../lib/push.js";
-import { Player, Cover } from "../ui/Player.jsx";
-import { Bar, Head, Ring, State, STATE_TXT, TopicIcon, pct, plural, ruDate, dec } from "../ui/bits.jsx";
+import { usePush, support } from "../lib/push.js";
+import { Bar, Head, Ring, State, STATE_TXT, TopicIcon, pct, plural, ruDate } from "../ui/bits.jsx";
 
 const GOAL = 10; // вопросов в день
 const NUMS = 3; // задач с ответом числом
@@ -24,17 +22,19 @@ export const lessonShare = (s, id) => {
 export default function Home() {
   const s = useStore();
   const today = dayKey();
-  const plan = useMemo(() => buildPlan(s.settings), [s.settings.start, s.settings.exam]);
+  const skip = skipBasics(s);
+  const plan = useMemo(() => buildPlan(s.settings, skip), [s.settings.start, s.settings.exam, skip]);
   const cw = currentWeek(plan);
   const week = plan[Math.max(0, cw)];
   const left = daysBetween(today, s.settings.exam);
-  const passed = ORDER.filter((id) => s.lessons[id]?.passed).length;
+  // пропущенные основы в путь не входят, но если их сдал все — считаем
+  const course = skip && !knowsBasics(s) ? COURSE.slice(BASICS.n) : COURSE;
+  const passed = course.filter((id) => s.lessons[id]?.passed).length;
 
-  const started = ORDER.filter((id) => s.lessons[id]?.step && !s.lessons[id].passed).at(-1);
   const next = nextLesson(s);
   const push = usePush();
   const lesson = next && s.lessons[next];
-  const lessonToday = ORDER.some((id) => s.lessons[id]?.passed && dayKey(new Date(s.lessons[id].passed)) === today);
+  const lessonToday = COURSE.some((id) => s.lessons[id]?.passed && dayKey(new Date(s.lessons[id].passed)) === today);
 
   const errs = dueErrors(s).length;
   const cards = dueCards(s).length;
@@ -42,7 +42,10 @@ export default function Home() {
   const byDay = s.days;
   const nums = useMemo(() => s.hist.filter(([ts, , , num]) => num && dayKey(new Date(ts)) === today).length, [s.hist, today]);
   const doneN = byDay[today] || 0;
+  // тренируемся на прочитанных темах экзамена, а пока их нет — на том, что изучаем сейчас
   const read = TOPICS.filter((t) => t.ids.some((id) => s.lessons[id]?.read)).map((t) => t.code);
+  const now = topicOf(next || ORDER[0]);
+  const train = read.length ? read : [now === EXAM ? (skip ? TOPICS[0] : BASICS).code : now.code];
 
   const days = Array.from({ length: 14 }, (_, i) => addDays(today, i - 13));
   const max = Math.max(GOAL, ...days.map((d) => byDay[d] || 0));
@@ -57,16 +60,16 @@ export default function Home() {
   const reviewDone = errs + cards === 0 && (cardsToday || Object.keys(s.err).length > 0 || Object.keys(s.cards).length > 0);
   const late = plan.slice(0, Math.max(0, cw)).flatMap((w) => w.ids).filter((id) => !s.lessons[id]?.passed).length;
 
-  const seenVideos = Object.values(s.videos);
-  const hours = seenVideos.reduce((a, v) => a + (v.done ? v.d || v.t : v.t), 0) / 3600;
-  const topic = next ? topicOf(next) : TOPICS[0];
-  const k = next ? topic.ids.indexOf(next) : 0;
-  const path = topic.ids.slice(Math.max(0, Math.min(k - 2, topic.n - 6)), Math.max(0, Math.min(k - 2, topic.n - 6)) + 6);
+  const at = Math.max(0, Math.min(now.ids.indexOf(next) - 2, now.n - 6));
+  const path = now.ids.slice(at, at + 6);
 
-  // недавние уроки, а пока их мало — ближайшие по программе
+  // недавние уроки, а пока их мало — ближайшие по курсу
   const last = (id) => Math.max(s.lessons[id].ts || 0, s.lessons[id].open || 0, s.lessons[id].read || 0, s.lessons[id].passed || 0);
   const recent = Object.keys(s.lessons).filter((id) => MODULES[id] && id !== next).sort((a, b) => last(b) - last(a)).slice(0, 4);
-  const ahead = ORDER.slice(ORDER.indexOf(next) + 1).filter((id) => !s.lessons[id]).slice(0, 4 - recent.length);
+  const ahead = course.slice(course.indexOf(next) + 1).filter((id) => !s.lessons[id]).slice(0, 4 - recent.length);
+
+  // в первый день о деньгах и сроках не говорим
+  const due = Object.keys(s.lessons).length > 0 && nextDue(s, today);
 
   const task = (done, I, title, text, action) => (
     <li className={done ? "done" : ""}>
@@ -84,15 +87,15 @@ export default function Home() {
       <div className="dash-main">
         <Head title="Сегодня" sub={`${left > 0 ? `${left} ${plural(left, "день", "дня", "дней")} до экзамена` : left === 0 ? "День экзамена" : "Экзамен прошёл"}, ${ruDate(s.settings.exam + "T12:00", { day: "numeric", month: "long", year: "numeric" })}`} />
 
+        {!Object.keys(s.lessons).length && s.settings.basics === null && <Welcome />}
+
         {next ? (
-          <section className="card hero">
-            <Player key={next} m={next} v={VIDEOS[next][0]} />
+          <section className="card hero lead">
+            <p className="muted">{placeOf(next)}</p>
+            <h2>{MODULES[next].ru}</h2>
+            <p className="simple">{MODULES[next].simple}</p>
             <div className="hero-b">
               <div>
-                <p className="muted">
-                  {topicOf(next).ru}, модуль {next.slice(2)}
-                </p>
-                <h2>{MODULES[next].ru}</h2>
                 <p className="muted">
                   {lesson?.step ? `Шаг ${lesson.step + 1} из ${stepsOf(next).length}` : `${stepsOf(next).length} ${plural(stepsOf(next).length, "шаг", "шага", "шагов")}, около ${MODULES[next].min} минут`}
                 </p>
@@ -104,7 +107,7 @@ export default function Home() {
           </section>
         ) : (
           <section className="card hero-b">
-            <h2>Все {COUNTS.modules} урока сданы</h2>
+            <h2>Все уроки курса сданы</h2>
             <a className="btn main" href="#/practice">
               К пробным экзаменам
             </a>
@@ -117,6 +120,18 @@ export default function Home() {
             <a href="#/plan">Весь план</a>
           </div>
           <ol className="day">
+            {due &&
+              task(
+                false,
+                CalendarDays,
+                due.title,
+                <>
+                  {due.text} <a href={`#/m/${due.at}`}>Как это сделать</a>
+                </>,
+                <button className="btn" onClick={() => setTodo(todoKey(s.settings.exam, due.id), 1)}>
+                  Готово
+                </button>
+              )}
             {task(
               reviewDone,
               RotateCcw,
@@ -143,39 +158,40 @@ export default function Home() {
                 lessonToday,
                 BookOpen,
                 lessonToday ? "Урок сдан" : "Сдать один урок",
-                MODULES[next].ru,
+                lessonToday ? `Следующий: ${MODULES[next].ru}` : MODULES[next].ru,
                 <a className="btn" href={`#/m/${next}`}>
-                  {started ? "Продолжить" : lessonToday ? "Ещё один" : "Начать"}
+                  {lesson?.step ? "Продолжить" : lessonToday ? "Ещё один" : "Начать"}
                 </a>
               )}
             {task(
               doneN >= GOAL,
               Target,
               `Решить ${GOAL} вопросов`,
-              doneN ? `Сегодня уже ${doneN}` : read.length ? "Из тем, которые уже прочитал" : "Начни с первой темы, это поможет запомнить урок",
-              <button className="btn" onClick={() => startTraining({ codes: read.length ? read : [topic.code], n: GOAL, timed: false, filter: "all" })}>
+              doneN ? `Сегодня уже ${doneN}` : read.length ? "Из тем, которые уже прочитал" : train[0] === "ST" ? "Из основ, на русском. Не знаешь ответа — прочитай разбор" : "Начни с первой темы, это поможет запомнить урок",
+              <button className="btn" onClick={() => startTraining({ codes: train, n: GOAL, timed: false, filter: "all", known: true })}>
                 Решать
               </button>
             )}
-            {task(
-              nums >= NUMS,
-              Calculator,
-              `Посчитать ${NUMS} задачи без вариантов`,
-              nums ? `Сегодня уже ${nums}` : "Ответ вводишь числом: так тренируется калькулятор",
-              <button className="btn" onClick={() => startNumeric({ codes: read.length ? read : [topic.code], n: NUMS })}>
-                Считать
-              </button>
-            )}
+            {train.some((c) => TOPIC[c].ids.some((id) => s.lessons[id]?.read && gensOf(id).length)) &&
+              task(
+                nums >= NUMS,
+                Calculator,
+                `Посчитать ${NUMS} задачи без вариантов`,
+                nums ? `Сегодня уже ${nums}` : "Ответ вводишь числом: так тренируется калькулятор",
+                <button className="btn" onClick={() => startNumeric({ codes: train, n: NUMS, known: true })}>
+                  Считать
+                </button>
+              )}
           </ol>
         </section>
 
         <section>
           <div className="card-h">
-            <h2>Темы экзамена</h2>
+            <h2>Весь курс</h2>
             <a href="#/learn">Карта курса</a>
           </div>
-          <ul className="topics">
-            {TOPICS.map((t) => (
+          <ul className="topics by4">
+            {Object.values(TOPIC).map((t) => (
               <li key={t.code}>
                 <a href={`#/learn/${t.code}`}>
                   <TopicIcon code={t.code} />
@@ -191,8 +207,8 @@ export default function Home() {
 
         <section className="card">
           <div className="card-h">
-            <h2>{recent.length ? "Недавние уроки" : "Дальше по программе"}</h2>
-            <a href={`#/learn/${topic.code}`}>Вся тема</a>
+            <h2>{recent.length ? "Недавние уроки" : "Дальше по курсу"}</h2>
+            <a href={`#/learn/${now.code}`}>Вся тема</a>
           </div>
           <LessonRows ids={[...recent, ...ahead]} s={s} />
         </section>
@@ -204,13 +220,13 @@ export default function Home() {
         <section className="card">
           <h2>Путь по курсу</h2>
           <div className="path-top">
-            <Ring value={passed / COUNTS.modules}>{pct(passed / COUNTS.modules)}</Ring>
+            <Ring value={passed / course.length}>{pct(passed / course.length)}</Ring>
             <p>
               <b>
-                {passed} из {COUNTS.modules}
+                {passed} из {course.length}
               </b>
               <br />
-              модулей сдано
+              уроков сдано
             </p>
           </div>
           {cw >= 0 ? (
@@ -220,7 +236,7 @@ export default function Home() {
           ) : (
             <p className="muted">По плану старт {ruDate(plan[0].from + "T12:00")}, но начать можно сегодня.</p>
           )}
-          <h3>{topic.ru}</h3>
+          <h3>{now.ru}</h3>
           <ul className="path">
             {path.map((id) => {
               const st = moduleState(s, id);
@@ -255,8 +271,8 @@ export default function Home() {
               <dd>{Object.values(s.days).reduce((a, n) => a + n, 0)}</dd>
             </div>
             <div>
-              <dt>Видео, часов</dt>
-              <dd>{dec(hours)}</dd>
+              <dt>Карточек</dt>
+              <dd>{Object.keys(s.cards).length}</dd>
             </div>
           </dl>
           <div className="act" role="img" aria-label={`Ответов по дням за две недели: ${days.map((d) => byDay[d] || 0).join(", ")}`}>
@@ -294,6 +310,36 @@ export default function Home() {
   );
 }
 
+// Первое открытие: из чего состоит курс и с чего начать
+function Welcome() {
+  const hours = (ids) => Math.round(ids.reduce((a, id) => a + MODULES[id].min, 0) / 60);
+  const parts = [
+    [BASICS, `${BASICS.n} уроков, около ${hours(BASICS.ids)} часов`, "Проценты, графики, калькулятор, рынки, отчётность и английский экзамена. Финансы раньше учить не нужно."],
+    [{ ru: "Программа экзамена" }, `${ORDER.length} урока, около ${hours(ORDER)} часов чтения`, "Десять тем 2027 года: объяснение, примеры, тест каждого урока, задачи и три пробных экзамена."],
+    [EXAM, `${EXAM.n} уроков, около ${hours(EXAM.ids)} часов`, "Как зарегистрироваться, как отвечать на вопросы, что делать в последние недели и в сам день."],
+  ];
+  return (
+    <section className="card welcome">
+      <h2>Курс CFA Level I с нуля</h2>
+      <ol>
+        {parts.map(([t, size, text]) => (
+          <li key={t.ru}>
+            <h3>{t.ru}</h3>
+            <small>{size}</small>
+            <p>{text}</p>
+          </li>
+        ))}
+      </ol>
+      <p>
+        Уже работал с финансами? <a href="#/learn/ST">Проверь себя тестом по основам</a> или сразу начни с программы.
+      </p>
+      <button type="button" className="btn" onClick={() => setSettings({ basics: false })}>
+        Основы я знаю
+      </button>
+    </section>
+  );
+}
+
 export function LessonRows({ ids, s }) {
   return (
     <ul className="lrows">
@@ -303,7 +349,7 @@ export function LessonRows({ ids, s }) {
         return (
           <li key={id}>
             <a href={`#/m/${id}`}>
-              <Cover v={VIDEOS[id][0]} m={id} />
+              <TopicIcon code={id.slice(0, 2)} />
               <span className="lrows-t">
                 <b>{MODULES[id].ru}</b>
                 <small>
@@ -326,7 +372,7 @@ function Ready({ acc }) {
   return (
     <section className="card">
       <h2>Готовность по темам</h2>
-      <p className="muted">Точность по последним 60 ответам в теме. Черта на шкале — 70%: такой запас стоит набрать до экзамена. Проходной балл CFA Institute не публикует.</p>
+      <p className="muted">Точность по последним 60 ответам в теме. Черта на шкале — 70%: такой запас стоит набрать до экзамена. Сколько верных ответов нужно на самом экзамене, CFA Institute не говорит.</p>
       <table className="tbl ready">
         <thead>
           <tr>

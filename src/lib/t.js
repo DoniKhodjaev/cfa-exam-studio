@@ -27,16 +27,45 @@ export function hash(s) {
   return ((h >>> 0) % 60466176).toString(36).padStart(5, "0");
 }
 const CY = /[А-Яа-яЁё]/;
-// В объяснении из одних чисел переводить нечего, но запись другая: 0,25 → 0.25 и 1 000 → 1,000.
-// Условия и варианты вопросов уже написаны по-английски, их не трогаем.
-const enNums = (l) =>
-  /^(>|\|)/.test(l) ? l.split(/(\$[^$]*\$)/).map((p, i) => (i % 2 ? p : p.replace(/(\d),(?=\d)/g, "$1.").replace(/(\d)[ \u00a0](?=\d{3}(?!\d))/g, "$1,"))).join("") : l;
+
+// Неразрывные пробелы: «5 000 USD» остаётся в одной строке, тире не начинает новую
+const NB = "\u00a0";
+export const nb = (s) =>
+  s
+    .replace(/(\d) (?=\d{3}(?!\d))/g, `$1${NB}`)
+    .replace(/(\d) (?=(?:млн|млрд|тыс\.)(?![а-яё]))/g, /* raw */ `$1${NB}`)
+    .replace(/(\d|млн|млрд|тыс\.) (?=(?:USD|EUR|GBP|JPY|CHF)(?![A-Z]))/g, /* raw */ `$1${NB}`)
+    .replace(/(USD|EUR|GBP|JPY|CHF) (?=\d)/g, `$1${NB}`)
+    .replace(/ — /g, `${NB}— `);
+// Числа в вариантах ответа: «1 299,86 USD» → 1299.86. 1,000 — тысяча, 9,8 и 0,907 — дроби
+export const NUM = /[−-]?(?:(?:USD|EUR|GBP|JPY|CHF)\s)?[−-]?\d(?:[\d.,\s]*\d)?/g;
+export const plainNum = (s) => {
+  const n = (s.match(NUM) || [""])[0];
+  return (/[−-]/.test(n) ? "-" : "") + n.replace(/[^\d.,]/g, "").replace(/^0,/, "0.").replace(/,(?!\d{3}(?!\d))/g, ".").replace(/,/g, "");
+};
+export const numOf = (s) => parseFloat(plainNum(s));
+
+// В объяснении из одних чисел переводить нечего, но запись другая: 0,25 → 0.25, 1 000 → 1,000 и 5 USD → USD 5.
+// Условия и варианты вопросов программы уже написаны по-английски, их не трогаем.
+const enNum = (s) =>
+  s
+    .replace(/(\d),(?=\d)/g, "$1.")
+    .replace(/(\d)[ \u00a0](?=\d{3}(?!\d))/g, "$1,")
+    .replace(/([−-]?\d[\d.,]*) (USD|EUR|GBP|JPY|CHF)(?![A-Z/])/g, (_, n, cur) => (/^\d/.test(n) ? `${cur} ${n}` : `−${cur} ${n.slice(1)}`));
+// $30\times6=180$ USD → $30\times6=\text{USD }180$
+const enSum = (s) => s.replace(/=([\d.,]+)\$ (USD|EUR|GBP|JPY|CHF)(?![A-Z/])/g, "=\\text{$2 }$1$$");
+const enNums = (l, own) => (own || /^(>|\||=>)/.test(l) ? enSum(l).split(/(\$[^$]*\$)/).map((p, i) => (i % 2 ? p : enNum(p))).join("") : l);
 // Перевод текста уроков построчно
-export const trText = (text) =>
-  text
+export const trText = (text) => {
+  let own = false; // в основах и уроках об экзамене вопросы написаны по-русски
+  return text
     .split("\n")
-    .map((l) => (CY.test(l) ? dict.get(hash(l.trimEnd())) || l : enNums(l)))
+    .map((l) => {
+      if (l.startsWith("@@ ")) own = /^@@ (ST|EX)/.test(l);
+      return CY.test(l) ? dict.get(hash(l.trimEnd())) || l : enNums(l, own && !l.startsWith("#="));
+    })
     .join("\n");
+};
 
 export async function loadDict() {
   if (!EN) return;

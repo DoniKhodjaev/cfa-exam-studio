@@ -6,7 +6,7 @@ const AI_KEY = "cfa1:aikey";
 
 const initial = {
   v: 1,
-  settings: { exam: "2027-08-15", start: "2027-01-04", theme: "auto", newCards: 15, view: "steps", lang: "ru", model: "claude-sonnet-5-6" },
+  settings: { exam: "2027-08-15", start: "2027-01-04", theme: "auto", newCards: 15, view: "steps", lang: "ru", model: "claude-sonnet-5-6", basics: null }, // basics: проходить ли основы, null — ещё не решил
   lessons: {}, // QM1: { read, best, passed, tries }
   hist: [], // последние 4000 ответов: [время, модуль, 1|0]
   days: {}, // день: сколько ответов, за всё время
@@ -21,12 +21,15 @@ const initial = {
   bank: {}, // разбор: { best, ts }
   videos: {}, // id ролика: { m, t, d, done, ts }
   marks: [], // закладки в видео: { v, m, t, note, ts }
+  todo: {}, // сделанные дела до экзамена: "2027-08:register"
   active: "", // последний день занятий
   pid: "", // общий номер прогресса: по нему напоминание узнаёт о занятии на другом устройстве
 };
 
 // причины ошибок раньше хранились русским текстом
 const OLD_TAGS = { topic: /* raw */ "Не знал тему", formula: /* raw */ "Перепутал формулу", read: /* raw */ "Невнимательно прочитал", calc: /* raw */ "Ошибся в счёте", guess: /* raw */ "Угадывал" };
+// термины, которые переименовали: карточка сохраняет прогресс
+const RENAMED = { "t:ET6:Independent practice": "t:ET6:Independent business" };
 function upgrade(raw) {
   const err = { ...raw.err };
   for (const [k, e] of Object.entries(err)) {
@@ -36,6 +39,11 @@ function upgrade(raw) {
   const out = { ...initial, ...raw, err, settings: { ...initial.settings, ...raw.settings } };
   // поле неожиданного типа (файл правили руками) уронило бы страницы: берём пустое
   for (const k in initial) if (initial[k] !== null && kind(out[k]) !== kind(initial[k])) out[k] = initial[k];
+  for (const [was, now] of Object.entries(RENAMED))
+    if (out.cards[was]) {
+      const { [was]: card, ...rest } = out.cards;
+      out.cards = { [now]: card, ...rest };
+    }
   if (!out.run?.ids || !out.run.picks) out.run = null;
   if (!out.exam?.ids || !out.exam.ans) out.exam = null;
   // раньше ответы по дням отдельно не считались
@@ -147,6 +155,7 @@ export const subscribe = (f) => (subs.add(f), () => subs.delete(f));
 export const useStore = () => useSyncExternalStore(subscribe, get);
 export const useSaveFailed = () => useSyncExternalStore(subscribe, () => failed);
 export const setSettings = (p) => set((s) => ({ settings: { ...s.settings, ...p } }));
+export const setTodo = (key, on) => set((s) => ({ todo: { ...s.todo, [key]: on } }));
 // Тексты переводятся при загрузке, поэтому смена языка перезагружает страницу.
 // Сравниваем с языком страницы: настройку могли сменить в другом окне
 export function setLang(lang) {

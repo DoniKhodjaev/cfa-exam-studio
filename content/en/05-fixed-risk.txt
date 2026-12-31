@@ -1,0 +1,1045 @@
+x5vb4|Reinvestment risk :: the risk of reinvesting coupons at a lower rate
+0equw|Horizon yield :: the actual annual return over the holding period
+uoyle|## Who benefits
+p0w6f|| Who | What they get |
+p2r75|%% Two people bought the same bond, the issuer paid on time, and interest rates rose. One earned less than promised, the other earned more. Here you will see why this happens and how to tell in advance which move in rates is dangerous for you.
+r5nb3|%+ break a bond's return into its payments, interest on the coupons and the result of a sale
+2xrzf|%+ calculate the annual return over a holding period when rates stay the same, rise or fall
+6fhg3|%+ explain who is hurt by rising rates and who is hurt by falling rates
+5bbev|%+ calculate Macaulay duration by hand and on the calculator
+fcbwh|%+ compare Macaulay duration with your own horizon and name the main risk
+hzshk|## Why a YTM of 7% does not promise you 7%
+l84tc|You buy a 6-year bond with a par value of 100, an 8% annual coupon and a yield-to-maturity (YTM) of 7%.
+dq19o|KK `2ND` `CLR TVM`; `6` `N`; `7` `I/Y`; `8` `PMT`; `100` `FV`; `CPT` `PV` → −104.7665. You pay 104.77.
+dhabg|The issuer is reliable and will pay everything on time. Will you earn 7% a year? The answer depends on two unknowns:
+ka78c|- the rate at which you reinvest the coupons: the first one arrives in a year, and by then the rate may be different;
+9ah55|- the price at which you sell the bond if you need the money before maturity.
+nnigl|Both depend on market interest rates. The uncertainty they create about your return is called **interest rate risk**.
+eml39|## Three sources of return on a bond
+u98s5|Suppose the rate does not change and you hold the bond to maturity. There are three sources of return:
+30ydy|1. Coupons and principal: six payments of 8, plus 100 at the end.
+5z92h|2. Interest on the coupons. You reinvest each coupon, that is, you invest it again: the first for 5 years, the second for 4.
+qqb1m|3. A gain or loss from selling before maturity. Here there is no sale.
+qkli6|The coupons together with the interest on them are the future value of six equal payments ([[QM4]]).
+c04pn|KK `6` `N`; `7` `I/Y`; `0` `PV`; `8` `+/-` `PMT`; `CPT` `FV` → 57.2263. You are investing the coupons, hence the minus sign.
+pe8v1|The coupons alone add up to 48, so the interest on them is 9.23. With the principal you have 157.23.
+lr4n7|The length of time you invest for is your **investment horizon**. The return over that whole time is the holding period return. Expressed per year, it is called the **horizon yield**:
+o12bw|$FV_{coupons}$ is the coupons with interest, $P_{sale}$ is the sale price, or the par value at maturity, $P_{buy}$ is the purchase price, and $H$ is the horizon in years. More money at the end or a lower purchase price means a higher return.
+6ko2m|KK `6` `N`; `104.7665` `+/-` `PV`; `0` `PMT`; `157.2263` `FV`; `CPT` `I/Y` → 7.0000. `PMT` is zero because the coupons are already inside `FV`.
+jotb5|The result is exactly the YTM, because all three of its conditions ([[FI1]]) are met: the issuer paid, you held to maturity, and the coupons were reinvested at 7%.
+iwe2z|## Selling before maturity: what to measure the gain from
+sqn4k|After 2 years, 4 remain to maturity. The market yield is still 7%.
+6w0if|This is less than you paid, but it is not a loss. If the YTM does not change, a price above par drifts down to 100 by itself along the constant-yield price trajectory ([[FI6]]). The YTM already accounts for this, which is why it is 7% while the coupon is 8%.
+hg5wa|Today's price of the bond at the YTM at which you bought it is called the **carrying value**. A **capital gain** or a **capital loss** on a sale is measured from it. If the coupons are reinvested at 7%:
+32jr1|| Sold for | Result of the sale | Horizon yield |
+0csk5|| 103.39 | zero | 7%, the same as the YTM |
+3cvny|| 104.50 | gain of 1.11 | above 7% |
+bcd9v|| 102.50 | loss of 0.89 | below 7% |
+qukkh|At maturity the carrying value is 100, and 100 is also what you are paid. If you hold to the end, you have neither a capital gain nor a capital loss.
+pgu1b|!! Do not compare the sale price with the purchase price: 104.50 is less than 104.77, yet it is a gain.
+27fwv|?? A bond was bought for 95.67 at a YTM of 5%. A year later its carrying value is 96.45 and it is sold for 97. What is the capital gain?
+ganci|=> $97-96.45=0.55$, not 1.33. The rise from 95.67 to 96.45 is movement along the trajectory, and the YTM already includes it.
+nibcx|## The rate rises the day after you buy
+65phi|You paid 104.77, and the next day the market yield rose from 7% to 8% and stayed there.
+ibe5e|In one day the bond lost 4.55% of its price. As long as the yield equals the coupon, the price will stay at 100. But now the coupons are reinvested at 8%. Compare two holders:
+76q05|| | Sells after 2 years | Holds for all 6 years |
+avszi|| Coupons with interest | 16.64 | 58.69 |
+8c2eq|| Sale price or par value | 100.00 | 100.00 |
+9ja6f|| Total | 116.64 | 158.69 |
+qulvs|KK First holder. Coupons: `2` `N`; `8` `I/Y`; `0` `PV`; `8` `+/-` `PMT`; `CPT` `FV` → 16.6400. Yield: `104.7665` `+/-` `PV`; `0` `PMT`; `116.64` `FV`; `CPT` `I/Y` → 5.5146. For the second holder, do the same with `N` = 6: coupons 58.6874, `FV` 158.6874, answer 7.1651.
+c66i1|Without the jump, both would have earned 7%. The first holder did worse: with a carrying value of 103.39 they sold for 100, a capital loss of 3.39. The extra percentage point earned on the coupon added only 0.08. The second holder did better: they are paid 100 in any case, and their coupons were reinvested at 8% for all 6 years.
+dr2d7|!! Rising rates do not always mean a loss. First check when the investor sells.
+5xm48|## Price risk and reinvestment risk
+f38ax|Interest rate risk has two parts.
+z46xv|- **Market price risk**: you have to sell before maturity, and the price turns out to be below the carrying value. The danger is rising rates.
+z2uwu|- **Reinvestment risk**: you have to reinvest the coupons at a lower rate. The danger is falling rates, especially with a high coupon, because there is more to reinvest.
+2wiyu|A rise in rates lowers the price but increases the interest on the coupons. A fall does the opposite. Which effect wins depends on the horizon. Over a short one, few coupons have arrived, so the price matters most. Over a long one, interest builds up for years, while the price is already close to par. If you hold to maturity, there is no price risk at all.
+kwads|?? Right after you buy, the rate falls from 7% to 6%. You hold the bond for 6 years. Do you gain or lose?
+22b94|=> Coupons with interest at 6%: `6` `N`; `6` `I/Y`; `0` `PV`; `8` `+/-` `PMT`; `CPT` `FV` → 55.80.
+5ry51|=> With the principal, 155.80. Horizon yield: $(155.80/104.77)^{1/6}-1=6.84\%$.
+8pak6|=> That is less than 7%, so you lose. The bond has risen in price, but you are not selling it.
+93ziu|## The horizon at which a rate jump hardly matters
+egnsk|Over 2 years the rise in the rate hurt, over 6 it helped. So somewhere in between there is a horizon at which it makes no difference.
+dzngm|Without the jump you have 104.77 growing at 7% a year. After the jump you have only 100, but it grows at 8%: the coupons are reinvested at 8%, and the remaining payments are valued at 8%. When does the second path catch up with the first?
+gg11x|| Years passed | No jump, $104.77\times1.07^t$ | After the jump, $100\times1.08^t$ |
+bql1b|After 5 years the difference disappears. If the rate falls to 6% instead, the same thing happens. The price becomes 109.83 (the same keys with `6` `I/Y`), and $109.83\times1.06^5=146.98$. Whichever way the rate moves, after 5 years you have about 147, which is 7% a year.
+51f7k|This horizon is called the **Macaulay duration**. If your own horizon equals it, the gain on interest covers the loss in price, and vice versa.
+jog19|Why exactly 5 years? If you sell after 5 years, you have time to reinvest the coupons of the first four years, and a higher rate helps them. The last 108 comes a year later and goes to the buyer, and a higher rate makes it worth less. A payment matters more the larger it is and the further it is from the horizon. The help and the harm are equal when the horizon matches the average time to the payments.
+isrsz|## How to calculate Macaulay duration
+kdz74|Macaulay duration is the average time until the money arrives. Each payment's weight in that average is its share of the price.
+h4g8r|| Year $t$ | Payment | PV at 7% | Share: PV / 104.767 | $t$ × share |
+43itk|| Total | 148 | 104.767 | 1 | 5.018 |
+6rbn8|Year six step by step: $108/1.07^6=71.965$, the share is $71.965/104.767=0.6869$, and then multiply by 6. The same as a formula:
+suv3w|$PV(CF_t)$ is today's value of the payment in year $t$, and $PV^{Full}$ is the full price. The result is 5.02 years, the same 5 years as before: that is how long you wait for your money on average. Usually, the longer the maturity and the lower the coupon, the greater the duration ([[FI11]]).
+o3n9m|It is quicker to find the NPV of the “year × payment” cash flows:
+4xdtv|KK `CF` `2ND` `CLR WORK` `↓`; `8` `ENTER` `↓↓`; `16` `ENTER` `↓↓`; `24` `ENTER` `↓↓`; `32` `ENTER` `↓↓`; `40` `ENTER` `↓↓`; `648` `ENTER`; `NPV` `7` `ENTER` `↓` `CPT` → 525.7647. Divide by the price, not by the par value: 525.7647/104.7665 = 5.0184.
+bh2em|?? A 3-year bond has a 5% annual coupon and a YTM of 5%. Find its Macaulay duration.
+1ju0j|=> The coupon equals the yield, so the price is 100.
+r97up|=> PVs of the payments: $5/1.05=4.762$; $5/1.05^2=4.535$; $105/1.05^3=90.703$.
+i9j2q|=> $(1\times4.762+2\times4.535+3\times90.703)/100=2.86$ years.
+3gzch|## No coupon, a semiannual coupon, and dates between coupons
+9w61q|- **Zero-coupon bond.** There is only one payment and its share is 100%, so Macaulay duration equals the time to maturity. If you hold it to the end, there is no interest rate risk: no coupons and no sale.
+n64ry|- **Semiannual coupon.** Count in half-years: use the rate and the coupon for half a year, and let $t$ be the number of the half-year. Divide the answer by 2: 9.6 half-years is 4.8 years.
+8kgon|- **Between coupons.** The payments' shares of the price stay the same, but every payment is closer by the part of the period that has passed. Subtract that part: 90 days into a 360-day period, the duration is $5.02-0.25=4.77$ years.
+efjzg|## Compare the duration with your horizon: the duration gap
+hnyv5|The **duration gap** is the difference between the duration and your horizon. Its sign shows which risk is greater. The further the gap is from zero, the more your result depends on rates.
+whoed|| Duration gap | Our example | Greater risk | What hurts |
+jus67|| above zero | 2 years: $5.02-2=3.02$ | market price risk | rising rates |
+zg5wd|| about zero | 5 years: $5.02-5=0.02$ | they offset each other | a one-time shift hardly matters |
+k8p17|| below zero | 6 years: $5.02-6=-0.98$ | reinvestment risk | falling rates |
+gg7cy|The graph shows a different bond: 10 years, coupon and YTM of 8%, duration 7.25. Set the yield shift to +2% and move the horizon to the right: up to 7 years the return is below 8%, and beyond that it is above.
+vd4xo|!! The two risks offset each other only for a **one-time parallel shift**: rates for all maturities change once, by the same amount. Duration does not protect you from default or from further jumps.
+ays95|?? You will have to pay for your studies in 8 years. There are two reliable bonds, with Macaulay durations of 5 and 8 years. What is the danger for a buyer of the first, and which one should you choose?
+exinp|=> The first has a gap of $5-8=-3$. Reinvestment risk is greater, so falling rates are the danger.
+52a3r|=> The second has a gap of zero: a one-time shift will hardly change the result. Choose this one.
+nszis|Horizon yield :: \left(\frac{FV_{coupons}+P_{sale}}{P_{buy}}\right)^{1/H}-1 :: the numerator is the coupons with interest on them plus the sale price; H is the number of years held
+87be9|Macaulay duration :: \sum t\times\frac{PV(CF_t)}{PV^{Full}} :: t is the time to the payment; with a semiannual coupon, count in half-years and divide by 2; between coupons, subtract the part of the period that has passed
+8sup0|Duration gap :: MacDur-\text{Horizon} :: positive: rising rates are the danger; negative: falling rates are
+crss0|Money H years after a rate jump :: P_{new}(1+y_{new})^{H} :: the rate changed right after the purchase, and the coupons are reinvested at the new rate
+cyfee|Carrying value :: the bond's price today at the YTM at which it was bought
+go681|Duration gap :: the difference between Macaulay duration and the horizon
+mmkjp|Market price risk :: the risk of selling before maturity for less than the price at the original YTM
+ri4hj|Macaulay duration :: the average time to a bond's payments, weighted by their shares of the price
+szi4l|Investment horizon :: the length of time for which an investor has invested the money
+yoist|Interest rate risk :: uncertainty about the return caused by changes in market interest rates
+hjs7k|- A bond's return has three parts: coupons and principal, interest on the coupons, and a gain or loss from selling before maturity.
+19id6|- The horizon yield equals the YTM if the issuer pays, the coupons are reinvested at the YTM, and the bond is held to maturity or sold at its carrying value.
+qsgrf|- A capital gain is measured from the carrying value, not from the purchase price.
+u20a8|- A rise in rates increases the interest on the coupons and lowers the price; a fall does the opposite. Over a short horizon the price matters more, over a long one the coupons do.
+2fli3|- Macaulay duration is the average time to the payments, weighted by their shares of the price. If your horizon equals it, a one-time shift in rates hardly changes the result.
+3ez33|- Duration gap = Macaulay duration − horizon. Above zero, rising rates are the danger; below zero, falling rates are.
+fab7l|- For a zero-coupon bond, Macaulay duration equals the time to maturity; for a coupon bond it is shorter.
+6mrae|> Duration gap: 7 − 4 = +3. The bond will be sold before interest on the coupons can cover the loss in price, so rising rates are the danger. Falling rates and low income on the coupons worry an investor whose gap is negative.
+sd6bw|> A rise in rates lowers the price but increases the interest on the coupons. If the holding period equals the duration, one covers the other. This match does not protect against default, and the price still changes every day.
+cspmm|> There is only one payment, at the end of year six, and it makes up the whole price. So the average time to the payments is 6 years. It would be shorter for a bond with coupons, because part of the money would arrive earlier.
+gcur5|> The bond is not sold, so the fall in its price does not matter: the par value is paid at the end. In every year the coupons are reinvested at 6% rather than 5%, so there is more money at the end. A return below 5% would come from selling soon after the jump.
+a2wip|> The carrying value is the price at which the original YTM still holds. If you sell at it and reinvest the coupons at the YTM, you earn exactly the YTM. The coupon rate and the current yield ignore the movement of the price toward par.
+cxkom|> Shares of the price: 10/1.10 = 9.09 and 110/1.10² = 90.91. Duration: (1 × 9.09 + 2 × 90.91)/100 = 1.91. The 2.00 is the time to maturity, and the 1.74 is the modified duration, 1.91/1.10.
+oyxcz|> Over a long horizon, most of the return comes from interest on the coupons, and now they have to be reinvested at a lower rate. The rise in price from falling rates helps someone who sells soon.
+fzk8b|> At maturity the issuer pays the par value, and by that day the carrying value equals par too. There is no difference between them, so there is no gain on the price. The other two options are real sources of return.
+6w6xj|> Coupons reinvested at 4% give 15.61, and a sale four years before maturity gives 103.63. Together that is 119.24, and $(119.24/100)^{1/3}-1=6.04\%$. The 5.00% would be right if the yield had not changed. The 4.00% is the new yield: the next investor buys the bond at that yield, but you paid 100.
+vihsl|> The carrying value uses the same YTM of 6%, but for the remaining 7 years: 94.42. $96-94.42=1.58$. The 3.36 comes from measuring from the purchase price of 92.64, and the loss of 4.00 from measuring from par.
+ua07h|%% Rates have risen by half a percentage point. One bond loses 1% of its price, another loses 10%. Here you will learn to tell this in advance, with one multiplication instead of repricing every payment.
+t55b3|%+ calculate modified duration from Macaulay duration
+17a2v|%+ estimate the percentage change in price when the yield shifts
+b20ko|%+ find duration from three prices of a bond
+wlfr4|%+ turn sensitivity into money: money duration and PVBP
+y9q6k|%+ say how maturity, coupon and the level of the yield change duration
+v59bg|%+ state the duration of a zero-coupon bond, a perpetual bond and a floating-rate note
+o2c4c|## The percentage move in the price
+xhqk7|Take the bond from [[FI10]]: 6 years, an 8% annual coupon, a YTM of 7%. Recalculate its price for a yield that is 1% lower and 1% higher, that is, 6% and 8%.
+8405m|KK `2ND` `CLR TVM`; `6` `N`; `8` `PMT`; `100` `FV`; `7` `I/Y`; `CPT` `PV` → −104.7665. Then change only the rate: `6` `I/Y`; `CPT` `PV` → −109.8346; `8` `I/Y`; `CPT` `PV` → −100.0000.
+pvol1|| Yield | Price | Change in price |
+c6hut|| 7% | 104.77 | now |
+m3son|In one direction it is 4.84%, in the other 4.55%. The middle is about 4.7%: that is roughly how much the price loses or gains for each 1% of yield. This number is called **modified duration**.
+zxgqm|Once you know it, there is no need to recalculate the price. If the yield rises by 0.5%, the bond loses about half of 4.7%, that is, 2.35%.
+ezd6w|Why the price moved further up than down is explained in [[FI12]].
+85buf|## How to get it from Macaulay duration
+w06ii|In the previous lesson we found the average time to this bond's payments, its Macaulay duration: 5.0184 years. Modified duration is one division away:
+genr3|$r$ is the yield for one coupon period. With an annual coupon it is the whole YTM, with a semiannual coupon it is half. The longer you wait for the money on average, the greater the ModDur.
+9h5mv|>> $5.0184/1.07=4.69$. That is almost exactly the middle between 4.84 and 4.55.
+xwv1v|Why do we divide? A payment in $t$ years is discounted $t$ times. When the yield rises from 7% to 8%, the factor 1.07 becomes 1.08, an increase of $0.01/1.07=0.9346\%$. Over $t$ years this takes about $t\times0.9346\%$ off the value of the payment. On average $t$ is 5.0184, so the whole bond loses $5.0184\times0.9346\%=4.69\%$.
+ye35u|?? A bond has a Macaulay duration of 6.20 years, a YTM of 6% and a semiannual coupon. Find its modified duration.
+daq3o|=> The rate for half a year is $6\%/2=3\%$.
+yxgmv|=> Dividing by 1.06 is a mistake: it gives 5.85, as if the coupon were paid once a year.
+g58hx|## Predicting the price: sign and units
+bnb44|$\%\Delta PV$ is the percentage change in the full price, and $\Delta Yield$ is the change in the yield. The minus is there because price and yield move in opposite directions. The greater the duration, the bigger the move.
+e1vsh|>> Our bond's yield rises from 7% to 7.25%. Prediction: $-4.69\times0.25\%=-1.17\%$. An exact recalculation gives a price of 103.55, which is −1.16%.
+9qtys|The ≈ sign is there for a reason. The larger the shift, the further the prediction is from the exact price.
+w2y70|Small shifts are quoted in basis points ([[ST3]]): 100 bps is 1%, 1 bp is 0.01%.
+fj2bu|?? A bond has a modified duration of 7, and its yield falls by 30 bps. What happens to the price?
+n9j4x|=> 30 bps is 0.30%, and it takes a minus sign because the yield fell.
+xvzrf|=> $-7\times(-0.30\%)=+2.10\%$. The price rises.
+agghz|!! Two common mistakes are losing the minus sign and reading 40 bps as 4%. First convert the basis points into percent, then multiply.
+pj0ly|## Duration from three prices
+dos8z|A 30-year bond with a semiannual coupon has 60 payments. Working through them one by one takes a long time. There is a shorter way: shift the yield down and up and look at the prices, as in the first section.
+xv94g|$PV_-$ is the price when the yield is lower, $PV_+$ is the price when it is higher, and $PV_0$ is today's price. $\Delta Yield$ is the shift in one direction, written as a decimal: 1% is 0.01. The further apart the prices are, the greater the duration. The two in the denominator is there because $PV_-$ and $PV_+$ are two shifts apart, not one.
+1mkyh|>> Our prices: $\frac{109.8346-100}{2\times0.01\times104.7665}=4.69$. This matches the result from the table of payments.
+h1qsy|Duration found this way is called **approximate modified duration**. Multiply it by $1+r$ and you get the approximate Macaulay duration.
+lawjj|?? A 10-year bond has a 4% annual coupon and a YTM of 5%. Find its duration by shifting the yield by 0.2%.
+6dwvf|=> Prices: `10` `N`; `4` `PMT`; `100` `FV`; `5` `I/Y`; `CPT` `PV` → −92.2783. Then `4.8` `I/Y`; `CPT` `PV` → −93.7622 and `5.2` `I/Y`; `CPT` `PV` → −90.8233.
+uajv2|## The same in money: money duration and PVBP
+t42u7|Percentages are handy for comparing bonds. But if the bonds are yours, it matters more how much money you will lose. Suppose you hold our bonds with a par value of USD 10 million. At a price of 104.767 they are worth USD 10.4767 million.
+aq8ta|$PV^{Full}$ is the full value of the position, including accrued interest. **Money duration** here is $4.69\times10.4767=49.14$ (in USD million). Multiply it by the shift in the yield and you get an amount of money: a rise of 1% takes away about $49.14\times0.01=0.4914$ (in USD million).
+48sdr|The **price value of a basis point (PVBP)** is the amount of money gained or lost when the yield shifts by 1 bp. It is also called PV01 or basis point value (BPV):
+bm9o8|>> USD $49140000\times0.0001=4914$. If the yield rises by 12 bps, the position loses about USD $12\times4914=58968$.
+jvmpy|PVBP can also be found from two prices: $(PV_--PV_+)/2$ for shifts of 1 bp down and up. At 6.99% the price is 104.8157, at 7.01% it is 104.7174. Half the difference is 0.04915 per 100 of par value, and on 10 million that is USD 4,915.
+dl8s7|?? A fund holds USD 30 million of bonds with a modified duration of 6. How much will it lose if the yield rises by 15 bps?
+lbslm|## Maturity, coupon and yield
+n5vri|Which bond reacts more strongly to rates? Let us change one feature of our bond at a time and keep the others the same. The cells show modified duration.
+kwnrh|| What we change | Lower | As it is now | Higher |
+krwbx|| Maturity | 2 years: 1.80 | 6 years: 4.69 | 30 years: 12.15 |
+12mkd|| Coupon | 0%: 5.61 | 8%: 4.69 | 12%: 4.44 |
+waad2|- A longer maturity means a greater duration: you wait longer for the money.
+jix5v|- A higher coupon means a smaller duration: more of the money arrives early.
+qkbq1|- A higher yield means a smaller duration: distant payments lose more value than near ones, so their share of the price falls.
+9vlxs|So the bond that reacts most strongly to rates is a long one with a low coupon and a low yield.
+vw06a|?? Three bonds have a YTM of 6%. A: 5 years, 9% coupon. B: 10 years, no coupon. C: 10 years, 5% coupon. Whose price will move the most, and whose the least?
+okmms|=> A has a short maturity and a high coupon, so its price is the most stable.
+qvnrn|=> B and C have the same maturity, but all of B's money comes at the end. The order is B, C, A.
+qhd22|=> Check: the modified durations are 9.43, 7.57 and 4.04.
+vnqdk|## When the rule does not work
+htyl7|**A very long bond at a deep discount.** Coupon 2%, YTM 15%. Macaulay duration:
+rkep7|| Maturity | 10 years | 20 years | 30 years | 100 years |
+ul9u0|| Duration | 8.38 | 10.84 | 9.56 | 7.67 |
+p7osm|At first a longer maturity increases duration, but later it reduces it. A par value due in 100 years is worth almost nothing today, so only the coupons are left, and the most valuable of them arrive in the first years. A bond like this is called a deep-discount bond.
+cnu2s|**Time between coupons.** Every day the time to maturity gets shorter, and duration slowly falls. Then it jumps up on the coupon date. Just before the payment, the nearest cash flow has zero time left and pulls the average down. Once the money is paid, that cash flow drops out of the average. Over the first year our bond's duration falls from 5.02 to 4.02, and right after the coupon it becomes 4.33.
+rdh6o|## No coupon, no maturity date, and a floating coupon
+nr65l|For three kinds of bond you do not need a table of payments.
+160uc|| Bond | Macaulay duration | Why |
+50jll|| Zero-coupon bond | time to maturity | there is only one payment |
+sniun|| Perpetual bond | $\frac{1+r}{r}$ | distant coupons are worth almost nothing today, so the average is not infinite |
+fhopl|| Floating-rate note | time until the coupon is reset | the coupon goes back to the market rate, and the price goes back to par |
+6psyc|>> A perpetual bond at 5%: Macaulay duration $1.05/0.05=21$ years, modified duration $21/1.05=20$. A 10-year zero-coupon bond at 5%: 10 years and $10/1.05=9.52$.
+qc4mz|An FRN that resets every quarter has a duration of no more than 0.25 years, even with 20 years to maturity. But this is its reaction to the market rate. If the risk of the issuer itself rises, the spread in the coupon stays the same, and the FRN loses value like an ordinary long bond.
+06v5r|!! All the measures in this lesson show the reaction to the bond's own YTM. If the bond has an embedded option, its YTM is unreliable, and you need a different duration ([[FI13]]).
+jk2l9|Modified duration :: \frac{MacDur}{1+r} :: r is the yield per coupon period: with a semiannual coupon, half of the YTM
+7jfdz|Change in price :: \%\Delta PV\approx-ModDur\times\Delta y :: Δy is the change in the yield; the minus is there because price and yield move in opposite directions
+bsxya|Approx. ModDur :: \frac{PV_--PV_+}{2\,\Delta y\,PV_0} :: PV₋ is the price at the lower yield, PV₊ at the higher one; Δy is a decimal
+v5thw|Money duration :: ModDur\times PV^{Full} :: in money; use the full value, not the par value
+w4x79|PVBP :: MoneyDur\times0.0001 :: the money gained or lost when the yield shifts by 1 bp
+dqjqa|Perpetuity :: MacDur=\frac{1+r}{r} :: a perpetual bond; its modified duration is 1/r
+opa67|Modified duration :: the percentage change in price when the yield shifts by 1%
+ycwbo|Money duration :: sensitivity in money: modified duration multiplied by the full value
+vwj8u|Price value of a basis point :: the money gained or lost when the yield shifts by 0.01%
+9945n|Approximate modified duration :: duration calculated from three prices: today's, at a lower yield and at a higher yield
+cgfl0|- Modified duration shows the percentage change in price when the yield shifts by 1%.
+pl1rw|- It equals Macaulay duration divided by 1 + the rate per coupon period. With a semiannual coupon, first divide the YTM by 2.
+nwwl2|- To predict the change in price, multiply the change in the yield by minus the duration. When the yield goes up, the price goes down.
+g5i40|- From three prices: divide the difference in prices by twice the shift and by today's price.
+elbao|- Money duration is the same sensitivity in money, and PVBP is the money for a shift of 1 bp.
+ha3ng|- Duration is greater for a bond with a long maturity, a low coupon and a low yield. Maturity has one exception: a very long bond at a deep discount.
+h2ni2|- Macaulay duration equals the time to maturity for a zero-coupon bond, (1 + r)/r for a perpetual bond, and the time to the coupon reset for a floating-rate note.
+93187|> 40 bps is 0.40%: −6.5 × 0.40% = −2.60%. The answer would have a plus sign if the yield had fallen. The −26.0% comes from reading 40 bps as 4%.
+86com|> A long maturity and a low coupon push the money into the future, and at a low yield distant payments weigh more. A high coupon and a high yield reduce duration even if the maturity is long.
+srngc|> (96.10 − 93.92)/(2 × 0.0025 × 95) = 4.59. The 9.18 comes from forgetting the two in the denominator: the yield was shifted twice, down and up. The 2.29 comes from dividing by two one extra time.
+y0cxy|> The coupon is paid semiannually, so divide by 1 + the rate for half a year: 8.40/1.025 = 8.20. Dividing by 1.05 gives 8.00, which is how you would do it with an annual coupon. The 8.61 comes from multiplying instead of dividing.
+65luy|> A shift of 1 bp is 0.0001: 20 million × 5 × 0.0001 = 10,000. The 100,000 is the loss for a shift of 10 bps, and the 1,000 comes from putting an extra zero after the decimal point.
+i6dhe|> For a perpetual bond, Macaulay duration is (1 + r)/r = 1.08/0.08 = 13.5 years. The 12.5 is 1/0.08, the modified duration. Duration is not infinite here, because distant coupons are worth almost nothing today.
+sspyb|> A higher yield cuts the value of distant payments more than that of near ones. Their share of the price falls, the average time to the payments gets shorter, and duration decreases.
+mjuy9|> In a quarter the coupon will go back to the market rate, and the price will go back to par. But until that day the coupon is already fixed, so the sensitivity is not zero: it is the quarter that remains, not the time to maturity.
+euu32|> The floating-rate note has a duration of no more than one quarter, even though it matures in 10 years: its coupon will soon go back to the market rate. The one-year zero-coupon bond has a duration of about 1, and the two-year bond of almost 2.
+p6qny|> Money duration already includes the value of the portfolio: −165 million × 0.0020 = −330,000. The −60,000 comes from multiplying the value itself by the shift, without duration. The −3,300,000 comes from reading 20 bps as 2%.
+7mzvv|%% Duration predicts the price well as long as the yield moves only a little. After a large move it is wrong, and always in the same direction. Here you will add one correction to the prediction and then measure the risk of a whole portfolio, not just of one bond.
+5mc7q|%+ explain in which direction duration is wrong and why
+1w9ez|%+ calculate convexity from three prices
+hfkjf|%+ estimate the change in price from duration and convexity together
+172bs|%+ compare two bonds with equal duration and say when convexity is worth paying for
+0cjod|%+ calculate the duration and convexity of a portfolio
+xuxij|%+ name the conditions under which portfolio duration is misleading
+pkwk4|## Where duration goes wrong
+h8em3|The same bond: 6 years, an 8% coupon, a YTM of 7%, a price of 104.7665 and a modified duration of 4.69. Compare the prediction from duration with the exact price.
+jpw8t|| The yield becomes | Prediction from duration | What really happens | Difference |
+g9qyw|Two things stand out. The actual price is always above the prediction: the gain is larger than promised, and the loss is smaller. And the error grows faster than the shift: when the shift doubles, the error becomes about four times as large.
+t6l1a|The reason is that the prediction treats duration as constant, while in fact it changes ([[FI11]]). When the yield falls, duration rises, and each further percentage point adds more to the price. When the yield rises, duration falls, and each further percentage point takes away less.
+szhzm|On the graph, the prediction from duration is a straight line and the actual price is a curve. The curve lies above the line and touches it only at today's point. This curvature is called **convexity**. The graph shows a 20-year bond with a coupon and YTM of 5%. Move “Change in yield” and watch the line fall behind the curve.
+eug8x|## How to calculate convexity
+c41kt|You need the same three prices as for duration.
+0neb9|$PV_-$ is the price at the lower yield, $PV_+$ is the price at the higher one, $PV_0$ is today's price, and $\Delta Yield$ is the shift as a decimal. The numerator shows how much the two outer prices together exceed twice today's price. If the graph were a straight line, the numerator would be zero. The more the graph bends, the greater the convexity.
+oftj1|>> Our prices at 6%, 8% and 7%: $109.8346+100-2\times104.7665=0.3016$. Divide by $0.01^2\times104.7665$ and you get 28.79.
+rng8o|On its own, 28.79 tells you nothing. You need it to correct the prediction and to compare bonds with each other.
+4q47z|!! The numerator is small, so do not round too early: with prices to two decimals you would get 27.7. And do not mix up the formulas. For duration, subtract the prices and multiply the shift by 2. For convexity, add the prices and square the shift.
+8aebk|?? Take the bond from the problem in [[FI11]]. Its price is 92.2783. If the yield is 0.2% lower, it is 93.7622; if the yield is 0.2% higher, it is 90.8233. Find the convexity.
+jrf0q|=> Numerator: $93.7622+90.8233-2\times92.2783=0.0289$.
+fplfy|=> Denominator: $0.002^2\times92.2783=0.000369$.
+juddn|## The prediction with a correction
+g3gwd|The first term is the prediction you already know. The second is called the **convexity adjustment**. The greater the convexity and the larger the shift, the more it matters. Write $\Delta Yield$ as a decimal: 1% is 0.01, and squared it is 0.0001.
+j5r39|>> The yield rises from 7% to 9%. Duration: $-4.69\times0.02=-0.0938$. Adjustment: $0.5\times28.79\times0.02^2=0.0058$. Together that is $-0.0880$, or −8.80%. The exact price gives −8.83%, while duration alone would give −9.38%.
+6iaz1|For an option-free bond the adjustment is always positive, because squaring removes the minus. If the yield falls, it adds to the gain; if the yield rises, it reduces the loss.
+oxzwx|?? A bond has a modified duration of 8 and a convexity of 90. What happens to its price if the yield rises by 1%? And if it falls by 1%?
+qxbc6|=> The adjustment is the same in both cases: $0.5\times90\times0.01^2=0.0045$, which is +0.45%.
+wxwbd|=> Rise: $-8\%+0.45\%=-7.55\%$. Fall: $+8\%+0.45\%=+8.45\%$.
+p6cxu|The same calculation works in money. Use money duration instead of duration, and instead of convexity use **money convexity**: convexity multiplied by the full value of the position.
+4etem|>> Our bonds are worth USD 10.4767 million, and their money duration is 49.14 million. Money convexity: $28.79\times10.4767=301.6$ million. The yield rises by 1%: $-49.14\times0.01+0.5\times301.6\times0.01^2=-0.4763$ (in USD million).
+yon91|## Equal duration, different convexity
+xuqxp|The same things that increase duration increase convexity: a long maturity, a low coupon and a low yield. But two portfolios can have the same duration and different convexity.
+kv7c3|You have USD 100 million, and all zero-coupon bonds yield 5%. You can buy:
+gvqwa|- a **bullet portfolio**: bonds with similar maturities, here all the money in one 10-year bond;
+72q10|- a **barbell**: short and long bonds with nothing in between, here half the money in 2-year bonds and half in 18-year bonds.
+flr7j|Both have a Macaulay duration of 10. All yields shift by the same amount:
+sxerh|| The yield becomes | Bullet | Barbell |
+r4oec|The barbell does better in both directions. When rates fall, its long half gains much more than its short half. The share of the long half grows, so the portfolio reacts more strongly to the next fall. When rates rise, the share of the long half shrinks, and the portfolio loses more and more slowly.
+3zgr4|This gives a rule: at equal duration, the portfolio whose payments are more spread out over time has greater convexity.
+h77mx|## When convexity is worth paying for
+pxhfi|If the barbell wins in both directions, more people want to buy it. Its price is higher and its yield is lower: you pay for convexity. Whether you earn that payment back depends on volatility, that is, on how much rates move.
+q5e4i|?? A and B have the same duration and rating. A: convexity 120, YTM 4.9%. B: convexity 80, YTM 5.0%. Which is better if rates stay where they are? And if they shift by 2%?
+9p4au|=> No move: the adjustment is almost zero, and B yields 0.1% a year more.
+otz4r|=> A shift of 2%: the adjustment is $0.5\times120\times0.02^2=2.4\%$ for A and $0.5\times80\times0.02^2=1.6\%$ for B. A gains 0.8% and gives up only 0.1% of yield.
+toam8|So investors choose the more convex bond when they expect large moves in rates. The direction does not matter.
+85gmv|## Duration and convexity of a portfolio
+tnsr5|A portfolio holds two bonds. The first is worth USD 25 million, and it has a modified duration of 2 and a convexity of 6. The second is worth USD 75 million, with a modified duration of 6 and a convexity of 46. The portfolio's duration is a weighted average:
+hwigh|$w_i$ is the bond's share of the portfolio's market value, and $ModDur_i$ is its duration. The more money there is in the long bond, the greater the portfolio's duration. Convexity is calculated in the same way.
+qajlr|>> The weights are 0.25 and 0.75. Duration: $0.25\times2+0.75\times6=5.0$. Convexity: $0.25\times6+0.75\times46=36$. Yields rise by 1%: $-5.0\times0.01+0.5\times36\times0.01^2=-0.0482$. The portfolio loses 4.82%, or USD 4.82 million.
+2khrl|?? You hold two bonds, each with a par value of USD 10 million. The first is priced at 120% of par and has a duration of 4. The second is priced at 80% and has a duration of 9. Find the duration of the portfolio.
+1qlwl|=> The weights use market values: 12 and 8 million out of 20, that is, 0.6 and 0.4.
+ebsgd|=> $0.6\times4+0.4\times9=6.0$. Par values would give 6.5, and that is a mistake.
+nskrl|## When portfolio duration is misleading
+k2ip1|The average duration is multiplied by a single shift that applies to all the bonds. So it is right only if yields for all maturities change by the same amount. This is called a **parallel shift** of the curve. In practice, short and long rates often move differently.
+xkvy7|>> Take the portfolio from the previous section. The short yield does not change, and the long one rises by 0.8%. The average shift is 0.4%, so the prediction is $-5.0\times0.4\%=-2.0\%$. In fact the long part has fallen in price: $-0.75\times6\times0.8\%=-3.6\%$.
+vy83v|For shifts like this there is another measure, covered in [[FI13]].
+d5izt|The second method is to add up the payments of all the bonds by date and calculate duration as if for a single bond.
+lnij2|| | Weighted average | Combined cash flows |
+x3fy9|| Accuracy | approximate | correct in theory |
+mb90f|| What you need | the duration and weight of each bond | all the payments and one yield for the whole portfolio |
+vfejo|| Weak point | right only for a parallel shift | the payments of bonds with options are unknown |
+vodjj|Investors usually take the first method: it is simpler, and it works with the durations of bonds with options.
+yw1hu|Price change with convexity :: -ModDur\,\Delta y+\tfrac12Con(\Delta y)^2 :: the change in price; Δy is a decimal
+9fmee|Approx. convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta y)^2PV_0} :: add the outer prices, square the shift
+i9afi|Portfolio duration :: \sum w_i\,ModDur_i :: weights by market value; portfolio convexity is calculated in the same way
+q2ai3|Money change with convexity :: -MoneyDur\,\Delta y+\tfrac12MoneyCon(\Delta y)^2 :: money convexity is convexity multiplied by the full value
+3life|Convexity :: the curvature of the relationship between price and yield; because of it, the price of an option-free bond is above the prediction from duration
+y54ni|Money convexity :: convexity multiplied by the full value of the position
+a1cem|Parallel shift :: yields for all maturities change by the same amount
+3mgwu|Barbell :: a portfolio of short and long bonds with nothing in between
+7emj2|Bullet portfolio :: a portfolio of bonds with similar maturities
+qnc8o|Convexity adjustment :: the correction to the prediction from duration: half of convexity multiplied by the shift squared
+0jcis|- Duration assumes that the price moves along a straight line. The actual price of an option-free bond is above the prediction, and when the shift doubles, the error becomes about four times as large.
+ce1hv|- Convexity is found from three prices: add the outer two, subtract twice today's price, and divide by the shift squared and by today's price.
+xxwto|- Change in price = −duration × shift + ½ × convexity × shift squared. Write the shift as a decimal.
+fkyks|- For an option-free bond the adjustment is always positive.
+ekrj5|- At equal duration, convexity is greater when the payments are more spread out: a barbell is more convex than a bullet. You pay for convexity with a lower yield, and it pays you back when rates move a lot.
+ehmuj|- The duration and convexity of a portfolio are averages weighted by market value. They are right only if the curve shifts in parallel.
+ibg4w|> Duration: 10 × 0.50% = 5.00%. Adjustment: 0.5 × 150 × 0.005² = 0.19%, always positive for an option-free bond. Together that is +5.19%. The +5.00% is the prediction without the adjustment, and the +4.81% comes from subtracting it.
+c8yd0|> Duration assumes that each further percentage point takes the same amount off the price. In fact, the higher the yield, the smaller the duration, and each further point takes off less. So the actual price is above the prediction.
+i7rlv|> The durations are equal, so convexity makes the difference: A's price rises more when rates fall and falls less when they rise. The adjustment depends on the shift squared, so large jumps make the advantage visible.
+z6lad|> Weights by value: 0.3 × 2 + 0.7 × 9 = 6.9. The 5.5 is the simple average of the two durations, and the 4.1 comes from swapping the weights.
+5pkfz|> The average duration is multiplied by a single shift for all the bonds. That is right only if yields for all maturities change by the same amount. The coupons can differ, and rates can rise as well as fall.
+r6m3u|> (94.20 + 101.98 − 2 × 98)/(0.01² × 98) = 0.18/0.0098 = 18.4. The 3.97 is the duration: (101.98 − 94.20)/(2 × 0.01 × 98). The 183.7 comes from a wrong number of zeros when squaring the shift.
+l9a7x|> Distant payments react to the rate much more strongly than near ones. When payments are spread out, the share of the distant ones grows as rates fall, and the price rises faster and faster. If everything arrives on one date, convexity is at its lowest. The rating does not affect it.
+codrn|> The change in the yield is squared in the adjustment, and the convexity of an option-free bond is above zero. So the adjustment adds to the gain when rates fall and reduces the loss when they rise.
+ajvuw|> The weights by market value are 0.6 and 0.4: 0.6 × 50 + 0.4 × 150 = 90. The 100 is the simple average without weights, and the 110 comes from swapping the weights.
+8h7li|> Prediction: portfolio duration 5.0, average shift 0.25%, loss 1.25%. In fact the long half has fallen in price: 0.5 × 8.1 × 0.5% = 2.0%. The average duration is right only if both yields shift by the same amount.
+zsq5m|%% Until now the payments were known in advance and all rates moved together. Here are three cases where this is not so: the bond can be called early, the yield curve changes its shape, and in a crisis the credit spread rises.
+3751v|%+ explain why effective duration and effective convexity are used for a bond with an option
+uz21e|%+ calculate them from three prices and estimate the change in price
+03fbl|%+ compare callable and putable bonds with an option-free bond when rates fall and when they rise
+xttd9|%+ use key rate durations to estimate what happens to the price when the curve changes its shape
+t1e13|%+ explain how empirical duration differs from analytical duration and when they diverge
+ic0k9|## Why the previous duration does not work here
+cerbb|Imagine that the market asks Halvia for only 5%, and it issues a callable bond: 10 years, a 5% annual coupon, callable at 101 after one year or later ([[FI2]]). When will you get your money? If rates stay high, in 10 years. If they fall, Halvia will call the bond earlier. The payments depend on rates.
+a7ea8|Modified duration is calculated from the YTM, and the YTM from a single known set of payments. Here there is no such set. So the question is asked differently: what happens to the price if the whole **benchmark yield curve**, the yield curve of government bonds ([[FI9]]), shifts?
+zi3e3|The price after the shift comes from a model. It goes through the paths rates could take and decides when it pays to call the bond. You will not have to build it yourself: in problems the prices are given. For comparison, the table also shows the same bond without an option and a putable one, which can be sold back to the issuer at 100 after one year or later.
+i3gic|| Curve shift | Option-free | Callable | Putable |
+gmrq5|Look at the first row. Rates fell by 2%, and the option-free bond gained 17, while the callable gained less than 6. The last row shows the opposite: the putable lost the least.
+lsjau|## Effective duration from three prices
+b18eg|The formula is like the one in [[FI11]], but the curve is shifted, not the bond's YTM: $\Delta Curve$ is the shift of the curve as a decimal. $PV_-$ is the price when the curve is lower, $PV_+$ is the price when it is higher. The issuer's credit spread is left unchanged. This duration is called **effective duration**.
+ezy9t|>> Option-free: $\frac{108.11-92.64}{2\times0.01\times100.00}=7.7$. Callable: $\frac{101.06-91.46}{2\times0.01\times97.11}=4.9$. Putable: $\frac{109.30-100.20}{2\times0.01\times103.47}=4.4$.
+rtnag|Bonds with an option have a smaller duration. A call option keeps the price from rising when rates fall, and a put option keeps it from falling when rates rise.
+8cjea|For an option-free bond, effective and modified duration are almost equal. They are exactly equal only if the curve is flat, that is, if rates are the same for all maturities.
+3p77a|?? If the curve moves 0.5% down, the price is 103.20; if it moves 0.5% up, the price is 100.60. The price now is 102. Find the effective duration.
+dodpx|=> Difference in prices: $103.20-100.60=2.60$.
+jjdqf|=> $\frac{2.60}{2\times0.005\times102}=2.55$. Without the two in the denominator you would get 5.10.
+0c1t1|## When convexity becomes negative
+mgnmw|**Effective convexity** is calculated from the same prices:
+7er82|>> Callable: $101.06+91.46-2\times97.11=-1.70$. Divide by $0.01^2\times97.11$ and you get $-175$. For the option-free bond it would be $+75$.
+0yjp1|You can see the minus in the prices too. When the curve fell by 1%, the callable gained 3.95; when it rose by 1%, the callable lost 5.65. For the option-free bond it is the other way around: a gain of 8.11 and a loss of 7.36. This is **negative convexity**: the lower rates are, the more slowly the price rises. Nobody will pay much more than 101 for a bond that will soon be called at 101.
+06jgp|| Rates fall | the price hardly rises, convexity is negative | behaves like an option-free bond |
+pe1dx|| Rates rise | behaves like an option-free bond | the price hardly falls |
+oik2g|| Convexity | can be below zero | above zero, higher than for an option-free bond |
+1udv0|Mortgage securities behave in the same way as callable bonds: when rates fall, people repay their loans early ([[FI19]]). The graph shows a 12-year bond with a 6% coupon. Find the place where the red line stops rising.
+qveeo|## Predicting the price of a bond with an option
+kzyty|You already know the letters. Only one thing is new: the adjustment can be negative. Then it reduces the gain and increases the loss.
+h2nnk|?? A callable bond has an effective duration of 4.2 and an effective convexity of −180. The curve shifts up by 75 bps. What happens to the price?
+x0noo|=> 75 bps is 0.0075.
+i1k4v|=> Duration: $-4.2\times0.0075=-0.0315$.
+9z0r8|=> Adjustment: $0.5\times(-180)\times0.0075^2=-0.0051$.
+oporj|=> Together that is $-0.0366$, or −3.66%. If you take convexity with a plus sign, you get −2.64%, and that is a mistake.
+ampbb|!! Effective duration shows the reaction to market rates, not to the risk of the issuer. If Halvia's rating falls while the curve stays where it is, the price will still change.
+70wle|## Key rate duration: part of the curve has shifted
+w7lbc|Effective duration moves the whole curve at once. But what if only long rates have risen? **Key rate duration** shows the percentage change in price when the rate for one maturity shifts by 1% and the others stay where they are. It is calculated for several maturities.
+fm3py|$KeyRateDur_i$ is the key rate duration for maturity $i$, and $\Delta z_i$ is the shift in the rate for that maturity. The greater the duration for a maturity, the more the price depends on its rate.
+m8kg9|| Maturity | 2 years | 5 years | 10 years |
+yea47|| Key rate duration of the portfolio | 0.5 | 1.5 | 4.0 |
+81duh|| Change in the rate | −0.2% | 0 | +0.3% |
+l5oak|| Effect on the price | +0.1% | 0 | −1.2% |
+kr4aq|The portfolio lost 1.1%. On average rates hardly changed, but the curve became steeper, and the portfolio has most of its risk at 10 years.
+ul0gv|If you add up all three, you get the effective duration of the portfolio: 6.0. This makes sense: shifting every point by 1% is the same as shifting the whole curve.
+kir8h|?? Key rate durations are 2.0 at 2 years and 3.0 at 10 years. The two-year rate rises by 0.4%, and the ten-year rate falls by 0.1%. What happens to the price?
+torl1|=> $-2.0\times0.4\%=-0.8\%$ and $-3.0\times(-0.1\%)=+0.3\%$.
+y93ev|=> Together that is −0.5%.
+dbmbm|## Duration from a formula and duration from real prices
+1kycx|All the durations above are **analytical durations**: they are calculated from a formula or a model. The curve shifts, while the issuer's credit spread stays the same.
+sjh2w|**Empirical duration** is calculated from past prices: how much the bond really rose and fell when the yield on government bonds changed.
+9dy8s|Take Halvia's bond from [[FI1]]: 4 years, a 5% coupon, a modified duration of 3.56. In a panic, investors move into the safest securities, and this is called a flight to quality. The government yield fell by 0.5%, but Halvia's spread rose by 0.4%.
+rxdhb|>> Halvia's yield changed by only $-0.5\%+0.4\%=-0.1\%$, and the price rose by $3.56\times0.1\%=0.36\%$. For each 1% of the government yield, that is $0.36/0.5=0.7$. This is the empirical duration, although the formula promised 3.56.
+ac0ho|| Bond | What empirical duration is like |
+vqh1g|| Government, safe | close to analytical duration: there is almost no credit spread |
+sznbr|| Corporate | lower: rates and the spread often move in opposite directions |
+5w71m|| High yield | can be around zero in a crisis |
+wm4jt|So a high-yield fund that expects to gain from falling rates may not get that gain in a crisis.
+w96gc|## Which duration to use when
+k8y4l|Over four lessons we have collected six of them. Tell them apart by the question they answer.
+w2v3c|| Duration | Question |
+gq2k6|| Macaulay | how long you wait for the money on average, and at what horizon a jump in rates hardly matters |
+x9sg6|| Modified | by what percentage the price moves if the YTM changes by 1% |
+ewtlk|| Money and PVBP | how much this is in money |
+6485s|| Effective | the same as modified, but for a shift of the whole curve; for bonds with options |
+lqxpi|| Key rate | what happens if the rate for one maturity shifts |
+nk5it|| Empirical | how the price really moved |
+tg3g2|?? Which duration do you need in each case? 1) An option-free bond has to be sold in a week, and its YTM may rise. 2) A portfolio holds mortgage securities. 3) Long rates are rising while short rates stay where they are.
+xefwk|=> 1) Modified: the payments are known, and the question is about the bond's own YTM.
+900y8|=> 2) Effective: borrowers repay early, so the payments depend on rates.
+13q07|=> 3) Key rate: the curve changes its shape, so the shift is not parallel.
+6v78v|Effective duration :: \frac{PV_--PV_+}{2\,\Delta Curve\,PV_0} :: shift the government curve, not the bond's YTM
+8ljg2|Effective convexity :: \frac{PV_-+PV_+-2PV_0}{(\Delta Curve)^2PV_0} :: can be negative for callable bonds and mortgage securities
+s8s9k|Key rate :: \%\Delta PV=-\sum KRD_i\Delta z_i :: KRD is the key rate duration for maturity i; their sum is the effective duration
+up5vi|Price change with effective duration and convexity :: -EffDur\,\Delta Curve+\tfrac12EffCon(\Delta Curve)^2 :: the shift is a decimal; negative convexity reduces the gain and increases the loss
+eef5z|Effective duration :: the percentage change in price if the whole government curve shifts by 1%
+mdyi5|Negative convexity :: the lower rates are, the more slowly the price rises: the gain is smaller than the loss from an equal rise in rates
+p8qrr|Key rate duration :: the percentage change in price if the rate for only one maturity shifts by 1%
+t15xc|Empirical duration :: duration calculated from past prices
+wgrs1|Analytical duration :: duration from a formula or a model that assumes the credit spread does not change
+6to9x|Effective convexity :: convexity measured for a shift of the government curve
+xn1vm|- The payments of a bond with an option depend on rates, so the YTM and modified duration do not work for it. Shift the whole government curve and calculate effective duration.
+n0mut|- A callable bond hardly gains when rates fall: this is negative convexity. A putable bond hardly loses when rates rise.
+bvrqz|- The prediction works as in the previous lesson, but for a callable bond the convexity adjustment can be negative.
+7rhtq|- Key rate duration shows the reaction to the rate for one maturity. The sum over all maturities equals effective duration.
+ugtfn|- Analytical duration assumes that the credit spread does not change. In a crisis rates fall while the spread rises, so empirical duration is lower for corporate bonds, and most of all for high yield.
+ntvob|> The issuer can call the bond early, so its payments depend on rates. The YTM, and with it modified and Macaulay duration, treats the payments as fixed. Effective duration shifts the whole curve and recalculates the price with the call taken into account.
+uknt5|> The lower rates are, the more likely the issuer is to call the bond at the call price, and nobody will pay much more than that. The price rises, but more slowly than for an option-free bond. This is negative convexity.
+enbt8|> Key rate duration shows the reaction to the rate for one maturity, so you can see what happens if short and long rates move apart. For a parallel shift, effective duration alone is enough, and a rating depends on the issuer, not on the curve.
+8egv5|> In a panic, government rates fall while the credit spread on high-yield bonds rises. One offsets the other, and the price changes little. Analytical duration assumes that the spread does not change, so it promises more.
+ykatn|> (102.10 − 99.70)/(2 × 0.005 × 101) = 2.38. The 4.75 comes from forgetting the two in the denominator: the curve was shifted twice. The 1.19 comes from dividing by two one extra time.
+g8bbd|> −1.0 × 0.5% = −0.5% and −5.0 × (−0.2%) = +1.0%, together +0.5%. The −1.5% comes from forgetting that the ten-year rate fell, and the +1.5% from getting the sign wrong for the two-year rate.
+pjvr5|> Shifting each maturity in turn by 1% is the same as shifting the whole curve by 1%. So the sum is effective duration. Time to maturity and convexity measure other things.
+ucfsd|> When rates fall, it pays people to take out a new mortgage and repay the old one. The principal comes back early, so the price of the security rises little. Falling rates do not lead to more defaults, and coupons are not reset upward.
+03iou|> 4.0 × 1% = 4.0%, the adjustment is 0.5 × (−200) × 0.01² = −1.0%, together +3.0%. The +4.0% is the prediction without the adjustment, and the +5.0% comes from losing the minus in convexity.
+0beyp|> When rates rise, it pays the investor to sell the bond back to the issuer at the price in the contract. So the price does not fall much below that level. An option-free bond does not give this right.
+9vztj|%% A year ago Halvia borrowed at 5%; now the market asks it for 6%. Part of this increase is the price of the risk that lenders will not get their money back. Here you will measure this risk and decide whether you are paid enough for it.
+j82z3|%+ name what a borrower repays its debt from, and tell a shortage of cash from insolvency
+0edqb|%+ calculate expected loss and explain what collateral changes
+brv5h|%+ compare the spread with the expected loss and choose between two bonds
+3i83s|%+ read a credit rating and say why you should not rely on it alone
+jyy00|%+ explain why spreads widen and narrow, and whose spreads move the most
+3olkh|%+ calculate how much the price loses when the spread widens
+bsgwb|## What Halvia will repay its debt from
+el1ka|Halvia owes USD 240 million: 200 million on its bonds and 40 million to its bank. Interest for the year is 12 million. EBITDA, which is earnings before interest, taxes, depreciation and amortization, fell from 80 to 50 million. Will Halvia pay?
+rsjp3|**Credit risk** is the risk that a borrower will not pay the principal or the interest in full and on time. First, look at where the money will come from:
+fb128|1. The main business, here the ferry trips. It covers the interest: 50 against 12.
+xiwye|2. A new loan to replace the old one. Halvia will need it: in 4 years it has to repay 200 million at once, and it can save no more than $(50-12)\times4=152$ million, even before taxes and repairs.
+gmg1s|3. Selling assets, that is, the ferries.
+3s58f|4. Help from the owners.
+qb5lf|The first source is the main one. A company turns to the others when the first is not enough.
+wz2l4|Look at who will actually pay. Suppose a firm has bought Halvia's unpaid customer invoices and has no right to return them. Its risk is now the customers, not Halvia.
+sk7id|There are two different reasons for not paying:
+ihf94|- **Illiquidity**: the company has more assets than debts, but no cash in its account today. Extra time or a short loan will help.
+tke2m|- **Insolvency**: the company has more debts than assets. Extra time will not save it, even if there is cash in the account today.
+ygjdb|## Five questions about a borrower
+09wse|Banks check the **5 Cs** so that they do not forget anything:
+9x2za|| | Question | Halvia |
+43w1j|| Capacity | does the business bring in enough for the payments | yes, but the cushion is shrinking |
+hiizi|| Capital | how much of the owners' own money is in the business | assets of 360 million, 120 of it the owners' own |
+3zt9u|| Collateral | what can be taken if it does not pay | the bonds have no collateral |
+7qifo|| Covenants | what it has promised its lenders | Debt/EBITDA no higher than 4.0, but now it is 4.8 |
+iqky9|| Character | does it keep its word | no late payments so far |
+70a5h|Three more Cs look at what is around the borrower: conditions (the state of the economy), country (where it operates) and currency (the currency of its debt and its revenue).
+omokl|## The probability of default and the share that is lost
+mpycu|Imagine 100 companies like Halvia. Within a year three of them stop paying, and for each one 40% of the debt is recovered.
+lpbey|- **Probability of default (PD)**, the chance of a default within a year: 3%.
+ggvcf|- **Recovery rate**, the share of the debt recovered after a default: 40%.
+hwdkw|- **Loss given default (LGD)**, the share that is lost: $100\%-40\%=60\%$.
+qrp5c|Expected loss is the average loss per year. It grows when default is more likely or when less is recovered.
+2idfb|>> $0.03\times0.60=0.018$, or 1.8% a year. To turn it into money, multiply by the **exposure at default (EAD)**, the amount you are owed at the moment of default. On USD 2,000,000 that is USD 36,000 a year.
+8ys6i|!! 1.8% is an average over many borrowers. On a single bond you either lose nothing or lose about 60% at once.
+3i3m9|Collateral reduces LGD: there is something to sell. It hardly changes PD: default depends on whether the business brings in money.
+oekig|?? A bank has promised to pay USD 10 million if its client does not pay. The client's PD is 2%, and 25% is recovered after a default. What annual fee will cover the expected loss?
+w7wt6|=> Expected loss: $0.02\times0.75=1.5\%$, which is USD 150,000 a year. If the fee is smaller, the bank loses money on average.
+vslih|## Is the spread enough?
+r7n1v|Halvia's spread, its yield above a government bond, is 2.3% ([[FI7]]). The expected loss is 1.8%. That leaves 0.5% a year.
+qk9me|This is the lower limit. With such a spread the lender only covers the losses on average. Investors ask for more: losses may turn out higher than average, and a bond can be hard to sell.
+e1h27|?? A: PD 1%, LGD 60%, spread 0.9%. B: PD 4%, LGD 50%, spread 1.8%. Which is the better buy?
+bn0ik|=> Expected loss: $1\%\times0.60=0.6\%$ for A and $4\%\times0.50=2.0\%$ for B.
+pyudv|=> What is left: $0.9-0.6=+0.3\%$ for A and $1.8-2.0=-0.2\%$ for B.
+8r4qs|=> A is better. B's spread is twice as large, but it does not cover even the average loss.
+893ed|On the graph, set the credit spread to 250 bps and the recovery rate to 40%, then raise PD. The spread stops covering the losses above $2.5\%/0.60=4.2\%$.
+hcfb8|## Ratings: what the letters mean
+p9zg0|Working out PD for every issuer yourself takes a long time. The agencies Moody's, S&P and Fitch assess issuers and give them letters.
+yahft|| Risk | S&P and Fitch | Moody's |
+7vbif|| lowest | AAA, AA | Aaa, Aa |
+9iuq0|| moderate | A, BBB | A, Baa |
+xwc47|| considerable | BB, B | Ba, B |
+2otsy|| default is close or has happened | CCC, CC, C, D | Caa, Ca, C |
+42yy1|Each letter is divided into steps: BBB+, BBB, BBB− or Baa1, Baa2, Baa3. BBB− and Baa3 are the lowest step of investment grade ([[FI3]]).
+w2i8b|Ratings help you compare thousands of issuers quickly, write a rule for a fund (“no lower than BBB−”) and set the terms of a loan.
+jea1s|A rating can fall without a default. Halvia's rating was cut from BBB− to BB+, and that is a loss too: the spread widened and the price fell, although every coupon has been paid. This risk is called **credit migration risk**.
+r3p5i|## Why a rating alone is not enough
+zj53o|- **It lags the market.** Prices change every day, while an agency reviews its ratings less often. Usually the spread widens before the rating is cut.
+89y09|- **It can be wrong.** Before 2008 many mortgage securities had a rating of AAA, and then they brought large losses.
+2reig|- **It does not foresee everything.** A lost lawsuit, an accident or a takeover paid for with debt can change the risk in one day.
+ia3ye|- **Agencies disagree.** One gives BBB−, another gives Ba1. This is a **split rating**.
+3h5oi|- **The issuer pays.** An agency does not want to lose a client.
+wihhv|Besides, a rating is a ranking, not an exact number. BBB is safer than BB, but the letters do not say how much lower its PD is. So a rating is where your analysis starts, not where it ends.
+6d8dp|## Why spreads widen and narrow
+9od3v|A spread can change even if nothing has happened to the company itself. There are three kinds of causes:
+cbqb8|| Cause | Example | Whose spread widens |
+35vj7|| Economy | a recession: profits fall, there are more defaults | everyone's, high yield more than others |
+2tgai|| Market | investors are afraid of risk, dealers hold smaller inventories, there are too many new issues | many issuers' at once |
+2goj6|| Issuer | its profit has fallen, it has taken on new debt | one company's |
+0sgc7|At times borrowing is easy and cheap, at times it is hard and expensive: this is the credit cycle from [[EC2]]. Spreads narrow and widen along with it.
+5oldh|>> Illustrative numbers. In a good year the spread is 1% for investment grade and 4% for high yield. In a crisis it is 2.5% and 10%. The first has widened by 1.5 percentage points, the second by 6.
+tuxze|In a good year both strong and weak companies pay, so the difference is small. In a recession a strong company will survive, while a weak one may not last until the recovery. That is why high-yield spreads move more, and high-yield prices behave more like stock prices. Investment-grade prices depend more on interest rates.
+lfrjp|## What else the spread pays for
+bs2yj|Part of the spread pays not for default but for the fact that the bond is hard to sell:
+q62es|A dealer buys Halvia's bond at 96.24 and sells it at 96.74. At these prices the YTM is 6.073% and 5.927%. The difference, about 0.15%, is an estimate of the **liquidity spread**. Of the 2.3%, about 2.15% is left for credit risk. The smaller the issue and the less often it trades, the larger the share that pays for illiquidity.
+kgt8i|The spread does not pay for inflation or for the risk-free rate: both are already inside the yield on the government bond.
+ir78q|## What a wider spread costs you
+mpj4z|If the government yield stays where it is and the spread widens by 1%, the bond's YTM also rises by 1%. So the formula from [[FI12]] works:
+m6ugf|$\Delta Spread$ is the change in the spread as a decimal. The duration that is multiplied by the change in the spread is called **spread duration**. For an option-free bond it equals modified duration.
+1vwxi|>> Halvia: duration 3.56, convexity 15.1. The spread widens by 1%: $-3.56\times0.01+0.5\times15.1\times0.01^2=-0.0348$. The price falls by about 3.5%.
+3g9rm|The longer the bond, the more it loses when the spread widens by the same amount.
+4ebtv|?? Spread duration is 7 and convexity is 60. The spread narrows by 40 bps. What happens to the price?
+erwua|=> 40 bps is 0.004, with a minus sign.
+eqf80|=> $-7\times(-0.004)+0.5\times60\times0.004^2=0.0285$. The price rises by 2.85%.
+66nle|Expected loss :: EL=PD\times LGD :: LGD = 1 − recovery rate; for an amount of money, also multiply by EAD
+jyp4y|Effect of a spread change :: -ModDur\,\Delta s+\tfrac12Con(\Delta s)^2 :: the change in price; Δs is the change in the spread as a decimal
+ssjrj|Credit spread (approximate) :: \approx PD\times LGD :: per year; this is the lower limit, investors ask for more
+371pl|Yield spread :: \text{Credit spread}+\text{Liquidity spread} :: the yield above a government bond of the same maturity
+se466|Probability of default :: the chance of a default, usually within a year
+iwlfa|Loss given default :: the share of the debt that is lost in a default
+f3kuk|Recovery rate :: the share of the debt that is recovered after a default
+roe0g|Credit migration risk :: the risk that the rating is cut and the price falls although there is no default
+18zbf|Split rating :: different agencies have given different ratings
+60cyh|Exposure at default :: the amount the lender is owed at the moment of default
+652ju|Insolvency :: debts are larger than assets
+75k7p|Liquidity spread :: the part of the spread that pays for a bond being hard to sell
+1ryw7|Spread duration :: the percentage change in price if the spread moves by 1%
+p2mcq|- Debt is repaid first of all with money from the main business. Illiquidity means there is no cash today; insolvency means debts are larger than assets.
+rwc8t|- Expected loss = PD × LGD, LGD = 1 − recovery rate. Collateral reduces LGD but hardly changes PD.
+2m98v|- A spread smaller than the expected loss does not cover even the average loss.
+o08lq|- Ratings are handy for comparison, but they lag the market, can be wrong and do not see sudden events.
+41nw6|- Spreads widen in a recession, when the market is afraid of risk and when the issuer itself becomes weaker. High-yield spreads move more.
+xqlyp|- The spread pays for credit risk and for illiquidity.
+0s47t|- A wider spread lowers the price in the same way as a higher yield: minus duration multiplied by the change in the spread.
+k7ou7|> After a default 35% is recovered and 65% is lost: 4% × 65% = 2.6%. The 1.4% comes from multiplying by the recovery rate, and the 4.0% from forgetting that part of the debt is recovered.
+yp3u8|> In a recession profits fall, and investors ask all companies to pay more for risk. A strong company will survive, a weak one may not last until the recovery, so high-yield spreads widen much more.
+heuzz|> Prices and spreads change every day, while an agency reviews its ratings less often, so news shows up in them later. Ratings change rarely, not too often, and they measure credit risk, not liquidity.
+5srrf|> The spread narrowed, so the yield fell and the price rose: −5 × (−0.60%) = +3.0%. The −3.0% comes from forgetting that the spread became smaller, and the +0.3% from reading 60 bps as 0.06%.
+pq3ig|> BBB− is the lowest step of investment grade at S&P and Fitch; at Moody's it is Baa3. BB+ is one step lower and already belongs to high yield. A− is investment grade, but it is three steps above the lower limit.
+gr3qn|> The company has more assets than debts, so it is solvent. But it has no money for today's payment, and that is illiquidity. It would be insolvent if its debts were larger than its assets.
+0g5ll|> Expected loss of X: 2% × 70% = 1.4%, which leaves 1.6 − 1.4 = +0.2%. For Y: 5% × 40% = 2.0%, which leaves 1.9 − 2.0 = −0.1%. Y's spread is larger, but it does not cover even the average loss.
+8uwq0|> Inflation and the real rate are already inside the yield on the government bond. The extra yield pays for the chance that the company will not pay and for the fact that its bond is harder to sell. Credit risk alone does not explain the spread.
+jmblh|> The spread pays not only for default but also for illiquidity. Dealers buy less, bonds are harder to sell, and investors ask for extra yield, although the companies themselves have not changed.
+y57cy|> The main business brings in money every year and does not depend on anyone else's consent. Selling assets and taking a new loan are backup options: a company turns to them when the business does not bring in enough.
+ki9gj|%% If a company does not pay, its creditors go to court and take its assets. That does not work with a country. Here you will learn to judge whether a government can pay and whether it will want to. Then you will assess the borrowers that stand next to it: a region, an agency, a toll road.
+hu5dt|%+ explain why for a country you check not only the ability but also the willingness to pay
+m9hjx|%+ compare two countries by their debt, government revenue and reserves
+mki60|%+ name five qualities of a country that ratios do not show
+hk1vo|%+ assess an agency, a state-owned bank and an international organization
+0cpbi|%+ tell the risk of a general obligation bond from the risk of a revenue bond, and calculate the DSCR of a project
+vxtdl|## Able to pay or willing to pay
+alx0b|The country of Velora owes investors USD 60 billion. If a company like Halvia did not pay, its creditors would go to court and have its ferries sold. Velora's ports and schools cannot be sold that way: government property is protected by sovereign immunity ([[FI5]]).
+2pz0m|So for a country you check two things:
+t5l31|- **Ability to pay**: are there enough taxes, exports and reserves?
+qqase|- **Willingness to pay**: will the government want to pay if it has to cut pensions and lose votes to do it?
+4ne7z|The money may be there and the payment may still not come. With a company this question hardly arises: a court will make it pay.
+05187|Why do countries pay after all? A country that refuses can borrow only at a high rate for many years, or cannot borrow at all. Besides, the country's own banks hold its bonds, and a default would hit them first.
+dxfu5|## How heavy the debt is
+1ak0t|Let us put Tavinia, a richer country, next to Velora. Amounts are in USD billion.
+pigrr|| | Velora | Tavinia |
+uu88z|| GDP | 100 | 2,000 |
+y33qn|| Government debt | 60 | 2,200 |
+1blol|| Government revenue for the year | 20 | 800 |
+t1tna|| Interest on the debt for the year | 5 | 60 |
+r6nrg|The amount of debt tells you nothing on its own. Compare it with income:
+cg3q8|| Ratio | Velora | Tavinia |
+imgs5|| Debt / GDP | 60% | 110% |
+b9zc7|| Debt / government revenue | 300% | 275% |
+cw5w9|| Interest / government revenue | 25% | 7.5% |
+nxivp|These numbers show **fiscal strength**, the strength of the government budget. The higher they are, the weaker it is. By the first row Velora is safer. By the last row it is the other way around: a quarter of its taxes goes to creditors, and little is left for everything else. It borrows at a high rate and collects little in taxes.
+mh7vh|?? A country has debt of USD 90 billion, government revenue of 45 billion and interest of 9 billion. In a year interest will rise to 13.5 billion, while revenue will stay the same. What will happen to the budget?
+ed69w|=> Before: $9/45=20\%$ of revenue. After: $13.5/45=30\%$.
+9se1d|=> Fiscal strength weakens, although the debt itself has not grown: old bonds were replaced with new ones at a higher rate.
+0l1j3|## The currency of the debt and the size of the reserves
+c9khm|Velora borrowed 48 of its 60 billion from foreigners, in dollars. This is its **external debt**. It collects taxes in its own currency, and it can only earn dollars from exports, borrow them or take them from its savings. These savings, the foreign exchange reserves (or FX reserves), are 6 billion. Reserves to external debt: $6/48=12.5\%$. If exports fall, there will be nothing to pay with.
+n378t|Tavinia owes money only in its own currency, and other countries keep that currency in their reserves. Such a currency is called a **reserve currency**. There is always demand for it, so Tavinia can carry a debt that would ruin Velora.
+mzzo7|**External stability** shows whether a country has enough foreign currency. It covers reserves relative to GDP and to external debt, the size of that debt, and how much of it has to be repaid in the coming year.
+9r7uk|!! Debt in a country's own currency is not “risk-free”. The country can print money and pay, but prices will rise. You will get back the full amount, but it will buy less.
+o8xfm|The conclusion: Velora is more likely to default, although its debt to GDP is only a little more than half of Tavinia's.
+l6jfi|## Is the economy growing?
+vavqy|Debt is repaid from future taxes, so look at the economy too: its size, income per person, growth, and how steady that growth is. A large, rich economy copes with a bad year more easily. Fast but uneven growth is more dangerous than slow and steady growth: in a very bad year there may not be enough taxes.
+kgbui|All the numbers fall into three groups:
+81s2m|| Group | What is measured | Good sign |
+ncbaj|| Fiscal strength | debt and interest relative to GDP and to government revenue | lower |
+1mvaz|| Growth and stability | size, income per person, growth and its swings | higher, with smaller swings |
+yn2oh|| External stability | reserves to GDP and to external debt, external debt to GDP | more reserves, less external debt |
+mw4c8|## Five qualities that ratios do not show
+vfw1a|| Factor | What to ask |
+qsq9r|| Institutions and policy | are laws followed, is policy predictable, has the country paid in the past |
+k22md|| **Fiscal flexibility** | can it raise taxes or cut spending if times get hard |
+kdkft|| Monetary effectiveness | is the central bank independent, do people trust the currency |
+xnv4j|| Economic flexibility | are there many industries, or does everything depend on one product |
+j3x9w|| External status | is its currency accepted around the world, are relations with its neighbors calm |
+6k0eu|The first factor tells you mostly about willingness: a country that has paid for decades under every government is more likely to pay now. The others say more about ability.
+srxgl|?? Velora's reserves have grown, but the new government promises: “Pensions first, foreign creditors later.” What has happened to the risk?
+dtgz8|=> Ability to pay is slightly better: there is more foreign currency.
+mnmof|=> Willingness to pay is worse. The spread may widen, although all the ratios have improved.
+0ia8e|## Borrowers that stand next to the government
+3ufjv|Besides the country itself, bonds are issued by borrowers that it created or supports.
+ot4kw|| Issuer | What the risk depends on |
+mc96e|| Agency created by law | usually close to the risk of the country, if the support is written into law |
+bzq2r|| Bank or company partly owned by the government | its own business, plus the chance that the government will rescue it |
+pw71s|| **Supranational**: the World Bank and similar organizations | the strength of the member countries: they provide capital and promise support |
+i3801|The word “state” in a name guarantees nothing. Check whether the law requires the government to pay for the issuer, or whether the government may help but does not have to.
+ql584|## A region: it has taxes but no currency of its own
+7fj9z|A region or a city is like a small country without the main thing: it does not print money and does not control the interest rate. Often the law also requires it to balance its budget. So in a bad year it can only cut spending, raise taxes or ask the central government for help.
+xya4q|A region pays a **general obligation bond (GO bond)** from all its taxes ([[FI5]]). So look at where they come from: how many people and jobs the region has, whether incomes are growing, whether everything depends on one factory. Look also at the budget, the debt and the promised pensions: they have to be paid too.
+a5oy9|## A toll road: what the project will pay from
+616lq|A revenue bond is paid only from the revenue of one project. A city has built a toll road. In a year it collects USD 14 million, and repairs and staff cost 5 million. The bonds require 6 million: interest and part of the principal. The **debt service coverage ratio (DSCR)** shows whether the money is enough:
+nndcl|$\text{Net revenue}$ is the project's revenue after its costs, and $\text{Debt service}$ is the interest and principal due in the year. The higher the DSCR, the larger the cushion. Below 1, there is not enough money.
+sof2y|>> Net revenue is $14-5=9$ million, and the DSCR is $9/6=1.5$: there is one and a half dollars for every dollar due.
+zoy43|?? A free road has opened nearby, and tolls have fallen from USD 14 to 11 million. The costs are the same. What happens to the DSCR?
+bd3qo|=> Net revenue: $11-5=6$ million.
+h3uve|=> $6/6=1.0$. There is exactly enough for the payment and no cushion. If tolls fall once more, the project will not pay.
+uglag|Usually a GO bond is safer than a revenue bond of the same city: the first has all the taxes behind it, the second has one project. But it can be the other way around: a water system that nobody can do without may be stronger than a poor city.
+2nfis|DSCR of a project :: \frac{\text{Net revenue}}{\text{Debt service}} :: the project's net revenue relative to the interest and principal due in the year; below 1, there is not enough money
+kew5o|Interest to government revenue :: \frac{\text{Interest}}{\text{Government revenue}} :: the share of taxes that goes to creditors; lower is better
+pbp91|Reserves to external debt :: \frac{\text{FX reserves}}{\text{External debt}} :: higher is better
+fhq8e|Willingness to pay :: whether the government will want to pay: it may have the money, but a court cannot force it
+aktef|Fiscal strength :: how heavy the debt and interest are compared with GDP and government revenue
+ybi4h|External stability :: whether the country has enough foreign currency for its external debt
+heb9s|Debt service coverage ratio :: how many times the project's income covers the payments on its debt
+zi8gl|Reserve currency :: a currency that other countries keep in their reserves
+63idr|Fiscal flexibility :: whether the government can raise taxes or cut spending when times get hard
+ygya7|Ability to pay :: whether the borrower has enough money for the payments
+5rbsu|- A country cannot be made to pay through a court, so you assess both ability to pay and willingness to pay.
+xk6c5|- Debt is compared with GDP and with government revenue. The share of revenue that goes to interest often says more than debt to GDP.
+t4ayv|- Debt in a foreign currency is more dangerous: the country cannot print it. A country with a reserve currency can carry more debt.
+i25rb|- The five qualities are institutions and policy, flexibility of the budget, the central bank, flexibility of the economy, and the country's place in the world.
+v8apd|- A region collects taxes but does not print money. A supranational depends on its member countries.
+ui6e2|- A GO bond is paid from all the taxes, a revenue bond from one project. A DSCR below 1 means that the project does not bring in enough.
+twm1o|> A court will make a company pay, while government property is protected. So for a country you also assess whether it will want to pay. Revenue and the size of the debt are checked for both.
+9n96j|> The country can print its own currency, and a reserve currency is in demand all over the world, so it can carry more debt. But extra money pushes prices up: the risk of inflation remains.
+5uslk|> External stability is about having enough foreign currency for external debt, and this is what reserves show. Debt to GDP belongs to fiscal strength, and the volatility of growth to the stability of the economy.
+v5e89|> A general obligation bond is paid from all the city's taxes, while a revenue bond is paid from the income of one project, which may not pay off. A general obligation bond does depend on taxes: they are its source of money.
+wlslw|> 48/40 = 1.20: there is 1.20 of income for every dollar due. The 0.83 is the fraction upside down, 40/48. The 1.83 comes from adding the payment to the income and dividing by the income.
+8ulx2|> A large part of the taxes goes to creditors, and little is left for other spending. This is weak fiscal strength. The ratio says nothing about external debt or about the work of the central bank.
+aq24o|> A region collects its own taxes and can borrow in the market, but only the country issues currency. So a region cannot cover a deficit with new money.
+caqrs|> The member countries provided the capital of such an organization, and they promise to support it in hard times. Its profit from lending is usually small, and it does not collect taxes.
+yr2si|> Debt is hard to carry when interest takes a large part of the taxes: 28% against 8%. N's debt is twice as large, but N borrows cheaply and collects a lot in taxes. Debt to GDP shows the size of the debt, not how hard it is to service.
+fzmyh|> If this one commodity gets cheaper, both exports and taxes fall at once, and nothing can replace them. Exports alone do not tell you how the central bank works or whether laws are followed in the country.
+oj0yc|%% Halvia Ferries is asking you for a new loan. Should you say yes or no? Here you will answer two questions: how likely it is to stop paying, and how much you will get back if that happens. The business and the numbers answer the first. The collateral and your place among the creditors answer the second.
+4glvi|%+ assess a borrower by four qualities that its financial statements do not show
+wrfsy|%+ calculate Debt/EBITDA, interest coverage and RCF to net debt, and say whether things have become better or worse
+ddx6m|%+ find how much more EBITDA is needed to meet a covenant, and calculate the DSCR
+bujj2|%+ divide the money among the creditors of a bankrupt company
+02716|%+ explain why the bonds of one company have different ratings
+ayqur|%+ show why the debt of a holding company is weaker than the debt of its subsidiary
+823uq|## What kind of business it is
+5984g|Halvia's EBITDA fell from USD 80 to 50 million in a year. Before you calculate anything, understand what is going on:
+9vrnx|| Factor | What to ask | Halvia |
+zjcud|| **Business model** | is demand steady, who are the customers | in summer tickets sell out, in winter the ferries are half empty |
+kxexm|| **Industry and competition** | can rivals push prices down | there is a new competitor on the main route |
+byyb1|| **Business risk** | how far do profits move away from the plan | revenue was expected to be 250 million and came out at 200 |
+w0v0p|| **Corporate governance** | how do the owners treat lenders | profit fell from 36 to 13.5 million, but dividends are almost the same |
+9o3wb|The last factor matters to a bondholder in its own right. Check whether the company has broken covenants, whether it hides debts, whether it borrows to pay its shareholders. A company with a good profit and a bad attitude toward its lenders is more dangerous than the numbers suggest.
+54xzi|A forecast is built from two sides: top-down, from the economy and the industry to the company, and bottom-up, from its routes and prices to its total revenue. Then a bad scenario is tested: what if revenue falls by another 20%?
+lrws1|## Halvia in numbers
+7tcs2|Amounts are in USD million:
+j62w7|| | A year ago | Now |
+wj4z7|| Revenue | 250 | 200 |
+xw9yh|| Interest | 12 | 12 |
+m9hf1|| Debt | 240 | 240 |
+ljub1|| Cash | 30 | 30 |
+0zdla|From these numbers you get three kinds of ratios:
+fwj56|| Kind | Ratio | A year ago | Now |
+aax6v|| Profitability | EBIT / Revenue | 24% | 15% |
+p5sb4|| Leverage | Debt / EBITDA | 3.0 | 4.8 |
+6i5rg|| Coverage | EBIT / Interest | 5.0 | 2.5 |
+x9oo2|| Coverage | EBITDA / Interest | 6.7 | 4.2 |
+1cwli|Debt/EBITDA shows how many years it would take to repay the debt if all of EBITDA went to it: the higher, the worse. Coverage shows how many times profit covers the interest: the higher, the better. Halvia's debt and interest have not changed, yet all four ratios have become worse. So look at several years, not just one: what matters is where the company is heading.
+l6oap|?? Company A has debt of 300, EBITDA of 150, EBIT of 100 and interest of 20. Company B has debt of 500, EBITDA of 140, EBIT of 90 and interest of 30. Which one would you lend to?
+8g3ue|=> A: $300/150=2.0$ and $100/20=5.0$.
+zcqgw|=> B: $500/140=3.6$ and $90/30=3.0$.
+8l74m|=> A is stronger on both: it has less debt relative to EBITDA, and its interest is covered better.
+ryy66|## What is left after dividends
+6rgzd|Profit is not yet money for the lenders: shareholders take part of it. **Retained cash flow (RCF)** is the money from the main business before changes in working capital, minus dividends. Net debt is debt minus cash.
+ovjgh|>> Halvia now: net income of 13.5 plus depreciation of 20 (it reduces profit but not cash) is 33.5, the **funds from operations (FFO)**. Subtract dividends of 12.5 and you get an RCF of 21.0. Net debt is $240-30=210$. The ratio is $21/210=10\%$. A year ago it was $(36+20-14)/210=20\%$.
+hggek|A year ago Halvia could have repaid its net debt from its own money in 5 years; now it would take 10. The higher RCF is relative to net debt, the safer the borrower.
+84x44|## How far Halvia is from the covenant, and whether it can make the payments
+pyxae|The contract says that Debt/EBITDA must be no higher than 4.0, and Halvia has 4.8 ([[FI1]]). There are two ways to get back within the limit: raise EBITDA to $240/4.0=60$, that is, by 10 million, or reduce debt to $4.0\times50=200$, that is, by 40 million.
+yb9rc|Starting this year, Halvia repays its bank 8 million of principal a year. With the interest, that is 20 million a year. The DSCR shows whether the money is enough, as it did for the project in [[FI15]]. But there are two ways to measure income:
+0jxpb|- by EBITDA: $50/20=2.5$;
+570wn|- by the money that will really be left: EBITDA minus 4.5 of tax and 15.5 of ferry repairs. This is the **cash flow available for debt service (CFADS)**, 30 million. The DSCR is $30/20=1.5$.
+icfg6|Both numbers are correct, but the second is more honest: taxes and repairs cannot be put off.
+03bo3|Liquidity is checked separately: is there enough cash if income is delayed? Halvia has 30 million in its accounts and has to pay 20 in the year.
+u68v5|?? The bank has spread out the repayment: USD 3 million a year instead of 8. What happens to the DSCR based on CFADS, and what happens to the risk?
+58h56|=> Payments: $12+3=15$ million, the DSCR is $30/15=2.0$.
+mudrg|=> This year is easier. But the debt will be repaid later, and Halvia will pay more interest over the whole period.
+rszho|## Who gets paid first
+2pzqt|Halvia has gone bankrupt, and its assets have been sold. The money is handed out by seniority. This is the **priority of claims**:
+wvhzb|| Rank | Debt | What protects it |
+gn0vz|| 1 | **First lien** | collateral, with the first right to it |
+vonh1|| 2 | **Second lien** | the same collateral, but after the first lien |
+4qadt|| 3 | Senior unsecured | no collateral, only the company's general assets |
+0qfjb|| 4 | Subordinated | what is left after the senior creditors |
+z1hf1|| 5 | Junior subordinated | what is left after all the other creditors |
+05sn1|Shareholders are paid last and usually get nothing. Creditors with the same rank are equal, pari passu ([[FI1]]).
+xz1ca|Halvia owes its bank 40 million, secured by two ferries, and its bondholders 200 million with no collateral. The two ferries were sold for 50, and the other assets for 90.
+cy5ep|>> The bank gets its 40 in full. The extra 10 from the collateral goes to the others. The bonds get $10+90=100$ out of 200, a recovery rate of 50%.
+ca2ps|?? The same two ferries were sold for only 30. How much will the bank and the bondholders get?
+1ml5y|=> The bank takes 30. It has no collateral for the remaining 10, so for this amount it has the same rank as the bonds.
+lhdli|=> This rank is owed $10+200=210$, and there is 90 to share. Each creditor gets $90/210=43\%$.
+akv2a|=> Bank: $30+0.43\times10=34.3$ out of 40. Bondholders: 85.7 out of 200.
+yvg5g|A second lien works in the same way: the first lien is paid from the sale of the collateral, and the second lender takes what is left.
+bf0pr|## Why it turns out differently in practice
+6pyzl|- A court case can last for years, and the ferries rust in the meantime. To finish sooner, senior creditors sometimes give up part of their money to junior ones. The ranking is broken to save time.
+u9esh|- In a recession there are many bankruptcies, assets are sold cheaply, and recovery rates are lower.
+pyq3d|- A company without large assets, such as an advertising agency, has almost nothing to sell.
+deetu|## Why one company has different ratings
+xlmhd|An agency gives two ratings. The **issuer rating** is for the company itself, usually based on its senior unsecured debt. The **issue rating** is for a particular bond.
+pvskz|If Halvia misses a payment on one debt, cross-default ([[FI1]]) will put all of them in default. So PD is the same for all its debts, and only LGD differs. That is why a bond's rating is moved a step or two up or down from the company's rating. This is called **notching**.
+di7ms|| Halvia's debt | Rating | Why |
+c4rrm|| bank loan with collateral | BBB− | LGD is lower |
+f9hgj|| bonds without collateral | BB+ | equal to the issuer rating |
+q4f94|| subordinated debt, if there were any | BB− | LGD is higher |
+eetby|In high yield the adjustment is usually larger. When default is likely, it matters how much will be recovered. A company rated AAA almost never gets that far, so a difference in LGD changes little.
+5aeue|## The debt of a holding company and the debt of its subsidiary
+iqw3i|Halvia Ferries belongs to a holding company, Halvia Group. The subsidiary has the ferries and the revenue, while the holding company owns only its shares and has borrowed USD 60 million itself. The subsidiary's creditors are paid from its assets first, and the holding company, as a shareholder, is paid last. So the holding company's debt is in fact junior, although its contract says nothing bad about collateral or rank. This is **structural subordination**.
+fszj7|>> Suppose the subsidiary's assets were sold for more, for 264 million. Its creditors are owed 240, so 24 goes to the holding company. The holding company's creditors get $24/60=40\%$.
+gogd3|A guarantee from the subsidiary helps: it promises to pay the holding company's debt too. Then the holding company's creditors have the same rank as the subsidiary's bondholders. The bank takes its 40 from the collateral, and the others get $(264-40)/(200+60)=86\%$.
+v0cud|!! Good-looking financial statements of the whole group will not show this: in them profits and debts are added together. Always ask exactly which company owes the money and which one has the assets.
+9lcn7|Debt/EBITDA :: \frac{\text{Total debt}}{EBITDA} :: lower is better; sometimes net debt is used instead of total debt
+2hw4y|EBIT coverage :: \frac{EBIT}{\text{Interest}} :: how many times profit covers the interest; higher is better
+p23xx|RCF / Net debt :: \frac{RCF}{\text{Debt}-\text{Cash}} :: RCF is the money from the main business after dividends; higher is better
+99rzu|DSCR of a company :: \frac{CFADS}{\text{Interest}+\text{Principal}} :: CFADS is EBITDA minus taxes, repairs and the increase in working capital; below 1, there is not enough for the payments
+9qnna|Recovery rate for one rank :: \frac{\text{Left after senior claims}}{\text{Debt of this rank}} :: no more than 100%
+dksof|Notching :: moving a bond's rating away from the company's rating because its LGD is different
+j89w5|Structural subordination :: the holding company's debt is paid after the creditors of the subsidiary
+l4wqg|Second lien :: the second right to the collateral: it is paid from what is left after the first lien
+nwy2n|Priority of claims :: the order in which creditors are paid in a bankruptcy
+f8a68|Retained cash flow :: the money from the main business before changes in working capital, minus dividends
+a3qcl|First lien :: the first right to the money from the sale of the collateral
+vxgvd|Issuer rating :: the rating of the company itself, usually based on its senior unsecured debt
+5d0s0|Issue rating :: the rating of a particular bond
+2kzeh|Cash flow available for debt service :: how much money is left for principal and interest after taxes and repairs
+k55nd|- The business, the industry, the risk of missing the plan and the attitude toward lenders tell you what will happen to the numbers next.
+susne|- Leverage, such as Debt/EBITDA: the lower, the better. Coverage, such as EBIT/Interest, and RCF to net debt: the higher, the better. See where they have been heading for several years.
+60qh2|- The DSCR compares the money with the interest and principal due in a year. Below 1, there is not enough for the payments.
+t6vqa|- In a bankruptcy the first lien is paid first, then the second lien, then senior unsecured and subordinated debt. Shareholders come last.
+k2x7b|- PD is the same for all the bonds of a company, and LGD differs. So the issue rating is moved away from the issuer rating, further in high yield.
+91a88|- The holding company's creditors are paid after the subsidiary's creditors, unless the subsidiary has given a guarantee.
+2bydj|> The first lien is the first to get money from the sale of the collateral. Senior unsecured debt waits together with everyone who has no collateral, and subordinated debt comes after them. The lower the rank, the less is usually left.
+1uto5|> The assets and the revenue are in the subsidiary, and its creditors are paid first. Only what is left reaches the holding company, so its debt is in fact junior. Cross-default and split ratings do not affect the order of payment.
+jszt0|> Debt/EBITDA is 400/160 = 2.5 for P and 400/125 = 3.2 for Q, so P's is lower. EBIT/Interest is 120/30 = 4.0 for P and 100/32 = 3.1 for Q, so P's is higher. P is stronger on both ratios.
+j2xm8|> Notching shows how much will be recovered after a default. A weak company is likely to default, so this difference matters. A strong one almost never gets that far, so the adjustment is small.
+76e3u|> Debt/EBITDA rises when debt grows or earnings fall. Both are bad for a lender. The other two ratios have interest or debt in the denominator, and an increase in them is a good sign.
+teq43|> Pari passu means that creditors have the same rank and share the money in proportion to what they are owed. Structural subordination is the opposite: the holding company's debt is in fact junior. Cross-collateralized means that the same collateral secures several loans.
+5q1ey|> A court case can last for years, and the assets lose value in the meantime. Senior creditors may be better off giving up a part to junior ones and finishing sooner. The law does not put unsecured creditors first.
+k6idt|> The past shows how a company treats its bondholders: whether it has broken covenants, whether it has borrowed to pay its shareholders. Market share and industry growth are about the business, not about this.
+dxw4g|> Retained cash flow: 45 + 30 − 15 = 60. Net debt: 330 − 30 = 300. 60/300 = 20%. The 25% comes from not subtracting the dividends, and the 18% from using total debt instead of net debt.
+ku6wg|> EBITDA needed: 360/4.0 = 90, so 10 is missing. The 90 is the EBITDA needed, not the increase. The 40 is how much debt would have to be repaid if EBITDA stayed the same: 360 − 320.
+op7rs|> The collateral covered 30 out of 50. For the remaining 20 the bank has the same rank as the bonds: 75/(130 + 20) = 50%. The 58% comes from forgetting this remainder, and the 42% from paying it to the bank before the others.
+v55g4|%% A bank made thousands of auto loans and sold them. People still pay for their cars, but their money now goes to a pension fund in another country. Here you will follow that money: who pays whom, how much each one gets, and who loses first.
+n3cxf|%+ describe step by step how loans become a bond
+qcbyq|%+ name the parties to the deal and say what each of them does
+ojak1|%+ divide the payments and the losses of a pool among the tranches
+964qk|%+ explain why a security can be safer than the bank that made the loans
+dezm8|%+ say what securitization gives the bank, the investor, the economy and the market, and why it can be dangerous
+97wqs|## The bank has lent the money and is waiting
+ixypb|Lumera Bank has made 5,000 auto loans, USD 100 million in all, at 9% a year. The money will come back over five years. But new customers are already waiting, and there is nothing left to lend them.
+yxo7b|The bank does not have to wait. The right to receive the loan payments is an asset, and it can be sold. No single buyer wants five thousand small loans: checking them takes a long time, and the risk is unclear. So the loans are put together into a pool, and bonds are issued against it. Many investors are ready to buy such bonds.
+w4ud7|Turning loans into bonds is called **securitization**. The bonds themselves are called **asset-backed securities (ABS)**: they are paid from the money that the pool brings in.
+lddo8|## Who pays whom
+3n45t|1. Lumera creates a separate company, Lumera Auto. It has one job: to own these loans.
+gtpg4|2. Lumera Auto sells bonds to investors and receives USD 100 million from them.
+qxt4f|3. It gives this money to the bank and receives the loans. Lumera has money to lend again.
+zgjja|4. The borrowers pay as before, but their payments go to the investors.
+8br65|| Party | What it does | Who it is here |
+mxoow|| **Originator** (seller) | made the loans and sold them | Lumera Bank |
+ygdsv|| **Special purpose entity (SPE)** | owns the pool and issues the bonds | Lumera Auto |
+8rqfu|| **Servicer** | collects the payments and deals with late payers | also Lumera Bank, for a fee |
+dflj1|| Trustee | makes sure that the money is handed out as the contract says | an independent bank |
+6o3oy|| Investors | buy the bonds | funds, insurers |
+b8mzk|They are helped by lawyers, auditors, rating agencies and the bank that places the bonds. In some countries an SPE is also called an issuer, a trust or an SPV.
+07bk8|!! One bank can play two roles. It has sold the loans, but it still collects the payments. Borrowers often do not even know that they now owe the money to someone else.
+4ude9|## How much came in during the year and who got it
+nyagi|Lumera Auto issues three kinds of bonds, called tranches: senior, 80 million at 5%; mezzanine, 12 million at 7.5%; and equity, 8 million with no promised rate. The money is handed out in a strict order. This is the **waterfall**.
+wqlva|In the first year the borrowers paid USD 25.7 million: 9.0 of interest and 16.7 of principal.
+warrf|| Order | Who | USD million |
+n51ul|| 1 | the servicer, for its work | 1.0 |
+29igq|| 2 | senior, interest of 5% on 80 | 4.0 |
+6dygp|| 3 | mezzanine, interest of 7.5% on 12 | 0.9 |
+ykqdo|| 4 | senior, principal | 16.7 |
+1pxlp|| 5 | equity, everything that is left | 3.1 |
+0lpsk|Senior earned little interest, but it is almost first in line. Equity was promised nothing, but in a good year it takes 3.1 million on its 8.
+o69oe|?? Some borrowers did not pay, and USD 3 million less came in during the year. Who gets less, and by how much?
+zw58f|=> The first four places take the same $1.0+4.0+0.9+16.7=22.6$ million as before.
+cybk2|=> The pool brought in $25.7-3=22.7$ million. Equity gets 0.1 instead of 3.1. The others do not notice anything.
+knxzh|## Who loses first
+hro8v|Now look at all five years. Part of the principal will never be repaid. Losses are also taken in order, but from the other end: equity first, then mezzanine, and senior last.
+jlyol|| Pool losses out of 100 | Equity, 8 | Mezzanine, 12 | Senior, 80 |
+9x5ha|| 6 | loses 6 | 0 | 0 |
+ai5ec|| 15 | loses 8 | loses 7 | 0 |
+haynz|| 25 | loses 8 | loses 12 | loses 5 |
+uh1l9|As long as losses are no more than 20, senior is safe. Dividing default risk into such steps is called **credit tranching**. Each investor takes the step that suits them: a cautious one takes senior, one who likes risk takes equity.
+smnzc|Do not confuse it with time tranching. That divides time, not losses: one tranche gets its principal back earlier, another gets it later ([[FI19]]).
+jwjkx|?? A pool of USD 300 million: senior 240, mezzanine 40, equity 20. Losses are 32. How much does each tranche lose?
+kr7oc|=> Equity is first: it loses all of its 20.
+f3doc|=> Mezzanine takes the rest: $32-20=12$ out of 40.
+nmltf|=> The losses do not reach senior.
+hprx8|## Why the bond is safer than the bank
+6dxut|Lumera Bank is rated BBB, while the senior tranche is rated AAA. How can a security be safer than the bank that made the loans?
+0erdi|Imagine that Lumera has gone bankrupt. Its creditors take everything that belongs to it. But the auto loans no longer do: Lumera sold them for good and promised nothing in return. Such a sale is called a **true sale**. So the pool stays with the SPE, the borrowers pay, and the investors get what they are owed. This protection of the pool from someone else's bankruptcy is called **bankruptcy remoteness**.
+jepyk|A senior holder does not depend on the bank. What matters is the five thousand borrowers and the cushion of 20 million that takes losses first.
+al3t4|?? A bank “sold” its loans to an SPE but promised to buy back all the bad ones at full price. Is this a true sale?
+bzb53|=> The risk of default stayed with the bank. A court may decide that the bank simply borrowed money, with the loans as collateral.
+lzaen|=> Then, if the bank goes bankrupt, its creditors will be able to take the pool, and the investors have no protection.
+ypxg7|| Bank | money for new loans right away; less of its own capital has to be held; a fee for collecting payments; one more source of money besides deposits |
+e4l7k|| Investor | income from loans it could not make itself; a choice of risk and maturity; a security is easier to sell than a loan |
+9whl5|| Economy | more loans, and they are cheaper; risk is spread among many instead of being concentrated in banks |
+disx7|| Financial market | new securities to trade; their prices show how the market sees the risk of the loans |
+55qza|Look at the capital in numbers. Suppose a bank must hold USD 10 of its own money for every USD 100 of loans. By selling a pool of 100 million, it frees 10 million and can make new loans against it.
+5qmv2|The money is also cheaper. Lumera's own bond, rated BBB, would cost it 6.5% a year. Senior and mezzanine together take 4.9 million of interest on 92 million, which is 5.3%: their holders rely on the pool and the cushion, not on the bank itself.
+1kya1|?? Who benefits in each case: the bank, the investor or the economy? 1) An insurance company bought mezzanine because it needs a higher income than government bonds give. 2) Auto loans in the country have become cheaper. 3) Lumera made another 2,000 loans, although it had no new deposits.
+rt8gk|=> 1) The investor: it chose the step of risk that suits it.
+3rppk|=> 2) The economy: banks have more money to lend.
+snyli|=> 3) The bank: it made the new loans with the money from the sale of the pool.
+fpdwj|## Why it can be dangerous
+abz8e|Securitization does not destroy risk. It passes risk from the bank to the investors: whatever the pool loses, all the tranches together lose.
+csjwf|- **Credit risk.** More people fail to pay than was expected.
+3kw66|- **Timing risk.** The money may come earlier or later than the investor needs it ([[FI19]]).
+f3z0f|- **A careless bank.** A bank that sells its loans right away pays less attention to whom it lends. So it is good when the bank keeps equity for itself: then it is the first to pay for its own mistakes.
+1noti|- **Complexity.** In 2008 mortgage losses were larger than the cushion, and even securities rated AAA suffered. Nobody knew exactly who held how much risk, and the market froze.
+d9he4|?? Lumera has sold the whole pool, including equity. Why is this worse for a buyer of senior?
+10nx4|=> The bank no longer loses anything on bad loans, but it chose them itself and collects the payments itself.
+9aq88|=> It has no reason to try hard. A buyer of senior will ask for a higher yield or demand that the bank keep part of the risk.
+tefcd|Special purpose entity :: a separate company that owns the pool and issues the bonds
+vsthz|True sale :: the pool is sold for good, and the seller no longer answers for it
+ol2mq|Servicer :: collects the borrowers' payments and deals with late payers
+ulj42|Credit tranching :: tranches take losses in order: the most junior first, the most senior last
+5omu3|Bankruptcy remoteness :: the seller's bankruptcy does not affect the pool
+koi1d|Originator :: made the loans and sold them into the pool
+vnxav|Asset-backed securities :: bonds paid from the money of a pool of loans
+wy1va|Securitization :: turning loans into bonds through a separate company
+ywyyz|- A bank sells a pool of loans to an SPE. The SPE issues bonds, and the borrowers' payments go to the investors.
+5vegp|- The originator made the loans, the SPE owns them, the servicer collects the payments, and the trustee makes sure the contract is followed.
+wh7ke|- Money is handed out from the top down: senior, mezzanine, equity. Losses go from the bottom up: equity loses first.
+61vze|- A true sale separates the pool from the bank. That is why the senior tranche can have a higher rating than the bank.
+2z7l1|- The bank gets money and frees capital. The investor gets a choice of risk and maturity, the economy gets more loans, and the market gets new securities and a visible price of risk.
+zshdm|- Risk does not disappear, it passes to the investors. It is good if the bank keeps equity for itself.
+yazzb|> The bank sold the loans to a separate company, and now that company, the SPE, owns them and issues the bonds. The originator only made the loans, and the servicer only collects the payments.
+6kw8l|> The loans were sold for good, so the bank's bankruptcy will not touch them. The rating depends on the pool and on the junior tranches, which lose first. The bank does not guarantee the payments, and the servicer does not take losses.
+197s4|> Equity loses first: 15, which is all it has. Mezzanine takes the rest, 25 − 15 = 10. It would lose 25 if there were no equity below it. The 0 would be right if losses were no more than 15.
+cjut7|> The servicer collects the payments and deals with those who pay late. It is often the same bank that made the loans. The trustee makes sure the contract is followed, and the underwriter helps to sell the bonds.
+d0fou|> A bank does not have to hold its own capital against loans it has sold, so it can make new ones. The risk has not disappeared, it has passed to the investors. There are fewer loans on the balance sheet, not more.
+hamdi|> Credit tranching divides losses: the junior tranche loses first, the senior one last. Time tranching divides the time of principal repayment, and overcollateralization means extra loans in the pool.
+nsmtn|> One pool is turned into securities with different risk and maturity, and each investor takes the one that suits them. But the principal can still come back early, and in a crisis such securities can be hard to sell.
+xymlh|> After a true sale the loans no longer belong to the bank, and its creditors cannot reach them. A repo looks like a sale, but it is a loan with a promise to buy back. A pass-through is a kind of mortgage security.
+ai8qi|> Equity gets what is left after everyone else: 9.0 − 1.0 − 4.5 − 1.2 − 1.5 = 0.8. The 2.3 comes from forgetting the losses, and the 1.8 from forgetting the servicer's fee.
+jf2r3|%% The pool of auto loans from the previous lesson is the simplest case. Here you will see what else protects an investor and how pools of credit cards, solar panels and company loans pay. You will also see why a covered bond is a completely different security, although it has loans behind it too.
+bq72n|%+ name the ways to protect an investor and calculate how large a loss they can absorb
+wpaou|%+ compare a covered bond with an ABS
+9z7u2|%+ explain how payments on auto loans, credit cards and solar panels differ
+fpjym|%+ calculate the return on equity in a CDO and explain what a collateral manager does
+qooib|%+ name the main risk of each kind of security
+k7jub|## What stands between the investor and losses
+zqzs1|Lumera Auto's pool is USD 100 million at 9%. The money is handed out in order: this is the waterfall from [[FI17]]. A senior holder asks: what if many borrowers do not pay? Protection against losses is called credit enhancement ([[FI1]]). Internal enhancement is built from the pool itself:
+fwt15|- **Subordination**: the junior tranches lose first. Here they are mezzanine of 12 and equity of 8, together 20 million.
+cg88n|- **Overcollateralization**: more loans go into the pool than bonds are issued. With 105 million of loans and 100 of bonds, the extra 5 million would absorb losses.
+2cmlq|- **Excess spread**: the interest from the pool is larger than the costs. The pool brought in 9.0 million, while the servicer, senior and mezzanine need 5.9. That leaves 3.1 million a year, and it can cover losses.
+ks6ua|- **Reserve account**: some money, for example 2 million, is set aside at the very start.
+dgze8|External enhancement comes from someone else: a bank gives a guarantee or a letter of credit, an insurance company gives insurance. It is weaker than it looks: if the guarantor itself is in trouble, the promise is worth nothing.
+evzxn|?? A pool has 104 million of loans and 100 of bonds: senior 85, mezzanine 9, equity 6. Excess spread for the year is 2 million. How large can the losses be this year before senior loses anything?
+e15ck|=> Extra loans: $104-100=4$. Excess spread: 2. Equity: 6. Mezzanine: 9.
+f9ize|=> In total, $4+2+6+9=21$ million. Beyond that, senior loses.
+nlsc0|## Covered bond: the bank pays, and the pool is the backup
+ma5pw|| Where the loans are | on the bank's balance sheet, but kept separate | sold to the SPE |
+71ac5|| Who is responsible | the bank and the pool | only the pool |
+hxlt6|| A bad loan | the bank must replace it with a good one | a loss for the investors |
+2qgx4|| Number of tranches | usually one | several, with different risk |
+ox7vh|| The bank's capital | is not freed | is freed |
+ayb66|| Yield | lower: there is less risk | higher |
+sfhru|What if the bank has failed and the bond is due? That depends on the contract:
+70x3f|- **Hard bullet**: the principal is paid exactly on time, otherwise it is a default right away.
+top3o|- **Soft bullet**: the maturity can be extended, usually by no more than a year.
+phg2j|- **Conditional pass-through**: after maturity, the money is paid out as the borrowers pay.
+wyj65|## Auto loans: the principal shrinks with every payment
+o9rcq|The borrower pays the same amount each time, and it includes interest and part of the principal. Such a pool is called **amortizing**. Lumera Auto's pool, in USD million:
+mnt4e|| Year | Money in | Interest | Principal | Still owed |
+38ns1|Every year the investor gets part of the principal back and has to invest it again. The investor is protected by the collateral, the car, but a car loses value quickly.
+z00zi|Principal comes back early when a car is sold or wrecked. Interest rates are rarely the reason: the loan is short, so a new one saves little. The main risk here is credit risk: in a bad year more people stop paying.
+po30p|## Credit cards: the debt renews itself
+92p20|A customer repays USD 500 and spends it again the next day. There is no repayment schedule and no collateral. So the payments work differently. First comes the **lockout period** (also called the revolving period), for example three years. Investors receive only interest and card fees (finance charges), while the repaid principal is used to buy new card debt. The pool does not shrink. After the lockout period, the repaid principal starts going to the investors.
+pk0mr|A pool of card debt of USD 100 million at 18%, over one year:
+p8oo3|| | Normal year | Bad year |
+055j5|| Interest and fees received | 18.0 | 18.0 |
+611cd|| To investors, 5.5% | 5.5 | 5.5 |
+r3leq|| Not repaid by customers | 6.0 | 11.0 |
+tf5su|In the bad year the cushion has run out. The contract usually provides for **early amortization**: the lockout period ends, and all the money goes straight to the investors before the pool gets even worse. Investors are less likely to lose money, but they get it back sooner than they planned.
+jj1yv|## Solar panels: the pool is still being filled
+of23a|A homeowner takes out a loan for solar panels and repays it from the savings on electricity. The collateral is the panels, and sometimes the house too. Investors also like the benefit for the climate.
+drws2|?? Which pool is it: credit cards, auto loans or solar panels? 1) For three years the investor receives only interest. 2) At the start, unspent money sits in an account. 3) Part of the principal comes in every month.
+vdc2k|=> 1) Credit cards: this is the lockout period.
+ogm0y|=> 2) Solar panels: this is the pre-funding period.
+otjs5|=> 3) Auto loans: the principal is repaid on schedule from the first month.
+zvjp5|## CDO: a manager runs the pool
+4xwm0|A **collateralized debt obligation (CDO)** is a security backed by a pool of debt. The pool may hold bonds (then it is a CBO) or other ABS (a structured finance CDO), but most often it holds loans to companies, usually leveraged loans ([[FI4]]). Such a security is called a **collateralized loan obligation (CLO)**.
+ab910|The main difference from an ordinary ABS is that there is a **collateral manager**, who buys and sells the debt inside the pool. So the result depends not only on the borrowers but also on the manager's decisions.
+hncc1|>> A pool of company loans of 100 million at 8% brings in 8.0 million a year. Senior, 80 at 5%, takes 4.0; mezzanine, 12 at 7%, takes 0.84; the manager takes 0.5. Equity is left with $8.0-4.0-0.84-0.5=2.66$ million on its 8, which is 33%.
+eqbru|And if the companies fail to repay 2 million? Then 0.66 is left, and the return on equity falls from 33% to 8%. A small loss in the pool makes this return four times smaller: in effect, equity put in 8 of its own and borrowed 92.
+4rwiq|?? A CLO pool is 200 million at 8%. Senior is 150 at 5%, mezzanine is 30 at 7%, equity is 20, and the manager takes 1 million. What is the return on equity before losses?
+dfmrb|=> The pool brings in $200\times0.08=16$. Senior takes 7.5, mezzanine 2.1, the manager 1.
+nuswo|=> $16-7.5-2.1-1=5.4$ million, which is $5.4/20=27\%$.
+2ss51|## Where a CLO gets its money and how senior tranches are protected
+yj0yu|There are three types of CLO:
+ax3lh|- **Cash flow CLO**: investors are paid from the interest and principal that the pool brings in. Most CLOs are of this type, and so is our example.
+387es|- **Market value CLO**: investors are also paid from the sale of the debt, so a lot depends on its market price.
+h8lki|- **Synthetic CLO**: there are no actual loans in the pool. Their risk is taken on through credit default swaps ([[DE2]]).
+pglbu|The manager cannot do whatever they want. The contract requires regular tests:
+qiktp|- **Coverage tests**: are there enough loans and interest for the senior tranches? Suppose the loans must be at least 120% of senior. Now it is $100/80=125\%$. After defaults of 6 million it becomes $94/80=117.5\%$, and the test is failed. Then the money that would have gone to equity is used to repay senior until the ratio is back to normal.
+8shx5|- **Diversity tests**: is too much of the pool in one company or industry? In a recession, many similar borrowers default at the same time.
+1rwy7|Compare the main risk of each security:
+0dkcr|| Security | What to fear most |
+gfelm|| Covered bond | the bank and the pool are weak at the same time |
+1klq7|| Auto loan ABS | borrowers stop paying, cars lose value |
+u3pj7|| Credit card ABS | there is no collateral, early amortization returns the money sooner |
+oikr7|| Solar ABS | a short track record, new loans in the pool may be worse |
+9p79p|| CDO | defaults in a recession and the manager's mistakes |
+sscay|Covered bond :: a bank's bond with a pool of loans set aside for it on the bank's balance sheet
+sat5k|Dual recourse :: the right to claim money from both the pool and the bank
+3l8m2|Overcollateralization :: there are more loans in the pool than bonds issued
+coidz|Excess spread :: the interest from the pool minus costs and interest to investors
+yqo4g|Lockout period :: the time when investors receive only interest, while repaid principal is used to buy new loans
+z2l20|Collateralized loan obligation :: a CDO with loans to companies in its pool
+kzoah|Subordination :: junior tranches lose first and protect the senior ones
+hbmqr|Reserve account :: money set aside in advance in case of losses
+bfucg|Early amortization :: because of large losses, the lockout period ends and principal goes to the investors
+tzv28|Pre-funding period :: the first months, when more loans are still being bought for the pool
+8kcve|Collateralized debt obligation :: securities backed by a pool of debt that a manager runs
+vo73j|Collateral manager :: buys and sells the debt inside a CDO
+boeap|- Internal enhancement: subordination, overcollateralization, excess spread, a reserve account. External enhancement depends on the guarantor.
+8lq28|- A covered bond is backed twice: by the bank and by the pool. The loans stay on the bank's balance sheet, and the bank replaces the bad ones. That is why the yield is lower.
+ixy2v|- Auto loans are repaid on schedule from the first month. With credit cards, only interest is paid during the lockout period, and principal is used to buy new card debt.
+mkgl8|- Early amortization protects against losses but returns the money ahead of time.
+ue07r|- Solar ABS may have a pre-funding period: the money has been raised, but loans are still being bought.
+lj27o|- In a CDO, a collateral manager buys and sells the debt. Equity earns everything that is left after the senior tranches, so even small losses change its return a lot.
+q39g3|> A covered bond is a debt of the bank with a pool set aside for it. If the bank does not pay, the pool does. If the pool is not enough, holders claim the rest from the bank. Only the pool is responsible for an ordinary ABS.
+q3blo|> During the lockout period, repaid principal is used to buy new card debt so that the pool does not shrink. The investor receives interest and fees, and principal starts coming later.
+6i27f|> The pool holds 540 million of loans against 500 of bonds: the extra 40 million will absorb losses. Excess spread is extra interest for the year, and a reserve account is money set aside, not loans.
+ajl23|> Almost every ABS has an SPE and junior tranches. Only in a CDO does a manager buy and sell the debt inside the pool, so the result also depends on the manager's decisions.
+2hwxr|> Both the bank and the pool are responsible for a covered bond, and the bank replaces bad loans. There is less risk, so the yield is lower. Early repayment hurts ABS holders more: the maturity of a covered bond is known in advance.
+p5fs1|> No new card debt is bought, and all the money goes to the investors before the pool gets even worse. A longer lockout period would keep their principal in a weakening pool for more time.
+3k9rt|> The interest from the pool that is left after the servicer and the investors is excess spread. It is the first to cover losses. A haircut belongs to repos, and a quoted margin is the amount added to the coupon of an FRN.
+89dxn|> The pool brings in 200 × 9% = 18.0. Senior takes 9.6 and mezzanine 1.6, so 6.8 is left on 20: that is 34%. The 9% is the rate on the whole pool. The 42% comes from forgetting the interest on mezzanine.
+wozwt|> Extra loans: 312 − 300 = 12. Excess spread adds 5, and then equity, 15, and mezzanine, 35, lose. The total is 67. The 50 counts only the junior tranches, and the 62 comes from forgetting the excess spread.
+do8f3|> The test checks whether there are enough loans for the senior tranches. If not, the money meant for equity is used to repay senior until the ratio is back to normal. Buying riskier loans at such a moment would make the pool even weaker.
+3fqst|%% You bought the right to receive other people's mortgage payments for 30 years, but the money came back after three: rates fell, and people took out cheaper loans. Here you will calculate how much a mortgage security pays and to whom, and see how investors divide this risk among themselves.
+1c9n1|%+ explain why it is bad when principal comes back too early and when it comes back too late
+cbx4o|%+ assess a mortgage by its LTV and DTI and name the terms that matter to an investor
+tie3t|%+ follow a payment from the pool to the holder of a pass-through and calculate the pass-through rate
+ayx6f|%+ divide principal among tranches: sequential, PAC and support
+txe1j|%+ say what happens to IO, PO and other pieces when rates fall
+evsxr|%+ assess CMBS by DSCR and LTV and explain balloon risk
+4639a|## The money came back at the wrong time
+i5s5v|Lumera Bank has put together a mortgage pool: USD 100 million, 30 years, 6%. People can repay a mortgage early: they sell the house, save up the money or take out a new, cheaper loan. The borrower decides when this happens, not the investor. **Prepayment risk** is the risk that principal comes back at a different time than you expected.
+m5lr0|| New mortgages in the market | What borrowers do | What it means for the investor |
+o8vi7|| 4%: rates have fallen | take out a new loan and repay the old one | **contraction risk**: the money came early, and it can be invested only at 4% |
+bxten|| 8%: rates have risen | hold on to their 6% | **extension risk**: the money is stuck at 6%, although the market pays 8% |
+608jw|In both cases the borrower does what is good for the borrower, and that is bad for you. That is why mortgage securities have negative convexity ([[FI13]]): when rates fall, the price rises little; when rates rise, it falls a lot.
+zs05u|?? You bought a mortgage security for 104 with a par value of 100. Rates fell, and all the principal was quickly repaid. What did you lose on?
+cxfr4|=> You got back the par value, 100. The premium of 4 is gone.
+7moqg|=> And now this 100 can be invested only at a lower rate.
+751dm|## Which loans are in the pool
+88xoz|Investors check loans by two numbers. **Loan-to-value (LTV)** is the share of the house price that was borrowed. **Debt-to-income (DTI)** is the share of income before tax that goes to all debts.
+anw5n|>> A house is worth USD 200,000 and the loan is 160,000: the LTV is 80%. Income is 5,000 a month and the payments on all debts are 1,500: the DTI is 30%.
+566xv|The lower both are, the safer the loan. With an LTV of 80%, the house can lose a fifth of its price and still be worth enough to cover the debt.
+2gx1k|The terms of the contract matter too:
+t34pi|- The **interest rate** is fixed or floating.
+lzg1o|- **Prepayment penalty**: a fee for early repayment. With it, people repay early less often.
+wfdes|- **Recourse loan**: if the house sells for less than the debt, the bank will collect the rest from the borrower.
+lt34g|- **Non-recourse loan**: the bank will get only the house. If the house is worth less than the debt, it may be better for the borrower to stop paying.
+vpk2b|## Who guarantees it: agency and non-agency
+q3dcj|**Agency RMBS** are securities made from home mortgages, and the government or an organization it created stands behind them. In the US, such organizations are Ginnie Mae, Fannie Mae and Freddie Mac. Only loans that meet a standard go into such a pool: the LTV is not too high, and income has been checked. The investor has almost no default risk, but all of the prepayment risk remains.
+g0w0p|**Non-agency RMBS** have no guarantor. So they are divided into tranches and protected in the same way as the securities in [[FI18]].
+2cuwv|## Pass-through: how much was paid and how much arrived
+5pq4n|The simplest mortgage security is a **mortgage pass-through security**: each investor owns a share of the pool and receives the same share of all its payments. Here is the first month of our pool:
+4ct5h|KK `2ND` `CLR TVM`; `360` `N`; `0.5` `I/Y`; `100000000` `PV`; `CPT` `PMT` → −599550.5252. This is what all the borrowers together pay in a month at 6%/12 = 0.5%.
+r0axw|| USD | Borrowers paid | Investors received |
+fe6qi|| Interest | 500,000 | 458,333 |
+r945i|| Scheduled principal | 99,551 | 99,551 |
+jd552|| Principal repaid early | 499,502 | 499,502 |
+6skx7|| Total | 1,099,053 | 1,057,386 |
+8ql2u|The difference, USD 41,667, is the fee for collecting payments and for the guarantee, 0.5% a year. The investor earns the **pass-through rate**: the average rate of the pool minus this fee, $6.0\%-0.5\%=5.5\%$.
+cwwur|The loans in a pool differ, so averages weighted by the remaining principal are used: the **weighted average coupon (WAC)** is the average rate, and the **weighted average maturity (WAM)** is the average time left to maturity.
+5okgo|In this month 0.5% of the remaining principal was repaid early. At that speed, $1-0.995^{12}=5.8\%$ is repaid early in a year. The speed per year is called the **conditional prepayment rate (CPR)**: the higher it is, the sooner the money comes back.
+z6282|## Who gets principal first: sequential-pay
+fo94d|One investor needs the money soon, another in many years. So the payments from a pass-through are divided among tranches with different maturities. This is **time tranching**, and the securities are called **collateralized mortgage obligations (CMOs)**.
+7i2ys|In a **sequential-pay** structure every tranche receives interest, but principal goes strictly in order. Tranches A, B and C are USD 40, 35 and 25 million:
+7zbl0|| Year | Principal repaid | A | B | C |
+eyt0o|A is paid first, so it has the lowest extension risk: even if repayments are slow, it gets its money before the others. But it has the highest contraction risk. For C it is the other way around. The risk itself has not gone away, it has been divided.
+97m4h|The average time until principal is repaid, the weighted average life ([[FI2]]), is $(15\times1+25\times2)/40=1.6$ years for A and $(10\times3+15\times4)/25=3.6$ years for C. When repayments speed up, it gets shorter; when they slow down, it gets longer.
+xugjg|?? Rates fell, and in the first year not 15 but 50 million was repaid. Who gets how much?
+j34u7|=> A takes 40 and is fully repaid. The rest, $50-40=10$, goes to B. C is still waiting.
+vaft0|=> Fast repayments affected A the most: it was counting on two years.
+7q2w4|## PAC and support: peace for one at the cost of the other
+f5sei|Investors who need an exact schedule choose a **PAC tranche** (planned amortization class). It receives principal on schedule as long as the repayment speed stays within set limits. The **support tranche** takes everything extra and absorbs any shortage.
+fmrpl|The PAC should receive 10 million a year:
+u5h7a|| Repaid in the year | PAC | Support |
+828fc|| 10, slow | 10 | 0 |
+5mnra|| 18, as expected | 10 | 8 |
+6p9oi|| 30, fast | 10 | 20 |
+qfucs|The support tranche does not know when it will get its money, and it is paid more for this. Once the support tranche is fully repaid, the PAC loses its protection.
+csqeq|## Only interest, only principal and other pieces
+ad0wz|Payments can be divided in other ways too:
+lopn1|| Piece | What it receives | Rates have fallen |
+q3hbs|| **PO** (principal-only) | only repaid principal; bought at a discount | gains value: the par value will come back sooner |
+dlx1l|| **IO** (interest-only) | only interest | loses value: once principal is repaid, there is no more interest |
+sptsb|| Floater | the coupon follows the market | a lower coupon |
+nvayv|| Inverse floater | the coupon moves against the market | a higher coupon |
+5iqhj|| **Z-tranche** | interest builds up and is added to principal until the earlier tranches are repaid | a shorter life |
+himek|Whatever is left after all the tranches goes to the residual tranche, like equity in an ordinary ABS.
+g4khp|!! An IO is a rare kind of security: it usually loses value when rates fall. An ordinary bond does the opposite.
+6l0ri|## CMBS: loans on buildings
+5rlni|**Commercial mortgage-backed securities (CMBS)** are made from loans on hotels, warehouses and offices. There are dozens of loans, not thousands, and they are usually non-recourse. So investors look at the building, not at a person. **Net operating income (NOI)** is rent minus the building's own costs and a reserve for repairs.
+v2gti|$\text{Debt service}$ is the interest and principal due in the year. The higher the DSCR, the larger the cushion.
+ox74g|>> A warehouse is worth USD 120 million and brings in an NOI of 7.6 million. The loan is 75 million at 6% for 10 years, but the payments are calculated as if for 30: 5.45 million a year. The DSCR is $7.6/5.45=1.39$, and the LTV is $75/120=62.5\%$.
+ecipv|It is hard to repay such a loan early, and this is **call protection**: at first it is not allowed at all (lockout), later there is a penalty. Or there is **defeasance**: the borrower buys government bonds, and they make the scheduled payments instead. The order of payments helps too: until the senior tranche is fully repaid, the junior ones do not get principal. So CMBS have less prepayment risk.
+nu8v6|But there is **balloon risk**. The payments are calculated as if for 30 years, while the term is 10, so at the end 62.5 million has to be repaid at once. Such an amount is usually borrowed again. The warehouse has fallen in price to 80 million, and banks lend no more than 65% of the price, that is, 52. The borrower is 10.5 million short: the repayment will be put off, or there will be a default. This is also extension risk: the money comes later than promised.
+ftca6|?? A bank requires a DSCR of at least 1.25. The NOI of a building is USD 10 million. What annual payment can it support?
+p3ct9|=> $10/1.25=8$ million. With a larger payment the cushion would be too small.
+gbcin|## RMBS and CMBS side by side
+orher|| Who pays | thousands of families | the owners of dozens of buildings |
+542no|| What investors look at | LTV and DTI | LTV and DSCR |
+m23lj|| Early repayment | usually easy | hard: lockout, penalty, defeasance |
+5m98n|| Main risk | the money comes at the wrong time | the borrower cannot make the last large payment |
+yf3lo|?? One borrower has stopped paying. Where does it matter more: in RMBS made from 5,000 equal loans or in CMBS made from 20?
+1pvy4|=> In RMBS it is 1 out of 5,000, or 0.02% of the pool.
+78cqe|=> In CMBS it is 1 out of 20, or 5%. That is why each building is checked separately.
+fnd9e|LTV :: \frac{\text{Loan}}{\text{Property value}} :: the share of the price that was borrowed; lower is safer
+cx47n|DTI :: \frac{\text{Monthly debt payments}}{\text{Gross income}} :: the share of income before tax that goes to debts; lower is safer
+lx8yb|DSCR :: \frac{NOI}{\text{Debt service}} :: the main ratio for CMBS; NOI is rent minus the building's costs and a reserve for repairs; higher is safer
+0ebi9|Pass-through rate :: WAC-\text{Fees} :: the rate the investor earns: the average rate of the pool minus the fee for collecting payments and for the guarantee
+hlvsk|Contraction risk :: rates fell, principal came back early, and it can be invested only at a lower rate
+xkavg|Extension risk :: rates rose, principal comes back slowly, and the money is stuck at the old rate
+s25ic|Pass-through rate :: the rate the investor earns: the average rate of the pool minus the fee for collecting payments and for the guarantee
+4vmdx|PAC tranche :: receives principal on schedule as long as repayments stay within set limits
+b4yzg|Support tranche :: takes extra repayments and absorbs shortages instead of the PAC
+r0w6j|Balloon risk :: at the end of the term the borrower may be unable to borrow again to repay the large remaining amount
+cohla|Prepayment risk :: principal comes back earlier or later than the investor expected
+s38iy|Time tranching :: tranches receive principal at different times
+q67pa|Sequential-pay :: the first tranche receives principal first, then the second, and so on
+6wxwv|Mortgage pass-through security :: each investor receives a share of all the payments of the pool
+7z7ry|Collateralized mortgage obligation :: tranches with different maturities into which the payments of a pass-through are divided
+y82vy|Defeasance :: instead of repaying the loan, the borrower buys government bonds that make the payments
+ff0hi|- There are two kinds of prepayment risk. When rates fall, the money comes back early (contraction); when they rise, it comes back late (extension).
+7r3si|- The lower the LTV and DTI, the safer the loan. Agency RMBS are protected from default but not from prepayment risk.
+mirlu|- Pass-through rate = the average rate of the pool minus the fee for collecting payments and for the guarantee.
+ruddn|- Sequential-pay returns principal in order: the first tranche has less extension risk, the last has less contraction risk.
+8rkjf|- A PAC is paid on schedule because the support tranche takes what is extra and absorbs shortages.
+dswpn|- When rates fall, a PO gains value and an IO loses it.
+oq7s6|- For CMBS, investors look at the DSCR and LTV of the building. The loan is hard to repay early, but at the end there is balloon risk.
+0g2x5|> When rates fall, people take out a new mortgage and repay the old one. Principal comes back early, and it can be invested only at a lower rate. Extension risk appears when rates rise, and balloon risk belongs to loans with a large last payment.
+47mdt|> The support tranche takes everything that is repaid above the PAC schedule and is left without money when little is repaid. So the PAC is paid on schedule, while the support tranche is paid more for not knowing when its money will come.
+etzkd|> 5.4/4.0 = 1.35: the building's income covers the payment, and there is still a cushion. The 0.74 is the fraction upside down. The 2.35 comes from adding the payment to the income.
+mzik2|> The first tranche takes all the principal until it is fully repaid, so it does not have to wait long even if repayments are slow. But it has the highest contraction risk: if they are fast, the money comes back too early.
+cz34t|> The government or an organization it created stands behind agency RMBS, and the loans meet a standard. Junior tranches are needed to protect securities without a guarantee. The guarantee does not protect against early repayment.
+j5cf0|> An IO receives only interest. Rates fell, principal was repaid early, there will be no more interest, and the price falls. When rates rise, people keep their old mortgages longer, and the IO receives more.
+xtu7x|> The fee for collecting payments and for the guarantee is subtracted from the average rate of the pool: 5.20% − 0.45% = 4.75%. The 5.65% comes from adding it, and the 5.20% from forgetting it.
+sk7jk|> Commercial loans have lockouts, penalties and defeasance, so it is hard to repay them early. There are far fewer loans in such a pool, and investors look at the income of the building, not of the borrower.
+j82xy|> At first all the principal goes to A, up to 40 million. The rest, 55 − 40 = 15, goes to B. The 19 would be right if principal went to all the tranches at once by their shares: 35% of 55. The 35 is the whole of tranche B, but there was not enough money for that yet.
+9r2hv|> Use all the payments on debts and income before tax: 2,400/8,000 = 30%. The 25% comes from counting only the mortgage, and the 40% from using income after tax.
+jzi0v|> The last payment is usually made with a new loan. If nobody gives one, the money will come back later or there will be a default. Contraction risk means that principal came back too early, and with defeasance government bonds pay instead of the borrower.
+j8lem|There is often a **pre-funding period** here. Bonds have been sold for 100 million, but there are suitable loans for only 80 so far. The other 20 million sits in an account, and for several months the SPE buys more loans. The risk is that the new loans turn out worse than the first ones. Besides, such loans have not been around for long, and nobody has seen how people pay them in a long recession.
+5dvp5|Lumera had another option: keep the loans, borrow the money itself and set aside a pool of loans (**cover pool**) for its bonds, usually a mortgage pool with some extra loans. This is a **covered bond**. As long as the bank is alive, it pays out of all its income. If it goes bankrupt, the holders get money from the pool. If that is not enough, they claim the rest from the bank together with its other creditors. This double right is called **dual recourse**.
+8wlgu|The exact convexity is calculated from the payments, like Macaulay duration in the lesson [[FI11]]:
+hrsog|$t$ is the number of the payment, $w_t$ is its share of the price, and $r$ is the yield per period. For our bond $32.94/1.07^2=28.77$, almost the same. If the coupon is paid twice a year, count in half-years and divide the answer by 4.

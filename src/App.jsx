@@ -1,15 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Bell, BookOpen, Briefcase, Calculator, CalendarDays, ChartLine, CirclePlay, GraduationCap, House, Menu, Moon, RotateCcw, Search as Glass, Settings as Gear, Sigma, Sun, Target } from "lucide-react";
 import { MODULES, TOPIC, CASE } from "./lib/content.js";
-import { VIDEOS } from "./lib/videos.js";
 import { EN } from "./lib/t.js";
 import { useStore, dueErrors, useSaveFailed, setLang, setSettings } from "./lib/store.js";
 import { dueCards } from "./lib/cards.js";
-import { nextLesson } from "./lib/push.js";
+import { nextLesson } from "./lib/plan.js";
 import { stepsOf } from "./lib/steps.js";
 import { find, KINDS } from "./lib/search.js";
 import { Bar, pct } from "./ui/bits.jsx";
-import { Cover, share, titleOf } from "./ui/Player.jsx";
 import { Guard } from "./ui/Guard.jsx";
 import Home from "./pages/Home.jsx";
 import { Learn, Topic } from "./pages/Learn.jsx";
@@ -25,13 +23,13 @@ import { Formulas, Calc, Plan, Courses, Settings, More } from "./pages/Reference
 const NAV = [
   ["#/", "Сегодня", House],
   ["#/learn", "Уроки", BookOpen],
-  ["#/videos", "Видео", CirclePlay],
   ["#/practice", "Практика", Target],
   ["#/review", "Повторение", RotateCcw],
+  ["#/videos", "Видео", CirclePlay],
 ];
 const REF = [
   ["#/bank", "Разборы сделок", Briefcase],
-  ["#/formulas", "Формулы", Sigma],
+  ["#/formulas", "Справочник", Sigma],
   ["#/figures", "Графики", ChartLine],
   ["#/calc", "Калькулятор", Calculator],
   ["#/plan", "План", CalendarDays],
@@ -182,35 +180,22 @@ const Lang = () => (
   </div>
 );
 
-// Карточка в меню: недосмотренное видео или следующий урок
+// Карточка в меню: следующий урок
 function Resume({ s }) {
-  const v = Object.entries(s.videos)
-    .filter(([, x]) => !x.done && x.t > 30)
-    .sort((a, b) => b[1].ts - a[1].ts)[0];
   const next = nextLesson(s);
-  let head, m, vid, p, title, href;
-  if (v && VIDEOS[v[1].m]) {
-    m = v[1].m;
-    vid = VIDEOS[m].find((x) => x.id === v[0]);
-    if (vid) [head, p, title, href] = ["Досмотреть", share(v[1], vid), titleOf(vid, m), `#/videos/${m}/${vid.id}`];
-  }
-  if (!vid && next) {
-    m = next;
-    vid = VIDEOS[m][0];
-    [head, p, title, href] = ["Дальше по курсу", (s.lessons[m]?.step || 0) / (stepsOf(m).length - 1), MODULES[m].ru, `#/m/${m}`];
-  }
-  if (!vid) return null;
+  if (!next) return null;
+  // последний шаг — тест: пока он не сдан, урок не пройден
+  const step = s.lessons[next]?.step || 0, n = stepsOf(next).length, p = step / n;
   return (
     <section className="resume">
-      <h2>{head}</h2>
-      <Cover v={vid} m={m} />
-      <b>{title}</b>
+      <h2>Дальше по курсу</h2>
+      <b>{MODULES[next].ru}</b>
       <span className="bar-cell">
         <Bar value={p} label={pct(p)} />
         <small>{pct(p)}</small>
       </span>
-      <a className="btn main" href={href}>
-        {p > 0 ? "Продолжить" : "Начать"}
+      <a className="btn main" href={`#/m/${next}`}>
+        {step === n - 1 ? "Сдать тест" : step ? "Продолжить" : "Начать"}
       </a>
     </section>
   );

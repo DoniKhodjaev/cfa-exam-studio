@@ -1,18 +1,18 @@
-3c9qe|> An LLC combines a corporation's protection with a partnership's taxation. In a general partnership liability is unlimited.
-vgs3c|> It may earn a surplus, but the surplus is not distributed to owners.
-zms40|> Cash goes to shareholders while debt grows: the risk is shifted to the lenders.
-wz2a9|> Transition risk means losses from new rules and technology, not from the weather itself.
-wu6e2|> Shareholders keep the upside and share the downside with lenders. That is why covenants are needed.
-8484c|> Minority shareholders lose part of the value and the controlling one collects it through his private firm. Related-party rules exist for this.
-eezgu|> The vote is usually advisory, but boards rarely ignore it.
-0ooox|> DOH 54.8 + DSO 48.7 − DPO 45.6. Payables are subtracted.
-hpzrt|> The borrower pays a fee and meets covenants for the bank's commitment, but the money is there even in a bad year.
-z62gn|> Non-recourse factoring: if the customer does not pay, the bank loses. Receivables leave the balance sheet, so DSO falls.
-acf7g|> `CF0` −1,000, `C01` 600, `F01` 2, `IRR` `CPT`. 20% is the gain of 200 on 1,000 with time ignored.
-7uxuh|> EPS can rise even when investments earn less than the WACC, yet value falls.
-834e5|> The company can wait and not invest if the price turns out low. Abandonment means leaving a project already under way.
-qg8hp|> 0.4 × 7% × 0.8 + 0.6 × 13% = 10.04%. The 10.6% choice forgets the tax shield.
-w02tp|> r_e = r_0 + (r_0 − r_d)(D/E) = 10% + 4% × 0.5. The WACC stays at 10%.
-iwwug|> Managers accept fixed interest when they are confident in cash flows. A share issue says the opposite.
-692z7|> A customer contributes 20 − 12 = 8 a month: 48/8. The 2.4 choice ignores variable costs.
-13vmq|> The free version attracts users and the paid one earns money. Bundling sells several products at one price.
+wvcu1|> In an LLC the liability of all owners is limited, and only the owners themselves pay tax. A general partnership is also taxed only once, but liability in it is unlimited. In a public corporation liability is limited, but profit is taxed twice.
+ydssh|> A nonprofit corporation has no owners, so it cannot hand out its surplus to the founders. The surplus goes to its mission, here to teaching and research. It usually pays no tax on profit, so there is no double taxation either.
+c2xzk|> Cash leaves the company for shareholders while debt grows, so it is harder for the existing lenders to get their money back. An issue of shares and extra cash are good for lenders: the company has more money to repay its debt.
+c2y5d|> The weather itself stopped the factory, so this is physical risk. Transition risk is losses from the move to low emissions: new taxes, bans, and technologies. Governance risk comes from how a company is run, not from a flood.
+w7ax6|> If the risky projects succeed, shareholders take the gain. If they fail, bondholders bear part of the loss. Selling shares to repay debt and adding a covenant do the opposite: they make bondholders safer.
+suvbr|> The company sold the warehouse for less than it was worth, so all shareholders lost. But the controlling shareholder got the money back through the private firm, and minority shareholders did not. Creditors and regulators take no part in this deal.
+pex3p|> A vote on pay is usually advisory: shareholders show whether they agree with it, and the board decides. Such a vote cannot set the CEO's salary or appoint the compensation committee.
+2av1o|> DOH = 365 × 90/600 = 54.75, DSO = 365 × 120/900 = 48.67, DPO = 365 × 75/600 = 45.63. The cycle is 54.75 + 48.67 − 45.63 = 57.8 days. You get 149.0 if you add DPO, and 51.7 if you subtract DSO instead of DPO.
+qypt1|> The bank has promised to lend for several years and charges a fee for this, but the money is there even in a bad year. With an uncommitted line it can refuse at any time, so that line is cheaper. A revolver does not have to be backed by collateral.
+55yd9|> Without recourse means that the bank will not ask for its money back: if a customer does not pay, the bank loses. This is a sale, not a loan, so there is no new debt. The company now has fewer receivables, so DSO falls.
+7hj2z|> `CF` `2ND` `CLR WORK` `1000` `+/-` `ENTER` `↓` `600` `ENTER` `↓` `2` `ENTER` `IRR` `CPT` → 13.0662. You get 20% if you divide the profit of 200 by the 1,000 invested and ignore time, and 10% if you then also divide by two years.
+h0t5r|> New investments must earn more than investors expect, and this means more than the cost of capital. Earnings per share and revenue grow even from investments with a low return, but such investments make shareholders poorer.
+ylx6h|> The company can wait and start only if the copper price turns out to be high: this is a timing option. An abandonment option is the right to leave a project that has already started. A price-setting option is the right to change the price of your own product.
+1rtwn|> 0.3 × 6% × (1 − 0.25) + 0.1 × 8% + 0.6 × 13% = 9.95%. Tax lowers only the cost of debt. You get 9.75% if you also take tax off the cost of preferred stock, and 10.40% if you forget about tax completely.
+jizd6|> By Proposition II without taxes: 10% + (10% − 6%) × 0.5 = 12%. Shareholders ask for more because interest is paid before they get anything. You get 14% if you do not multiply the premium by D/E, and 8% if you subtract the premium instead of adding it.
+isi4z|> It makes sense to buy back shares when they cost less than they should, and only managers who are confident about future cash will borrow to do it. If they expected cash flows to fall or wanted to preserve liquidity, they would have no reason to take on debt and spend it right away.
+b4d5t|> Each month a customer brings in 20 − 12 = 8 above costs, so the 48 comes back in 48/8 = 6 months. You get 2.4 if you divide by the full price of 20 and forget the costs, and 4.0 if you divide by the costs of 12.
+ki6fe|> The basic version is free for everyone, and the company makes money on the few users who need extra features. Bundling is a set of products at one price, and dynamic pricing is a price that changes with time and demand.

@@ -1,18 +1,18 @@
-t6twa|> Daily collateral keeps one side from building up a large debt to the other.
-qq4cp|> The protection seller receives a premium and pays if a credit event occurs.
-8it38|> Only the difference changes hands: 0.6% × 10 million × 90/360. The notional is not exchanged.
-5tfcj|> The payoff to the buyer is 8 and the premium is 4. The breakeven is 54.
-5ard1|> Dollars will be needed, so the company buys them now at a fixed rate.
-365fu|> The swap offsets changes in the fair value of the debt. The opposite case, floating debt turned into fixed, is a cash flow hedge.
-9s90k|> (2,000 + 20) × 1.05. Storage costs are added, income is subtracted.
-zdwr6|> Buying the asset with borrowed money and holding it replicates the forward. No view on the future is needed.
-2x0yh|> 110 − 105/1.04^0.5. Discount the forward price, not the spot.
-oycjj|> 1.04/1.015 − 1 = 2.46% for six months, times 2.
-jjgl4|> (81.10 − 82.40) × 100 × 10. The loss is taken from the account the same day.
-8qn6q|> (1 − 0.900)/(0.970 + 0.935 + 0.900).
-etikj|> 50 − 48/1.04. The bound exceeds the exercise value of 2, because the strike is paid only in a year.
-iza4b|> 7 − (64 − 60).
-6hixz|> p = c + X/(1 + r) − S = 5 + 47.62 − 48.
-2zt69|> Above the strike the call earns, below it the short put loses: a straight line, like a forward.
-s2kgw|> The payoffs are 8 and 0: (8 − 0)/(60 − 42).
-ivmnt|> (1.03 − 0.84)/(1.20 − 0.84). It is not a forecast but the weight at which the asset earns the risk-free rate.
+pq1w7|> The losing side hands over collateral every day, so a large debt does not have time to build up. A larger notional amount and a longer term work the other way: the debt can grow more.
+3os78|> A CDS gives protection if the issuer does not pay its debt: after a credit event, the protection seller covers the loss. The price of the issuer's shares and market interest rates may change, but they do not trigger a payment under the CDS.
+7i8eh|> Only the difference between the rates for the quarter is paid: 0.6% × 10 million × 90/360 = 15,000. The answer 60,000 is the difference for a whole year, and 115,000 is all the floating interest for the quarter before the fixed interest is subtracted.
+vpj55|> The seller received a premium of 4 but has to sell for 50 what is worth 58: 4 − 8 = −4. The answer −8 ignores the premium, and 4 would be the profit if the call were not exercised.
+ivug1|> The company will need dollars, and the danger is that they become more expensive. Buying them forward fixes the exchange rate today. Selling dollars forward would double the risk, and a sold call would force the company to hand over dollars exactly when they have become more expensive.
+njdhq|> The payments on fixed-rate debt are known, but its market value changes with interest rates, and the swap cancels out this change. A cash flow hedge is the opposite case: floating-rate debt is turned into fixed-rate debt.
+192vj|> The seller of the forward stores the gold until the contract ends, so the storage cost is added to the spot price, and interest is charged on both: (2,000 + 20) × 1.05 = 2,121. The answer 2,100 ignores storage, and 2,079 subtracts it as if it were income.
+gtkh4|> Buying the asset with borrowed money and holding it until the contract ends is the same as a forward, and a sold forward together with the asset has no risk. So the price comes from the spot price, the interest rate, income and costs, not from opinions about the future. Investors really do dislike risk, but this does not affect the forward price.
+6jwui|> The long side will not receive the dividend, so it is subtracted, and the payment of 105 is discounted for six months: 110 − 3 − 102.96 = 4.04. The answer 7.04 ignores the dividend, and you get 2.00 if you do not discount the 105.
+306gk|> In a year USD 1 grows to 1.04, and in the first six months to 1.015. This leaves 1.04/1.015 − 1 = 2.46% for the second six months, or 4.93% a year. The answer 3.50% is the average of the two rates, and 5.00% forgets that the interest for the first six months also earns interest.
+0gby3|> The long side loses when the settlement price falls: (81.10 − 82.40) × 100 × 10 = −1,300, and the money is taken from the account the same day. The answer −130 is the loss on one contract, and −13 forgets that there are 100 units in a contract.
+1a8wc|> The floating payments are worth 0.03 × 0.971 + 0.05 × 0.925 + 0.08 × 0.856 = 0.1439 today. Divide this by the sum of the DFs, 2.752, and you get 5.23%. The simple average, 5.33%, does not take into account that later payments are worth less today, and 8.00% is the rate for the last year only.
+jt8n0|> A European put is exercised only at the end, and the 60 will come in one year, so it is discounted: 60/1.05 − 52 = 57.14 − 52 = 5.14. The answer 8.00 would be right if the put could be exercised today, and zero would be right if the stock cost more than 57.14.
+l69sd|> Nobody will buy for 60 what is worth 57, so the exercise value is zero: it is never negative. This means that the whole premium of 2.50 is time value, the price of the chance that the stock may still rise. An exercise value of 3.00 would belong to a put with the same exercise price.
+9bt4c|> The call costs more than the put by today's value of the difference F − X: (52 − 50)/1.05 = 1.90. So the put costs 5 − 1.90 = 3.10. The answer 3.00 does not discount the difference, and 6.90 adds it instead of subtracting it.
+tgmll|> Above the exercise price the bought call gains, and below it the sold put loses. The result changes by one dollar for every dollar change in the price, as with a long forward. A protective put would limit the loss from a fall, and here nothing limits it.
+g10qj|> The put gives 0 after a rise and 10 after a fall, so the hedge ratio is (0 − 10)/(60 − 42) = −0.56. A bought put gains from a fall, so the risk is covered by buying shares. It is the seller of a put who sells shares short. The number 0.44 is the hedge ratio of a call with the same exercise price.
+l6ev9|> The actual probability of 70% is not needed. The factors 1.25 and 0.8 give π = (1.05 − 0.8)/0.45 = 0.5556, and the premium is 0.5556 × 6/1.05 = 3.17. The answer 4.00 uses 70%, and 3.33 forgets about discounting.

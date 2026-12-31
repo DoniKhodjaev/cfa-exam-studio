@@ -1,10 +1,10 @@
 import { useState } from "react";
-import { MODULES, TOPICS } from "../lib/content.js";
+import { MODULES, TOPIC } from "../lib/content.js";
 import { Head } from "../ui/bits.jsx";
 import { Fig } from "../ui/Fig.jsx";
 
 // Первый урок, где встречается график
-const LIST = TOPICS.map((t) => ({ t, items: t.ids.flatMap((id) => MODULES[id].blocks.filter((b) => b.t === "fig").map((b) => ({ id, name: b.s }))) })).filter((g) => g.items.length);
+const LIST = Object.values(TOPIC).map((t) => ({ t, items: t.ids.flatMap((id) => MODULES[id].blocks.filter((b) => b.t === "fig").map((b) => ({ id, name: b.s }))) })).filter((g) => g.items.length);
 
 export default function Figures() {
   const [code, setCode] = useState(LIST[0].t.code);

@@ -1,11 +1,11 @@
 // Карточки из формул и терминов прочитанных уроков, интервальное повторение.
-import { MODULES, ORDER } from "./content.js";
+import { MODULES, ORDER, BASICS } from "./content.js";
 import { get, set, dayKey, addDays } from "./store.js";
 
 const STEPS = [0, 1, 3, 7, 14, 30, 60];
 
 const ALL = {};
-for (const id of ORDER) {
+for (const id of [...BASICS.ids, ...ORDER]) {
   const m = MODULES[id];
   m.formulas.forEach((f) => (ALL[`f:${id}:${f.key || f.name}`] = { id: `f:${id}:${f.key || f.name}`, kind: "f", m: id, front: f.name, back: f }));
   m.terms.forEach((t) => (ALL[`t:${id}:${t.en}`] = { id: `t:${id}:${t.en}`, kind: "t", m: id, front: t.en, back: t }));

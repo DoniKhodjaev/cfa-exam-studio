@@ -1,31 +1,31 @@
-lzg0s|> 1,000 × 7%/4.
-5b73y|> Affirmative covenants say what the issuer must do. Negative ones say what it may not do without the lenders' consent.
-v45qo|> The payment is 38,803 and first-year interest is 8,000. The rest is principal.
-or4ch|> The investor is protected against a downgrade, but the coupon adds cost for the issuer at a bad time.
-fmrac|> The risk of unsold bonds stays with the issuer. In an underwritten offering the bank takes it.
-40xyp|> New buyers must be found every 60 days. If the market shuts, there is nothing to repay the debt with.
-k4ai0|> The larger the cushion of collateral over the loan, the smaller the loss if its value falls.
-ibf6q|> In a single-price auction everyone pays the same cut-off price.
-7yc6k|> `6` `N` `2` `I/Y` `2.5` `PMT` `100` `FV` `CPT` `PV`. The coupon is above the yield, so the price is above par.
-q8jsh|> A high coupon returns money sooner, so duration is lower.
-2bgaq|> The current yield divides the coupon by a low price, and the YTM also adds the price pull to par.
-itkg6|> The G-spread is measured against the government curve: 6.10 − 4.35. Against swaps it is the I-spread, 150 bps.
-k5sdd|> (4.20% + 0.80%) × 90/360 × 1,000,000.
-qaani|> 1.25/98.75 × 4: divide by the money invested. The discount rate divides by face value and gives 5.00%.
-fqc6s|> Discount factors are 0.9804 and 0.9426: (1 − 0.9426)/(0.9804 + 0.9426). 4.01% is the 1y1y forward.
-ebl8d|> The duration gap of 7.8 − 10 is negative: the main risk is reinvesting coupons at a lower rate.
-0ctev|> The price followed its constant-yield path, so there is no capital gain or loss beyond it.
-i6zzf|> Market value of 51 million × 4.5 × 0.001. Use the full price, not par.
-84y8z|> At a lower yield distant payments weigh more. A higher coupon and the passage of time shorten duration.
-r0ony|> Duration is 6.0 and convexity is 58.8. −6.00% + 0.5 × 58.8 × 0.01² = −5.71%. The convexity adjustment is always positive.
-3e3ec|> Only one point of the curve moved: −3.2 × 0.5%. Effective duration is for a parallel shift.
-iuv68|> 5,000,000 × 3% × 45%. The 82,500 choice uses the recovery rate instead of the LGD.
-mnqa6|> Spreads react before the agencies. A rating is one input, not the answer.
-o1yc4|> A sovereign cannot be taken through bankruptcy, so willingness to pay matters as much as ability.
-us8ic|> (900 − 150)/250. Without subtracting cash the ratio is 3.6.
-fj7q8|> The secured lender takes 80 first, and the remaining 20 is shared across 60.
-dndws|> The party that made the loans bears the first losses, so it has no reason to put bad ones in the pool.
-3oega|> An auto loan is repaid on a schedule and secured by the car. A credit card pool revolves.
-jc2l0|> Part of the money raised waits in an account until suitable loans are found.
-6knfs|> 300,000/320,000. The closer the LTV gets to 100%, the weaker the incentive to pay.
-12isw|> Extension risk: nobody refinances a cheap mortgage, and money comes back more slowly just when it could be reinvested at better rates.
+x3sb6|> The coupon for a year is 70, and it is paid in four parts: 1,000 × 7% / 4 = 17.50. A semiannual payment would be 35.00, and 70.00 is the coupon for the whole year at once.
+u8awa|> The company has to do something: here, provide its financial statements. A negative covenant does the opposite and forbids something, for example new debt above a limit. Cross-default is about a default on the issuer's other debts.
+yddqk|> `3` `N`; `8` `I/Y`; `100000` `PV`; `0` `FV`; `CPT` `PMT` → −38803.3514. Interest for the first year is 8,000, and the remaining 30,803 is principal. The whole payment is 38,803, and 33,333 would be right only if the principal were repaid in equal parts.
+vq9c0|> The coupon depends on the issuer's rating, and that is what credit-linked means. A payment-in-kind bond pays its coupon in new debt, and a deferred coupon bond starts paying later. The rating changes neither of them.
+p66lt|> The bank promises only to try, so any unsold bonds stay with the issuer. In an underwritten offering the bank must guarantee the price and buy whatever is left, and there the bank carries the risk.
+w6pq5|> Under a committed line the bank must lend, and this is exactly the situation the line is kept for. Under an uncommitted line it may refuse, and in bad times it usually does. New paper would not find a buyer now.
+ed9rg|> A larger haircut means less cash against the same collateral, so the collateral can fall further in price before the lender loses anything. A low rate does not protect against that, and a long term gives the collateral more time to fall.
+wtyto|> In a multiple-price auction each buyer pays what they offered. One price for all, the lowest one accepted, is set in a single-price auction. The average price is not paid by winners with competitive bids.
+a6gax|> `14` `N`; `2` `I/Y`; `1.5` `PMT`; `100` `FV`; `CPT` `PV` → −93.9469. You get 96.76 if you forget to double the number of periods, and 106.27 if you mix up the coupon and the yield: when the coupon rate is below YTM, the price cannot be above 100.
+5yz3q|> A high coupon returns a lot of money early, and near payments lose almost no value at the new rate. The bond with a 0% coupon will fall the most: all of its money comes on the last day.
+j9hlv|> Duration gap: 7.8 − 10 = −2.2. Over a long horizon, interest on the coupons matters more, and now they have to be reinvested at a lower rate. The price rose when rates fell, but that would help only someone who sells soon.
+p7rrk|> The price rose from 83.96 to 89.00: 89.00/83.96 − 1 = 6.0%. The yield did not change, so the return equals the original YTM. The 18% is 6% a year added up over three years, and the 2% is the same 6% divided by three.
+ttxdt|> The position is worth 50 million × 1.02 = 51 million. The loss is 51 million × 4.5 × 0.001 = 229,500. The 225,000 comes from using the par value instead of the full price, and the 2,295,000 from reading 10 bps as 1%.
+amlpq|> Duration usually grows with maturity, but not for a very long bond at a deep discount. A par value due in 60 years is worth almost nothing today, only the coupons are left, and duration approaches (1 + r)/r = 8.1 years. For the 25-year bond it is about 11.
+ifefg|> Portfolio duration is 0.4 × 3 + 0.6 × 8 = 6.0, and convexity is 0.4 × 12 + 0.6 × 90 = 58.8. The result is −6.00% + 0.5 × 58.8 × 0.01² = −5.71%. The −6.00% leaves out the adjustment. The −6.29% comes from subtracting it, but for option-free bonds it is always positive.
+w7e4w|> The rate for only one maturity has shifted, so use the duration for that maturity: −3.2 × 0.5% = −1.6%. The −3.5% comes from using effective duration, but that is for a shift of the whole curve. The −1.9% comes from using 7.0 − 3.2, that is, all the other maturities, and their rates did not move.
+29krn|> 5,000,000 × 3% × 45% = 67,500. The 150,000 comes from forgetting that part of the debt is recovered, and the 82,500 from using the recovery rate, 55%, instead of loss given default.
+q1jhh|> Baa3 is the lowest step of investment grade, and BB+ is already high yield: two agencies have rated the same bond differently. Credit migration means that a rating has changed, and a fallen angel is a bond whose rating was cut from investment grade.
+sjhgg|> Laws, predictable policy and a habit of paying under any government show whether the country will want to pay: a court cannot force it. The currency of the reserves and the volume of exports tell you about the ability to pay, not the willingness.
+9h9wv|> (900 − 150)/250 = 3.0. The 3.6 comes from not subtracting the cash, and the 4.2 from adding it to the debt.
+zqz5a|> The secured lender gets its 80 first, and the remaining 20 is shared by 60 of unsecured debt: 33%. The 71% would be right if everyone had the same rank: 100/140. The 0% comes from giving all the collateral to the first lender, but it is owed only 80.
+ai7ir|> The bank that made the loans is the first to lose on the bad ones, so it has no reason to put them into the pool. Losses are taken in order, not shared equally, and a buyer of senior does not get any more debt because of this.
+57cc2|> With auto loans, part of the principal is repaid every month, and the pool shrinks. A lockout period belongs to credit cards: there, repaid principal is used to buy new card debt. It is also credit cards that have no collateral, while an auto loan has a car behind it.
+2wy3i|> Bonds have already been sold for the full amount, while loans are still being bought for the pool: this is a pre-funding period. Early amortization means that principal is returned sooner because of large losses, and a clean-up call means that the small remainder of the pool is bought out at the end.
+iuycb|> The house is now worth 320,000, and the debt is the same: 300,000/320,000 = 93.8%. The 75.0% is the LTV before the fall in price, and the 95.0% comes from simply adding 20 to it. The closer the LTV is to 100%, the less reason the borrower has to pay.
+651f1|> A new mortgage is more expensive than the old one, so people do not repay the old one early, and principal comes back more slowly. This is extension risk: the money is stuck at the old rate while the market pays more. The schedule does not help: people may still repay early, but now nobody gains from it.
+son1h|> Take a coupon of 5% and a price of 96.49. The current yield is 5/96.49 = 5.18%, already higher than the coupon rate. YTM also counts the rise in the price to 100, and with 4 years left it is 6%. The reverse order is found in premium bonds.
+z4boh|> The G-spread is measured from the government yield: 6.10% − 4.35% = 1.75%. The I-spread, measured from the swap rate, is 150. The difference between the two rates is 25, and that is not the spread of the bond.
+memb2|> The rate is 4.20% + 0.80% = 5.00% a year, and for 90 days out of 360 this gives 1,000,000 × 0.05 × 90/360 = 12,500. You get 10,500 if you forget the margin, and 50,000 is the interest for a whole year.
+8flxn|> What you earn is divided by the money invested: 1.80/98.20 × 360/120 = 5.50%. The discount rate is 5.40%, because there you divide by par. You get 5.58% if you use a year of 365 days.
+eap6n|> The discount factors are 0.97087 and 0.92456, and the par rate is (1 − 0.92456)/(0.97087 + 0.92456) = 3.98%. The simple average is 3.50%, but almost all the money comes in the second year. The 1y1y forward rate is 5.01%.

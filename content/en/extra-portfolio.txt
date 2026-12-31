@@ -1,16 +1,16 @@
-wdc6k|> The weight of the risky portfolio is 8/20 = 40%. 3% + 0.4 × (11% − 3%).
-yeipb|> Only return matters to this investor. Upward-sloping curves belong to someone who dislikes risk.
-h5c4q|> At ρ = −1 the weight is σ₂/(σ₁ + σ₂) = 20/40.
-81lyy|> 0.3 × 1.4 + 0.5 × 0.9 + 0.2 × 0. The risk-free asset has a beta of zero.
-chu3r|> β²σ_m² = 0.0324 out of 0.0900. The other 64% can be diversified away.
-h07q4|> There are no other assets, so total risk matters, not only systematic risk.
-att2j|> 23/25 − 1. The base is NAV, not the price.
-xglae|> Accidents and fires cannot be predicted, and the money may be needed at once.
-a3yrs|> 75/115 = 65.2%, beyond the 65% limit. Rebalancing sells what has risen.
-wum9n|> Use the lower of ability and willingness. A loss would not have time to recover in a year and a half.
-y8j3i|> A constraint sets the limits within which returns are sought.
-bjhbr|> What is easy to recall seems likely.
-jeyso|> The anchor is the old price. Value depends on future cash flows, not on a past high.
-jta8n|> It is a cognitive error, a fault in processing data. Emotional biases are accommodated in the portfolio rather than corrected.
-zrv2g|> 200 × 5%. VaR does not say how much larger than 600,000 those losses will be.
-sugex|> Shifting uses derivatives, transfer uses insurance, avoidance means not doing the activity at all.
+09ywz|> The risky portfolio gets (9% − 3%)/(11% − 3%) = 75% of the money, so the risk is 0.75 × 20% = 15%. You get 16.4% from a weight of 9/11, which ignores the risk-free rate, and 10.9% from 6/11, where it is subtracted only on top.
+obikk|> A risk-neutral investor cares only about return. Portfolios with the same return are equal for them at any σ, so the line is horizontal. Curves slope upward for someone who wants extra return for risk.
+hu3je|> At a correlation of −1 one risk is subtracted from the other: 0.5 × 40% − 0.5 × 10% = 15%. The weighted average is 25%, which is right at a correlation of +1. You would get zero with 80% in fund A, the calmer one.
+1hmz5|> The risk-free asset has a beta of zero, so the fund's weight × 1.5 = 0.9, and the weight is 60%. The other 40% is the weight of the risk-free asset, and 90% would be right for a fund with a beta of 1.
+mhell|> The systematic part of the variance is 1.2² × 0.15² = 0.0324, the total variance is 0.30² = 0.09, and the share is 36%. You get 60% if you divide the σ values instead of the variances. The other 64% is the share of the company's own risk.
+zwu30|> In a large portfolio, other securities almost cancel out the fund's own risk, and what remains is its beta. The Treynor ratio divides the extra return by this beta. Sharpe and M² use total risk: they are for a fund that holds all of the investor's money.
+zdo0j|> The discount is measured from the NAV: 23/25 − 1 = −8.0%. You get 8.7% if you divide the same difference by the price: 2/23. The price is below the NAV, so this is a discount, not a premium.
+cvc7f|> A DB plan promises a pension for life. If people live longer, the payments last longer, and the employer pays what is missing. In a DC plan the employee bears this risk: the money in their account may run out too early.
+ub0qs|> The portfolio was 60 and 40, and now it is 75 and 40. The weight of equities is 75/115 = 65.2%. This is above the limit of 65%, so the manager sells some of the equities, which have risen in price. Doing nothing is right only while the weight is inside the 55–65% range.
+pt2ll|> She needs all the money in a year and a half, so there is no time to recover from a loss. Her ability is low, and you take the lower of the two. High willingness does not change this, and you do not calculate an average.
+l4ht7|> A ban sets the limits inside which the manager looks for return: this is a constraint. An objective would name a number, for example 5% a year. A capital market expectation is a market forecast, not a rule for the manager.
+xuk43|> Her choice came down to what she remembered first, the recent ads. This is availability. There is no number that her thinking is tied to, and there is no fear of a loss either.
+woqc2|> The client compares today's price with the old price of 90, although the value depends on the money the company will earn in the future. That old price has become an anchor. Endowment and status quo are about things people already own, and this client is only looking at the stock.
+guga7|> Conservatism is a cognitive error: people trust new data too little. Calculation and training correct this kind of error. Loss aversion and regret aversion come from feelings: explanations help little, so the portfolio is adapted to them.
+q4t8d|> You expect a loss of at least VaR on 5% of the days: 200 × 0.05 = 10. The answer would be 20 days with a 10% VaR. You do not need the size of the portfolio here, and VaR does not say how far a loss will go beyond 600,000.
+fv2t9|> A derivative changes the set of possible outcomes: the loss from the exchange rate passes to the other side, often together with a possible gain. With self-insurance the bank would keep the risk, and with avoidance it would not work with foreign currency.

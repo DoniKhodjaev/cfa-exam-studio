@@ -1,33 +1,32 @@
-import { MODULES, TOPICS, topicOf, ORDER } from "../lib/content.js";
+import { MODULES, TOPICS, topicOf, placeOf, ORDER } from "../lib/content.js";
 import { VIDEOS, VIDEO_COUNT } from "../lib/videos.js";
 import { useStore } from "../lib/store.js";
-import { nextLesson } from "../lib/push.js";
+import { nextLesson } from "../lib/plan.js";
 import { Player, VideoRows, Marks, share } from "../ui/Player.jsx";
-import { Head, TopicIcon } from "../ui/bits.jsx";
+import { Head, TopicIcon, dec } from "../ui/bits.jsx";
 
 export function Videos({ m, vid, seek }) {
   const s = useStore();
-  // без адреса открываем последнее начатое видео или следующий урок
+  // без адреса открываем последнее начатое видео или следующий урок, у которого оно есть
   const recent = Object.entries(s.videos).sort((a, b) => b[1].ts - a[1].ts)[0];
-  const id = m || (recent && VIDEOS[recent[1].m] ? recent[1].m : nextLesson(s) || ORDER[0]);
+  const id = [m, recent?.[1].m, nextLesson(s), ...ORDER].find((x) => VIDEOS[x]);
+  const hours = Object.values(s.videos).reduce((a, x) => a + (x.done ? x.d || x.t : x.t), 0) / 3600;
   const list = VIDEOS[id];
   const v = list.find((x) => x.id === (vid || (!m && recent?.[0]))) || list[0];
   const t = topicOf(id);
   const marks = s.marks.filter((k) => k.v === v.id);
   const others = s.marks.filter((k) => k.v !== v.id);
-  const nextM = ORDER[ORDER.indexOf(id) + 1];
+  const nextM = ORDER.slice(ORDER.indexOf(id) + 1).find((x) => VIDEOS[x]);
 
   return (
     <div className="page dash">
       <div className="dash-main">
-        <Head title="Видео" sub={`${VIDEO_COUNT} роликов YouTube к ${ORDER.length} модулям, все на английском. Место просмотра сохраняется.`} />
+        <Head title="Видео" sub={`${VIDEO_COUNT} роликов YouTube к ${ORDER.length} модулям программы, все на английском. Это дополнение к урокам, смотреть их не обязательно.${hours ? ` Просмотрено ${dec(hours)} ч.` : ""}`} />
         <section className="card hero">
           <Player key={v.id + (seek || "")} m={id} v={v} seek={seek === undefined ? undefined : +seek || 0} />
           <div className="hero-b">
             <div>
-              <p className="muted">
-                {t.ru}, модуль {id.slice(2)}
-              </p>
+              <p className="muted">{placeOf(id)}</p>
               <h2>{MODULES[id].ru}</h2>
               <p>{MODULES[id].simple}</p>
             </div>
